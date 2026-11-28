@@ -1,13 +1,36 @@
 {
- "updated": "2026-11-28 20:23",
+ "updated": "2026-11-28 21:22",
  "items": [
   {
+   "kw": "근로장려금 신청",
+   "traffic": "100+",
+   "when": "11월 28일 19:50",
+   "news": []
+  },
+  {
+   "kw": "브래디",
+   "traffic": "100+",
+   "when": "11월 28일 19:30",
+   "news": [
+    {
+     "title": "Brady disappointed in Rodgers' McCarthy comments: 'Nobody wins'",
+     "url": "https://www.espn.com/nfl/story/_/id/50607635/tom-brady-disappointed-aaron-rodgers-mccarthy-comments",
+     "source": "ESPN"
+    },
+    {
+     "title": "Tom Brady torches Aaron Rodgers for 'private things becoming public' after Steelers' release",
+     "url": "https://www.cbssports.com/nfl/news/tom-brady-torches-aaron-rodgers-after-steelers-release-mike-mccarthy/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
    "kw": "주가",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "11월 28일 19:20",
    "news": [
     {
-     "title": "“현대차 70만원 때 더 팔걸”…김구라도 아쉬워한 주가, 지금은",
+     "title": "“현대차 70만원 때 더 팔걸” 김구라도 후회…주가 얼마나 빠졌길래",
      "url": "https://www.edaily.co.kr/News/Read?newsId=01590806645650312&mediaCodeNo=257",
      "source": "이데일리"
     },
@@ -42,23 +65,6 @@
    "news": []
   },
   {
-   "kw": "부천 fc 1995 대 김천상무 순위",
-   "traffic": "2000+",
-   "when": "11월 28일 18:50",
-   "news": [
-    {
-     "title": "\"반성도 많이 하게 되는 시즌\" 이영민 부천 감독이 돌아본 2026년...\"나부터 발전할 부분 찾아야\"[현장 인터뷰] - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281836772253O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'수술 딛고 시즌 첫 골' 강주혁 향한 주승진 감독의 축하...\"시련 겪고 성숙해졌다, 앞으로 더 잘할 것\"[현장 인터뷰]",
-     "url": "https://www.chosun.com/sports/football/2026/11/28/GIYDKYLGMQ2TSNTFMQZWINRWHA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
    "kw": "울산광역시",
    "traffic": "200+",
    "when": "11월 28일 18:40",
@@ -77,7 +83,7 @@
   },
   {
    "kw": "욕망의 덫",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "11월 28일 18:20",
    "news": [
     {
@@ -94,18 +100,18 @@
   },
   {
    "kw": "서울역",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "11월 28일 18:10",
    "news": [
+    {
+     "title": "한국 여행 첫발 떼자마자 패닉에 빠졌다… 서울역, 외국인에겐 '거대한 미로' [최주연의 스포 주의]",
+     "url": "https://www.hankookilbo.com/news/article/A2026112613420001746",
+     "source": "한국일보"
+    },
     {
      "title": "[썰물밀물] 경인 철도 지하화와 인천 발전의 새로운 전환점",
      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1337925",
      "source": "인천일보"
-    },
-    {
-     "title": "서울역 뒤편 -낡은 동네-의 반전…아파트 1만7천가구에 철길도 지하로 [부동산 심머니]",
-     "url": "https://re.mk.co.kr/news/news_detail.php?no=12218619",
-     "source": "매일경제"
     }
    ]
   },
@@ -115,14 +121,14 @@
    "when": "11월 28일 18:10",
    "news": [
     {
+     "title": "제주 강풍에 피해 잇따라…하늘길·뱃길도 차질",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725188",
+     "source": "KBS 뉴스"
+    },
+    {
      "title": "제주시북부에 강풍경보…제주도산지에 대설주의보 유지",
      "url": "https://www.yna.co.kr/view/AKR20261128045400527",
      "source": "연합뉴스"
-    },
-    {
-     "title": "제주 강풍에 날아간 판넬 50대 덮쳐…항공편 64편 결항",
-     "url": "https://www.donga.com/news/Society/article/all/20261128/135107854/1",
-     "source": "동아일보"
     }
    ]
   },
@@ -132,22 +138,16 @@
    "when": "11월 28일 17:50",
    "news": [
     {
-     "title": "부산보훈청·한전 부울본부, 국가유공자 제146·147호 '보비하우스' 오픈",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765998",
-     "source": "국제뉴스"
+     "title": "[경북소식]나라사랑 한마음대회, 유공자·가족 위로·감사 등",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886513",
+     "source": "뉴시스"
     },
     {
-     "title": "참전유공자 유족 주택 새 단장…HF `아너하우스` 헌정",
-     "url": "https://www.imaeil.com/page/view/2026112523472006495",
-     "source": "매일신문"
+     "title": "윤종구 울진광복회장 표창패 받아",
+     "url": "http://www.uljinnews.co.kr/news/articleView.html?idxno=76934",
+     "source": "울진신문"
     }
    ]
-  },
-  {
-   "kw": "開票",
-   "traffic": "500+",
-   "when": "11월 28일 17:30",
-   "news": []
   }
  ]
 }
