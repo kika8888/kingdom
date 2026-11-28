@@ -1,15 +1,134 @@
 {
- "updated": "2026-11-29 06:23",
+ "updated": "2026-11-29 07:22",
  "items": [
   {
-   "kw": "이정후",
+   "kw": "real madrid",
    "traffic": "200+",
+   "when": "11월 29일 06:10",
+   "news": [
+    {
+     "title": "Bellingham, gol en su partido 100 de Liga con el Real Madrid",
+     "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/bellingham-100-partidos-de-liga-con-el-real-madrid-21-11-2026",
+     "source": "Real Madrid CF | Web Oficial"
+    },
+    {
+     "title": "Bellingham iguala a Beckham como el inglés con más partidos en la historia del Real Madrid",
+     "url": "https://holanews.com/bellingham-iguala-a-beckham-como-el-ingles-con-mas-partidos-en-la-historia-del-real-madrid/",
+     "source": "HolaNews"
+    }
+   ]
+  },
+  {
+   "kw": "국민연금공단",
+   "traffic": "500+",
+   "when": "11월 29일 06:00",
+   "news": [
+    {
+     "title": "국민연금 적립금 석 달 만에 202조 '증발'...수익률 '반 토막'",
+     "url": "https://www.ytn.co.kr/_ln/0103_202611280437508744",
+     "source": "YTN"
+    },
+    {
+     "title": "\"내 노후자금 어쩌나\" 국민연금 적립금 202조 증발…1866조→1664조(종합)",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886800",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "신상출시 편스토랑",
+   "traffic": "200+",
+   "when": "11월 29일 06:00",
+   "news": [
+    {
+     "title": "야노 시호, 50억 도쿄집 최초 공개…“추성훈 때문에 더러운 집으로 오해”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261127/135101789/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "야노 시호, 침대 옆엔 850만 원 수소 호흡기…베개 밑엔 17만 원짜리 운석 가루 ('편스토랑')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/G5RGIYRXMU3TEMLCGRRWMMZSGY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "한동훈",
+   "traffic": "500+",
+   "when": "11월 29일 05:50",
+   "news": [
+    {
+     "title": "장동혁 “한동훈 징계취소 확정되면 당원권 3년 정지 다시 하면 돼”",
+     "url": "https://weekly.khan.co.kr/article/202611280923001",
+     "source": "주간경향"
+    },
+    {
+     "title": "우재준 \"최규동 파일에 ‘우재준 제명’ 계획도 담겨...장동혁 대표와 논의 했을 수도”",
+     "url": "https://www.ytn.co.kr/_ln/0101_202611260744264612",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "오현규",
+   "traffic": "200+",
+   "when": "11월 29일 05:40",
+   "news": [
+    {
+     "title": "조지아, 튀르키예 축구팬 구금…양국 외교갈등으로 번져",
+     "url": "https://www.yna.co.kr/view/AKR20261128002800099",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "유로파에 팔레스타인 깃발?…관중·경찰 ‘대충돌’ [현장영상]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724646",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "재정",
+   "traffic": "200+",
+   "when": "11월 29일 05:40",
+   "news": [
+    {
+     "title": "(보도설명) 미래대응기금은 반도체 호황 등에 따른 대규모 세수를 미래세대를 위한 투자에 활용하기 위한 것입니다.",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976652&pWise=main&pWiseMain=B2",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "사흘앞 시한에도 미래기금 평행선…與, 예산안 단독 처리 나서나",
+     "url": "https://www.yna.co.kr/view/AKR20261128038400001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "교통 사고",
+   "traffic": "1000+",
+   "when": "11월 29일 05:30",
+   "news": [
+    {
+     "title": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+     "url": "https://www.starnewskorea.com/broadcast-drama/2026/11/28/2026112822025733428",
+     "source": "스타뉴스"
+    },
+    {
+     "title": "스무 살 생일 11일 남았는데...'복싱 유망주' 김이현, 뺑소니 사고로 사망 \"그곳에서는 못 이룬 챔피언 꼭 되길\"",
+     "url": "https://www.chosun.com/sports/sports_general/2026/11/28/GAYDAMBQGZSGEOJTHA2GCMDBMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "이정후",
+   "traffic": "1000+",
    "when": "11월 29일 05:20",
    "news": [
     {
-     "title": "‘잠재적 트레이드 후보’ 이정후+‘경쟁자’ 늘어난 김혜성, ‘코리안 빅리거’의 추운 겨울 [SS포커스]",
-     "url": "https://www.sportsseoul.com/news/read/1652320",
-     "source": "스포츠서울"
+     "title": "트레이드 매물로 거론된 '샌프란시스코 에이스' 로건 웹...시카고 컵스와 궁합이 맞는 이유",
+     "url": "https://www.mlbkor.com/news/articleView.html?idxno=35379",
+     "source": "https://www.mlbkor.com/"
     },
     {
      "title": "이정후, 547억 포기하고 FA 시장 나올까…美 매체가 벌써 주목하는 이유 - 머니투데이",
@@ -20,7 +139,7 @@
   },
   {
    "kw": "강풍",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 29일 05:20",
    "news": [
     {
@@ -29,145 +148,26 @@
      "source": "YTN"
     },
     {
-     "title": "전국 대체로 맑고 아침 영하권 '뚝'…빙판길 주의",
-     "url": "https://www.yna.co.kr/view/AKR20261129004300034",
-     "source": "연합뉴스"
+     "title": "일요일 아침 영하권… 바람 강해 체감온도 더 낮아",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/11/29/G37G2DXNFRHYHIOGJ4WUP2LRYM/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "안세영",
-   "traffic": "2000+",
-   "when": "11월 29일 05:10",
-   "news": [
-    {
-     "title": "\"왕즈이·천위페이, 안세영 저지할 중책 맡았다\" 왕중왕전 앞둔 中의 기대... \"안방서 자존심 지키는 게 과제\" - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/2026112816091079932",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"이게 말이 돼?\" 세계랭킹 부동의 1위 안세영, 왜 2번 시드로 밀렸을까?",
-     "url": "https://www.chosun.com/sports/sports_general/2026/11/28/MNSGIM3DGVQWGNLFGY3GIMBWHA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "김호령",
-   "traffic": "2000+",
-   "when": "11월 29일 05:10",
-   "news": [
-    {
-     "title": "KIA 내부 FA 초대형 변수 등장! 'MVP' 韓슈퍼스타 간절히 외쳤다 \"김태군-김호령 꼭 필요한 선배들, 계약해주세요\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/11/27/GQYDOMZTMQ4WEMRVHA4GCYLDMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "이범호 계약 기간 마지막 해, FA 선물은 있을까… 이범호가 아닌 KIA를 위해 필요하다",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022306",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "real madrid vs alavés",
+   "kw": "레알마드리드",
    "traffic": "200+",
-   "when": "11월 29일 05:10",
+   "when": "11월 29일 05:20",
    "news": [
     {
-     "title": "209 días después: la estrella del Real Madrid afronta los retos de Mourinho y Zidane",
-     "url": "https://es-us.noticias.yahoo.com/deportes/209-d%C3%ADas-estrella-real-madrid-081355297.html",
-     "source": "Yahoo"
+     "title": "'엘링 홀란-라민 야말' 미친 조합 뜬다! 맨시티 대충격…내년 바르셀로나 이적 '가시화'",
+     "url": "https://www.sportschosun.com/football/2026-11-26/202611260100168430015587",
+     "source": "스포츠조선"
     },
     {
-     "title": "Toni Martínez marca su primer gol de la temporada en el Bernabéu",
-     "url": "https://www.noticiasdealava.eus/alaves/2026/11/28/toni-martinez-marca-primer-gol-11806769.html",
-     "source": "Diario de Noticias de Álava"
-    }
-   ]
-  },
-  {
-   "kw": "투수",
-   "traffic": "500+",
-   "when": "11월 29일 05:10",
-   "news": [
-    {
-     "title": "재도전 나선 다카하시, MLB 진출 성공…애리조나와 1년 40억원 계약",
-     "url": "https://www.donga.com/news/Sports/article/all/20261128/135107014/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'돈보다 꿈!' 이런 투수를 봤나, 일본 남으면 2000만 달러 벌 수 있었는데…300만 달러 헐값에 ML 도전한다 - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/29/202611281243776754O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "정년",
-   "traffic": "1000+",
-   "when": "11월 29일 05:00",
-   "news": [
-    {
-     "title": "2037년까지 정년 65세로 단계적 연장 중재안‥노사 모두 \"수용 불가\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869181_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "정년 앞둔 부모, 취업 앞둔 자녀...'65세 정년'에 갈린 셈법 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202611281523202111",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "블랙웰",
-   "traffic": "2000+",
-   "when": "11월 29일 05:00",
-   "news": [
-    {
-     "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725196",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "젠슨 황 사태로 中 AI 개발 느려지나[차이나는 중국] - 머니투데이",
-     "url": "https://www.mt.co.kr/opinion/2026/11/29/2026112616234550020",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "기상",
-   "traffic": "200+",
-   "when": "11월 29일 04:50",
-   "news": [
-    {
-     "title": "사천 강풍주의보…경남 추운 날씨 이어져",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725239",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "부산·울산·경남 가끔 구름 많고 내륙 비·눈…낮 기온 9∼14도",
-     "url": "https://www.yna.co.kr/view/AKR20261128007600052",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "무인 항공기",
-   "traffic": "500+",
-   "when": "11월 29일 04:40",
-   "news": [
-    {
-     "title": "이란이 공중전 능력을 강화하기 위해 새로운 무인항공기(UAV) 3종을 공개했습니다.",
-     "url": "https://www.vietnam.vn/ko/iran-ra-mat-3-mau-uav-moi-mo-rong-nang-luc-tac-chien-tren-khong",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "함께 나는 드론에서 함께 일하는 드론으로… “드론처럼 민첩해야 세계시장 이끌죠”",
-     "url": "https://gonggam.korea.kr/newsContentView.es?mid=a12501000000&section_id=NCCD_POLICY_TOTAL&news_id=1d90b889-3436-4c95-bb20-dd03e4d36f75&pWise=main&pWiseMain=I1",
-     "source": "K-공감"
+     "title": "'홀란드, 18개월 이내에 레알 마드리드 합류한다'…'징계 예고' 맨시티, 선수단 대탈출 가능성 언급",
+     "url": "https://mydaily.co.kr/page/view/2026112820000748602",
+     "source": "마이데일리"
     }
    ]
   }
