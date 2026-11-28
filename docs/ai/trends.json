@@ -1,20 +1,37 @@
 {
- "updated": "2026-11-29 03:51",
+ "updated": "2026-11-29 04:23",
  "items": [
+  {
+   "kw": "플레이스테이션",
+   "traffic": "200+",
+   "when": "11월 29일 02:50",
+   "news": [
+    {
+     "title": "“진짜같은 가상세계”… 출시 첫날 매출 5조원, 직장선 ‘GTA 휴가’",
+     "url": "https://www.donga.com/news/Economy/article/all/20261127/135105301/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[게임위드인] 'GTA 6'가 몰입의 경험을 만들어낸 비법은",
+     "url": "https://www.yna.co.kr/view/AKR20261127158200017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
   {
    "kw": "입스위치 대 애스턴 빌라",
    "traffic": "1000+",
    "when": "11월 29일 01:50",
    "news": [
     {
-     "title": "Match Summary",
-     "url": "https://www.bbc.com/sport/football/live/cmz9823qpznet",
-     "source": "BBC"
-    },
-    {
      "title": "Ipswich Town v Aston Villa: Premier League – live",
      "url": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
      "source": "The Guardian"
+    },
+    {
+     "title": "Match Summary",
+     "url": "https://www.bbc.com/sport/football/live/cmz9823qpznet?page=4",
+     "source": "BBC"
     }
    ]
   },
@@ -54,7 +71,7 @@
   },
   {
    "kw": "엘체 대 아틀레티코",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "11월 29일 01:40",
    "news": [
     {
@@ -70,23 +87,6 @@
    ]
   },
   {
-   "kw": "분데스리가",
-   "traffic": "1000+",
-   "when": "11월 29일 01:20",
-   "news": [
-    {
-     "title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위 - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/29/202611290129770655O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위",
-     "url": "https://www.chosun.com/sports/world-football/2026/11/29/GM4WMYZSMYZTOZJSGQ2DKYLGMI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
    "kw": "비정규직",
    "traffic": "100+",
    "when": "11월 29일 00:40",
@@ -97,26 +97,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "\"급식 멈췄다\" 학교비정규직 하루 총파업...교육부, 비상 대응",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202611272217501967_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "hamburg vs bayern",
-   "traffic": "100+",
-   "when": "11월 29일 00:30",
-   "news": [
-    {
-     "title": "Jamal Musiala Out 4-6 Weeks with Recurring Right Thigh Injury",
-     "url": "https://www.chosun.com/english/sports-en/2026/11/28/MIMRT4ELPBDQ7FZIIJPX6YOBJQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "Jamal Musiala: What next for Bayern Munich star?",
-     "url": "https://www.bbc.com/sport/football/articles/cmly5j49ypzqo",
-     "source": "BBC"
+     "title": "밥 대신 빵과 우유…일부 학교 급식·돌봄 차질",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725014",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -157,6 +140,23 @@
      "title": "Walmart Black Friday shoppers are rushing to get massive 85-inch QLED TV under $500",
      "url": "https://www.cleveland.com/shopping/2026/11/walmart-shoppers-are-rushing-to-get-massive-85-inch-qled-tv-under-500-for-black-friday.html",
      "source": "Cleveland.com"
+    }
+   ]
+  },
+  {
+   "kw": "쾰른 대 엘버스베르크",
+   "traffic": "500+",
+   "when": "11월 28일 23:40",
+   "news": [
+    {
+     "title": "Licensable picture: VfB Stuttgart vs. Eintracht Frankfurt",
+     "url": "https://www.reutersconnect.com/item/vfb-stuttgart-vs-eintracht-frankfurt/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjhYOTlYNDE5NTI5",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "German President Steinmeier arrives in Kenya for talks with Ruto",
+     "url": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630",
+     "source": "Daily Nation"
     }
    ]
   }
