@@ -1,20 +1,128 @@
 {
- "updated": "2026-11-28 19:14",
+ "updated": "2026-11-28 20:23",
  "items": [
   {
-   "kw": "서울역",
+   "kw": "주가",
    "traffic": "1000+",
+   "when": "11월 28일 19:20",
+   "news": [
+    {
+     "title": "“현대차 70만원 때 더 팔걸”…김구라도 아쉬워한 주가, 지금은",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01590806645650312&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "김구라, 현대차 투자 고백 \"70만원에 팔아\"",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886881",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "최가온",
+   "traffic": "100+",
+   "when": "11월 28일 19:20",
+   "news": [
+    {
+     "title": "135m 번지점프도 훌쩍, 스노보드 천재 최가온의 다음 도전은?",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725037",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "최가온 \"올림픽 때보다 반 바퀴 더 돈다\"",
+     "url": "https://www.chosun.com/international/international_general/2026/11/28/EPZD66XHXVHRJKFVBNVZIS6NMI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "베스킨라빈스",
+   "traffic": "100+",
+   "when": "11월 28일 19:10",
+   "news": []
+  },
+  {
+   "kw": "부천 fc 1995 대 김천상무 순위",
+   "traffic": "2000+",
+   "when": "11월 28일 18:50",
+   "news": [
+    {
+     "title": "\"반성도 많이 하게 되는 시즌\" 이영민 부천 감독이 돌아본 2026년...\"나부터 발전할 부분 찾아야\"[현장 인터뷰] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281836772253O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'수술 딛고 시즌 첫 골' 강주혁 향한 주승진 감독의 축하...\"시련 겪고 성숙해졌다, 앞으로 더 잘할 것\"[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/11/28/GIYDKYLGMQ2TSNTFMQZWINRWHA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "울산광역시",
+   "traffic": "200+",
+   "when": "11월 28일 18:40",
+   "news": [
+    {
+     "title": "영광군노인복지관 어르신 동아리, \"방한용품 등 560여 점\" 기탁",
+     "url": "http://www.jeollailbo.com/news/articleView.html?idxno=817658",
+     "source": "전라일보"
+    },
+    {
+     "title": "배움에서 나눔으로 이어진 손뜨개 사랑, 종합사회복지관에 따뜻한 온기 전해",
+     "url": "https://m.joongdo.co.kr/view.php?key=20261120010007261",
+     "source": "중도일보"
+    }
+   ]
+  },
+  {
+   "kw": "욕망의 덫",
+   "traffic": "200+",
+   "when": "11월 28일 18:20",
+   "news": [
+    {
+     "title": "'욕망의 덫' 전혜원, 희귀 혈액형 Rh-A형으로 출생의 비밀 알았다",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3764239",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "‘욕망의 덫’ 전혜원, 고은설 둘러싼 견제 속 관계 변화",
+     "url": "https://www.jejutwn.com/news/article.html?no=464939",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "서울역",
+   "traffic": "500+",
    "when": "11월 28일 18:10",
    "news": [
     {
-     "title": "[속보] 철도노조 준법투쟁 첫 주말…\"전철 105대 20분 이상 지연\"",
-     "url": "https://www.yna.co.kr/view/AKR20261128046800063",
+     "title": "[썰물밀물] 경인 철도 지하화와 인천 발전의 새로운 전환점",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1337925",
+     "source": "인천일보"
+    },
+    {
+     "title": "서울역 뒤편 -낡은 동네-의 반전…아파트 1만7천가구에 철길도 지하로 [부동산 심머니]",
+     "url": "https://re.mk.co.kr/news/news_detail.php?no=12218619",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "제주공항",
+   "traffic": "100+",
+   "when": "11월 28일 18:10",
+   "news": [
+    {
+     "title": "제주시북부에 강풍경보…제주도산지에 대설주의보 유지",
+     "url": "https://www.yna.co.kr/view/AKR20261128045400527",
      "source": "연합뉴스"
     },
     {
-     "title": "[속보] 철도노조 준법투쟁 첫 주말…\"전철 105대 20분 이상 지연\"",
-     "url": "https://stock.mk.co.kr/news/view/1207549",
-     "source": "매일경제 마켓"
+     "title": "제주 강풍에 날아간 판넬 50대 덮쳐…항공편 64편 결항",
+     "url": "https://www.donga.com/news/Society/article/all/20261128/135107854/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -24,147 +132,22 @@
    "when": "11월 28일 17:50",
    "news": [
     {
-     "title": "[경북소식]나라사랑 한마음대회, 유공자·가족 위로·감사 등",
-     "url": "https://www.newsis.com/view/NISX20261127_0003886513",
-     "source": "뉴시스"
+     "title": "부산보훈청·한전 부울본부, 국가유공자 제146·147호 '보비하우스' 오픈",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765998",
+     "source": "국제뉴스"
     },
     {
-     "title": "윤종구 울진광복회장 표창패 받아",
-     "url": "http://www.uljinnews.co.kr/news/articleView.html?idxno=76934",
-     "source": "울진신문"
+     "title": "참전유공자 유족 주택 새 단장…HF `아너하우스` 헌정",
+     "url": "https://www.imaeil.com/page/view/2026112523472006495",
+     "source": "매일신문"
     }
    ]
   },
   {
    "kw": "開票",
-   "traffic": "200+",
-   "when": "11월 28일 17:30",
-   "news": [
-    {
-     "title": "PHOTO ESSAY Polling stations across the country welcome early risers",
-     "url": "https://focustaiwan.tw/politics/202611285001",
-     "source": "Focus Taiwan"
-    }
-   ]
-  },
-  {
-   "kw": "북항친수공원",
-   "traffic": "200+",
-   "when": "11월 28일 17:30",
-   "news": [
-    {
-     "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
-     "url": "https://www.khan.co.kr/article/202611281006001",
-     "source": "경향신문"
-    },
-    {
-     "title": "부산 북항 친수공원 상어 '부캉이' 차단막 내달 1일 철거",
-     "url": "https://www.yna.co.kr/view/AKR20261127075100051",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박정우",
-   "traffic": "200+",
-   "when": "11월 28일 17:20",
-   "news": [
-    {
-     "title": "[부고] 박정우(프로야구 KIA 타이거즈 외야수)씨 조모상",
-     "url": "https://www.public25.com/news/articleView.html?idxno=59262",
-     "source": "퍼블릭타임스"
-    },
-    {
-     "title": "[부고] 박정우 씨(프로야구 KIA 타이거즈 선수) 조모상",
-     "url": "http://www.ksw-news.com/news/articleView.html?idxno=3068749",
-     "source": "한국사회복지저널"
-    }
-   ]
-  },
-  {
-   "kw": "fc 서울 대 대전 하나 시티즌 순위",
-   "traffic": "10000+",
-   "when": "11월 28일 16:10",
-   "news": [
-    {
-     "title": "FC서울 우승 파티서 안도의 한숨 쉰 김기동 감독 \"약속 지켰다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261128045000007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "곤룡포 입은 정승원, '호나우두 머리' 클리말라...10년 기다린 FC서울의 우승 대관식, 이제 8번째 별을 향해 [오!쎈 현장] - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281600774879O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "이자",
-   "traffic": "5000+",
-   "when": "11월 28일 15:50",
-   "news": [
-    {
-     "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
-     "url": "https://www.mk.co.kr/news/economy/12220684",
-     "source": "매일경제"
-    },
-    {
-     "title": "정기예금 중도해지 대신 분할인출…이자 손실 줄인다 : 재테크",
-     "url": "https://news.jkn.co.kr/post/1130094",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "전현무",
-   "traffic": "2000+",
-   "when": "11월 28일 15:50",
-   "news": [
-    {
-     "title": "50세 전현무, 이래서 결혼 안하나 “자유가 없는 세계 아니냐”(‘전현무계획4’)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/GVTGCYRXGYZDOM3EHA2TQZRSMM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "나윤권, 두 돌 아들 육아 얼마나 힘들길래…“테이보다 간절하게 먹어”",
-     "url": "https://sports.donga.com/ent/article/all/20261128/135106768/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "부천 대 김천상무",
-   "traffic": "2000+",
-   "when": "11월 28일 15:40",
-   "news": [
-    {
-     "title": "'카즈 퇴장·바사니 부상' 부천, 한지호 은퇴 경기 아쉬운 패배...홈 최종전서 '강주혁 1골 1도움' 김천에 1-2 덜미[오!쎈 부천] - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281627779969O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"올해까지만 내 역할\" 작별 앞둔 주승진 김천 감독...\"K리그에서 더 많은 경험 쌓고, 연속성 가져가고 싶다\"[현장 인터뷰]",
-     "url": "https://www.chosun.com/sports/football/2026/11/28/GE4DMMRQGZSTGMRWGM2TENLFMY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "최형우",
    "traffic": "500+",
-   "when": "11월 28일 15:40",
-   "news": [
-    {
-     "title": "\"인천 간 적 없고요\" \"기억 안 납니다\"…'FA 최대어' 구자욱의 철벽 인터뷰",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866557",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "최형우는 KIA에서 뛰고 삼성 소속으로 GG 받았다…FA 구자욱은? - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/202611272348779689O",
-     "source": "머니투데이"
-    }
-   ]
+   "when": "11월 28일 17:30",
+   "news": []
   }
  ]
 }
