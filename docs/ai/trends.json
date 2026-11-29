@@ -1,26 +1,112 @@
 {
- "updated": "2026-11-29 22:22",
+ "updated": "2026-11-29 23:23",
  "items": [
   {
-   "kw": "오은영 리포트 - 결혼지옥",
+   "kw": "크리스털 팰리스 대 헐 시티",
+   "traffic": "500+",
+   "when": "11월 29일 22:20",
+   "news": [
+    {
+     "title": "Crystal Palace vs Hull City predictions: Chris Sutton on Premier League game",
+     "url": "https://www.bbc.com/sport/football/articles/cw4gnmz88342o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+     "source": "BBC"
+    },
+    {
+     "title": "Licensable picture: Premier League - Crystal Palace v Hull City",
+     "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwWjlBWU8",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "kw": "사수올로 대 나폴리",
    "traffic": "200+",
+   "when": "11월 29일 22:20",
+   "news": [
+    {
+     "title": "Watch: Sassuolo v Napoli in Serie A",
+     "url": "https://www.bbc.com/sport/football/live/cq99e4p491d5t",
+     "source": "BBC"
+    },
+    {
+     "title": "Napoli, Allegri's line-up choices against Sassuolo: Hojlund on the attack, McTominay kept in place",
+     "url": "https://www.gazzetta.it/en/football/teams/napoli/news/29-11-2026/napoli-allegri-s-line-up-choices-against-sassuolo-hojlund-on-the-attack-mctominay-kept-place.shtml",
+     "source": "La Gazzetta dello Sport"
+    }
+   ]
+  },
+  {
+   "kw": "선덜랜드 대 토트넘",
+   "traffic": "10000+",
+   "when": "11월 29일 22:10",
+   "news": [
+    {
+     "title": "경기 프리뷰: 선덜랜드 vs 토트넘, 11월 29일 21시 05분: 약팀을 압도하는 경기.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-sunderland-vs-tottenham-21h05-ngay-29-11-bat-nat-ke-yeu-the",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "멸망전",
+   "traffic": "200+",
+   "when": "11월 29일 21:40",
+   "news": []
+  },
+  {
+   "kw": "티빙",
+   "traffic": "2000+",
+   "when": "11월 29일 21:40",
+   "news": [
+    {
+     "title": "[주말의 OTT]위험한 거래",
+     "url": "https://www.newsis.com/view/NISX20261128_0003887277",
+     "source": "뉴시스"
+    },
+    {
+     "title": "수능부터 교통범죄까지…일상이 스릴러가 된 연말 OTT",
+     "url": "https://www.segye.com/newsView/20261128501659",
+     "source": "세계일보"
+    }
+   ]
+  },
+  {
+   "kw": "오은영 리포트 - 결혼지옥",
+   "traffic": "500+",
    "when": "11월 29일 21:20",
    "news": []
   },
   {
-   "kw": "everton đấu với liverpool",
-   "traffic": "100+",
+   "kw": "가처분 소득",
+   "traffic": "1000+",
    "when": "11월 29일 21:10",
    "news": [
     {
-     "title": "Trực tiếp bóng đá Everton - Liverpool: Szoboszlai mở tỷ số, Wirtz kiến tạo (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-everton-liverpool-ruc-lua-derby-vung-merseyside-ngoai-hang-anh-c48a1814984.html",
-     "source": "Tin tức 24h"
+     "title": "“저만 이런가요…” 코로나 때보다 못 버는 자영업 “매출 반토막”",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1289595.html",
+     "source": "한겨레"
     },
     {
-     "title": "Iraola gặp lại Moyes: Đến Merseyside trả món nợ derby xứ Basque",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/iraola-gap-lai-moyes-den-merseyside-tra-mon-no-derby-xu-basque-5303252611.html",
-     "source": "Tạp chí Bóng đá"
+     "title": "하위 10% 여윳돈 5년여 만에 최대 감소…상위 10%는 늘어",
+     "url": "https://www.yna.co.kr/view/AKR20261128045900002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "everton đấu với liverpool",
+   "traffic": "200+",
+   "when": "11월 29일 21:10",
+   "news": [
+    {
+     "title": "Trực tiếp Everton vs Liverpool, 19h00 ngày 29/11: Cục diện khó đoán",
+     "url": "https://twaslnews1.twaslnews.com/8482782/",
+     "source": "شبكة تواصل الإخبارية"
+    },
+    {
+     "title": "Computervoorspelling: Liverpool, Arsenal en Tottenham vieren de overwinning.",
+     "url": "https://www.vietnam.vn/nl/may-tinh-du-doan-liverpool-arsenal-tottenham-ca-khuc-khai-hoan",
+     "source": "Vietnam.vn"
     }
    ]
   },
@@ -30,20 +116,20 @@
    "when": "11월 29일 21:00",
    "news": [
     {
-     "title": "Odrywamy tajemnice Płocka. \"Warto tu przyjechać\"",
-     "url": "https://dziendobry.tvn.pl/podroze/plock-sladami-historii-najstarsza-szkola-ratusz-i-nekropolia-piastow-st9363269",
-     "source": "Dzień Dobry TVN"
+     "title": "Kilkadziesiąt odejść ze stacji newsowej nowego właściciela TVN. \"Wydarzenie na skalę zagłady\"",
+     "url": "https://www.wirtualnemedia.pl/paramount-skydance-warner-bros-discovery-wlasciciel-tvn-david-ellison-odejscia-program,7354104372877312a",
+     "source": "wirtualnemedia.pl"
     },
     {
-     "title": "Leszek Zygner: Płock to jedno z najstarszych miast w Polsce",
-     "url": "https://histmag.org/Leszek-Zygner-Plock-to-jedno-z-najstarszych-miast-w-Polsce-29576",
-     "source": "Histmag.org"
+     "title": "Nowy właściciel TVN robi porządki. Ważny menedżer odchodzi",
+     "url": "https://tysol.pl/wiadomosci/nowy-wlasciciel-tvn-robi-porzadki-wazny-menedzer-odchodzi,227768",
+     "source": "Tysol.pl"
     }
    ]
   },
   {
    "kw": "스완지 시티 대 카디프",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "11월 29일 20:50",
    "news": [
     {
@@ -52,111 +138,9 @@
      "source": "BBC"
     },
     {
-     "title": "Preview | Swansea City v Cardiff City",
-     "url": "https://www.swanseacity.com/news/preview-swansea-city-v-cardiff-city-5",
-     "source": "Swansea City"
-    }
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "2000+",
-   "when": "11월 29일 20:40",
-   "news": [
-    {
-     "title": "“열차 백여대 지연”…대입 논술·면접 큰 차질 없어",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725200",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "철도노조 준법투쟁 나흘째…광역전철 157대 20분 이상 지연",
-     "url": "https://www.yna.co.kr/view/AKR20261129050400063",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "เอฟเวอร์ตัน พบ ลิเวอร์พูล",
-   "traffic": "500+",
-   "when": "11월 29일 20:20",
-   "news": [
-    {
-     "title": "พรีวิวเกมเอฟเวอร์ตัน vs ลิเวอร์พูล: จุดสนใจสำคัญในการแย่งชิงตำแหน่งจ่าฝูง",
-     "url": "https://www.vietnam.vn/th/nhan-dinh-everton-vs-liverpool-diem-nong-cuoc-dua-top-dau",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "มีทีมข่มกว่า สถิติ 5 นัดหลังสุด เอฟเวอร์ตัน เปิดบ้านพบ ลิเวอร์พูล ก่อนเกมพรีเมียร์ลีก",
-     "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2975289",
-     "source": "thairath.co.th"
-    }
-   ]
-  },
-  {
-   "kw": "everton vs liverpool",
-   "traffic": "1000+",
-   "when": "11월 29일 20:10",
-   "news": [
-    {
-     "title": "Everton vs Liverpool Premier League LIVE: Score, lineups, commentary & updates",
-     "url": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
-     "source": "BBC"
-    },
-    {
-     "title": "Team news: Confirmed Liverpool line-up v Everton",
-     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
-     "source": "Liverpool FC"
-    }
-   ]
-  },
-  {
-   "kw": "에버턴 대 리버풀",
-   "traffic": "10000+",
-   "when": "11월 29일 20:00",
-   "news": [
-    {
-     "title": "에버튼 vs 리버풀 경기 생중계 0-1 (전반전 종료): 골!!! 리버풀이 선제골을 터뜨렸습니다",
-     "url": "https://www.vietnam.vn/ko/truc-tiep-everton-vs-liverpool-0-1-h1-vao-liverpool-mo-ty-so",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "3연승 달리던 리버풀, 하필 더비 앞두고 부상 악재… 각포 결장 확정, 흐라벤베르흐·무뇨스도 출전 불투명",
-     "url": "https://www.besteleven.com/news/articleView.html?idxno=314410",
-     "source": "베스트일레븐"
-    }
-   ]
-  },
-  {
-   "kw": "종합 부동산 세",
-   "traffic": "5000+",
-   "when": "11월 29일 19:50",
-   "news": [
-    {
-     "title": "원베일리 84㎡ 보유세 4544만원?…공시가 올해만큼 오르면 벌어질 일",
-     "url": "https://www.mk.co.kr/news/realestate/12220907",
-     "source": "매일경제"
-    },
-    {
-     "title": "집값 뛰는 경기 남부, 내년 종부세 부담 우려…서울은 최대 2배 추산",
-     "url": "https://www.kyeonggi.com/article/20261129580036",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "박보검",
-   "traffic": "200+",
-   "when": "11월 29일 19:50",
-   "news": [
-    {
-     "title": "'음주운전 논란' 고경표 결국 못 다 지웠다..통편집 시도했지만 '목소리.실루엣' 그대로 [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/MNRDMMDDMZRTENLDGVQTSNJTMM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "마지막이자 첫 손님...박보검, 절친 '곽동연' 입대에 작별 선물 ('보검매직컬2')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/MEZTCMBZGIZGKMBZGIYDIMRRGQ/",
-     "source": "조선일보"
+     "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+     "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+     "source": "The Guardian"
     }
    ]
   }
