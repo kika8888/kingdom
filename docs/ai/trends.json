@@ -1,6 +1,91 @@
 {
- "updated": "2026-11-30 00:23",
+ "updated": "2026-11-30 01:23",
  "items": [
+  {
+   "kw": "크리스탈 팰리스",
+   "traffic": "100+",
+   "when": "11월 30일 00:00",
+   "news": [
+    {
+     "title": "프랑크 감독 부임 첫 승…크리스털 팰리스, 소시에다드 2-1 제압",
+     "url": "https://www.etoday.co.kr/news/view/2653851",
+     "source": "이투데이"
+    },
+    {
+     "title": "프리미어 리그 코벤트리 시티 대 크리스탈 팰리스 축구 예측",
+     "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-coventry-city-vs-crystal-palace-tai-premier-league-1803963.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "프리미어리그 순위",
+   "traffic": "500+",
+   "when": "11월 29일 23:40",
+   "news": [
+    {
+     "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
+     "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398",
+     "source": "Manchester City FC"
+    },
+    {
+     "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+     "url": "https://sports.khan.co.kr/article/202611280937003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "deportivo vs barcelona",
+   "traffic": "1000+",
+   "when": "11월 29일 23:30",
+   "news": [
+    {
+     "title": "Deportivo - Barcelona en directo | Cubarsí y Olmo vuelven al once",
+     "url": "https://elpais.com/deportes/futbol/2026-11-29/deportivo-barcelona-en-directo-el-partido-de-la-liga-en-vivo.html",
+     "source": "EL PAÍS"
+    },
+    {
+     "title": "El Barça ya está en A Coruña para su partido contra el Depor",
+     "url": "https://www.sport.es/es/videos/barca/20261129/barca-coruna-partido-depor/136980397.shtml",
+     "source": "SPORT"
+    }
+   ]
+  },
+  {
+   "kw": "프리미어리그 경기",
+   "traffic": "200+",
+   "when": "11월 29일 23:30",
+   "news": [
+    {
+     "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
+     "url": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그",
+     "url": "https://www.vietnam.vn/ko/lich-thi-dau-bong-da-hom-nay-29-11-ngoai-hang-anh-la-liga-serie-a-va-v-league",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "rsa",
+   "traffic": "100+",
+   "when": "11월 29일 23:30",
+   "news": [
+    {
+     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+     "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Can AI crack encryption?",
+     "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+     "source": "Financial Times"
+    }
+   ]
+  },
   {
    "kw": "sunderland vs spurs",
    "traffic": "200+",
@@ -12,15 +97,15 @@
      "source": "Football London"
     },
     {
-     "title": "Why Mateus Fernandes holds key to ending Tottenham's miserable streak vs Sunderland",
-     "url": "https://sports.yahoo.com/articles/why-mateus-fernandes-holds-key-101315183.html",
+     "title": "Le Bris on player illness, Danso form and Premier League focus",
+     "url": "https://sports.yahoo.com/soccer/articles/le-bris-player-illness-danso-143352961.html",
      "source": "Yahoo Sports"
     }
    ]
   },
   {
    "kw": "100일의 거짓말 결말",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "11월 29일 23:00",
    "news": [
     {
@@ -29,15 +114,15 @@
      "source": "매일경제"
     },
     {
-     "title": "김유정, 母송지효 '밀정' 진실 알고 '오열'..진선규에 김현주 구국단 증거 전달(100일의 거짓말)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GZSDQYLGMZRDEYJYHAYDANJYG4/",
-     "source": "조선일보"
+     "title": "'100일의 거짓말' 최종회 앞두고..시청률 한 자릿수로 '뚝' [종합] - 머니투데이",
+     "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112909207266215",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "토트넘",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "11월 29일 22:50",
    "news": [
     {
@@ -53,105 +138,36 @@
    ]
   },
   {
-   "kw": "채권",
+   "kw": "불교",
    "traffic": "200+",
+   "when": "11월 29일 22:50",
+   "news": [
+    {
+     "title": "故 명진 스님에 국민훈장 무궁화장 추서",
+     "url": "https://www.chosun.com/culture-life/relion-academia/2026/11/29/FWYKUIRDY5CY3AWL42LMWYBKQE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "정부, 고 명진스님에 무궁화장 추서…“불교 신뢰 높이는 데 이바지”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725366",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "채권",
+   "traffic": "2000+",
    "when": "11월 29일 22:30",
    "news": [
     {
-     "title": "[충북소식] 중소기업 외상대금 보험료 최대 200만원 지원",
-     "url": "https://www.yna.co.kr/view/AKR20261127050200064",
+     "title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
+     "url": "https://www.yna.co.kr/view/AKR20261129033500003",
      "source": "연합뉴스"
     },
     {
-     "title": "충북도, 전국 최초 도·시군 공동 매출채권보험 지원체계 구축",
-     "url": "https://www.etnews.com/20261127000091",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "크리스털 팰리스 대 헐 시티",
-   "traffic": "1000+",
-   "when": "11월 29일 22:20",
-   "news": [
-    {
-     "title": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt",
-     "source": "BBC"
-    },
-    {
-     "title": "Original SOCCER 𝐒treams Reddit SOCCER Hull City Vs Crystal Palace 𝘀treams SOCCER𝐒treams",
-     "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2185242",
-     "source": "SNNewsWatch.com"
-    }
-   ]
-  },
-  {
-   "kw": "사수올로 대 나폴리",
-   "traffic": "500+",
-   "when": "11월 29일 22:20",
-   "news": [
-    {
-     "title": "[𝙇𝙄𝙑𝙀𝙎𝙏𝙍𝙀𝘼𝙈𝙨] Brighton & Hove Albion VS Newcastle United Live Free Score Updates, Stats and Soccer Football Play-by-Play 2026",
-     "url": "https://www.tallahatchienews.ms/node/494904",
-     "source": "tallahatchienews.ms"
-    },
-    {
-     "title": "Watch: Sassuolo v Napoli in Serie A",
-     "url": "https://www.bbc.com/sport/football/live/cq99e4p491d5t",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "kw": "선덜랜드 대 토트넘",
-   "traffic": "20000+",
-   "when": "11월 29일 22:10",
-   "news": [
-    {
-     "title": "경기 프리뷰: 선덜랜드 vs 토트넘, 11월 29일 21시 05분: 약팀을 압도하는 경기.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-sunderland-vs-tottenham-21h05-ngay-29-11-bat-nat-ke-yeu-the",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "멸망전",
-   "traffic": "500+",
-   "when": "11월 29일 21:40",
-   "news": []
-  },
-  {
-   "kw": "티빙",
-   "traffic": "2000+",
-   "when": "11월 29일 21:40",
-   "news": [
-    {
-     "title": "[주말의 OTT]위험한 거래",
-     "url": "https://www.newsis.com/view/NISX20261128_0003887277",
-     "source": "뉴시스"
-    },
-    {
-     "title": "수능부터 교통범죄까지…일상이 스릴러가 된 연말 OTT",
-     "url": "https://www.segye.com/newsView/20261128501659",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "liverpool",
-   "traffic": "200+",
-   "when": "11월 29일 21:40",
-   "news": [
-    {
-     "title": "Everton 1-1 Liverpool: Jeremie Frimpong own goal hands Tofees derby draw",
-     "url": "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
-     "source": "BBC"
-    },
-    {
-     "title": "Everton vs Liverpool LIVE! Premier League match updates, news and score",
-     "url": "https://www.skysports.com/football/live-blog/13610960/everton-vs-liverpool-live-premier-league-match-updates-news-and-score",
-     "source": "Sky Sports"
+     "title": "건설업 매출 10년 만에 최저치…공사대금 회수도 역대 최장",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01797446645650640",
+     "source": "마켓인"
     }
    ]
   }
