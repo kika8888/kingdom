@@ -1,164 +1,159 @@
 {
- "updated": "2026-11-29 14:22",
+ "updated": "2026-11-29 15:23",
  "items": [
+  {
+   "kw": "수원fc 대 충북청주",
+   "traffic": "500+",
+   "when": "11월 29일 14:00",
+   "news": []
+  },
+  {
+   "kw": "박성웅",
+   "traffic": "100+",
+   "when": "11월 29일 14:00",
+   "news": [
+    {
+     "title": "'문무' 이현욱, 분노 표출 후 김강우에 뺨 맞았다...잔혹함 드러낸 장혁 [종합]",
+     "url": "https://www.ize.co.kr/news/articleView.html?idxno=82870",
+     "source": "아이즈(ize)"
+    }
+   ]
+  },
+  {
+   "kw": "오윤아",
+   "traffic": "200+",
+   "when": "11월 29일 13:50",
+   "news": [
+    {
+     "title": "오윤아, 4살 연하 남편과 발리서 웨딩 촬영... 손 꼭 잡고 ‘신혼’이네",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/GA3TIYRRGRRTIYRVMM3DGZJXMU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'재혼' 오윤아, 4세 연하 남편에 꿀 뚝뚝…큰 키·듬직 어깨 '훈훈 피지컬'",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6369055",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "김용범",
+   "traffic": "100+",
+   "when": "11월 29일 13:50",
+   "news": [
+    {
+     "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
+     "url": "https://www.khan.co.kr/article/202611291125001",
+     "source": "경향신문"
+    },
+    {
+     "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
+     "url": "https://www.mt.co.kr/politics/2026/11/29/2026112914014138709",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "박치국",
+   "traffic": "500+",
+   "when": "11월 29일 13:40",
+   "news": [
+    {
+     "title": "두산 양의지 “팀에 남을 생각 99%…유종의 미 거두고 싶어”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725152",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "\"韓 야구에 지면, 일본은 수치스러울 정도 '인프라 격차' 좁히기 전에 상대전적 논할 가치도 없다\" 박찬호 충격 소신 발언 [잠실 현장] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/2026112813021891637",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "hardik pandya",
+   "traffic": "100+",
+   "when": "11월 29일 13:30",
+   "news": [
+    {
+     "title": "Suryakumar Yadav Sends One-Line Message To MI Fans After Rohit Sharma's Appointment As Captain For IPL 2027",
+     "url": "https://sports.ndtv.com/ipl-2027/suryakumar-yadav-sends-one-line-message-to-mi-fans-after-rohit-sharmas-appointment-as-captain-for-ipl-2027-12386805",
+     "source": "NDTV Sports"
+    },
+    {
+     "title": "Top five oldest captains in IPL history ft. MS Dhoni",
+     "url": "https://khelnow.com/cricket/five-oldest-captains-ipl-history-ft-ms-dhoni",
+     "source": "Khel Now"
+    }
+   ]
+  },
+  {
+   "kw": "대치동 아파트 화재",
+   "traffic": "10000+",
+   "when": "11월 29일 13:20",
+   "news": [
+    {
+     "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
+     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
+     "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "울산 대 전북",
+   "traffic": "2000+",
+   "when": "11월 29일 13:20",
+   "news": [
+    {
+     "title": "'3연패' 정정용 감독의 각오 \"우리에게 이날 경기는 생존이자 전쟁!\"[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/11/29/GFSDKOJTMM4WINZVMEZTQMBYMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "굿바이 레전드! 'K리그 402경기·월드컵 출전 2회' 이용, 데뷔팀 울산서 마지막 인사...29일 '현대가 더비'서 은퇴식 - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281140777597O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "노로바이러스",
+   "traffic": "200+",
+   "when": "11월 29일 13:20",
+   "news": [
+    {
+     "title": "노로바이러스 검출률 상승…개인 위생 주의",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8724393",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
+     "url": "https://www.khan.co.kr/article/202611291100001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "손흥민",
    "traffic": "10000+",
    "when": "11월 29일 12:40",
    "news": [
     {
-     "title": "LAFC 손흥민 시즌 첫 멀티골‥ 경기 최우수 선수 선정",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/6869423_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "이것이 바로 '대한민국 캡틴 파워' 손흥민 멀티골 폭발…LA FC 아직 끝나지 않았다, 세인트루이스 4-1 완파",
-     "url": "https://www.chosun.com/sports/world-football/2026/11/29/MQYDGMLDGUZTCZBWHFTGGODEMM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "키움 히어로즈",
-   "traffic": "500+",
-   "when": "11월 29일 12:40",
-   "news": [
-    {
-     "title": "키움 뜻깊은 봉사활동, 서울SOS어린이마을에 500만원 기부...\"아이들 좋은 추억으로 남길\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/11/27/GY2WKY3GGYYWIYTBMVTGKYZTME/",
+     "title": "‘우리가 알던 손’ 2골 터트린 손흥민, 벼랑 끝 LAFC 구했다",
+     "url": "https://www.chosun.com/sports/world-football/2026/11/29/QQU76U7IENFZLIWIRMGGXW6OBI/",
      "source": "조선일보"
     },
     {
-     "title": "역시 겨울은 따뜻해야 제 맛…키움, 서건창과 함께 아이들에게 전한 따뜻한 마음",
-     "url": "https://mhnse.com/news/articleView.html?idxno=1714753",
-     "source": "MHN스포츠"
-    }
-   ]
-  },
-  {
-   "kw": "대치동",
-   "traffic": "2000+",
-   "when": "11월 29일 12:10",
-   "news": [
-    {
-     "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
-     "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
-     "source": "조선일보"
-    },
-    {
-     "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "멧돼지",
-   "traffic": "200+",
-   "when": "11월 29일 12:00",
-   "news": [
-    {
-     "title": "야산서 묘지 돌보던 60대 2명, 멧돼지에 물려 병원 이송",
-     "url": "https://www.ikbc.co.kr/article/view/kbc202611290008",
-     "source": "KBC광주방송"
-    },
-    {
-     "title": "파주서 묘지 관리 중 멧돼지 습격...60대 2명 부상",
-     "url": "https://www.kyeonggi.com/article/20261129580034",
+     "title": "'손흥민 멀티골' LAFC, 세인트루이스 4-1 완파…PO 3차전으로",
+     "url": "https://www.kyeonggi.com/article/20261129580183",
      "source": "경기일보"
     }
    ]
-  },
-  {
-   "kw": "인도네시아",
-   "traffic": "200+",
-   "when": "11월 29일 11:50",
-   "news": [
-    {
-     "title": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447069",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "인도네시아 방산 자립 행보, 한국과 전투기·잠수함 넘어 정비·탄약까지 손잡는다",
-     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261129030321522520990b2dc5_1",
-     "source": "글로벌이코노믹"
-    }
-   ]
-  },
-  {
-   "kw": "충청남도",
-   "traffic": "500+",
-   "when": "11월 29일 11:40",
-   "news": [
-    {
-     "title": "충남도의회 정의로운 전환 특위, 석탄화력 폐지 대응책 점검 - 보도자료 | 기사",
-     "url": "https://news.tf.co.kr/read/releasecopy/2394322.htm",
-     "source": "더팩트"
-    },
-    {
-     "title": "충남도 ‘정의로운 전환 협의체’ 첫 회의 개최",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1195906",
-     "source": "금강일보"
-    }
-   ]
-  },
-  {
-   "kw": "소비자",
-   "traffic": "100+",
-   "when": "11월 29일 11:40",
-   "news": [
-    {
-     "title": "단양군, 수능 마친 고3에 소비자교육…온라인·금융 피해 대처법",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766253",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "단양군, 예비 사회인 고3에 '소비자 권리' 가르친다",
-     "url": "https://m.joongdo.co.kr/view.php?key=20261128010009862",
-     "source": "중도일보"
-    }
-   ]
-  },
-  {
-   "kw": "김영광",
-   "traffic": "500+",
-   "when": "11월 29일 11:30",
-   "news": [
-    {
-     "title": "\"택시기사님께 죄송\" 김영광 복귀…'보복운전' 판단 엇갈린 이유",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01764646645650312&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "보복운전 의혹에 유튜브 활동까지 멈췄던 前 국가대표 골키퍼, 50일 만에 입 열었다 \"죄송하다, 면목이 없다\"",
-     "url": "https://www.chosun.com/sports/football/2026/11/29/MYZTSM3DMU3WKMRQMRQTQZLFHA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "la 지진",
-   "traffic": "100+",
-   "when": "11월 29일 11:30",
-   "news": [
-    {
-     "title": "미국 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동 [지금뉴스]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725335",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "술병 '와장창' 활주로 '흔들' 주말 아침 LA 뒤흔든 지진",
-     "url": "https://imnews.imbc.com/news/2026/world/article/6869418_36925.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이정훈",
-   "traffic": "200+",
-   "when": "11월 29일 11:20",
-   "news": []
   }
  ]
 }
