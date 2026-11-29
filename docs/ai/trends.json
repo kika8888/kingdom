@@ -1,9 +1,77 @@
 {
- "updated": "2026-11-29 18:23",
+ "updated": "2026-11-29 19:23",
  "items": [
   {
+   "kw": "김기인",
+   "traffic": "200+",
+   "when": "11월 29일 18:10",
+   "news": [
+    {
+     "title": "[오피셜] 한화생명, 2027시즌 마지막 퍼즐 ‘커리어’ 영입… 1군 로스터 완성",
+     "url": "https://www.osen.co.kr/article/G1112916516",
+     "source": "OSEN"
+    },
+    {
+     "title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
+     "url": "https://www.xportsnews.com/article/2222565",
+     "source": "www.xportsnews.com"
+    }
+   ]
+  },
+  {
+   "kw": "종합부동산세",
+   "traffic": "1000+",
+   "when": "11월 29일 18:00",
+   "news": [
+    {
+     "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
+     "url": "https://www.hankyung.com/article/202611296957i",
+     "source": "한국경제"
+    },
+    {
+     "title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
+     "url": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "england vs australia",
+   "traffic": "200+",
+   "when": "11월 29일 18:00",
+   "news": [
+    {
+     "title": "Australia vs England, fourth T20, Sydney Cricket Ground",
+     "url": "https://www.skysports.com/cricket/live-blog/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "AUS vs ENG, 4th T20I, England tour of Australia, 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/151363/eng-vs-aus-4th-t20i-england-tour-of-australia-2026",
+     "source": "Cricbuzz"
+    }
+   ]
+  },
+  {
+   "kw": "서우",
+   "traffic": "200+",
+   "when": "11월 29일 17:30",
+   "news": [
+    {
+     "title": "'7년 공백' 서우, 갑작스런 사과 \"보기 불편할 수 있다\"",
+     "url": "https://www.newsis.com/view/NISX20261128_0003887310",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘7년째 활동중단’ 서우, 반전 근황…“보기 불편하실 수도 있다”",
+     "url": "https://biz.heraldcorp.com/article/10952638",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
+  {
    "kw": "당뇨병",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "11월 29일 17:20",
    "news": [
     {
@@ -24,14 +92,31 @@
    "when": "11월 29일 17:20",
    "news": [
     {
-     "title": "Link Live Streaming Persita vs Persib Hari Ini, Tayang di Indosiar atau Vidio? Cek di Sini!",
-     "url": "https://aktualita.co/olahraga/link-live-streaming-persita-vs-persib-hari-ini-indosiar-vidio",
-     "source": "Aktualita.co"
+     "title": "PERSIB dan Persita Bermain Imbang 1-1 di Babak Pertama",
+     "url": "https://persib.co.id/article-details/persib-dan-persita-bermain-imbang-1-1-di-babak-pertama",
+     "source": "Persib.co.id"
     },
     {
-     "title": "Bobotoh Jangan Nekat ke BIS, Ini 13 Titik Nobar Persita vs Persib di Bandung",
-     "url": "https://www.merahputih.com/post/read/13-titik-nobar-persita-vs-persib-di-bandung",
-     "source": "MerahPutih"
+     "title": "Polsek Legok Monitor Keberangkatan 46 Suporter Persita LBV Legok Raya Menuju Banten International Stadium",
+     "url": "https://kicaunews.com/2026/11/29/polsek-legok-monitor-keberangkatan-46-suporter-persita-lbv-legok-raya-menuju-banten-international-stadium/",
+     "source": "Kicaunews"
+    }
+   ]
+  },
+  {
+   "kw": "역주행",
+   "traffic": "100+",
+   "when": "11월 29일 17:10",
+   "news": [
+    {
+     "title": "만취 상태로 고속도로서 유턴···7.2㎞ 역주행한 20대 검거",
+     "url": "https://www.khan.co.kr/article/202611291149001",
+     "source": "경향신문"
+    },
+    {
+     "title": "만취 상태로 중앙고속도로 7.2km 역주행…20대 운전자 검거",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725362",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -58,14 +143,14 @@
    "when": "11월 29일 17:00",
    "news": [
     {
-     "title": "수입 고등어 한 손 1만2천원 육박…오징어·명태도 가격 '껑충'",
-     "url": "https://www.yna.co.kr/view/AKR20261128015500030",
-     "source": "연합뉴스"
+     "title": "'상위 50개' 랜드마크 아파트 3년10개월 만에 최대 하락",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887584",
+     "source": "뉴시스"
     },
     {
-     "title": "“고등어 2마리에 1만2천원 육박”…어획량 감소에 장바구니 ‘비상’",
-     "url": "https://www.kyeonggi.com/article/20261129580015",
-     "source": "경기일보"
+     "title": "[사설]서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야",
+     "url": "https://www.khan.co.kr/article/202611291905001",
+     "source": "경향신문"
     }
    ]
   },
@@ -83,91 +168,6 @@
      "title": "관리 종목 지정 요건 완화…중기부 “금융당국과 협력 지속”",
      "url": "https://biz.chosun.com/industry/business-venture/2026/11/29/YP5Q6LVHTVCBPFAR5FCZBBTJQ4/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "동맹",
-   "traffic": "200+",
-   "when": "11월 29일 17:00",
-   "news": [
-    {
-     "title": "정보 문외한 강금실은 어쩌다 ‘명픽’ 원장이 됐나",
-     "url": "https://www.chosun.com/politics/2026/11/29/IKGNWSAS6JHZNAGEK5BAGZ5GOY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“중국 전승절 참석한 박근혜는?”…박지원, 강금실 ‘친중 공세’ 반박",
-     "url": "https://www.hani.co.kr/arti/politics/politics_general/1289608.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "신민아",
-   "traffic": "100+",
-   "when": "11월 29일 17:00",
-   "news": [
-    {
-     "title": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
-     "url": "https://www.yna.co.kr/view/AKR20261128038300005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘재혼 황후’, 마지막 회 이후 더 뜨거워졌다…53개국 정상 석권",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=848824",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "로스 앤젤레스 fc",
-   "traffic": "10000+",
-   "when": "11월 29일 16:40",
-   "news": [
-    {
-     "title": "골 터진 손흥민, 400억 '에테르노 압구정'…부동산 안목도 '월클'",
-     "url": "https://www.newsis.com/view/NISX20261129_0003887537",
-     "source": "뉴시스"
-    },
-    {
-     "title": "\"손흥민·5부리그 수준 선수들 공존\" 작심발언 맞았다! SON 눈앞에서 수준 이하 백패스...\"끔찍한 판단\" 美 매체도 일침 - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/29/202611291711774735O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "연기금",
-   "traffic": "200+",
-   "when": "11월 29일 16:40",
-   "news": [
-    {
-     "title": "박홍근 “미래대응기금, 운용체계 갖출 때까지 연기금투자풀에 위탁 검토”",
-     "url": "https://www.khan.co.kr/article/202611271712001",
-     "source": "경향신문"
-    },
-    {
-     "title": "박홍근 “미래대응기금, 연기금투자풀에 여유자금 위탁 검토”",
-     "url": "https://stock.mk.co.kr/news/view/1207367",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져 스 둠스 데이",
-   "traffic": "1000+",
-   "when": "11월 29일 16:20",
-   "news": [
-    {
-     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
-     "url": "https://www.yna.co.kr/view/AKR20261128044800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'듄3' 감독, '어벤져스'와 정면대결에 \"깊이 실망, 영화의 신께 기도\" [Oh!llywood]",
-     "url": "https://www.chosun.com/entertainments/movie/2026/11/29/GJTGMYJYHEZWCZDGGM2TEYLEHA/",
-     "source": "조선일보"
     }
    ]
   }
