@@ -1,9 +1,111 @@
 {
- "updated": "2026-11-29 20:22",
+ "updated": "2026-11-29 21:23",
  "items": [
   {
-   "kw": "pakistan a vs sri lanka a",
+   "kw": "เอฟเวอร์ตัน พบ ลิเวอร์พูล",
    "traffic": "200+",
+   "when": "11월 29일 20:20",
+   "news": [
+    {
+     "title": "พรีวิวเกมเอฟเวอร์ตัน vs ลิเวอร์พูล: จุดสนใจสำคัญในการแย่งชิงตำแหน่งจ่าฝูง",
+     "url": "https://www.vietnam.vn/th/nhan-dinh-everton-vs-liverpool-diem-nong-cuoc-dua-top-dau",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "เมอร์ซี่ย์ไซด์ดาร์บี้แมตช์3นัดหลังสุด หงส์ชนะรวด เจ้าบ้านขาด ทาร์คอฟสกี้ | Soccersuck",
+     "url": "https://today.line.me/th/v3/article/7NrZxmn",
+     "source": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "kw": "everton vs liverpool",
+   "traffic": "500+",
+   "when": "11월 29일 20:10",
+   "news": [
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Everton",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Premier League live: score, updates and analysis",
+     "url": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-liverpool-everton-derby-manchester-city-arsenal-latest-news-bf698k5b8",
+     "source": "The Times"
+    }
+   ]
+  },
+  {
+   "kw": "에버턴 대 리버풀",
+   "traffic": "5000+",
+   "when": "11월 29일 20:00",
+   "news": [
+    {
+     "title": "에버턴 대 리버풀의 프리미어 리그 12라운드 축구 경기 생중계",
+     "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-everton-vs-liverpool-vong-12-ngoai-hang-anh",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "3연승 달리던 리버풀, 하필 더비 앞두고 부상 악재… 각포 결장 확정, 흐라벤베르흐·무뇨스도 출전 불투명",
+     "url": "https://www.besteleven.com/news/articleView.html?idxno=314410",
+     "source": "베스트일레븐"
+    }
+   ]
+  },
+  {
+   "kw": "종합 부동산 세",
+   "traffic": "2000+",
+   "when": "11월 29일 19:50",
+   "news": [
+    {
+     "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
+     "url": "https://www.hankyung.com/article/202611296957i",
+     "source": "한국경제"
+    },
+    {
+     "title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
+     "url": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "박보검",
+   "traffic": "200+",
+   "when": "11월 29일 19:50",
+   "news": [
+    {
+     "title": "'음주운전 논란' 고경표 결국 못 다 지웠다..통편집 시도했지만 '목소리.실루엣' 그대로 [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/29/MQZTAZLFGQYTMNZQMU2WIMJQGM/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘고경표 싹둑’…박보검·이상이 ‘보검 매직컬2’ 오늘 첫방송",
+     "url": "https://sports.donga.com/ent/article/all/20261129/135110641/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "자영업",
+   "traffic": "1000+",
+   "when": "11월 29일 19:30",
+   "news": [
+    {
+     "title": "“저만 이런가요…” 코로나 때보다 못 버는 자영업 “매출 반토막”",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1289595.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "소득 줄어도 학원비 지출은 7% 늘었다",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725325",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "pakistan a vs sri lanka a",
+   "traffic": "500+",
    "when": "11월 29일 19:10",
    "news": [
     {
@@ -12,9 +114,26 @@
      "source": "Cricbuzz"
     },
     {
-     "title": "Pakistan A vs Sri Lanka A Final 2026: Check Match Details, Head-to-Head Record and Live Streaming",
-     "url": "https://www.jagranjosh.com/general-knowledge/pakistan-a-vs-sri-lanka-a-final-2026-time-and-live-streaming-1820014254-1",
-     "source": "Jagran Josh"
+     "title": "PAK-A vs SL-A Final Preview: Shaheens Chase Record 4th Title",
+     "url": "https://www.tapmad.com/blog/pak-a-vs-sl-a-final-preview-shaheens-chase-record-4th-title/9145-2-0",
+     "source": "Tapmad"
+    }
+   ]
+  },
+  {
+   "kw": "치지직컵 2026",
+   "traffic": "1000+",
+   "when": "11월 29일 18:50",
+   "news": [
+    {
+     "title": "[치지직컵] 풀리그 성료, 6개 팀이 만든 뜨거운 승부 그룹 배틀로",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310822",
+     "source": "경향게임스"
+    },
+    {
+     "title": "[치지직컵] '소우릎'의 코리안 룰렛-'큐베'의 뚱치즈, 치지직 롤파크로!",
+     "url": "https://www.inven.co.kr/webzine/news/?news=323962",
+     "source": "인벤"
     }
    ]
   },
@@ -36,127 +155,19 @@
    ]
   },
   {
-   "kw": "치지직컵 2026",
-   "traffic": "200+",
-   "when": "11월 29일 18:50",
-   "news": []
-  },
-  {
    "kw": "꿈꾸던 어른이 되었나요",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "11월 29일 18:40",
    "news": [
     {
-     "title": "AI 노래가 ‘인기가요’ 1위를? “시대 변화” vs “순위 제외해야” 갑론을박",
-     "url": "https://sports.khan.co.kr/article/202611291713013",
-     "source": "스포츠경향"
+     "title": "차트 삼킨 ‘AI 음악’…속 답답한 플랫폼들",
+     "url": "https://www.khan.co.kr/article/202611292030005",
+     "source": "경향신문"
     },
     {
      "title": "\"상은 누구한테 줘?\"…인기 아이돌 다 제친 AI 노래, 지상파 음방 1위 - 머니투데이",
      "url": "https://www.mt.co.kr/society/2026/11/29/2026112919182026818",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김기인",
-   "traffic": "200+",
-   "when": "11월 29일 18:10",
-   "news": [
-    {
-     "title": "[오피셜] 한화생명, 2027시즌 마지막 퍼즐 ‘커리어’ 영입… 1군 로스터 완성",
-     "url": "https://www.osen.co.kr/article/G1112916516",
-     "source": "OSEN"
-    },
-    {
-     "title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
-     "url": "https://www.xportsnews.com/article/2222565",
-     "source": "www.xportsnews.com"
-    }
-   ]
-  },
-  {
-   "kw": "종합부동산세",
-   "traffic": "1000+",
-   "when": "11월 29일 18:00",
-   "news": [
-    {
-     "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
-     "url": "https://www.hankyung.com/article/202611296957i",
-     "source": "한국경제"
-    },
-    {
-     "title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
-     "url": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "england vs australia",
-   "traffic": "200+",
-   "when": "11월 29일 18:00",
-   "news": [
-    {
-     "title": "Australia vs England: Aneurin Donald and Phil Salt star as visitors level T20 series",
-     "url": "https://www.bbc.com/sport/cricket/articles/ck30g8ed598no",
-     "source": "BBC"
-    },
-    {
-     "title": "Billy Stanlake: Aneurin Donald and Phil Salt make history as first Wales-born England opening pair",
-     "url": "https://twaslnews1.twaslnews.com/8385320/",
-     "source": "شبكة تواصل الإخبارية"
-    }
-   ]
-  },
-  {
-   "kw": "서우",
-   "traffic": "500+",
-   "when": "11월 29일 17:30",
-   "news": [
-    {
-     "title": "'7년 공백' 서우, 갑작스런 사과 \"보기 불편할 수 있다\"",
-     "url": "https://www.newsis.com/view/NISX20261128_0003887310",
-     "source": "뉴시스"
-    },
-    {
-     "title": "‘7년째 활동중단’ 서우, 반전 근황…“보기 불편하실 수도 있다”",
-     "url": "https://biz.heraldcorp.com/article/10952638",
-     "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "당뇨병",
-   "traffic": "10000+",
-   "when": "11월 29일 17:20",
-   "news": [
-    {
-     "title": "“혈당 높은 사람은 무조건 끊어라”… 당뇨병 부르는 ‘최악의 음식’ 5가지",
-     "url": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701994.html",
-     "source": "헬스조선"
-    },
-    {
-     "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-     "url": "https://www.segye.com/newsView/20261128504260?OutUrl=google",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "persita vs persib bandung",
-   "traffic": "500+",
-   "when": "11월 29일 17:20",
-   "news": [
-    {
-     "title": "19 Lokasi Nobar Persib Vs Persita Tersebar di Bandung",
-     "url": "https://twaslnews1.twaslnews.com/8479184/",
-     "source": "شبكة تواصل الإخبارية"
-    },
-    {
-     "title": "Polsek Legok Monitor Keberangkatan 46 Suporter Persita LBV Legok Raya Menuju Banten International Stadium",
-     "url": "https://kicaunews.com/2026/11/29/polsek-legok-monitor-keberangkatan-46-suporter-persita-lbv-legok-raya-menuju-banten-international-stadium/",
-     "source": "Kicaunews"
     }
    ]
   }
