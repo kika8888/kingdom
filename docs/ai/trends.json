@@ -1,20 +1,156 @@
 {
- "updated": "2026-11-29 10:22",
+ "updated": "2026-11-29 11:23",
  "items": [
   {
-   "kw": "공매도",
-   "traffic": "1000+",
-   "when": "11월 29일 09:20",
+   "kw": "산불",
+   "traffic": "200+",
+   "when": "11월 29일 10:20",
    "news": [
     {
-     "title": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
+     "title": "경주 산불 7시간 반 만에 주불 진화‥한때 대응 1단계 발령",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869400_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "강풍 속 밤사이 곳곳서 산불…경주 산불 주불 진화",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261129111001DnL",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "수도권 전철 1호선",
+   "traffic": "500+",
+   "when": "11월 29일 10:20",
+   "news": [
+    {
+     "title": "철도노조 준법투쟁 첫 주말…“큰 불편 없어”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725252",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "밤샘 교섭 끝에 넘긴 고비…서울 지하철 노사는 왜 매년 맞서나[대중교통 분쟁②]",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886873",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "안형일",
+   "traffic": "200+",
+   "when": "11월 29일 10:20",
+   "news": [
+    {
+     "title": "1958년부터 35년간 오페라 주역…원로 테너 안형일 별세",
+     "url": "https://www.yna.co.kr/view/AKR20240220126700505",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘황금 트럼펫’ 테너 안형일 100세 별세",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/11/29/NUHDNQLLORBLDG6IGRSK5B3VLE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "대리모",
+   "traffic": "500+",
+   "when": "11월 29일 10:00",
+   "news": [
+    {
+     "title": "대리모 출산에 탈세 논란…연예계 퇴출된 유명 여배우가 5년만에 전한 근황",
+     "url": "https://www.mk.co.kr/news/world/12220644",
+     "source": "매일경제"
+    },
+    {
+     "title": "정솽은 실수를 인정하며 미국에서의 삶이 쉽지 않다고 털어놓았다.",
+     "url": "https://www.vietnam.vn/ko/trinh-sang-thua-nhan-mac-sai-lam-he-lo-cuoc-song-khong-de-dang-tai-my",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "논술",
+   "traffic": "500+",
+   "when": "11월 29일 09:50",
+   "news": [
+    {
+     "title": "'AI 커닝'에 토익도 비상...안경 전수검사·금속탐지기 운용",
+     "url": "https://www.ytn.co.kr/_ln/0103_202611291008319367",
      "source": "YTN"
     },
     {
-     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
-     "source": "마켓인"
+     "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+     "url": "https://www.yna.co.kr/view/AKR20261129021000011",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "엘에이 fc 대 세인트루이스 시티 sc",
+   "traffic": "50000+",
+   "when": "11월 29일 09:40",
+   "news": [
+    {
+     "title": "Son Heung-min Faces Jeong Sang-bin in Crucial MLS Playoff Clash",
+     "url": "https://www.chosun.com/english/sports-en/2026/11/29/C2JUUBKNABDSBLNOT5T32N5X4I/",
+     "source": "조선일보"
+    },
+    {
+     "title": "LAFC vs St. Louis City: Lineups, Prediction, Odds & Bet Builder Tip",
+     "url": "https://www.whoscored.com/articles/Rtay-JQyZkKzHRR9-eHOzQ/show/cng111-20261128-lafc-vs-st-louis-city-prediction-1795887427",
+     "source": "WhoScored.com"
+    }
+   ]
+  },
+  {
+   "kw": "골프",
+   "traffic": "1000+",
+   "when": "11월 29일 09:40",
+   "news": [
+    {
+     "title": "“비싸도 너무 비싸”…골프장서 싹 사라진 젊은 사람들, 어디로 갔나 봤더니",
+     "url": "https://www.sedaily.com/article/20118235",
+     "source": "서울경제"
+    },
+    {
+     "title": "캐디들 떠난다는데…골프장 길고양이 밥은 이제 누가 주나",
+     "url": "https://www.joongang.co.kr/article/25482072",
+     "source": "중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "사고",
+   "traffic": "200+",
+   "when": "11월 29일 09:40",
+   "news": [
+    {
+     "title": "행안장관 “인천 대초지도 인근 선박 충돌사고 신속 인명구조”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725328",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "인천 앞바다 예인선-어선 충돌...승선원 1명 수색 중",
+     "url": "https://www.ytn.co.kr/_ln/0103_202611291059432493",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "공매도",
+   "traffic": "2000+",
+   "when": "11월 29일 09:20",
+   "news": [
+    {
+     "title": "증안펀드 20조원대로 커지나… 5대 금융, 그룹별 약정액 최대 2조원 검토",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/11/29/BTCL5BX6XNA6JL3ENMMCMEK4IQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202611281731118547",
+     "source": "YTN"
     }
    ]
   },
@@ -32,142 +168,6 @@
      "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
      "url": "https://www.yna.co.kr/view/AKR20261128025800008",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "연금",
-   "traffic": "20000+",
-   "when": "11월 29일 08:50",
-   "news": [
-    {
-     "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
-     "url": "https://www.yna.co.kr/view/AKR20261128041600530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'65세 정년' 중재안에 노사 모두 난색…민주당, 연내 입법 결단 내리나",
-     "url": "https://www.newsis.com/view/NISX20261128_0003887289",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "테슬라",
-   "traffic": "500+",
-   "when": "11월 29일 08:50",
-   "news": [
-    {
-     "title": "테슬라 유럽 자율주행 승인 또 연기…기존 허가도 무효 가능성",
-     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112618173971829a1f309431_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "테슬라 유럽 시장 공략에 제동…운전보조 기술 심사 내달 15일로 밀려",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=848606",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "thứ hạng của real madrid gặp alavés",
-   "traffic": "100+",
-   "when": "11월 29일 08:50",
-   "news": [
-    {
-     "title": "Real Madrid 1-2 Alavés (Nov 28, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401882789",
-     "source": "ESPN"
-    },
-    {
-     "title": "Hawks 87-86 Celtics (28 Nov, 2026) Final Score",
-     "url": "https://www.espn.co.uk/nba/game?gameId=401909330",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "lpga",
-   "traffic": "500+",
-   "when": "11월 29일 08:50",
-   "news": [
-    {
-     "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
-     "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
-     "source": "Breast Cancer Research Foundation | BCRF"
-    },
-    {
-     "title": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak After Cancer Battle",
-     "url": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "배우",
-   "traffic": "200+",
-   "when": "11월 29일 08:30",
-   "news": [
-    {
-     "title": "키 190cm '문짝남신' 男 배우에 푹 빠지더니…한국인 '열광' [김예랑의 K컬처인사이드]",
-     "url": "https://www.hankyung.com/article/202611274681H",
-     "source": "한국경제"
-    },
-    {
-     "title": "[방송소식] 중화TV, 中 드라마 '양경십오일' 한중 동시 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261126132100005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "사랑이 온다",
-   "traffic": "1000+",
-   "when": "11월 29일 08:20",
-   "news": [
-    {
-     "title": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-     "url": "https://sports.khan.co.kr/article/202611282310003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "예산",
-   "traffic": "200+",
-   "when": "11월 29일 08:20",
-   "news": [
-    {
-     "title": "교통·의료·농업 지원 줄줄이 감액…제주 내년 예산 진통",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=848790",
-     "source": "제민일보"
-    },
-    {
-     "title": "읍면동 예산 삭감 지적 잇따라…교육기금 대비해야",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8722153",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "조선민주주의인민공화국",
-   "traffic": "100+",
-   "when": "11월 29일 08:10",
-   "news": [
-    {
-     "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
-     "url": "https://www.yna.co.kr/view/MYH20261128008800038",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "통일부 정례브리핑",
-     "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165",
-     "source": "대한민국 정책브리핑"
     }
    ]
   }
