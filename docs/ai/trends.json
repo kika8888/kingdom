@@ -1,21 +1,139 @@
 {
- "updated": "2026-11-29 15:23",
+ "updated": "2026-11-29 16:23",
  "items": [
   {
-   "kw": "수원fc 대 충북청주",
-   "traffic": "500+",
-   "when": "11월 29일 14:00",
-   "news": []
+   "kw": "상속",
+   "traffic": "2000+",
+   "when": "11월 29일 15:10",
+   "news": [
+    {
+     "title": "“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]",
+     "url": "https://www.donga.com/news/Economy/article/all/20261127/135103376/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "상속재산분할협의서 서명했다고 유류분청구권까지 포기한 건 아니다",
+     "url": "http://www.newsiesports.com/news/articleView.html?idxno=48748",
+     "source": "뉴스아이이에스"
+    }
+   ]
   },
   {
-   "kw": "박성웅",
+   "kw": "이노스페이스",
    "traffic": "100+",
+   "when": "11월 29일 15:10",
+   "news": [
+    {
+     "title": "이노스페이스, 내일 새벽 로켓 ‘세빛’ 3개월 만에 재발사 도전",
+     "url": "https://www.chosun.com/economy/science/2026/11/29/YD5DCYLPLBFWLK65TVJM7MI5HI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이노스페이스, 내일 새벽 준궤도로켓 '세빛' 시험비행 재도전",
+     "url": "https://www.yna.co.kr/view/AKR20261128025300017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "뇌물",
+   "traffic": "100+",
+   "when": "11월 29일 14:50",
+   "news": [
+    {
+     "title": "'1천178억원 뇌물죄'…中광시자치구 전 주석 사형 집행유예",
+     "url": "https://www.yna.co.kr/view/AKR20261127166600089",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "1178억원 뇌물 챙긴 中 고위관료의 최후…사형 집행유예",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03499766645649984",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "경남 대 서울e",
+   "traffic": "200+",
+   "when": "11월 29일 14:40",
+   "news": [
+    {
+     "title": "'필사즉생' 서울 이랜드, 경남 잡고 3위로 PO 간다!",
+     "url": "https://www.chosun.com/sports/football/2026/11/27/HBSGKN3GMQ2WCMRWHA3DGZLBHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'반드시 승격한다!' 서울 이랜드 FC, 경남과 최종전서 승리 다짐 - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/27/202611271124777248O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "건강",
+   "traffic": "2000+",
+   "when": "11월 29일 14:30",
+   "news": [
+    {
+     "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
+     "url": "https://www.yna.co.kr/view/AKR20261127048400051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "건강검진서 '정상'이었는데 폐암 4기…오진 의사에 3억6000만원 배상 판결",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60215",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "포틀랜드 팀버스 대 댈러스",
+   "traffic": "100+",
+   "when": "11월 29일 14:10",
+   "news": [
+    {
+     "title": "Matchday | Timbers with must-win Game 2 battle Saturday against FC Dallas",
+     "url": "https://www.timbers.com/news/matchday-timbers-with-must-win-game-2-battle-saturday-against-fc-dallas",
+     "source": "Portland Timbers"
+    },
+    {
+     "title": "Portland Timbers vs. FC Dallas - Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50630197/portland-timbers-vs-fc-dallas-game-highlights",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "수원fc 대 충북청주",
+   "traffic": "1000+",
    "when": "11월 29일 14:00",
    "news": [
     {
-     "title": "'문무' 이현욱, 분노 표출 후 김강우에 뺨 맞았다...잔혹함 드러낸 장혁 [종합]",
-     "url": "https://www.ize.co.kr/news/articleView.html?idxno=82870",
-     "source": "아이즈(ize)"
+     "title": "\"감독님 내년에도 남아주세요!\"... '韓 1년 만에' 선수단 사로잡은 퀸타 감독 \"이미 구단에 잔류 의사 밝혔다\" [수원 현장] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/2026112912513545853",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'승격 확정' K리그2 수원FC, 충북청주와 3-3 비겨…프리조 멀티골",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887606",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "김용범",
+   "traffic": "200+",
+   "when": "11월 29일 13:50",
+   "news": [
+    {
+     "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
+     "url": "https://www.khan.co.kr/article/202611291125001",
+     "source": "경향신문"
+    },
+    {
+     "title": "임광현 \"대통령, 자본시장위 민간위원 '원톱'·직보 지시\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6869396_36911.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
@@ -37,121 +155,19 @@
    ]
   },
   {
-   "kw": "김용범",
-   "traffic": "100+",
-   "when": "11월 29일 13:50",
-   "news": [
-    {
-     "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
-     "url": "https://www.khan.co.kr/article/202611291125001",
-     "source": "경향신문"
-    },
-    {
-     "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
-     "url": "https://www.mt.co.kr/politics/2026/11/29/2026112914014138709",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "박치국",
-   "traffic": "500+",
+   "kw": "천안시티 대 대구",
+   "traffic": "1000+",
    "when": "11월 29일 13:40",
    "news": [
     {
-     "title": "두산 양의지 “팀에 남을 생각 99%…유종의 미 거두고 싶어”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725152",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "\"韓 야구에 지면, 일본은 수치스러울 정도 '인프라 격차' 좁히기 전에 상대전적 논할 가치도 없다\" 박찬호 충격 소신 발언 [잠실 현장] - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/29/2026112813021891637",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "hardik pandya",
-   "traffic": "100+",
-   "when": "11월 29일 13:30",
-   "news": [
-    {
-     "title": "Suryakumar Yadav Sends One-Line Message To MI Fans After Rohit Sharma's Appointment As Captain For IPL 2027",
-     "url": "https://sports.ndtv.com/ipl-2027/suryakumar-yadav-sends-one-line-message-to-mi-fans-after-rohit-sharmas-appointment-as-captain-for-ipl-2027-12386805",
-     "source": "NDTV Sports"
-    },
-    {
-     "title": "Top five oldest captains in IPL history ft. MS Dhoni",
-     "url": "https://khelnow.com/cricket/five-oldest-captains-ipl-history-ft-ms-dhoni",
-     "source": "Khel Now"
-    }
-   ]
-  },
-  {
-   "kw": "대치동 아파트 화재",
-   "traffic": "10000+",
-   "when": "11월 29일 13:20",
-   "news": [
-    {
-     "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
-     "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "울산 대 전북",
-   "traffic": "2000+",
-   "when": "11월 29일 13:20",
-   "news": [
-    {
-     "title": "'3연패' 정정용 감독의 각오 \"우리에게 이날 경기는 생존이자 전쟁!\"[현장 인터뷰]",
-     "url": "https://www.chosun.com/sports/football/2026/11/29/GFSDKOJTMM4WINZVMEZTQMBYMI/",
+     "title": "대구FC에 너무나 뼈아팠던 후반 39분, 다 잡았던 플레이오프 직행권 놓쳤다...천안과 1-1 무승부→4위 추락, 화성과 준PO 격돌",
+     "url": "https://www.chosun.com/sports/football/2026/11/29/MRQTEMRSGZQWCM3EMZSDEM3CGA/",
      "source": "조선일보"
     },
     {
-     "title": "굿바이 레전드! 'K리그 402경기·월드컵 출전 2회' 이용, 데뷔팀 울산서 마지막 인사...29일 '현대가 더비'서 은퇴식 - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/28/202611281140777597O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "노로바이러스",
-   "traffic": "200+",
-   "when": "11월 29일 13:20",
-   "news": [
-    {
-     "title": "노로바이러스 검출률 상승…개인 위생 주의",
-     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8724393",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
-     "url": "https://www.khan.co.kr/article/202611291100001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "손흥민",
-   "traffic": "10000+",
-   "when": "11월 29일 12:40",
-   "news": [
-    {
-     "title": "‘우리가 알던 손’ 2골 터트린 손흥민, 벼랑 끝 LAFC 구했다",
-     "url": "https://www.chosun.com/sports/world-football/2026/11/29/QQU76U7IENFZLIWIRMGGXW6OBI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'손흥민 멀티골' LAFC, 세인트루이스 4-1 완파…PO 3차전으로",
-     "url": "https://www.kyeonggi.com/article/20261129580183",
-     "source": "경기일보"
+     "title": "[그래도 K리그] 대구는 3위, 부산은 5위 '수성'...K리그2 최종전 ‘1점 차’ 승부",
+     "url": "https://news.tf.co.kr/read/soccer/2394351.htm",
+     "source": "더팩트"
     }
    ]
   }
