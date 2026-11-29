@@ -1,9 +1,128 @@
 {
- "updated": "2026-11-29 09:29",
+ "updated": "2026-11-29 10:22",
  "items": [
   {
-   "kw": "사랑이 온다",
+   "kw": "공매도",
+   "traffic": "1000+",
+   "when": "11월 29일 09:20",
+   "news": [
+    {
+     "title": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
+     "source": "YTN"
+    },
+    {
+     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "젠슨 황 엔비디아 ceo의 중국 간첩 의혹 및 의회 청문회 관련 최신 뉴스 알려줘",
+   "traffic": "100+",
+   "when": "11월 29일 09:00",
+   "news": [
+    {
+     "title": "Jensen Huang’s return reveals the cost of irreplaceability",
+     "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606",
+     "source": "Korea JoongAng Daily"
+    },
+    {
+     "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261128025800008",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "연금",
+   "traffic": "20000+",
+   "when": "11월 29일 08:50",
+   "news": [
+    {
+     "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
+     "url": "https://www.yna.co.kr/view/AKR20261128041600530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'65세 정년' 중재안에 노사 모두 난색…민주당, 연내 입법 결단 내리나",
+     "url": "https://www.newsis.com/view/NISX20261128_0003887289",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "테슬라",
    "traffic": "500+",
+   "when": "11월 29일 08:50",
+   "news": [
+    {
+     "title": "테슬라 유럽 자율주행 승인 또 연기…기존 허가도 무효 가능성",
+     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112618173971829a1f309431_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "테슬라 유럽 시장 공략에 제동…운전보조 기술 심사 내달 15일로 밀려",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=848606",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "thứ hạng của real madrid gặp alavés",
+   "traffic": "100+",
+   "when": "11월 29일 08:50",
+   "news": [
+    {
+     "title": "Real Madrid 1-2 Alavés (Nov 28, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401882789",
+     "source": "ESPN"
+    },
+    {
+     "title": "Hawks 87-86 Celtics (28 Nov, 2026) Final Score",
+     "url": "https://www.espn.co.uk/nba/game?gameId=401909330",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "lpga",
+   "traffic": "500+",
+   "when": "11월 29일 08:50",
+   "news": [
+    {
+     "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
+     "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
+     "source": "Breast Cancer Research Foundation | BCRF"
+    },
+    {
+     "title": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak After Cancer Battle",
+     "url": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "배우",
+   "traffic": "200+",
+   "when": "11월 29일 08:30",
+   "news": [
+    {
+     "title": "키 190cm '문짝남신' 男 배우에 푹 빠지더니…한국인 '열광' [김예랑의 K컬처인사이드]",
+     "url": "https://www.hankyung.com/article/202611274681H",
+     "source": "한국경제"
+    },
+    {
+     "title": "[방송소식] 중화TV, 中 드라마 '양경십오일' 한중 동시 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261126132100005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "사랑이 온다",
+   "traffic": "1000+",
    "when": "11월 29일 08:20",
    "news": [
     {
@@ -20,7 +139,7 @@
   },
   {
    "kw": "예산",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 29일 08:20",
    "news": [
     {
@@ -32,23 +151,6 @@
      "title": "읍면동 예산 삭감 지적 잇따라…교육기금 대비해야",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8722153",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "휴온스 pba 챔피언십",
-   "traffic": "200+",
-   "when": "11월 29일 08:10",
-   "news": [
-    {
-     "title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승째",
-     "url": "https://www.chosun.com/sports/sports_general/2026/11/29/7LRD23XDXFE37CO4SOL3WDAWGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "LPBA 정수빈 시대 활짝…'여제' 김가영 꺾고 시즌 2승째",
-     "url": "https://www.yna.co.kr/view/AKR20261129014100007",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -66,97 +168,6 @@
      "title": "통일부 정례브리핑",
      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165",
      "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "순찰",
-   "traffic": "200+",
-   "when": "11월 29일 08:00",
-   "news": [
-    {
-     "title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
-     "url": "https://www.yna.co.kr/view/AKR20261127159400054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
-     "url": "https://www.khan.co.kr/article/202611290900031",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "데이비스컵",
-   "traffic": "100+",
-   "when": "11월 29일 08:00",
-   "news": [
-    {
-     "title": "[데이비스컵] 리턴하는 푸에츠",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3764705",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "영국, 세계 1위 츠베레프 앞세운 독일 격파…7년 만에 데이비스컵 4강",
-     "url": "https://www.etoday.co.kr/news/view/2653790",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "klasemen real madrid vs alavés",
-   "traffic": "200+",
-   "when": "11월 29일 07:50",
-   "news": []
-  },
-  {
-   "kw": "토익",
-   "traffic": "200+",
-   "when": "11월 29일 07:40",
-   "news": [
-    {
-     "title": "개인필기구 금지에 금속 탐지기까지...논술고사 감독 강화",
-     "url": "https://www.ytn.co.kr/_ln/0115_202611282225096860",
-     "source": "YTN"
-    },
-    {
-     "title": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어",
-     "url": "https://www.yna.co.kr/view/AKR20261127158500004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스: 둠스데이",
-   "traffic": "100+",
-   "when": "11월 29일 07:40",
-   "news": [
-    {
-     "title": "‘어벤져스: 둠스데이’, 국내서도 아이맥스 상영 안 한다",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725311",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "대작영화 맞붙는 '듄스데이'…빌뇌브 감독 \"영화의 신에게 기도\"",
-     "url": "https://www.yna.co.kr/view/AKR20261128011300075",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "real madrid vs deportivo alavés standings",
-   "traffic": "1000+",
-   "when": "11월 29일 07:20",
-   "news": [
-    {
-     "title": "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end",
-     "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt",
-     "source": "BBC"
-    },
-    {
-     "title": "Jude Bellingham sent off for diving as Real Madrid slump to Alavés defeat",
-     "url": "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
-     "source": "ESPN"
     }
    ]
   }
