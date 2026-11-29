@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 17:23",
+ "updated": "2026-11-29 17:39",
  "items": [
   {
    "kw": "어벤져 스 둠스 데이",
@@ -54,7 +54,7 @@
   },
   {
    "kw": "상속",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "11월 29일 15:10",
    "news": [
     {
@@ -104,23 +104,6 @@
    ]
   },
   {
-   "kw": "박재현",
-   "traffic": "200+",
-   "when": "11월 29일 14:40",
-   "news": [
-    {
-     "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발 - 머니투데이",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'서프라이즈 간판' 박재현 \"月수입 150만원\" 이혼 생활고... 은퇴→베트남 카페서 50살에 '새 시작'",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRDIMBWMJRDIYRRMZTDIYRXHE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
    "kw": "경남 대 서울e",
    "traffic": "1000+",
    "when": "11월 29일 14:40",
@@ -143,14 +126,14 @@
    "when": "11월 29일 14:30",
    "news": [
     {
+     "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
+     "url": "https://www.yna.co.kr/view/AKR20261127048400051",
+     "source": "연합뉴스"
+    },
+    {
      "title": "환자도 전문의…건강검진서 폐암 놓친 의사 3억5천만원 배상 판결",
      "url": "https://www.hani.co.kr/arti/area/yeongnam/1289594.html",
      "source": "한겨레"
-    },
-    {
-     "title": "건강검진서 폐암 놓친 의사…法 “동료 의사에 3억5000만원 배상해야”",
-     "url": "https://www.donga.com/news/Society/article/all/20261129/135109883/1",
-     "source": "동아일보"
     }
    ]
   },
@@ -168,6 +151,23 @@
      "title": "[포토] 폭발 사고가 발생한 태국 방콕의 정유시설",
      "url": "https://www.news1.kr/photos/8235568",
      "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "수원fc 대 충북청주",
+   "traffic": "1000+",
+   "when": "11월 29일 14:00",
+   "news": [
+    {
+     "title": "‘승격 확정’ 수원FC, 안방 최종전서 충북청주와 3대 3 무승부",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338080",
+     "source": "인천일보"
+    },
+    {
+     "title": "\"韓 축구 계속 도전하고 싶다\"... '66세 포르투갈 백전노장' 마지막 순간까지 '의지 활활' [수원 현장] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/2026112912514115989",
+     "source": "머니투데이"
     }
    ]
   }
