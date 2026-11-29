@@ -1,10 +1,27 @@
 {
- "updated": "2026-11-30 02:42",
+ "updated": "2026-11-30 03:23",
  "items": [
   {
-   "kw": "아스날 맨시티",
+   "kw": "라리가",
+   "traffic": "200+",
+   "when": "11월 30일 02:10",
+   "news": [
+    {
+     "title": "라리가 우승 향방, 12월 3일 갈린다",
+     "url": "https://weekly.donga.com/List/article/all/11/6479596/1",
+     "source": "주간동아"
+    },
+    {
+     "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+     "url": "https://www.chosun.com/sports/world-football/2026/11/29/GA2GMNJZGFSGKZTEMEYDONJSMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "아스날",
    "traffic": "2000+",
-   "when": "11월 30일 01:10",
+   "when": "11월 30일 01:40",
    "news": [
     {
      "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
@@ -20,7 +37,7 @@
   },
   {
    "kw": "arsenal vs man city",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "11월 30일 00:50",
    "news": [
     {
@@ -29,8 +46,8 @@
      "source": "BBC"
     },
     {
-     "title": "Every word of Mikel Arteta's pre-Man City press conference",
-     "url": "https://www.arsenal.com/news/every-word-of-artetas-pre-city-press-conference-aLDWA2M6QpnC",
+     "title": "Team news: Raya back, Rice out for Man City game",
+     "url": "https://www.arsenal.com/news/team-news-raya-back-rice-out-for-man-city-game-avJs16B5u48x",
      "source": "Arsenal.com"
     }
    ]
@@ -46,15 +63,15 @@
      "source": "ESPN"
     },
     {
-     "title": "Former Barcelona star opts to celebrate after scoring against the Blaugrana",
-     "url": "https://getfootballnewsspain.com/former-barcelona-star-opts-to-celebrate-after-scoring-against-the-blaugrana/",
-     "source": "Get Spanish Football News"
+     "title": "Aubameyang Sets LaLiga Record Against Former Club Barcelona",
+     "url": "https://cwibc.co.id/en/aubameyang-laliga-record-barcelona",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
    "kw": "바르셀로나",
-   "traffic": "10000+",
+   "traffic": "5000+",
    "when": "11월 30일 00:30",
    "news": [
     {
@@ -66,6 +83,23 @@
      "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\" - 머니투데이",
      "url": "https://www.mt.co.kr/sports/2026/11/29/202611291445777390O",
      "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "김재윤",
+   "traffic": "100+",
+   "when": "11월 30일 00:00",
+   "news": [
+    {
+     "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'세이브왕' 삼성 김재윤, 35세이브 후 \"내년엔 한국시리즈 우승 마운드 지키고 싶다\"",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288842",
+     "source": "톱스타뉴스"
     }
    ]
   },
@@ -87,36 +121,19 @@
    ]
   },
   {
-   "kw": "김재윤",
-   "traffic": "100+",
-   "when": "11월 30일 00:00",
-   "news": [
-    {
-     "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
-     "url": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
    "kw": "deportivo vs barcelona",
    "traffic": "1000+",
    "when": "11월 29일 23:30",
    "news": [
     {
-     "title": "El Barcelona no falla y golea al Dépor en Riazor",
-     "url": "https://holanews.com/el-barcelona-no-falla-y-golea-al-depor-en-riazor/",
-     "source": "HolaNews"
+     "title": "Raphinha, doblete en Riazor y líder del Pichichi con 16 goles",
+     "url": "https://www.tufutbolero.com/novedades/raphinha-doblete-en-riazor-y-lider-del-pichichi-con-16-goles-1f67fa",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "El Barça apabulla al Dépor y aprovecha el tropiezo del Madrid",
-     "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261129/11696337/resumen-deportivo-barcelona-laliga-raphinha.html",
-     "source": "La Vanguardia"
+     "title": "Lamine Yamal volvió a la titularidad en Barcelona tras descansar por Champions League",
+     "url": "https://es-us.noticias.yahoo.com/deportes/lamine-yamal-volvi%C3%B3-titularidad-barcelona-145900672.html",
+     "source": "Yahoo"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "Can AI crack encryption?",
      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
      "source": "Financial Times"
-    }
-   ]
-  },
-  {
-   "kw": "sunderland vs spurs",
-   "traffic": "500+",
-   "when": "11월 29일 23:10",
-   "news": [
-    {
-     "title": "Sunderland 0-2 Spurs (Nov 29, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401879224",
-     "source": "ESPN"
-    },
-    {
-     "title": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland",
-     "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
-     "source": "The Guardian"
     }
    ]
   }
