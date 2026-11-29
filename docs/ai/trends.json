@@ -1,6 +1,159 @@
 {
- "updated": "2026-11-30 05:23",
+ "updated": "2026-11-30 06:23",
  "items": [
+  {
+   "kw": "설악산",
+   "traffic": "2000+",
+   "when": "11월 30일 05:10",
+   "news": [
+    {
+     "title": "[속보]설악산서 일행 놓친 80대…하룻밤 버티고 극적 구조",
+     "url": "https://www.munhwa.com/article/11634858",
+     "source": "문화일보"
+    },
+    {
+     "title": "설악산 실종 80대 탐방객…영하 추위 속 하룻밤 만에 구조",
+     "url": "https://www.yna.co.kr/view/AKR20261129023200062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "배당",
+   "traffic": "1000+",
+   "when": "11월 30일 05:10",
+   "news": [
+    {
+     "title": "\"한달 생활비 벌어\", \"1.6억 들어와\"…삼전 주주들 배당 인증 릴레이 - 머니투데이",
+     "url": "https://www.mt.co.kr/economy/2026/11/27/2026112716073640686",
+     "source": "머니투데이"
+    },
+    {
+     "title": "삼성전자 배당금, 계좌보면 놀란다는데",
+     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37130",
+     "source": "톱클래스"
+    }
+   ]
+  },
+  {
+   "kw": "열차",
+   "traffic": "2000+",
+   "when": "11월 30일 05:10",
+   "news": [
+    {
+     "title": "철도노조 준법투쟁 나흘째…광역전철 157대 20분 이상 지연",
+     "url": "https://www.yna.co.kr/view/AKR20261129050400063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“열차 백여대 지연”…대입 논술·면접 큰 차질 없어",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725200",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "알테오젠",
+   "traffic": "100+",
+   "when": "11월 30일 05:10",
+   "news": [
+    {
+     "title": "알테오젠, 키트루다SC 판매 성과로 538억…펩트론, 페링과 기술평가 [바이오 주간 결산]",
+     "url": "https://pharm.edaily.co.kr/News/Read?newsId=01154566645650640",
+     "source": "팜이데일리"
+    },
+    {
+     "title": "[특징주] 알테오젠 8%↑…MSD서 기술료 538억 수령 예정",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904724",
+     "source": "뉴스웍스"
+    }
+   ]
+  },
+  {
+   "kw": "인천지하철",
+   "traffic": "200+",
+   "when": "11월 30일 04:50",
+   "news": [
+    {
+     "title": "인천지하철 전기요금 1년 새 42억 원 급증…운영비 부담 가중",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=921560",
+     "source": "경기신문"
+    },
+    {
+     "title": "인천 1호선 검단연장선 계양∼아라 추가역 신설, 1년 만에 재검토",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042506",
+     "source": "기호일보"
+    }
+   ]
+  },
+  {
+   "kw": "핑클",
+   "traffic": "2000+",
+   "when": "11월 30일 04:40",
+   "news": [
+    {
+     "title": "\"총체적 난국\" 핑클, 21년 만에 컴백했는데..완전체 첫 영상도 '헤메코' 혹평 [핫피플]",
+     "url": "https://www.koreadaily.com/article/20261128163859607",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "이효리, 남다른 패션 감각…빨간 바지 출근룩",
+     "url": "https://www.newsis.com/view/NISX20261128_0003887308",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "후티",
+   "traffic": "1000+",
+   "when": "11월 30일 04:40",
+   "news": [
+    {
+     "title": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261130001900079",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "사우디 vs 후티 '충돌 격화'...리알화 가치 또 사상 최저",
+     "url": "https://www.ytn.co.kr/_ln/0104_202611300557307467",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "kgm 렉스턴",
+   "traffic": "200+",
+   "when": "11월 30일 04:40",
+   "news": [
+    {
+     "title": "[人사이트] 황기영 KGM 대표 “렉스턴 PHEV 내년 출시…전동화 혁신 이어갈것”",
+     "url": "https://www.etnews.com/20261127000198",
+     "source": "전자신문"
+    },
+    {
+     "title": "\"쏘렌토 절반도 못 팔았다\"…한국GM·KGM, PHEV SUV로 반등 사활",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001723",
+     "source": "IT조선"
+    }
+   ]
+  },
+  {
+   "kw": "국민연금공단",
+   "traffic": "1000+",
+   "when": "11월 30일 04:30",
+   "news": [
+    {
+     "title": "“연금 나올때까지 버틸 방법 없어” 月40만원 깎여도 일찍 받아",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135111943/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "국민연금 30% 감액도 감수…1967년생 4713명 조기 수령",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886607",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "대통령",
    "traffic": "1000+",
@@ -15,159 +168,6 @@
      "title": "李 “기업을 선수로 내세우는 국가경쟁의 시대”",
      "url": "https://www.donga.com/news/Politics/article/all/20261130/135111905/2",
      "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "deportivo de la coruna vs fc barcelona standings",
-   "traffic": "200+",
-   "when": "11월 30일 04:20",
-   "news": [
-    {
-     "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
-     "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Dani Olmo hails Pedri: \"He is the complete player\"",
-     "url": "https://www.besoccer.com/new/dani-olmo-hails-pedri-he-is-the-complete-player-1444423",
-     "source": "BeSoccer Livescore"
-    }
-   ]
-  },
-  {
-   "kw": "재혼 황후",
-   "traffic": "200+",
-   "when": "11월 30일 04:20",
-   "news": [
-    {
-     "title": "‘뻔뻔한 화려함’으로 세계를 홀렸다, ‘재혼 황후’가 연 K로판 시대···신민아 “시즌2? 제가 없으면 안 되겠죠”",
-     "url": "https://www.khan.co.kr/article/202611291450001",
-     "source": "경향신문"
-    },
-    {
-     "title": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
-     "url": "https://www.yna.co.kr/view/AKR20261128038300005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "바둑",
-   "traffic": "100+",
-   "when": "11월 30일 04:10",
-   "news": [
-    {
-     "title": "“현실이 아닌 것 같다는 느낌이 든다” 변상일 4연승 질주",
-     "url": "https://www.cyberoro.com/news/N_news_view.oro?num=532990&agree=2",
-     "source": "사이버오로"
-    },
-    {
-     "title": "변상일 9단, ‘바둑 삼국지’ 농심배서도 파죽의 4연승",
-     "url": "https://www.chosun.com/sports/sports_general/2026/11/29/OBAYZBESXNDMPB44M4DC7EBPX4/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "폐암",
-   "traffic": "2000+",
-   "when": "11월 30일 04:00",
-   "news": [
-    {
-     "title": "건강검진 폐암 놓친 의사 3억5천만원 배상 판결…환자도 의사였다",
-     "url": "https://www.hani.co.kr/arti/area/yeongnam/1289594.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "건강검진 ‘정상’ 1년 뒤 폐암 4기… “진단의사, 3.6억 배상해야”",
-     "url": "https://www.donga.com/news/Society/article/all/20261130/135111637/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "엘니뇨",
-   "traffic": "1000+",
-   "when": "11월 30일 03:50",
-   "news": [
-    {
-     "title": "페루·에콰도르 강타한 ‘수퍼 엘니뇨 폭우’...캘리포니아선 맹독 바다뱀 등장",
-     "url": "https://www.chosun.com/international/international_general/2026/11/29/ZHTFNOI3FNHULBNPYUB6DEMJSM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'메가 엘니뇨'가 몰고 온 물폭탄...해수 온도 7도 뛰자 발생한 재앙 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202611291051331104",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "อาร์เซนอล พบ แมนซิตี",
-   "traffic": "100+",
-   "when": "11월 30일 03:50",
-   "news": [
-    {
-     "title": "มีดราม่าวีเออาร์ อาร์เซนอล เปิดบ้านไล่เจ๊า แมนฯ ซิตี้ สุดมันศึกบิ๊กแมตช์ พรีเมียร์ลีก",
-     "url": "https://www.khaosod.co.th/sports/news_10488409",
-     "source": "ข่าวสด"
-    },
-    {
-     "title": "ไขข้อสงสัย : ทำไมจังหวะ เยอเคเรส แฮนด์บอลถึงไม่เป็นจุดโทษ?",
-     "url": "https://www.sportingnews.com/th/football/news/why-wasnt-penalty-awarded-handball-gy%C3%B6keres/2cf6cd7e1f17722ae2b385a2",
-     "source": "Sporting News"
-    }
-   ]
-  },
-  {
-   "kw": "자산",
-   "traffic": "100+",
-   "when": "11월 30일 03:40",
-   "news": [
-    {
-     "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다",
-     "url": "https://www.chosun.com/economy/int_economy/2026/11/29/BZHV26QUPNEWZCXH7QDOZWE7Q4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0104_202611290801482147_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "이용철",
-   "traffic": "100+",
-   "when": "11월 30일 03:30",
-   "news": [
-    {
-     "title": "[속보] 이 대통령, 이용철 임명…수사·기소 분리 후 첫 법무장관",
-     "url": "https://www.khan.co.kr/article/202611291431001",
-     "source": "경향신문"
-    },
-    {
-     "title": "이용철 임명안 靑 재가… \"최우선 과제는 새 사법체계 안착\" - 머니투데이",
-     "url": "https://www.mt.co.kr/index.php/society/2026/11/30/2026112919420626328",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "탈원전 정책",
-   "traffic": "100+",
-   "when": "11월 30일 03:10",
-   "news": [
-    {
-     "title": "대만, '탈원전 폐기' 국민투표 가결…AI 전력 수요에 원전 부활 - 머니투데이",
-     "url": "https://www.mt.co.kr/world/2026/11/29/2026112917520139771",
-     "source": "머니투데이"
-    },
-    {
-     "title": "李대통령, 용인·평택 반도체 전력·용수 조달에 우려…원전 증설 가능성도 열어둬",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01997526645650640",
-     "source": "마켓인"
     }
    ]
   }
