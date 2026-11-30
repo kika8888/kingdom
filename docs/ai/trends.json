@@ -1,9 +1,77 @@
 {
- "updated": "2026-11-30 16:22",
+ "updated": "2026-11-30 16:59",
  "items": [
   {
-   "kw": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
+   "kw": "견본 주택",
+   "traffic": "200+",
+   "when": "11월 30일 15:50",
+   "news": [
+    {
+     "title": "'경북도청 푸르지오 퍼스티온' 견본주택에 사흘간 1만여명 방문",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889275",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'경북도청 푸르지오 퍼스티온' 견본주택에 1만여 명 방문",
+     "url": "https://www.news1.kr/realestate/general/6370593",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "뇌물",
    "traffic": "500+",
+   "when": "11월 30일 15:40",
+   "news": [
+    {
+     "title": "정성주 김제시장 '뇌물수수 혐의'…경찰, 시청 압수수색 종료(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130057951055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'미용비 대납 수수 의혹' 정성주 김제시장 압수수색",
+     "url": "https://www.newsis.com/view/NISX20261130_0003888431",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "김남길",
+   "traffic": "2000+",
+   "when": "11월 30일 15:30",
+   "news": [
+    {
+     "title": "“나도 사실 힘들었어”…‘8시간 팬미팅’ 지적에 김남길, 결국 사과",
+     "url": "https://www.mk.co.kr/news/hot-issues/12221611",
+     "source": "매일경제"
+    },
+    {
+     "title": "김남길, 8시간 공연 마친 뒤 팬들에게 사과…“시간 계산 못한 내 불찰”",
+     "url": "https://www.ytn.co.kr/_ln/0117_202611301358057521",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "엔화",
+   "traffic": "500+",
+   "when": "11월 30일 15:20",
+   "news": [
+    {
+     "title": "역대급 엔저에도 서민살이 팍팍한 日…'반도체 쏠림' 韓에 주는 시사점은",
+     "url": "https://www.newsis.com/view/NISX20261125_0003883107",
+     "source": "뉴시스"
+    },
+    {
+     "title": "엔저에 ‘스시자로’ 열풍까지…여행수지 적자폭 커지나",
+     "url": "https://www.sedaily.com/article/20120009",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
+   "traffic": "1000+",
    "when": "11월 30일 15:10",
    "news": [
     {
@@ -15,7 +83,7 @@
   },
   {
    "kw": "수학자",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 15:10",
    "news": [
     {
@@ -41,9 +109,9 @@
      "source": "인베스트조선"
     },
     {
-     "title": "삼성중공업, 9,703억원 규모 자사주 없앤다…배당 재개도 추진",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=848963",
-     "source": "제민일보"
+     "title": "삼성重, 1조원 규모 보유 자사주 전량 소각…\"주주가치 제고\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447249",
+     "source": "연합인포맥스"
     }
    ]
   },
@@ -58,9 +126,9 @@
      "source": "보안뉴스"
     },
     {
-     "title": "KT스카이라이프도 해킹 뚫렸다…고객 휴대전화번호 7만여건 유출",
-     "url": "https://www.donga.com/news/Economy/article/all/20261130/135113554/1",
-     "source": "동아일보"
+     "title": "KT스카이라이프 고객정보 7만건 유출…휴대전화 번호·일부 주소 포함",
+     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/GVMH52JQUVDANIHTRW4FZF2WQU/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -97,63 +165,6 @@
      "source": "파이낸셜뉴스"
     }
    ]
-  },
-  {
-   "kw": "우승",
-   "traffic": "500+",
-   "when": "11월 30일 14:10",
-   "news": [
-    {
-     "title": "위메이드, '이미르컵 월드 챔피언십 시즌3' 28일 개막",
-     "url": "https://zdnet.co.kr/view/?no=20261127155504",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "승리의 '공성 골렘'으로 14만 명 울렸다... 전승의 'Kings', 이미르 월드 챔피언십 시즌3 우승",
-     "url": "http://www.gamefocus.co.kr/detail.php?number=180882",
-     "source": "게임포커스"
-    }
-   ]
-  },
-  {
-   "kw": "한국거래소",
-   "traffic": "100+",
-   "when": "11월 30일 14:10",
-   "news": [
-    {
-     "title": "한국거래소 상장공시시스템 해킹...244명 정보 유출",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202611301101083179",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출(종합)",
-     "url": "https://stock.mk.co.kr/news/view/1208265",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "전력",
-   "traffic": "200+",
-   "when": "11월 30일 14:00",
-   "news": [
-    {
-     "title": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 인프라 협력",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375446",
-     "source": "전기신문"
-    },
-    {
-     "title": "[ET특징주]효성중공업, SK에코플랜트와 AIDC 협업 소식에 상승세",
-     "url": "https://www.etnews.com/20261130000302",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "119",
-   "traffic": "200+",
-   "when": "11월 30일 13:50",
-   "news": []
   }
  ]
 }
