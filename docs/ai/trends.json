@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-30 23:23",
+ "updated": "2026-12-01 00:23",
  "items": [
+  {
+   "kw": "그랜드 테프트 오토",
+   "traffic": "100+",
+   "when": "11월 30일 23:00",
+   "news": [
+    {
+     "title": "[보안으로 본 게임] GTA 6, 범죄 활극에서 포착된 물리보안 요소는?",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147587",
+     "source": "보안뉴스"
+    },
+    {
+     "title": "'GTA6' PC판 기다리는 사이…'레드 데드 리뎀션2' 스팀 동접 신기록",
+     "url": "https://zdnet.co.kr/view/?no=20261130093711",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
   {
    "kw": "함덕주",
    "traffic": "1000+",
@@ -12,15 +29,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[프로야구] KBO, 2027시즌 보류선수 568명 공시…두산 외인 3명 전원 제외",
-     "url": "https://www.newspim.com/news/view/20261130001339",
-     "source": "뉴스핌"
+     "title": "[오피셜] '38억 FA' 좌완 함덕주, 옵트 아웃→LG 떠났다...'보상금 없다' 어느 팀과 계약할까",
+     "url": "https://www.chosun.com/sports/baseball/2026/11/30/GA3DOYTFGBRDMNTBMQ4TIOLEHA/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "유지애",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 22:00",
    "news": [
     {
@@ -37,7 +54,7 @@
   },
   {
    "kw": "김성원",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 21:30",
    "news": [
     {
@@ -54,7 +71,7 @@
   },
   {
    "kw": "에코프로 비엠",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 21:10",
    "news": [
     {
@@ -92,14 +109,14 @@
    "when": "11월 30일 20:50",
    "news": [
     {
-     "title": "삼성은 카퍼레이드, LG는 영구결번 출동",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725468",
-     "source": "KBS 뉴스"
-    },
-    {
      "title": "흥행에 기부까지 ‘겨울 야구’ 붐…야구팬들은 즐겁다",
      "url": "https://www.donga.com/news/Sports/article/all/20261130/135115940/1",
      "source": "동아일보"
+    },
+    {
+     "title": "삼성은 카퍼레이드, LG는 영구결번 출동",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725468",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -109,31 +126,31 @@
    "when": "11월 30일 20:50",
    "news": [
     {
-     "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
-     "url": "https://www.segye.com/newsView/20261129510697",
-     "source": "세계일보"
-    },
-    {
      "title": "지지율 하락에 \"솔직히 두렵다… 결국 사필귀정할 것\"",
      "url": "https://www.chosun.com/politics/politics_general/2026/11/30/LZNZYXM7WJFSZFDYTIFDKADPVY/",
      "source": "조선일보"
+    },
+    {
+     "title": "밑창 떨어진 20년 된 대통령의 등산화",
+     "url": "https://www.yna.co.kr/view/PYH20261129066300013",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "세종특별자치시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "11월 30일 20:30",
    "news": [
     {
-     "title": "세종시-중기부, '세종창업페스티벌' 개최…특화산업 육성 모색",
-     "url": "https://www.yna.co.kr/view/AKR20261130046800063",
-     "source": "연합뉴스"
+     "title": "전국 연극인들 “행정수도 완성, 문화자치와 함께 이뤄져야”",
+     "url": "https://www.dtnews24.com/news/articleView.html?idxno=817858",
+     "source": "디트NEWS24"
     },
     {
-     "title": "세종시 창업 페스티벌 오늘 개막…\"창업기업 성장 지원“",
-     "url": "https://www.news1.kr/local/sejong-chungbuk/6369803",
-     "source": "뉴스1"
+     "title": "전국 연극인연대, “행정수도 완성의 열쇠는 ‘문화 분권’에 있다”",
+     "url": "https://www.ccnnews.co.kr/news/articleView.html?idxno=418698",
+     "source": "충청뉴스"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "미 하프마라톤 참가자 30명 집단 실신...당국 \"이상고온 탓\"",
      "url": "https://www.ytn.co.kr/_ln/0104_202611301023319250",
      "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "보통주",
-   "traffic": "200+",
-   "when": "11월 30일 20:00",
-   "news": [
-    {
-     "title": "3분기 은행 자본건전성 개선…보통주자본비율 13.87%",
-     "url": "https://www.yna.co.kr/view/AKR20261129050600002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "국내은행 3분기 BIS비율 16.02%…전분기比 0.23%p↑",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447117",
-     "source": "연합인포맥스"
     }
    ]
   }
