@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-01 03:23",
+ "updated": "2026-12-01 04:23",
  "items": [
+  {
+   "kw": "사위",
+   "traffic": "5000+",
+   "when": "12월 01일 02:40",
+   "news": [
+    {
+     "title": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
+     "url": "https://www.munhwa.com/article/11634970",
+     "source": "문화일보"
+    },
+    {
+     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
+     "url": "https://www.hankyung.com/article/2026112973497",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "표절",
+   "traffic": "200+",
+   "when": "12월 01일 02:30",
+   "news": [
+    {
+     "title": "[단독] 방탄소년단 또 ‘억까’ 소송 당했다···“입으로 낸 리듬 표절해”",
+     "url": "https://sports.khan.co.kr/article/202611301028003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "방탄소년단, 또 다시 표절 혐의에 직면",
+     "url": "https://ko.laodong.vn/van-hoa-giai-tri/bts-lai-doi-mat-cao-buoc-dao-nhac-1809061.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "두 번째 시그널",
+   "traffic": "200+",
+   "when": "12월 01일 02:30",
+   "news": [
+    {
+     "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
+     "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232",
+     "source": "YTN"
+    },
+    {
+     "title": "‘두번째 시그널’ 김혜수-이제훈, 시즌1 엔딩 장면 잇는다…안재홍 합류로 서사 확장",
+     "url": "https://www.viva100.com/article/20261130501405",
+     "source": "브릿지경제"
+    }
+   ]
+  },
   {
    "kw": "사우디아라비아",
    "traffic": "1000+",
@@ -12,9 +63,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "예멘 후티, 사우디에 전면 휴전 제안…중재국 오만에 평화안 전달",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889669",
-     "source": "뉴시스"
+     "title": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261130001900079",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -24,14 +75,14 @@
    "when": "12월 01일 00:40",
    "news": [
     {
-     "title": "LG 트윈스, 일본 시부야서 팝업 행사…3일간 700여명 방문",
-     "url": "https://www.yna.co.kr/view/AKR20261130112400007",
-     "source": "연합뉴스"
+     "title": "일본인 4명 중 1명 '고의 어깨빵' 경험·목격...70% 이상 무대응·회피",
+     "url": "https://www.ytn.co.kr/_ln/0104_202611301511255514",
+     "source": "YTN"
     },
     {
-     "title": "LG, KBO 구단 첫 해외 협업상품 팝업 전시 성료…日 세이부도 관심",
-     "url": "https://www.newsis.com/view/NISX20261130_0003889134",
-     "source": "뉴시스"
+     "title": "“나도 친구도 일본서 당했는데 우연이 아니었다”…사회문제로 지적된 ‘어깨빵’",
+     "url": "https://www.mk.co.kr/news/world/12221748",
+     "source": "매일경제"
     }
    ]
   },
@@ -47,14 +98,14 @@
    "when": "12월 01일 00:10",
    "news": [
     {
-     "title": "자유한국당 비대위원장 지낸 김병준 별세",
-     "url": "https://www.khan.co.kr/article/202611302236005",
-     "source": "경향신문"
-    },
-    {
      "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
      "url": "https://www.hani.co.kr/arti/politics/politics_general/1289861.html",
      "source": "한겨레"
+    },
+    {
+     "title": "노무현정부 정책실장 지낸 김병준 前한국당 비대위원장 별세(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130174251001",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -76,6 +127,23 @@
    ]
   },
   {
+   "kw": "스프레드시트",
+   "traffic": "100+",
+   "when": "11월 30일 23:00",
+   "news": [
+    {
+     "title": "AI 에이전트 시대로…글로벌 클라우드 축제 'AWS 리인벤트' 개막",
+     "url": "https://www.yna.co.kr/view/AKR20261129009300017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "아마존, AI로 사무용 시장 판도 바꾼다…마이크로소프트·구글에 도전장",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=849008",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
    "kw": "함덕주",
    "traffic": "1000+",
    "when": "11월 30일 22:10",
@@ -89,74 +157,6 @@
      "title": "‘재계약? 교체?’ 한화, 페라자 보류권 안 풀었다…2시즌 연속 후반기 부진, 1번 더 기회줄까",
      "url": "https://www.mt.co.kr/sports/2026/12/01/202611302006772569O",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "유지애",
-   "traffic": "500+",
-   "when": "11월 30일 22:00",
-   "news": [
-    {
-     "title": "'♥유지애' 곽시양, 결혼 소감 \"서로 아끼고 존중하며 잘 살 것\"",
-     "url": "https://m.imbc.com/enews/view/526426",
-     "source": "MBC"
-    },
-    {
-     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
-     "url": "https://sports.donga.com/ent/article/all/20261129/135108244/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "김성원",
-   "traffic": "200+",
-   "when": "11월 30일 21:30",
-   "news": [
-    {
-     "title": "김성원 국회의원, 의용소방대원 수당지급 의무화 법안 대표발의!",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807080",
-     "source": "일간투데이"
-    },
-    {
-     "title": "김성원 국회의원, 의용소방대원 수당 지급 의무화 법안 대표발의 > 뉴스데스크",
-     "url": "https://www.mbceg.co.kr/post/142460",
-     "source": "MBC 강원영동"
-    }
-   ]
-  },
-  {
-   "kw": "에코프로 비엠",
-   "traffic": "200+",
-   "when": "11월 30일 21:10",
-   "news": [
-    {
-     "title": "에코프로비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01420246645650968",
-     "source": "마켓인"
-    },
-    {
-     "title": "다올투자 \"에코프로비엠 목표주가 하향, 대규모 유상증자로 주가 눈높이 낮아져\"",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453208",
-     "source": "비즈니스포스트"
-    }
-   ]
-  },
-  {
-   "kw": "조진웅",
-   "traffic": "100+",
-   "when": "11월 30일 21:00",
-   "news": [
-    {
-     "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
-     "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232",
-     "source": "YTN"
-    },
-    {
-     "title": "‘두번째 시그널’ 김혜수-이제훈, 시즌1 엔딩 장면 잇는다…안재홍 합류로 서사 확장",
-     "url": "https://www.viva100.com/article/20261130501405",
-     "source": "브릿지경제"
     }
    ]
   }
