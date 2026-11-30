@@ -1,20 +1,37 @@
 {
- "updated": "2026-12-01 02:23",
+ "updated": "2026-12-01 03:23",
  "items": [
+  {
+   "kw": "사우디아라비아",
+   "traffic": "1000+",
+   "when": "12월 01일 02:00",
+   "news": [
+    {
+     "title": "후티 “유엔·오만 통해 사우디에 포괄적 휴전 제안”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8726650",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "예멘 후티, 사우디에 전면 휴전 제안…중재국 오만에 평화안 전달",
+     "url": "https://www.newsis.com/view/NISX20261201_0003889669",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "일본",
    "traffic": "200+",
    "when": "12월 01일 00:40",
    "news": [
     {
-     "title": "일본 여행 갈 때 조심하세요… 길거리서 일부러 어깨 들이받는 ‘부츠카리족’ 기승",
-     "url": "https://www.donga.com/news/Inter/article/all/20261130/135116058/1",
-     "source": "동아일보"
+     "title": "LG 트윈스, 일본 시부야서 팝업 행사…3일간 700여명 방문",
+     "url": "https://www.yna.co.kr/view/AKR20261130112400007",
+     "source": "연합뉴스"
     },
     {
-     "title": "“길 가다 갑자기 쾅”…日 지나가는 사람에 일부러 몸 부딪치는 '이 사람들'",
-     "url": "https://www.etnews.com/20261130000473",
-     "source": "전자신문"
+     "title": "LG, KBO 구단 첫 해외 협업상품 팝업 전시 성료…日 세이부도 관심",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889134",
+     "source": "뉴시스"
     }
    ]
   },
@@ -26,18 +43,18 @@
   },
   {
    "kw": "김병준",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 01일 00:10",
    "news": [
+    {
+     "title": "자유한국당 비대위원장 지낸 김병준 별세",
+     "url": "https://www.khan.co.kr/article/202611302236005",
+     "source": "경향신문"
+    },
     {
      "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
      "url": "https://www.hani.co.kr/arti/politics/politics_general/1289861.html",
      "source": "한겨레"
-    },
-    {
-     "title": "노무현정부 정책실장 지낸 김병준 前한국당 비대위원장 별세(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261130174251001",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -47,14 +64,14 @@
    "when": "11월 30일 23:00",
    "news": [
     {
-     "title": "[보안으로 본 게임] GTA 6, 범죄 활극에서 포착된 물리보안 요소는?",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147587",
-     "source": "보안뉴스"
+     "title": "GTA 6 'PC 해적판', 저작권 신고에도 완성 눈앞…90% 이상 진척",
+     "url": "https://www.yna.co.kr/view/AKR20261130102500017",
+     "source": "연합뉴스"
     },
     {
-     "title": "'GTA6' PC판 기다리는 사이…'레드 데드 리뎀션2' 스팀 동접 신기록",
-     "url": "https://zdnet.co.kr/view/?no=20261130093711",
-     "source": "지디넷코리아"
+     "title": "게이머들, AI와 유출 파일 활용해 'GTA 6' 복제 시도",
+     "url": "https://www.bbc.com/korean/articles/c914378p38mpo",
+     "source": "BBC"
     }
    ]
   },
@@ -77,7 +94,7 @@
   },
   {
    "kw": "유지애",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "11월 30일 22:00",
    "news": [
     {
@@ -140,23 +157,6 @@
      "title": "‘두번째 시그널’ 김혜수-이제훈, 시즌1 엔딩 장면 잇는다…안재홍 합류로 서사 확장",
      "url": "https://www.viva100.com/article/20261130501405",
      "source": "브릿지경제"
-    }
-   ]
-  },
-  {
-   "kw": "김지찬",
-   "traffic": "5000+",
-   "when": "11월 30일 20:50",
-   "news": [
-    {
-     "title": "흥행에 기부까지 ‘겨울 야구’ 붐…야구팬들은 즐겁다",
-     "url": "https://www.donga.com/news/Sports/article/all/20261130/135115940/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "삼성은 카퍼레이드, LG는 영구결번 출동",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725468",
-     "source": "KBS 뉴스"
     }
    ]
   }
