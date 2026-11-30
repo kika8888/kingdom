@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-01 00:23",
+ "updated": "2026-12-01 01:23",
  "items": [
+  {
+   "kw": "김병준",
+   "traffic": "100+",
+   "when": "12월 01일 00:10",
+   "news": [
+    {
+     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1289861.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "노무현정부 정책실장 지낸 김병준 前한국당 비대위원장 별세(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130174251001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
   {
    "kw": "그랜드 테프트 오토",
    "traffic": "100+",
@@ -29,8 +46,8 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[오피셜] '38억 FA' 좌완 함덕주, 옵트 아웃→LG 떠났다...'보상금 없다' 어느 팀과 계약할까",
-     "url": "https://www.chosun.com/sports/baseball/2026/11/30/GA3DOYTFGBRDMNTBMQ4TIOLEHA/",
+     "title": "‘재계약? 교체?’ 한화, 페라자 보류권 안 풀었다…2시즌 연속 후반기 부진, 1번 더 기회줄까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/01/GI4TQYJVMQ3WCZTCGZSWINJRMM/",
      "source": "조선일보"
     }
    ]
@@ -46,9 +63,9 @@
      "source": "MBC"
     },
     {
-     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
-     "url": "https://sports.donga.com/ent/article/all/20261129/135108244/1",
-     "source": "스포츠동아"
+     "title": "'곽시양♥' 유지애, 결혼식서 웨딩드레스 입은 모습 공개…\"현모양처 꿈 이루길\"",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6369340",
+     "source": "뉴스1"
     }
    ]
   },
@@ -131,9 +148,9 @@
      "source": "조선일보"
     },
     {
-     "title": "밑창 떨어진 20년 된 대통령의 등산화",
-     "url": "https://www.yna.co.kr/view/PYH20261129066300013",
-     "source": "연합뉴스"
+     "title": "\"이게 하도 오래돼서\"…밑창 떨어진 李 대통령 등산화 [영상]",
+     "url": "https://www.hankyung.com/article/2026112975467",
+     "source": "한국경제"
     }
    ]
   },
@@ -143,31 +160,14 @@
    "when": "11월 30일 20:30",
    "news": [
     {
-     "title": "전국 연극인들 “행정수도 완성, 문화자치와 함께 이뤄져야”",
-     "url": "https://www.dtnews24.com/news/articleView.html?idxno=817858",
-     "source": "디트NEWS24"
+     "title": "세종시의회 교육청 예산안, 학생 체감형 사업에 중점",
+     "url": "https://www.viva100.com/article/20261130500533",
+     "source": "브릿지경제"
     },
     {
-     "title": "전국 연극인연대, “행정수도 완성의 열쇠는 ‘문화 분권’에 있다”",
-     "url": "https://www.ccnnews.co.kr/news/articleView.html?idxno=418698",
-     "source": "충청뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "마라톤",
-   "traffic": "200+",
-   "when": "11월 30일 20:10",
-   "news": [
-    {
-     "title": "마라톤 뛰던 30명 집단실신…약물의혹 조사해보니 ‘이것’ 때문",
-     "url": "https://www.donga.com/news/Inter/article/all/20261130/135116469/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "미 하프마라톤 참가자 30명 집단 실신...당국 \"이상고온 탓\"",
-     "url": "https://www.ytn.co.kr/_ln/0104_202611301023319250",
-     "source": "YTN"
+     "title": "196억원서 25억원까지 낮췄지만…강미애 '글로벌진로탐험대' 또 전액 삭감",
+     "url": "https://www.newspim.com/news/view/20261130000539",
+     "source": "뉴스핌"
     }
    ]
   }
