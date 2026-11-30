@@ -1,20 +1,139 @@
 {
- "updated": "2026-11-30 12:23",
+ "updated": "2026-11-30 13:23",
  "items": [
   {
-   "kw": "증안펀드",
-   "traffic": "200+",
-   "when": "11월 30일 11:20",
+   "kw": "농구",
+   "traffic": "500+",
+   "when": "11월 30일 12:20",
    "news": [
     {
-     "title": "[속보] 금융위 \"증안펀드 납입 신속 개시...규모 추가 확대\"",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202611301105114225_005.html",
-     "source": "YTN"
+     "title": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725788",
+     "source": "KBS 뉴스"
     },
+    {
+     "title": "남자농구대표팀, 사우디에 역전패‥월드컵 본선행 '불투명'",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6869630_36946.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "손태영",
+   "traffic": "500+",
+   "when": "11월 30일 12:10",
+   "news": [
+    {
+     "title": "손태영, 권상우 판박이 아들에 \"듬직해…피로가 녹아\"",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887732",
+     "source": "뉴시스"
+    },
+    {
+     "title": "권상우·손태영 17세 훈남아들 룩희, 수트자태... \"언제 이렇게 컸나\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/MMYGCZBZHAYTMN3EHEYTENBZGI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "세종중학교",
+   "traffic": "2000+",
+   "when": "11월 30일 12:00",
+   "news": [
+    {
+     "title": "세종시 중학교서 외부인 흉기난동‥3명 중상",
+     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869658_36967.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
+     "url": "https://news.jtbc.co.kr/article/NB12330451",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "윤이나",
+   "traffic": "2000+",
+   "when": "11월 30일 12:00",
+   "news": [
+    {
+     "title": "윤이나, 281야드 폭발…WTGL 최고 볼 스피드 기록에도 보스턴은 패배",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645650968&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "‘155마일 광속 샷’ 윤이나, ‘골프 여제’ 리디아 고 넘고 WTGL 2연승 정조준",
+     "url": "https://www.kmib.co.kr/article/20261129500848",
+     "source": "국민일보"
+    }
+   ]
+  },
+  {
+   "kw": "리조트",
+   "traffic": "500+",
+   "when": "11월 30일 11:40",
+   "news": [
+    {
+     "title": "HDC, 호텔-리조트 통합 운영…조영환 대표가 총괄",
+     "url": "https://zdnet.co.kr/view/?no=20261130100537",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "IPARK현대산업개발 신임 대표 강민석",
+     "url": "https://www.munhwa.com/article/11635091",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "김영익",
+   "traffic": "200+",
+   "when": "11월 30일 11:40",
+   "news": [
+    {
+     "title": "\"코스피, 내년 상반기 4100선 하락 가능\"…韓 '닥터둠' 김영익 교수",
+     "url": "https://www.newsis.com/view/NISX20261127_0003885580",
+     "source": "뉴시스"
+    },
+    {
+     "title": "김영익 교수, 기준금리 3.25% 인상 “마지막일 가능성” 제기",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491728",
+     "source": "스페셜타임스"
+    }
+   ]
+  },
+  {
+   "kw": "주일석",
+   "traffic": "5000+",
+   "when": "11월 30일 11:30",
+   "news": [
+    {
+     "title": "[속보] 주일석 해병대사령관 대장 진급…55년만에 해병 4성 장군",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725916",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[속보] 정부, 합참의장·육군참모총장 등 대장급 6명 인선",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0101_202611301110505179_005.html",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "증안펀드",
+   "traffic": "500+",
+   "when": "11월 30일 11:20",
+   "news": [
     {
      "title": "증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다",
      "url": "https://imnews.imbc.com/news/2026/econo/article/6869646_36932.html",
      "source": "MBC 뉴스"
+    },
+    {
+     "title": "증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이",
+     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113010440334043",
+     "source": "머니투데이"
     }
    ]
   },
@@ -22,7 +141,18 @@
    "kw": "정재승",
    "traffic": "100+",
    "when": "11월 30일 11:20",
-   "news": []
+   "news": [
+    {
+     "title": "“공부 안 까먹는 뇌 만든다” 카이스트 정재승 ‘도파민 공부법’",
+     "url": "https://www.joongang.co.kr/article/25482836",
+     "source": "중앙일보"
+    },
+    {
+     "title": "[디지털 리터러시] 생각의 근육 키우자",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026112517535535866",
+     "source": "부산일보"
+    }
+   ]
   },
   {
    "kw": "폐기물",
@@ -30,133 +160,14 @@
    "when": "11월 30일 11:20",
    "news": [
     {
-     "title": "농협 천안시지부 영농폐기물 수거 캠페인 실시",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196014",
+     "title": "음성군, 비수거 영농폐기물 12월 3~4일 일제 처리 지원",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766679",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "음성군, 환경공단 비수거 영농폐기물 일제 처리 지원",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196313",
      "source": "금강일보"
-    },
-    {
-     "title": "‘가을걷이 끝낸 들녘과 바닷가 새 단장’ 태안군, 올해 마지막 숨은자원 찾기 시동",
-     "url": "https://www.tanews.co.kr/news/articleView.html?idxno=35987",
-     "source": "태안미래"
-    }
-   ]
-  },
-  {
-   "kw": "우크라이나",
-   "traffic": "5000+",
-   "when": "11월 30일 11:10",
-   "news": [
-    {
-     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
-     "url": "https://www.hankyung.com/article/2026112973497",
-     "source": "한국경제"
-    },
-    {
-     "title": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
-     "url": "https://www.munhwa.com/article/11634970",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "세종 중학교",
-   "traffic": "1000+",
-   "when": "11월 30일 11:00",
-   "news": [
-    {
-     "title": "세종 중학교 행정실에 외부인 침입해 흉기 휘둘러…3명 중상",
-     "url": "https://news.jtbc.co.kr/article/NB12330451",
-     "source": "JTBC"
-    },
-    {
-     "title": "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
-     "url": "https://www.hani.co.kr/arti/area/chungcheong/1289707.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "수소 자동차",
-   "traffic": "500+",
-   "when": "11월 30일 11:00",
-   "news": [
-    {
-     "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
-     "url": "https://www.chosun.com/economy/industry-company/2026/11/30/OCNNT7NBY5CT3PIAZVG663U3UA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
-     "url": "https://www.yna.co.kr/view/AKR20261129032500003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "안드레아 바바소리",
-   "traffic": "200+",
-   "when": "11월 30일 10:50",
-   "news": [
-    {
-     "title": "데이비스컵 4연패, 우승컵 바라보는 이탈리아 선수들",
-     "url": "https://mobile.newsis.com/photo/NISI20261130_0002305531",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'무세티 2승' 이탈리아, 데이비스컵 4연패…알카라스의 스페인은 준우승",
-     "url": "https://www.newsis.com/view/NISX20261130_0003888172",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "혼인",
-   "traffic": "10000+",
-   "when": "11월 30일 10:40",
-   "news": [
-    {
-     "title": "작년 출생 반등 절반은 '혼인 효과'…30대 결혼 인식은 제자리",
-     "url": "https://www.newsis.com/view/NISX20261127_0003886354",
-     "source": "뉴시스"
-    },
-    {
-     "title": "수도권 인구, 5년 만에 '자연증가' 목전…30대 여성 58.4%가 수도권에",
-     "url": "https://www.news1.kr/economy/trend/6368781",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "노시환",
-   "traffic": "5000+",
-   "when": "11월 30일 10:40",
-   "news": [
-    {
-     "title": "MLB 포스팅 마감 이틀 앞둔 노시환…고요 속 막판 타결 주목",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725698",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'한화 307억 포기' 노시환 행선지 결정 임박했나? \"한국의 올스타, STL 영입 유력 후보…2200만 달러 예상\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/11/30/GVSTONTCMRRDAMZVMZRTCYZVMY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "고려아연",
-   "traffic": "100+",
-   "when": "11월 30일 10:40",
-   "news": [
-    {
-     "title": "고려아연 “상환된 채권까지 합산해 사익 추구 의혹”…영풍·MBK에 법적 대응 예고",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316439",
-     "source": "스트레이트뉴스"
-    },
-    {
-     "title": "영풍·MBK \"고려아연 자금 706억 원아시아펀드에 유입\" : 네이버 블로그",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224494881603&redirect=Dlog",
-     "source": "Naver Blog"
     }
    ]
   }
