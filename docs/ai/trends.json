@@ -1,9 +1,60 @@
 {
- "updated": "2026-11-30 20:22",
+ "updated": "2026-11-30 21:22",
  "items": [
   {
+   "kw": "마라톤",
+   "traffic": "200+",
+   "when": "11월 30일 20:10",
+   "news": [
+    {
+     "title": "마라톤 뛰던 30명 집단실신…약물의혹 조사해보니 ‘이것’ 때문",
+     "url": "https://www.donga.com/news/Inter/article/all/20261130/135116469/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘약물 의혹’ 불거진 30명 집단탈진 마라톤⋯혈액 검사 결과는",
+     "url": "https://www.kmib.co.kr/article/20261130500690",
+     "source": "국민일보"
+    }
+   ]
+  },
+  {
+   "kw": "국제 원자력 기구",
+   "traffic": "200+",
+   "when": "11월 30일 19:50",
+   "news": [
+    {
+     "title": "IAEA와 미국, 한국 핵잠수함 긍정 입장 공식화…중국 이사회 개입 요구 일축",
+     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261130030829964820990b2dc5_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "[김태우의 안보정론] 북한 핵잠(核潛)에 한국은 어떻게 대비하고 있나?",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011681",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "김지훈",
+   "traffic": "1000+",
+   "when": "11월 30일 19:30",
+   "news": [
+    {
+     "title": "'시고르 아모르' 김지훈·박주현, 청량함 가득한 시골 생활…포스터 공개",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6370964",
+     "source": "뉴스1"
+    },
+    {
+     "title": "김지훈·박주현, 극과 극 남녀의 시골 로맨스 (시고르 아모르)",
+     "url": "https://sports.donga.com/ent/article/all/20261130/135114309/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
    "kw": "함양울산고속도로",
-   "traffic": "100+",
+   "traffic": "1000+",
    "when": "11월 30일 19:10",
    "news": [
     {
@@ -29,32 +80,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "토스뱅크, 3분기 누적 순이익 992억원…전년 대비 21.87% 증가",
-     "url": "https://zdnet.co.kr/view/?no=20261130110522",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "진선규",
-   "traffic": "5000+",
-   "when": "11월 30일 18:50",
-   "news": [
-    {
-     "title": "진선규 \"가슴 뜨거워진 대본…'사토'라 불리니 대표작 바뀌었죠\"",
-     "url": "https://www.yna.co.kr/view/AKR20261130112200005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘탈조선’ 원한 청춘이 “대한 독립 만세” 외치기까지···‘100일의 거짓말’ 진선규 “인사 대신 ‘언제 죽어요?’”",
-     "url": "https://www.khan.co.kr/article/202611301730011",
-     "source": "경향신문"
+     "title": "토스뱅크 3분기 누적 순이익 992억으로 21.8% 증가, 비이자손익 흑자 전환",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453297",
+     "source": "비즈니스포스트"
     }
    ]
   },
   {
    "kw": "채영인",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 18:20",
    "news": [
     {
@@ -71,7 +105,7 @@
   },
   {
    "kw": "헥스: 마녀왕국",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 18:10",
    "news": [
     {
@@ -87,19 +121,36 @@
    ]
   },
   {
-   "kw": "우선주",
+   "kw": "기금",
    "traffic": "200+",
+   "when": "11월 30일 18:00",
+   "news": [
+    {
+     "title": "(보도설명) 정부는 미래대응기금법안 수정안을 제출한 바 없습니다",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976760&pWise=sub&pWiseSub=C3",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "[뉴스분석]고정 지출 떠안는 건 부적절…‘재정 안정화’ 취지대로 가야",
+     "url": "https://www.khan.co.kr/article/202611302033005",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "우선주",
+   "traffic": "500+",
    "when": "11월 30일 17:40",
    "news": [
     {
-     "title": "특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑",
-     "url": "https://stock.mk.co.kr/news/view/1207963",
-     "source": "매일경제 마켓"
+     "title": "삼전·하이닉스만 2.3조 쓸어 담은 외국인… 7~11% 급등했지만 전고점 대비 반토막",
+     "url": "https://www.donga.com/news/Economy/article/all/20261130/135116139/1",
+     "source": "동아일보"
     },
     {
-     "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
-     "url": "https://www.sedaily.com/article/20120623",
-     "source": "서울경제"
+     "title": "돌아온 외인, 증안펀드발 수급 기대…매물 소화가 관건",
+     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113015400322959",
+     "source": "머니투데이"
     }
    ]
   },
@@ -109,60 +160,14 @@
    "when": "11월 30일 17:30",
    "news": [
     {
-     "title": "[속보] 법관대표회의 ‘조희대 탄핵’ 관련 입장 낸다…109명 중 94명 찬성",
+     "title": "법관대표회의 ‘조희대 탄핵’ 관련 입장 낸다…109명 중 94명 찬성",
      "url": "https://www.hani.co.kr/arti/society/society_general/1289803.html",
      "source": "한겨레"
     },
     {
-     "title": "'판결로 탄핵 추진' 반발…사법부 자성 목소리도",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870635",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "보검 매직컬2",
-   "traffic": "200+",
-   "when": "11월 30일 17:10",
-   "news": [
-    {
-     "title": "'음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011173843799",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'현역' 곽동연, 박보검이 잘라줬던 짧은 머리 공개…\"휴가 나가면 또 방문할 것\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6371014",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "엔비디아 ai 칩 중국 유입에 대한 미국 정부의 대응과 최신 뉴스 알려줘",
-   "traffic": "500+",
-   "when": "11월 30일 17:10",
-   "news": [
-    {
-     "title": "Jensen Huang’s return reveals the cost of irreplaceability",
-     "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606",
-     "source": "Korea JoongAng Daily"
-    }
-   ]
-  },
-  {
-   "kw": "두산에너 빌리티",
-   "traffic": "2000+",
-   "when": "11월 30일 17:00",
-   "news": [
-    {
-     "title": "두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모",
-     "url": "https://www.yna.co.kr/view/AKR20261130149900003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대당 ‘2000억’인데 없어서 못 판다…美 데이터센터가 쓸어가는 K-터빈",
-     "url": "https://www.mk.co.kr/news/business/12221590",
-     "source": "매일경제"
+     "title": "조응천 “‘헌법에 사법부 독립 없다’ 서영교…나라망신”",
+     "url": "https://www.munhwa.com/article/11634107",
+     "source": "문화일보"
     }
    ]
   }
