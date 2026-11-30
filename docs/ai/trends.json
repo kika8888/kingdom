@@ -1,6 +1,74 @@
 {
- "updated": "2026-11-30 22:23",
+ "updated": "2026-11-30 23:23",
  "items": [
+  {
+   "kw": "함덕주",
+   "traffic": "1000+",
+   "when": "11월 30일 22:10",
+   "news": [
+    {
+     "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명",
+     "url": "https://www.yna.co.kr/view/AKR20261130161200007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[프로야구] KBO, 2027시즌 보류선수 568명 공시…두산 외인 3명 전원 제외",
+     "url": "https://www.newspim.com/news/view/20261130001339",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "유지애",
+   "traffic": "100+",
+   "when": "11월 30일 22:00",
+   "news": [
+    {
+     "title": "'♥유지애' 곽시양, 결혼 소감 \"서로 아끼고 존중하며 잘 살 것\"",
+     "url": "https://m.imbc.com/enews/view/526426",
+     "source": "MBC"
+    },
+    {
+     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
+     "url": "https://sports.donga.com/ent/article/all/20261129/135108244/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "김성원",
+   "traffic": "100+",
+   "when": "11월 30일 21:30",
+   "news": [
+    {
+     "title": "김성원 국회의원, 의용소방대원 수당지급 의무화 법안 대표발의!",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807080",
+     "source": "일간투데이"
+    },
+    {
+     "title": "김성원 국회의원, 의용소방대원 수당 지급 의무화 법안 대표발의 > 뉴스데스크",
+     "url": "https://www.mbceg.co.kr/post/142460",
+     "source": "MBC 강원영동"
+    }
+   ]
+  },
+  {
+   "kw": "에코프로 비엠",
+   "traffic": "100+",
+   "when": "11월 30일 21:10",
+   "news": [
+    {
+     "title": "에코프로비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01420246645650968",
+     "source": "마켓인"
+    },
+    {
+     "title": "다올투자 \"에코프로비엠 목표주가 하향, 대규모 유상증자로 주가 눈높이 낮아져\"",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453208",
+     "source": "비즈니스포스트"
+    }
+   ]
+  },
   {
    "kw": "조진웅",
    "traffic": "100+",
@@ -36,19 +104,36 @@
    ]
   },
   {
+   "kw": "부산일보",
+   "traffic": "100+",
+   "when": "11월 30일 20:50",
+   "news": [
+    {
+     "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+     "url": "https://www.segye.com/newsView/20261129510697",
+     "source": "세계일보"
+    },
+    {
+     "title": "지지율 하락에 \"솔직히 두렵다… 결국 사필귀정할 것\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/11/30/LZNZYXM7WJFSZFDYTIFDKADPVY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "세종특별자치시",
    "traffic": "200+",
    "when": "11월 30일 20:30",
    "news": [
     {
-     "title": "전국 연극인들 “행정수도 완성, 문화자치와 함께 이뤄져야”",
-     "url": "https://www.dtnews24.com/news/articleView.html?idxno=817858",
-     "source": "디트NEWS24"
+     "title": "세종시-중기부, '세종창업페스티벌' 개최…특화산업 육성 모색",
+     "url": "https://www.yna.co.kr/view/AKR20261130046800063",
+     "source": "연합뉴스"
     },
     {
-     "title": "연극인 연대, \"행정수도 특별법 연내 통과\" 한목소리",
-     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317562",
-     "source": "대전일보"
+     "title": "세종시 창업 페스티벌 오늘 개막…\"창업기업 성장 지원“",
+     "url": "https://www.news1.kr/local/sejong-chungbuk/6369803",
+     "source": "뉴스1"
     }
    ]
   },
@@ -70,104 +155,19 @@
    ]
   },
   {
-   "kw": "국제 원자력 기구",
+   "kw": "보통주",
    "traffic": "200+",
-   "when": "11월 30일 19:50",
+   "when": "11월 30일 20:00",
    "news": [
     {
-     "title": "IAEA와 미국, 한국 핵잠수함 긍정 입장 공식화…중국 이사회 개입 요구 일축",
-     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261130030829964820990b2dc5_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "미 \"한국 핵잠 검증협상은 IAEA 권한\"…중국 주장 반박",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261129084839Cfi",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "김지훈",
-   "traffic": "1000+",
-   "when": "11월 30일 19:30",
-   "news": [
-    {
-     "title": "'시고르 아모르' 김지훈·박주현, 청량함 가득한 시골 생활…포스터 공개",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6370964",
-     "source": "뉴스1"
-    },
-    {
-     "title": "김지훈·박주현, 극과 극 남녀의 시골 로맨스 (시고르 아모르)",
-     "url": "https://sports.donga.com/ent/article/all/20261130/135114309/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "함양울산고속도로",
-   "traffic": "1000+",
-   "when": "11월 30일 19:10",
-   "news": [
-    {
-     "title": "함양~창녕 고속도로 내달 2일 개통…이동시간 28분·거리 43km↓",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976784&pWise=sub&pWiseSub=R1",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "함양~울산 고속도로의 함양~창녕 노선 12월 2일에 뚫린다",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261130.99099009327",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "케이뱅크",
-   "traffic": "200+",
-   "when": "11월 30일 19:00",
-   "news": [
-    {
-     "title": "토스뱅크 3분기 누적 순익 992억원…역대 최대",
-     "url": "https://www.yna.co.kr/view/AKR20261130067600002",
+     "title": "3분기 은행 자본건전성 개선…보통주자본비율 13.87%",
+     "url": "https://www.yna.co.kr/view/AKR20261129050600002",
      "source": "연합뉴스"
     },
     {
-     "title": "토스뱅크 3분기 누적 순이익 992억으로 21.8% 증가, 비이자손익 흑자 전환",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453297",
-     "source": "비즈니스포스트"
-    }
-   ]
-  },
-  {
-   "kw": "채영인",
-   "traffic": "200+",
-   "when": "11월 30일 18:20",
-   "news": [
-    {
-     "title": "‘아내의 유혹’ 채영인, 이혼했다... “95kg까지 찌고 40kg 감량”",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/MNQWCZJUMMZDQMZUHBRTAN3EGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'아내의 유혹' 민소희 맞아?…채영인 근황 \"이혼후 95㎏까지 쪄\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113020254512673",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "헥스: 마녀왕국",
-   "traffic": "200+",
-   "when": "11월 30일 18:10",
-   "news": [
-    {
-     "title": "[잇슈 컬처] 박스오피스 1위 ‘폭설’, 해외서 리메이크 확정",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725572",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
-     "url": "https://www.yna.co.kr/view/AKR20261130037300005",
-     "source": "연합뉴스"
+     "title": "국내은행 3분기 BIS비율 16.02%…전분기比 0.23%p↑",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447117",
+     "source": "연합인포맥스"
     }
    ]
   }
