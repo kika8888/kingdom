@@ -1,6 +1,57 @@
 {
- "updated": "2026-11-30 21:22",
+ "updated": "2026-11-30 22:23",
  "items": [
+  {
+   "kw": "조진웅",
+   "traffic": "100+",
+   "when": "11월 30일 21:00",
+   "news": [
+    {
+     "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
+     "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232",
+     "source": "YTN"
+    },
+    {
+     "title": "‘두번째 시그널’ 김혜수-이제훈, 시즌1 엔딩 장면 잇는다…안재홍 합류로 서사 확장",
+     "url": "https://www.viva100.com/article/20261130501405",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "김지찬",
+   "traffic": "5000+",
+   "when": "11월 30일 20:50",
+   "news": [
+    {
+     "title": "삼성은 카퍼레이드, LG는 영구결번 출동",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725468",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "흥행에 기부까지 ‘겨울 야구’ 붐…야구팬들은 즐겁다",
+     "url": "https://www.donga.com/news/Sports/article/all/20261130/135115940/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "세종특별자치시",
+   "traffic": "200+",
+   "when": "11월 30일 20:30",
+   "news": [
+    {
+     "title": "전국 연극인들 “행정수도 완성, 문화자치와 함께 이뤄져야”",
+     "url": "https://www.dtnews24.com/news/articleView.html?idxno=817858",
+     "source": "디트NEWS24"
+    },
+    {
+     "title": "연극인 연대, \"행정수도 특별법 연내 통과\" 한목소리",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317562",
+     "source": "대전일보"
+    }
+   ]
+  },
   {
    "kw": "마라톤",
    "traffic": "200+",
@@ -12,9 +63,9 @@
      "source": "동아일보"
     },
     {
-     "title": "‘약물 의혹’ 불거진 30명 집단탈진 마라톤⋯혈액 검사 결과는",
-     "url": "https://www.kmib.co.kr/article/20261130500690",
-     "source": "국민일보"
+     "title": "미 하프마라톤 참가자 30명 집단 실신...당국 \"이상고온 탓\"",
+     "url": "https://www.ytn.co.kr/_ln/0104_202611301023319250",
+     "source": "YTN"
     }
    ]
   },
@@ -29,9 +80,9 @@
      "source": "글로벌이코노믹"
     },
     {
-     "title": "[김태우의 안보정론] 북한 핵잠(核潛)에 한국은 어떻게 대비하고 있나?",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011681",
-     "source": "아시아투데이"
+     "title": "미 \"한국 핵잠 검증협상은 IAEA 권한\"…중국 주장 반박",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261129084839Cfi",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -71,7 +122,7 @@
   },
   {
    "kw": "케이뱅크",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "11월 30일 19:00",
    "news": [
     {
@@ -97,8 +148,8 @@
      "source": "조선일보"
     },
     {
-     "title": "'아내의 유혹' 채영인, 7년간 은둔생활…폭식으로 95kg까지 - 머니투데이",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113008483884357",
+     "title": "'아내의 유혹' 민소희 맞아?…채영인 근황 \"이혼후 95㎏까지 쪄\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113020254512673",
      "source": "머니투데이"
     }
    ]
@@ -109,65 +160,14 @@
    "when": "11월 30일 18:10",
    "news": [
     {
-     "title": "디즈니 새 마녀 판타지...엔딩곡에 '리센느' 신곡",
-     "url": "https://www.ytn.co.kr/_ln/0106_202611280651459283",
-     "source": "YTN"
+     "title": "[잇슈 컬처] 박스오피스 1위 ‘폭설’, 해외서 리메이크 확정",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725572",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "'헥스: 마녀왕국' 쿠키영상 몇 개?... 리센느 참여곡 뭐길래",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196433",
-     "source": "금강일보"
-    }
-   ]
-  },
-  {
-   "kw": "기금",
-   "traffic": "200+",
-   "when": "11월 30일 18:00",
-   "news": [
-    {
-     "title": "(보도설명) 정부는 미래대응기금법안 수정안을 제출한 바 없습니다",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976760&pWise=sub&pWiseSub=C3",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "[뉴스분석]고정 지출 떠안는 건 부적절…‘재정 안정화’ 취지대로 가야",
-     "url": "https://www.khan.co.kr/article/202611302033005",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "우선주",
-   "traffic": "500+",
-   "when": "11월 30일 17:40",
-   "news": [
-    {
-     "title": "삼전·하이닉스만 2.3조 쓸어 담은 외국인… 7~11% 급등했지만 전고점 대비 반토막",
-     "url": "https://www.donga.com/news/Economy/article/all/20261130/135116139/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "돌아온 외인, 증안펀드발 수급 기대…매물 소화가 관건",
-     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113015400322959",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "이기인",
-   "traffic": "200+",
-   "when": "11월 30일 17:30",
-   "news": [
-    {
-     "title": "법관대표회의 ‘조희대 탄핵’ 관련 입장 낸다…109명 중 94명 찬성",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1289803.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "조응천 “‘헌법에 사법부 독립 없다’ 서영교…나라망신”",
-     "url": "https://www.munhwa.com/article/11634107",
-     "source": "문화일보"
+     "title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+     "url": "https://www.yna.co.kr/view/AKR20261130037300005",
+     "source": "연합뉴스"
     }
    ]
   }
