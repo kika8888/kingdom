@@ -1,9 +1,89 @@
 {
- "updated": "2026-11-30 15:22",
+ "updated": "2026-11-30 16:22",
  "items": [
   {
-   "kw": "공중화장실",
+   "kw": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
    "traffic": "500+",
+   "when": "11월 30일 15:10",
+   "news": [
+    {
+     "title": "Jensen Huang’s return reveals the cost of irreplaceability",
+     "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606",
+     "source": "Korea JoongAng Daily"
+    }
+   ]
+  },
+  {
+   "kw": "수학자",
+   "traffic": "100+",
+   "when": "11월 30일 15:10",
+   "news": [
+    {
+     "title": "20년전 던진 수학난제 해결…\"풀만한 문제 던지는 능력 중요\"",
+     "url": "https://www.dongascience.com/ko/news/81053",
+     "source": "DongA Science"
+    },
+    {
+     "title": "\"양자컴 상용화 전에 AI가 암호 푼다\"…암호체계 위협론 확산",
+     "url": "https://zdnet.co.kr/view/?no=20261129081851",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "삼성중공업",
+   "traffic": "1000+",
+   "when": "11월 30일 14:50",
+   "news": [
+    {
+     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각 결정",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080094.html",
+     "source": "인베스트조선"
+    },
+    {
+     "title": "삼성중공업, 9,703억원 규모 자사주 없앤다…배당 재개도 추진",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=848963",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "스카이라이프",
+   "traffic": "200+",
+   "when": "11월 30일 14:50",
+   "news": [
+    {
+     "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
+     "source": "보안뉴스"
+    },
+    {
+     "title": "KT스카이라이프도 해킹 뚫렸다…고객 휴대전화번호 7만여건 유출",
+     "url": "https://www.donga.com/news/Economy/article/all/20261130/135113554/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "포스코",
+   "traffic": "500+",
+   "when": "11월 30일 14:50",
+   "news": [
+    {
+     "title": "관악구 화재 현장서 16명 대피 도운 시민, 포스코히어로즈 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261130121600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "포스코청암재단, 관악구 화재 의인 박진용씨 ‘히어로즈' 선정",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02597766645650968",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "공중화장실",
+   "traffic": "1000+",
    "when": "11월 30일 14:10",
    "news": [
     {
@@ -19,19 +99,36 @@
    ]
   },
   {
+   "kw": "우승",
+   "traffic": "500+",
+   "when": "11월 30일 14:10",
+   "news": [
+    {
+     "title": "위메이드, '이미르컵 월드 챔피언십 시즌3' 28일 개막",
+     "url": "https://zdnet.co.kr/view/?no=20261127155504",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "승리의 '공성 골렘'으로 14만 명 울렸다... 전승의 'Kings', 이미르 월드 챔피언십 시즌3 우승",
+     "url": "http://www.gamefocus.co.kr/detail.php?number=180882",
+     "source": "게임포커스"
+    }
+   ]
+  },
+  {
    "kw": "한국거래소",
    "traffic": "100+",
    "when": "11월 30일 14:10",
    "news": [
     {
-     "title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
-     "url": "https://news.jtbc.co.kr/article/NB12330437",
-     "source": "JTBC"
+     "title": "한국거래소 상장공시시스템 해킹...244명 정보 유출",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202611301101083179",
+     "source": "YTN 사이언스"
     },
     {
-     "title": "거래소 이어 금융투자협회에도 해킹 공격… 피해 여부 확인 중",
-     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113014134187144",
-     "source": "머니투데이"
+     "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출(종합)",
+     "url": "https://stock.mk.co.kr/news/view/1208265",
+     "source": "매일경제 마켓"
     }
    ]
   },
@@ -53,112 +150,10 @@
    ]
   },
   {
-   "kw": "사이드카",
-   "traffic": "500+",
-   "when": "11월 30일 13:50",
-   "news": [
-    {
-     "title": "[속보] 코스피, 4%대 급등‥매수 사이드카 발동",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6869672_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"10조 풀린다\" 증안펀드 가동에 증시 들썩…개미들 '환호'",
-     "url": "https://www.hankyung.com/article/2026113088556",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
    "kw": "119",
    "traffic": "200+",
    "when": "11월 30일 13:50",
    "news": []
-  },
-  {
-   "kw": "고속도로",
-   "traffic": "500+",
-   "when": "11월 30일 13:30",
-   "news": [
-    {
-     "title": "함양~창녕 고속도로 내달 2일 개통…이동시간 28분·거리 43km↓",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976784&pWise=sub&pWiseSub=R1",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "함양~울산 고속도로의 함양~창녕 노선 12월 2일에 뚫린다",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261130.99099009327",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "간호조무사",
-   "traffic": "500+",
-   "when": "11월 30일 13:30",
-   "news": [
-    {
-     "title": "사라진 아내 유품들…범인은 간병 온 간호조무사였다",
-     "url": "https://www.donga.com/news/Society/article/all/20261130/135114017/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "간호하던 병원장 집에서 부인 유품 훔친 간호조무사 실형",
-     "url": "https://www.yna.co.kr/view/AKR20261130040200051",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "하나은행",
-   "traffic": "500+",
-   "when": "11월 30일 13:20",
-   "news": [
-    {
-     "title": "인천 제물포구, 신한은행 구 금고 약정 체결",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807014",
-     "source": "일간투데이"
-    },
-    {
-     "title": "' 2027~2030년 구 일반· 특별회계,기금 관리' 구, 신한은행과 구금고 약정 체결",
-     "url": "https://www.namdongnews.co.kr/news/articleView.html?idxno=95881",
-     "source": "남동뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "잔도",
-   "traffic": "500+",
-   "when": "11월 30일 13:00",
-   "news": [
-    {
-     "title": "전국 8도 절벽 위를 걷다 [잔도 특집 Best 8]",
-     "url": "https://san.chosun.com/news/articleView.html?idxno=26278",
-     "source": "월간산"
-    },
-    {
-     "title": "\"지상 200m 절벽 따라 걷는 360m 잔도길이라니\"... 404m 울렁다리 잇는 12월 산책 명소",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22233",
-     "source": "아던트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스페이스x",
-   "traffic": "200+",
-   "when": "11월 30일 13:00",
-   "news": [
-    {
-     "title": "스페이스X-테슬라 ‘주식 맞바꾸기’로 합병 논의",
-     "url": "https://www.donga.com/news/Economy/article/all/20261130/135114029/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "WSJ “스페이스X·테슬라 합병 협상 막바지”",
-     "url": "https://biz.chosun.com/international/international_general/2026/11/30/5TP77FR2BVBDTP2SZON7Q7DH4E/",
-     "source": "Chosunbiz"
-    }
-   ]
   }
  ]
 }
