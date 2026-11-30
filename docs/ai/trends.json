@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-30 14:23",
+ "updated": "2026-11-30 15:22",
  "items": [
+  {
+   "kw": "공중화장실",
+   "traffic": "500+",
+   "when": "11월 30일 14:10",
+   "news": [
+    {
+     "title": "화장실서 ‘퍽’ 소리에 깔깔…달려가보니 여학생들 ‘휴지 테러’",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135113837/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"고약한 유행\"… 휴지 뭉치로 '탕탕' 초토화된 놀이터 화장실 [어떻게 생각하세요]",
+     "url": "https://www.fnnews.com/news/202611270842566921",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "한국거래소",
+   "traffic": "100+",
+   "when": "11월 30일 14:10",
+   "news": [
+    {
+     "title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
+     "url": "https://news.jtbc.co.kr/article/NB12330437",
+     "source": "JTBC"
+    },
+    {
+     "title": "거래소 이어 금융투자협회에도 해킹 공격… 피해 여부 확인 중",
+     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113014134187144",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "전력",
+   "traffic": "200+",
+   "when": "11월 30일 14:00",
+   "news": [
+    {
+     "title": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 인프라 협력",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375446",
+     "source": "전기신문"
+    },
+    {
+     "title": "[ET특징주]효성중공업, SK에코플랜트와 AIDC 협업 소식에 상승세",
+     "url": "https://www.etnews.com/20261130000302",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "사이드카",
+   "traffic": "500+",
+   "when": "11월 30일 13:50",
+   "news": [
+    {
+     "title": "[속보] 코스피, 4%대 급등‥매수 사이드카 발동",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6869672_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"10조 풀린다\" 증안펀드 가동에 증시 들썩…개미들 '환호'",
+     "url": "https://www.hankyung.com/article/2026113088556",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "119",
+   "traffic": "200+",
+   "when": "11월 30일 13:50",
+   "news": []
+  },
+  {
+   "kw": "고속도로",
+   "traffic": "500+",
+   "when": "11월 30일 13:30",
+   "news": [
+    {
+     "title": "함양~창녕 고속도로 내달 2일 개통…이동시간 28분·거리 43km↓",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976784&pWise=sub&pWiseSub=R1",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "함양~울산 고속도로의 함양~창녕 노선 12월 2일에 뚫린다",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261130.99099009327",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "간호조무사",
+   "traffic": "500+",
+   "when": "11월 30일 13:30",
+   "news": [
+    {
+     "title": "사라진 아내 유품들…범인은 간병 온 간호조무사였다",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135114017/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "간호하던 병원장 집에서 부인 유품 훔친 간호조무사 실형",
+     "url": "https://www.yna.co.kr/view/AKR20261130040200051",
+     "source": "연합뉴스"
+    }
+   ]
+  },
   {
    "kw": "하나은행",
    "traffic": "500+",
@@ -46,128 +154,9 @@
      "source": "동아일보"
     },
     {
-     "title": "스페이스X·테슬라 이르면 연내 합병…세계 4위 규모 ‘머스크 제국’ 탄생하나",
-     "url": "https://www.chosun.com/economy/tech_it/2026/11/30/NO3Z5DVIZBHXFGHJ4WU6PMPSCI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "김장훈",
-   "traffic": "500+",
-   "when": "11월 30일 12:50",
-   "news": [
-    {
-     "title": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\"",
-     "url": "https://www.newsis.com/view/NISX20261129_0003887812",
-     "source": "뉴시스"
-    },
-    {
-     "title": "64세 김장훈 “전재산 3000만원”, 결정사서 자산 공개 (미우새)",
-     "url": "https://sports.donga.com/ent/article/all/20261129/135110896/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "포브스",
-   "traffic": "100+",
-   "when": "11월 30일 12:50",
-   "news": [
-    {
-     "title": "암호화폐 3대 스타트업 실패…포브스 ‘불명예의 전당' 선정",
-     "url": "https://kr.beincrypto.com/crypto-founders-forbes-hall-of-shame/",
-     "source": "BeInCrypto"
-    },
-    {
-     "title": "포브스, '30 Under 30 수치의 전당(Hall of Shame)' 업데이트…SBF·엘리슨·도권 이름 올라",
-     "url": "https://www.panewslab.com/ko/articles/01a229ec-db26-74c5-8038-7cb93a27282d",
-     "source": "PANews"
-    }
-   ]
-  },
-  {
-   "kw": "warriors vs clippers",
-   "traffic": "100+",
-   "when": "11월 30일 12:40",
-   "news": [
-    {
-     "title": "Warriors Face Clippers as Curry Absence Exposes Roster Problems",
-     "url": "https://cwibc.co.id/en/warriors-clippers-curry-absence",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Yaxel Lendeborg has 26/8/6 line in win over Clips",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/yaxel-lendeborg-has-26-8-6-line-in-win-over-clips",
-     "source": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "kw": "체포",
-   "traffic": "2000+",
-   "when": "11월 30일 12:30",
-   "news": [
-    {
-     "title": "한양대 논술고사서 ‘초소형 카메라’ 걸렸다···경찰, 부정행위 혐의 수험생 수사 중",
-     "url": "https://www.khan.co.kr/article/202611301023001",
-     "source": "경향신문"
-    },
-    {
-     "title": "한양대 논술에서 초소형 카메라 적발...화장실서 휴대전화 발견",
-     "url": "https://news.jtbc.co.kr/article/NB12330461",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "파산",
-   "traffic": "200+",
-   "when": "11월 30일 12:30",
-   "news": [
-    {
-     "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447061",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "美 은행 2년 7개월 만 최대 규모 파산 … 금융 불안 나비효과 일으키나",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950064.html",
-     "source": "뉴데일리 경제"
-    }
-   ]
-  },
-  {
-   "kw": "마이크론 테크놀로지",
-   "traffic": "2000+",
-   "when": "11월 30일 12:20",
-   "news": [
-    {
-     "title": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
-     "url": "https://www.hankyung.com/article/202611308322i",
-     "source": "한국경제"
-    },
-    {
-     "title": "마이크론 급락에도 월가 큰손들 매수 확대…테퍼·소로스 반도체 투자 강화",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=848910",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "농구",
-   "traffic": "1000+",
-   "when": "11월 30일 12:20",
-   "news": [
-    {
-     "title": "남자농구대표팀, 사우디에 역전패‥월드컵 본선행 '불투명'",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/6869630_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "한국 남자농구, 사우디에 월드컵 예선 역전패…종료 2초 전 실점",
-     "url": "https://www.yna.co.kr/view/AKR20261130007600007",
-     "source": "연합뉴스"
+     "title": "WSJ “스페이스X·테슬라 합병 협상 막바지”",
+     "url": "https://biz.chosun.com/international/international_general/2026/11/30/5TP77FR2BVBDTP2SZON7Q7DH4E/",
+     "source": "Chosunbiz"
     }
    ]
   }
