@@ -1,20 +1,156 @@
 {
- "updated": "2026-12-01 05:23",
+ "updated": "2026-12-01 06:16",
  "items": [
   {
-   "kw": "산불",
+   "kw": "일용직",
+   "traffic": "200+",
+   "when": "12월 01일 05:00",
+   "news": [
+    {
+     "title": "건설현장 일용직 위장해 실업급여 8억 ‘꿀꺽’···노동당국, 79명 송치",
+     "url": "https://www.khan.co.kr/article/202611301713011",
+     "source": "경향신문"
+    },
+    {
+     "title": "중부노동청, 실업급여 부정수급 79명 적발…11억여원 반환명령",
+     "url": "https://www.yna.co.kr/view/AKR20261130140000065",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김용준",
    "traffic": "100+",
+   "when": "12월 01일 05:00",
+   "news": [
+    {
+     "title": "김용준 前 헌재소장 별세… 장애인으로 첫 대법관",
+     "url": "https://www.donga.com/news/People/article/all/20261130/135111678/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "김용준 전 헌법재판소장 별세‥지체장애인으로서 첫 대법관 지내",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869341_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "kia 타이거즈",
+   "traffic": "5000+",
+   "when": "12월 01일 04:50",
+   "news": [
+    {
+     "title": "프로야구 KIA, 광주 영아일시보호소에 월간 MVP 적립 기금 전달",
+     "url": "https://www.yna.co.kr/view/AKR20261130127200007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "KIA 타이거즈 선수들 '훈훈한 선행' → 광주 영아일시보호소에 사랑의 기금 전달... 한준수 \"이번 나눔이 작게나마 보탬이 되길\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/01/2026113014165273368",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "임은정",
+   "traffic": "200+",
+   "when": "12월 01일 04:50",
+   "news": [
+    {
+     "title": "임은정 광주중수청장 \"전북·제주출장소 필요성 충분히 인식\"",
+     "url": "https://www.yna.co.kr/view/AKR20261130125300055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "임은정 \"아닌 사람 아니라고 말하는 것, 공직자로서의 권리\"",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889611",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "넷플릭스",
+   "traffic": "500+",
+   "when": "12월 01일 04:50",
+   "news": [
+    {
+     "title": "넷플릭스에서 내려가기까지 딱 하루…압도적 스케일의 '19금 영화'",
+     "url": "https://www.wikitree.co.kr/articles/1179073",
+     "source": "위키트리"
+    },
+    {
+     "title": "11월 '넷플릭스' 결산! 전 세계 1위 휩쓴 흥행작 5편",
+     "url": "https://www.esquirekorea.co.kr/article/1914009",
+     "source": "에스콰이어 코리아"
+    }
+   ]
+  },
+  {
+   "kw": "겨울",
+   "traffic": "200+",
+   "when": "12월 01일 04:50",
+   "news": [
+    {
+     "title": "엘니뇨 덮쳤던 겨울 어땠나...'기습 한파·폭설' 우려",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202611301600012702",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "슈퍼 엘니뇨 비상…시간당 5cm 눈 오면 재난문자",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725055",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "산불",
+   "traffic": "200+",
    "when": "12월 01일 04:10",
    "news": [
     {
-     "title": "[속보] 강원도 강릉시 야산에서 산불…‘긴급 대피’ 명령",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726678&ref=A",
-     "source": "KBS 뉴스"
+     "title": "강릉 산불, 강풍에 빠른 확산‥대응 2단계 발령",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869841_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "세종 전의면 금사리 산불 33분 만에 진화…인명피해 없어",
-     "url": "https://www.yna.co.kr/view/AKR20261129042000063",
-     "source": "연합뉴스"
+     "title": "이 대통령, 강릉 산불 총력 대응 지시…\"헬기 적기 투입 준비\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261201060452Hln",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "전영현",
+   "traffic": "200+",
+   "when": "12월 01일 04:10",
+   "news": [
+    {
+     "title": "삼전 노조 “비메모리 사기 진작 해달라”…전영현 “좋은 성과 낼 것”",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002118",
+     "source": "IT조선"
+    },
+    {
+     "title": "삼성 초기업, 내년 성과급 의견수렴···본교섭 전부터 노노갈등 점화",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026113014325971955",
+     "source": "뉴스웨이"
+    }
+   ]
+  },
+  {
+   "kw": "5세대 이동 통신",
+   "traffic": "100+",
+   "when": "12월 01일 04:00",
+   "news": [
+    {
+     "title": "SKT, 5G 단독모드(SA) 상용화 특화 네트워크 서비스 기반 마련",
+     "url": "https://news.sktelecom.com/233390",
+     "source": "SK텔레콤 뉴스룸"
+    },
+    {
+     "title": "단독 5G시대 개막, 투자 결실 노린다… 이통3사, B2B 공략",
+     "url": "https://www.mt.co.kr/tech/2026/12/01/2026113019400667495",
+     "source": "머니투데이"
     }
    ]
   },
@@ -24,139 +160,14 @@
    "when": "12월 01일 03:40",
    "news": [
     {
-     "title": "고물가에도 ‘한 그릇 4천원’…고속도로 휴게소 ‘휴앤라면’ 새 단장[단독]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02604326645650968&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "\"고속도로 휴게소 운영구조 개편, 110명 일자리 잃어\"",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289869",
-     "source": "OhmyNews"
-    }
-   ]
-  },
-  {
-   "kw": "탄핵",
-   "traffic": "500+",
-   "when": "12월 01일 03:30",
-   "news": [
-    {
-     "title": "법관대표회의 \"재판독립 뿌리째 흔드는 부당한 정치적 탄핵 반대\"",
-     "url": "https://www.chosun.com/national/court_law/2026/11/30/75PZ2WFUXZENLK6BQMK33RB22Y/",
-     "source": "조선일보"
-    },
-    {
-     "title": "與, 오늘 의총서 예산안 논의…'曺 탄핵안' 보고 가능성도",
-     "url": "https://www.yna.co.kr/view/AKR20261130171200001",
+     "title": "노브랜드 버거, 터미널·휴게소 출점 확대…특수 상권 매장 11곳",
+     "url": "https://www.yna.co.kr/view/AKR20261130022600030",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "사위",
-   "traffic": "5000+",
-   "when": "12월 01일 02:40",
-   "news": [
-    {
-     "title": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
-     "url": "https://www.munhwa.com/article/11634970",
-     "source": "문화일보"
     },
     {
-     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
-     "url": "https://www.hankyung.com/article/2026112973497",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "표절",
-   "traffic": "200+",
-   "when": "12월 01일 02:30",
-   "news": [
-    {
-     "title": "[단독] 방탄소년단 또 ‘억까’ 소송 당했다···“입으로 낸 리듬 표절해”",
-     "url": "https://sports.khan.co.kr/article/202611301028003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "방탄소년단, 또 다시 표절 혐의에 직면",
-     "url": "https://ko.laodong.vn/van-hoa-giai-tri/bts-lai-doi-mat-cao-buoc-dao-nhac-1809061.ldo",
-     "source": "Laodong.vn"
-    }
-   ]
-  },
-  {
-   "kw": "두 번째 시그널",
-   "traffic": "200+",
-   "when": "12월 01일 02:30",
-   "news": [
-    {
-     "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
-     "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232",
-     "source": "YTN"
-    },
-    {
-     "title": "‘두번째 시그널’ 김혜수-이제훈, 시즌1 엔딩 장면 잇는다…안재홍 합류로 서사 확장",
-     "url": "https://www.viva100.com/article/20261130501405",
-     "source": "브릿지경제"
-    }
-   ]
-  },
-  {
-   "kw": "사우디아라비아",
-   "traffic": "500+",
-   "when": "12월 01일 02:00",
-   "news": [
-    {
-     "title": "“사우디 남부 가스시설, 후티 드론에 피격…가동 차질 없어”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8726679",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
-     "url": "https://www.yna.co.kr/view/AKR20261201001300079",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "일본",
-   "traffic": "200+",
-   "when": "12월 01일 00:40",
-   "news": [
-    {
-     "title": "일본 여행 갈 때 조심하세요… 길거리서 일부러 어깨 들이받는 ‘부츠카리족’ 기승",
-     "url": "https://www.donga.com/news/Inter/article/all/20261130/135116058/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "“길 가다 갑자기 쾅”…日 지나가는 사람에 일부러 몸 부딪치는 '이 사람들'",
-     "url": "https://www.etnews.com/20261130000473",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "카드고릴라",
-   "traffic": "100+",
-   "when": "12월 01일 00:30",
-   "news": []
-  },
-  {
-   "kw": "김병준",
-   "traffic": "1000+",
-   "when": "12월 01일 00:10",
-   "news": [
-    {
-     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
-     "url": "https://www.hani.co.kr/arti/politics/politics_general/1289861.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "노무현정부 정책실장 지낸 김병준 前한국당 비대위원장 별세(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261130174251001",
-     "source": "연합뉴스"
+     "title": "\"버스 타기 전, 고속도로 달릴 때 버거 한 끼\"…노브랜드 버거, 교통거점 공략 - 머니투데이",
+     "url": "https://www.mt.co.kr/living/2026/11/30/2026113009000685848",
+     "source": "머니투데이"
     }
    ]
   }
