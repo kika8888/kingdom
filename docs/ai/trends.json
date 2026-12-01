@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-01 22:23",
+ "updated": "2026-12-01 23:23",
  "items": [
   {
-   "kw": "일산",
+   "kw": "fifa",
    "traffic": "200+",
+   "when": "12월 01일 22:00",
+   "news": [
+    {
+     "title": "Korean Sport & Olympic Committee and FIFA Clash Over Football Association Election Reform",
+     "url": "https://www.chosun.com/english/sports-en/2026/12/01/CPSTZRCCG5ALBLXLUVJRTY4BCI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "Korean Sport &Olympic Committee President Yoo Seung-min Gathers Football Community Opinions Ahead of FIFA Meeting",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871910",
+     "source": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "스페이스x",
+   "traffic": "200+",
+   "when": "12월 01일 21:50",
+   "news": [
+    {
+     "title": "스페이스X 깜짝 소식에 급등…하루 만에 24% 뛴 한국 기업",
+     "url": "https://www.hankyung.com/article/2026120126621",
+     "source": "한국경제"
+    },
+    {
+     "title": "[종목상담 주식민원처리반] 스페이스X의 연료전지 대규모 도입 추진 이슈 '두산퓨얼셀'",
+     "url": "https://www.mt.co.kr/stock/2026/12/01/2026120118597038707",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대전",
+   "traffic": "100+",
+   "when": "12월 01일 21:40",
+   "news": [
+    {
+     "title": "[속보] 대전서 여성 흉기로 찌르고 달아난 30대 남성 검거···피해자 사망",
+     "url": "https://www.khan.co.kr/article/202612012033001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[속보] 대전 도안동서 30대 여성 흉기에 찔려 병원 이송",
+     "url": "https://www.newspim.com/news/view/20261201001278",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "김우빈",
+   "traffic": "200+",
+   "when": "12월 01일 21:30",
+   "news": [
+    {
+     "title": "틈만나면, : 유재석×유연석×김우빈×양현민, 더 커진 부담감 이겨내고 도전한 틈 미션 2단계",
+     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506331",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "“최악이에요” 김우빈, 양현민이 대신 눌러준 스톱워치에 밥값 내기 당첨↘",
+     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506138",
+     "source": "programs.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "일산",
+   "traffic": "500+",
    "when": "12월 01일 21:20",
    "news": [
     {
-     "title": "국제로타리 3690지구 고양고봉로타리클럽, 고양시 능곡동에 사랑의 김장김치 전달",
-     "url": "https://www.ggpyeonghwa.com/635597",
-     "source": "경기평화신문"
+     "title": "'25억 vs 5억이라니'…분당 집값 날아갈 때 일산 울었다",
+     "url": "https://www.hankyung.com/article/2026120126801",
+     "source": "한국경제"
     },
     {
-     "title": "고양시 덕이동, 나들목일산교회로부터 김장김치 30박스 기부",
-     "url": "http://www.koreasisailbo.com/2491141",
-     "source": "시사일보"
+     "title": "일산 아파트값 98주 연속 하락…분당과 양극화 심화 : 부동산",
+     "url": "https://news.jkn.co.kr/post/1138449",
+     "source": "재경일보"
     }
    ]
   },
@@ -24,9 +92,9 @@
    "when": "12월 01일 21:10",
    "news": [
     {
-     "title": "김지원 측, 지창욱과 열애설 초고속 부인…소속사 \"사실무근\"",
-     "url": "https://www.newsis.com/view/NISX20261201_0003890866",
-     "source": "뉴시스"
+     "title": "온라인발 열애설에…김지원 측 “사실무근, 사진 속 인물 아냐”·지창욱 측 “공식입장 無”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12222760",
+     "source": "매일경제"
     },
     {
      "title": "[공식] 김지원 측, 지창욱과 열애설 일축… “사진 속 여성, 김지원 아니다”",
@@ -37,7 +105,7 @@
   },
   {
    "kw": "박진영",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 01일 20:50",
    "news": [
     {
@@ -54,7 +122,7 @@
   },
   {
    "kw": "훈련기",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 01일 20:40",
    "news": [
     {
@@ -77,7 +145,7 @@
   },
   {
    "kw": "조호르 fc 대 대전",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 01일 20:30",
    "news": [
     {
@@ -89,74 +157,6 @@
      "title": "대전, ‘자국 리그 114경기 무패’ 지옥의 조호르 원정…ACLE 16강 진출 분수령",
      "url": "https://www.kukinews.com/article/view/kuk202611300088",
      "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "청량리 롯데 캐슬 하이 루체",
-   "traffic": "500+",
-   "when": "12월 01일 20:20",
-   "news": [
-    {
-     "title": "15억 아파트가 8억대…청량리 롯데캐슬 2일 '줍줍' 청약",
-     "url": "https://www.newsis.com/view/NISX20261201_0003890026",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html",
-     "source": "땅집고"
-    }
-   ]
-  },
-  {
-   "kw": "채림",
-   "traffic": "1000+",
-   "when": "12월 01일 20:00",
-   "news": [
-    {
-     "title": "‘채림 전 남편’ 가오쯔치, 새 여친과 예능도 출연…“채림이 대인배네”",
-     "url": "https://sports.khan.co.kr/article/202612011453003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "'위자료 포기' 채림, 前남편 공개 열애에도 \"아들 보러 와\" 쿨한 반응",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-01/202612010100008650000298",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "에프앤가이드",
-   "traffic": "200+",
-   "when": "12월 01일 19:40",
-   "news": [
-    {
-     "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612011600516592",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "한국거래소도 털렸다…악성코드에 138명 정보 유출",
-     "url": "https://zdnet.co.kr/view/?no=20261130095320",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "dazn",
-   "traffic": "1000+",
-   "when": "12월 01일 19:20",
-   "news": [
-    {
-     "title": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
-     "url": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions",
-     "source": "BoxingScene"
-    },
-    {
-     "title": "Glamorous DAZN presenter Eleonora Incardona's see-through top leaves fans stunned",
-     "url": "https://www.dailystar.co.uk/sport/football/eleonora-incardona-dazn-presenter-italy-37931890",
-     "source": "Daily Star"
     }
    ]
   }
