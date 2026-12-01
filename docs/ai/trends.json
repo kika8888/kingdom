@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-02 01:23",
+ "updated": "2026-12-02 02:23",
  "items": [
+  {
+   "kw": "이창동",
+   "traffic": "200+",
+   "when": "12월 02일 00:50",
+   "news": [
+    {
+     "title": "이창동 ‘가능한 사랑’ 미국 고담어워즈 2관왕…오스카 레이스 청신호",
+     "url": "https://www.hani.co.kr/arti/culture/culture_general/1289894.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "'가능한 사랑' 미국 고담어워즈 국제장편영화상·각본상 수상",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870092_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
   {
    "kw": "greece u-17 대 에콰도르 u-17",
    "traffic": "100+",
@@ -36,6 +53,23 @@
    ]
   },
   {
+   "kw": "spotify wrapped 2026",
+   "traffic": "100+",
+   "when": "12월 02일 00:00",
+   "news": [
+    {
+     "title": "Spotify Says 2026 Wrapped Drops ‘Soon’—What We Know About This Year’s Year-End Packages",
+     "url": "https://www.forbes.com/sites/conormurray/2026/11/30/spotify-says-2026-wrapped-drops-soon-what-we-know-about-this-years-year-end-packages/",
+     "source": "Forbes"
+    },
+    {
+     "title": "Spotify Wrapped 2026: How to Save, Export, and Organize Your Top Songs Playlist",
+     "url": "https://www.indianeagle.com/traveldiary/spotify-wrapped-2026-how-to-save-export-and-organize-your-top-songs-playlist/",
+     "source": "IndianEagle"
+    }
+   ]
+  },
+  {
    "kw": "금융 거래",
    "traffic": "100+",
    "when": "12월 01일 23:40",
@@ -58,14 +92,14 @@
    "when": "12월 01일 23:30",
    "news": [
     {
-     "title": "Your YouTube Recap 2026 is here",
-     "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
-     "source": "blog.youtube"
+     "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
+     "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+     "source": "The Verge"
     },
     {
-     "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-     "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-     "source": "WIRED"
+     "title": "YouTube launches year-end recaps for videos and music",
+     "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+     "source": "TechCrunch"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 01일 21:50",
    "news": [
     {
-     "title": "스페이스X 깜짝 소식에 급등…하루 만에 24% 뛴 한국 기업",
-     "url": "https://www.hankyung.com/article/2026120126621",
-     "source": "한국경제"
+     "title": "스페이스X-테슬라 합병 추진...애먼 한국 테슬라 투자자 ‘세금폭탄’",
+     "url": "https://story.pay.naver.com/content/4072",
+     "source": "네이버페이 머니스토리"
     },
     {
-     "title": "[종목상담 주식민원처리반] 스페이스X의 연료전지 대규모 도입 추진 이슈 '두산퓨얼셀'",
-     "url": "https://www.mt.co.kr/stock/2026/12/01/2026120118597038707",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김우빈",
-   "traffic": "200+",
-   "when": "12월 01일 21:30",
-   "news": [
-    {
-     "title": "“파마하러 가셨죠?” 김우빈, ‘틈 주인’들과의 두터운 인연에 신기↗ (ft. 유연석)",
-     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506058?div=live_end",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "신민아가 말이 많았나..김우빈, 신혼이야기에 \"제가 출연한 줄\" 민망 ('틈만나면')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MVTDOMBYG43WGNZQGZSDQOBZMM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "일산",
-   "traffic": "1000+",
-   "when": "12월 01일 21:20",
-   "news": [
-    {
-     "title": "\"25억 vs 5억이라니\"…분당 집값 날아갈 때 일산 울었다",
-     "url": "https://www.hankyung.com/article/2026120126801",
-     "source": "한국경제"
-    },
-    {
-     "title": "일산 아파트값 98주 연속 하락…분당과 양극화 심화 : 부동산",
-     "url": "https://news.jkn.co.kr/post/1138449",
-     "source": "재경일보"
+     "title": "테슬라, 스페이스X 합병 기대감 지속…주가 2%↑",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01108646645674584",
+     "source": "마켓인"
     }
    ]
   }
