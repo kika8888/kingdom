@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-01 20:23",
+ "updated": "2026-12-01 21:23",
  "items": [
   {
+   "kw": "청량리 롯데 캐슬 하이 루체",
+   "traffic": "500+",
+   "when": "12월 01일 20:20",
+   "news": [
+    {
+     "title": "15억 아파트가 8억대…청량리 롯데캐슬 2일 '줍줍' 청약",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890026",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html",
+     "source": "땅집고"
+    }
+   ]
+  },
+  {
+   "kw": "유시민",
+   "traffic": "200+",
+   "when": "12월 01일 20:10",
+   "news": [
+    {
+     "title": "‘동물농장’ 꺼낸 유시민…“청와대·민주당, 개들 시켜 경쟁자 물어 죽여”",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1290049.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "채림",
+   "traffic": "500+",
+   "when": "12월 01일 20:00",
+   "news": [
+    {
+     "title": "‘채림 전 남편’ 가오쯔치, 새 여친과 예능도 출연…“채림이 대인배네”",
+     "url": "https://sports.khan.co.kr/article/202612011453003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "'위자료 포기' 채림, 前남편 공개 열애에도 \"아들 보러 와\" 쿨한 반응",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-01/202612010100008650000298",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "에프앤가이드",
+   "traffic": "200+",
+   "when": "12월 01일 19:40",
+   "news": [
+    {
+     "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612011600516592",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "NH투자증권 해킹으로 5102명 정보유출…증권가 해킹 '비상'",
+     "url": "https://www.mt.co.kr/stock/2026/12/01/2026120112012055574",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "dazn",
+   "traffic": "200+",
+   "when": "12월 01일 19:20",
+   "news": [
+    {
+     "title": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
+     "url": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions",
+     "source": "BoxingScene"
+    },
+    {
+     "title": "Glamorous DAZN presenter Eleonora Incardona's see-through top leaves fans stunned",
+     "url": "https://www.dailystar.co.uk/sport/football/eleonora-incardona-dazn-presenter-italy-37931890",
+     "source": "Daily Star"
+    }
+   ]
+  },
+  {
+   "kw": "치지직컵 2026",
+   "traffic": "200+",
+   "when": "12월 01일 18:50",
+   "news": [
+    {
+     "title": "[치지직컵] TT & 뱅가드, 나란히 롤파크로!",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324030",
+     "source": "인벤"
+    },
+    {
+     "title": "[치지직컵] TT & 뱅가드, 나란히 롤파크로!",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324030&site=lol",
+     "source": "인벤"
+    }
+   ]
+  },
+  {
    "kw": "포항 대 상하이 하이강",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 01일 18:10",
    "news": [
     {
@@ -12,15 +114,15 @@
      "source": "조선일보"
     },
     {
-     "title": "Pohang Steelers vs Shanghai Port: Where to Watch, Live Stream, TV Channel and Kick-Off Time",
-     "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-pohang-steelers-v-shanghai-port/blt0935a7d218a21b32",
-     "source": "Goal.com"
+     "title": "\"I'll save what I can do well.\" This is the story of Kim Sung-jae, acting coach of Pohang Steelers.P..",
+     "url": "https://www.mk.co.kr/en/sports/12221665",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "피의 게임",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 01일 18:10",
    "news": [
     {
@@ -53,112 +155,10 @@
    ]
   },
   {
-   "kw": "ban vs sa",
-   "traffic": "500+",
-   "when": "12월 01일 17:50",
-   "news": [
-    {
-     "title": "Bangladesh look for repeat of 2022 to end winless streak",
-     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Litton targets CWC27 build-up against South Africa",
-     "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
-     "source": "ICC"
-    }
-   ]
-  },
-  {
    "kw": "중국 무비자",
    "traffic": "200+",
    "when": "12월 01일 17:50",
    "news": []
-  },
-  {
-   "kw": "ตรวจหวย",
-   "traffic": "2000+",
-   "when": "12월 01일 17:40",
-   "news": [
-    {
-     "title": "ตรวจหวย 1/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 1 ธ.ค. 69",
-     "url": "https://www.sanook.com/news/9913910/",
-     "source": "Sanook"
-    },
-    {
-     "title": "ตรวจหวย 1 ธันวาคม 2569 หวยออกอะไร เช็กผลสลากกินแบ่งรัฐบาล 1/12/69",
-     "url": "https://www.thairath.co.th/lottery/news/2975546",
-     "source": "thairath.co.th"
-    }
-   ]
-  },
-  {
-   "kw": "사보타주",
-   "traffic": "500+",
-   "when": "12월 01일 17:40",
-   "news": [
-    {
-     "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "The five survival lessons Britain must learn from gutsy Estonia",
-     "url": "https://www.telegraph.co.uk/news/2026/12/01/five-lessons-britain-must-learn-from-estonia/",
-     "source": "The Telegraph"
-    }
-   ]
-  },
-  {
-   "kw": "디나미스원",
-   "traffic": "2000+",
-   "when": "12월 01일 17:30",
-   "news": [
-    {
-     "title": "넥슨게임즈 \"디나미스원, 내부 자료 무단 도용 확인···책임 물을 것\"",
-     "url": "https://www.globale.co.kr/news/articleView.html?idxno=41965",
-     "source": "글로벌E"
-    },
-    {
-     "title": "\"2부 시작 1년 미뤄\" 넥슨게임즈, 디나미스 원 증거 확보했다",
-     "url": "https://www.gamemeca.com/view.php?gid=1784569",
-     "source": "게임메카"
-    }
-   ]
-  },
-  {
-   "kw": "기소",
-   "traffic": "200+",
-   "when": "12월 01일 17:30",
-   "news": [
-    {
-     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612011843500447",
-     "source": "YTN"
-    },
-    {
-     "title": "전직 검사장들 \"위헌성 밝힐 것\"…파견검사 확보도 숙제",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261201200209hLR",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "첫 출근",
-   "traffic": "1000+",
-   "when": "12월 01일 17:20",
-   "news": [
-    {
-     "title": "'첫 출근' 이용철 \"공소취소, 법·원칙 따라 검사들이 처리\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202611302327574155",
-     "source": "YTN"
-    },
-    {
-     "title": "이용철 법무, 국무회의 첫 참석…\"새 형사사법체계 안착에 집중\"",
-     "url": "https://www.yna.co.kr/view/AKR20261201090200004",
-     "source": "연합뉴스"
-    }
-   ]
   }
  ]
 }
