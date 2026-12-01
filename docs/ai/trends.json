@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-01 12:23",
+ "updated": "2026-12-01 13:23",
  "items": [
+  {
+   "kw": "기사",
+   "traffic": "200+",
+   "when": "12월 01일 12:20",
+   "news": [
+    {
+     "title": "에어컨 설치하러 갔다가 날벼락…기사에게 10㎏ 에어컨 던진 40대",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60209",
+     "source": "주간조선"
+    },
+    {
+     "title": "에어컨 설치 기사에 에어컨 집어 던지고 동료까지 폭행…40대 실형",
+     "url": "https://www.kyeonggi.com/article/20261128580132",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "블룸에너지",
+   "traffic": "100+",
+   "when": "12월 01일 12:10",
+   "news": [
+    {
+     "title": "'상한가 가나요' 종토방 난리 났다…20% 급등에 들썩 [종목+]",
+     "url": "https://www.hankyung.com/article/2026120109566",
+     "source": "한국경제"
+    },
+    {
+     "title": "스페이스X 우주 데이터센터에 공급…블룸에너지 주가 18%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261201025500009",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "메이플스토리",
+   "traffic": "1000+",
+   "when": "12월 01일 12:00",
+   "news": [
+    {
+     "title": "[단독]넥슨, 김창섭 메이플본부장 선임...'메이플' IP 지휘 맡긴다",
+     "url": "https://www.etnews.com/20261201000133",
+     "source": "전자신문"
+    },
+    {
+     "title": "넥슨 김창섭 디렉터, '메이플스토리' IP 총괄본부장 선임",
+     "url": "https://www.yna.co.kr/view/AKR20261201084700017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "계엄",
+   "traffic": "500+",
+   "when": "12월 01일 12:00",
+   "news": [
+    {
+     "title": "12·3 비상 계엄 \"내란\" 47.5% \"내란 아냐\" 48.2%",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150108.html",
+     "source": "뉴데일리"
+    },
+    {
+     "title": "[계엄사태 2년] ①'정상화' 내세운 李정부 18개월…국민통합 여전한 숙제",
+     "url": "https://www.yna.co.kr/view/AKR20261130158000001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "헐 시티",
+   "traffic": "500+",
+   "when": "12월 01일 11:50",
+   "news": [
+    {
+     "title": "맨유 2-0 부순 건 시작에 불과했다...꼴찌 확정이라더니 대반전, PL 승격팀이 토트넘·첼시 제치고 중위권 도약",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101585",
+     "source": "포포투"
+    },
+    {
+     "title": "헐 시티, 팰리스에 3-2 승리…6연패 빠진 팰리스 최하위, 팰리스 67% 점유율에도 패배 : 스포츠",
+     "url": "https://news.jkn.co.kr/post/1132268",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "맘스터치",
+   "traffic": "200+",
+   "when": "12월 01일 11:40",
+   "news": [
+    {
+     "title": "[게임스냅] 넥슨 '블루 아카이브', 맘스터치와 협업",
+     "url": "https://www.yna.co.kr/view/AKR20261201047400017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "넥슨 '블루 아카이브', 맘스터치와 크리스마스 컬래버",
+     "url": "https://www.etnews.com/20261201000195",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "돈",
+   "traffic": "10000+",
+   "when": "12월 01일 11:30",
+   "news": [
+    {
+     "title": "빌려준돈 3천 안갚고 축의금 7만2천원 내고 간 친구",
+     "url": "https://www.munhwa.com/article/11635224",
+     "source": "문화일보"
+    },
+    {
+     "title": "3000만원 빚진 친구가 낸 축의금 7만2000원…편지 한 장에 '울컥'",
+     "url": "https://www.news1.kr/society/general-society/6370328",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "fifa u-17 월드컵",
+   "traffic": "5000+",
+   "when": "12월 01일 11:30",
+   "news": [
+    {
+     "title": "U-17 월드컵 오늘 한일전…김지우 vs 기타하라 격돌",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612010517088X1",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "한국은 전체 2위, 일본은 31위인데...日 축구 10번, 자신감 폭발! \"어떤 상대가 와도 꺾을 자신 있다, 목표는 우승\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/01/202612010033776246O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "채무",
+   "traffic": "2000+",
+   "when": "12월 01일 11:30",
+   "news": [
+    {
+     "title": "[게시판] 신복위·신용카드재단, 채무조정 성실상환자 지원 MOU",
+     "url": "https://www.yna.co.kr/view/AKR20261201047300002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“빚 성실히 갚으면 다시 카드 쓴다”",
+     "url": "https://biz.heraldcorp.com/article/10955148",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
   {
    "kw": "북남고속철도",
    "traffic": "500+",
@@ -15,159 +168,6 @@
      "title": "[풀버전] 춘추관 오픈라운지 기자간담회 - 영상 | 멀티미디어",
      "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148976852&pWise=sub&pWiseSub=C3",
      "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "김시우",
-   "traffic": "100+",
-   "when": "12월 01일 11:10",
-   "news": [
-    {
-     "title": "우즈, 2년 5개월 만에 필드 복귀…히어로 월드 챌린지 3일 개막",
-     "url": "https://www.yna.co.kr/view/AKR20261130145300007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김시우 첫 출전·김주형 우승 도전…타이거 우즈의 히어로 월드 챌린지 개막",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03775286645650968&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "김명신",
-   "traffic": "1000+",
-   "when": "12월 01일 11:00",
-   "news": [
-    {
-     "title": "프로야구 SSG, '통산 45홀드' 오른팔 불펜 김명신 영입",
-     "url": "https://www.yna.co.kr/view/AKR20261201073900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[오피셜] SSG, '두산서 방출' 김명신 영입! '前 키움' 이주형 등 육성선수 8명도 품었다",
-     "url": "https://www.mt.co.kr/sports/2026/12/01/2026120110015315625",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "기온",
-   "traffic": "200+",
-   "when": "12월 01일 11:00",
-   "news": [
-    {
-     "title": "낮 최고기온 20도 ‘포근한 화요일’…내일 아침부터 다시 기온 ‘뚝’",
-     "url": "https://www.hani.co.kr/arti/science/science_general/1289869.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "[날씨] 건조·강풍 겹쳐 동해안 ’산불 비상’…공기질 탁해",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261201112336IdV",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "생선",
-   "traffic": "2000+",
-   "when": "12월 01일 10:50",
-   "news": [
-    {
-     "title": "굽기 무서워진 '국민 생선'…두 마리에 1만2000원 '깜짝' [박상경의 영수증 리뷰]",
-     "url": "https://www.hankyung.com/article/202611309028g",
-     "source": "한국경제"
-    },
-    {
-     "title": "연말 밥상물가 시름… 수입 고등어 2마리 1만2000원",
-     "url": "https://www.sedaily.com/article/20120303",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "톱스타뉴스",
-   "traffic": "200+",
-   "when": "12월 01일 10:40",
-   "news": [
-    {
-     "title": "[속보]李대통령 취임후 최저 지지 찍었다…1003명에 물은 결과-여론조사공정",
-     "url": "https://www.munhwa.com/article/11635319",
-     "source": "문화일보"
-    },
-    {
-     "title": "李대통령 40%선 무너졌다…민주당 ‘최저치’ [여론조사꽃]",
-     "url": "https://www.kyeonggi.com/article/20261130580343",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "경제",
-   "traffic": "2000+",
-   "when": "12월 01일 10:30",
-   "news": [
-    {
-     "title": "경기도, 평화경제특구 후보지로 김포시 추가 선정",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8726854",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "경기도, 평화경제특구 후보지에 김포 추가 선정",
-     "url": "https://www.kyeonggi.com/article/20261201580020",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "이다해",
-   "traffic": "200+",
-   "when": "12월 01일 10:30",
-   "news": [
-    {
-     "title": "\"해븐이 만나는 날\"…이다해, 출산 전날 '무알콜 맥주 파티'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120106055747992",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'출산' 이다해, 한국·중국 산후조리원 비교했다가…반응 싸늘",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889949",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "서울식물원",
-   "traffic": "100+",
-   "when": "12월 01일 10:30",
-   "news": [
-    {
-     "title": "밤의 온실에서 즐기는 로맨틱한 산책! 서울식물원 야간개장",
-     "url": "https://mediahub.seoul.go.kr/archives/2020192",
-     "source": "서울시청"
-    },
-    {
-     "title": "“헤르만 헤세가 말한 ‘정원 일의 즐거움’, 서울식물원서 느껴보세요”",
-     "url": "https://biz.heraldcorp.com/article/10950894",
-     "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "커버드 콜",
-   "traffic": "200+",
-   "when": "12월 01일 10:20",
-   "news": [
-    {
-     "title": "금감원 \"커버드콜 ETF, 높은 분배금에도 원금손실 가능\"",
-     "url": "https://www.yna.co.kr/view/AKR20261201066400002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'제2의 월급' 커버드콜 ETF 26조…금감원 \"주의\", 왜?",
-     "url": "https://www.mt.co.kr/stock/2026/12/01/2026120110104984552",
-     "source": "머니투데이"
     }
    ]
   }
