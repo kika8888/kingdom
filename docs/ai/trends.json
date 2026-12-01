@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-01 16:23",
+ "updated": "2026-12-01 17:23",
  "items": [
   {
-   "kw": "김보규",
+   "kw": "모두의 카드",
+   "traffic": "100+",
+   "when": "12월 01일 16:20",
+   "news": [
+    {
+     "title": "청소년도 ‘모두의카드’ 이용 가능…대중교통비 환급 혜택 확대",
+     "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202612011001261037C048&s_code=C048",
+     "source": "경기도뉴스포털"
+    },
+    {
+     "title": "전주시, 13∼18세 버스비 내달부터 20% 환급",
+     "url": "https://www.yna.co.kr/view/AKR20261130107700055",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "박현주",
+   "traffic": "100+",
+   "when": "12월 01일 16:10",
+   "news": [
+    {
+     "title": "[단독] 박현주 회장 장남 준범씨, 미래에셋증권 팀장 승진",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/CL624NRJ2REZXFVMJVIWKXNWMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "박현주 회장 장남 박준범, 미래에셋증권 성장투자팀장 승진",
+     "url": "https://www.viva100.com/article/20261201500498",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "헬로 키티 리 유저 블컵",
+   "traffic": "1000+",
+   "when": "12월 01일 16:00",
+   "news": [
+    {
+     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
+     "url": "https://www.viva100.com/article/20261201500454",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+     "source": "금강일보"
+    }
+   ]
+  },
+  {
+   "kw": "렉스턴 phev",
    "traffic": "200+",
+   "when": "12월 01일 16:00",
+   "news": [
+    {
+     "title": "KGM, '렉스턴 PHEV' 사양·디자인 공개…내년 1월 출격",
+     "url": "https://www.etnews.com/20261201000363",
+     "source": "전자신문"
+    },
+    {
+     "title": "하이브리드로 돌아온 렉스턴…충전·주유 한 번에 1191㎞ 달린다",
+     "url": "https://www.chosun.com/economy/auto/2026/12/01/RRDG2IY3EBDKLEWRPOLRGJBEME/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "한화시스템",
+   "traffic": "100+",
+   "when": "12월 01일 16:00",
+   "news": [
+    {
+     "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
+     "url": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"전장 상황 AI가 분석해 지휘관 돕는다\"…한화시스템, 국방 AI 개발 주도",
+     "url": "https://www.newsis.com/view/NISX20261201_0003889947",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "적금",
+   "traffic": "500+",
+   "when": "12월 01일 15:50",
+   "news": [
+    {
+     "title": "“주식은 무서워”…연4% 따박따박, 예금에 다시 눈길",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1289829.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "우리은행, 예·적금 금리 최대 0.25%p 인상…최고 연 4.05%",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02004086645674256",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "식중독",
+   "traffic": "2000+",
+   "when": "12월 01일 15:40",
+   "news": [
+    {
+     "title": "[부산소식] 부산시, 식약처 식중독 예방관리 최우수기관",
+     "url": "https://www.yna.co.kr/view/AKR20261130014500051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "진안군, 식중독 예방 관리 우수기관 선정…전북 시·군 중 유일",
+     "url": "https://www.news1.kr/local/jeonbuk/6371856",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "한국은행",
+   "traffic": "200+",
+   "when": "12월 01일 15:40",
+   "news": [
+    {
+     "title": "10월 거주자 외화예금 1,570억 달러 돌파…“달러화·기업예금 증가”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725994",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "기업들 ‘달러 곳간’ 또 채웠다…달러예금 1200억달러 첫 돌파",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02345206645650968",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "김보규",
+   "traffic": "500+",
    "when": "12월 01일 15:20",
    "news": [
     {
@@ -12,32 +148,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "‘MC캉캉’ 개그맨 김보규 사망…향년 45세",
-     "url": "https://www.mk.co.kr/news/society/12222643",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "다올투자증권",
-   "traffic": "200+",
-   "when": "12월 01일 15:00",
-   "news": [
-    {
-     "title": "유진투자증권, 다올투자증권 인수 추진",
-     "url": "https://marketin.edaily.co.kr/News/Read?newsId=03411206645674256",
-     "source": "마켓인"
-    },
-    {
-     "title": "[단독] 유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
-     "url": "https://www.hankyung.com/article/202612011698i",
-     "source": "한국경제"
+     "title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "프라페",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 01일 15:00",
    "news": [
     {
@@ -49,125 +168,6 @@
      "title": "초코 프라페서 나온 검은 플라스틱 조각…\"토핑인줄\"",
      "url": "https://www.newsis.com/view/NISX20261130_0003888934",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "삼성생명",
-   "traffic": "100+",
-   "when": "12월 01일 15:00",
-   "news": [
-    {
-     "title": "특징주, 삼성생명-생명보험 테마 상승세에 0.76% ↑",
-     "url": "https://www.mk.co.kr/news/stock/12222394",
-     "source": "매일경제"
-    },
-    {
-     "title": "[업앤다운]보험 14종목 상승…DB손보 상승 전환",
-     "url": "https://www.nspna.com/news/?mode=view&newsid=838386",
-     "source": "NSP통신"
-    }
-   ]
-  },
-  {
-   "kw": "한일전",
-   "traffic": "10000+",
-   "when": "12월 01일 14:50",
-   "news": [
-    {
-     "title": "U-17 월드컵 오늘 한일전…김지우 vs 기타하라 격돌",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612010517088X1",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "한국은 전체 2위, 일본은 31위인데...日 축구 10번, 자신감 폭발! \"어떤 상대가 와도 꺾을 자신 있다, 목표는 우승\"",
-     "url": "https://www.koreadaily.com/article/20261130144832452",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "교도관",
-   "traffic": "200+",
-   "when": "12월 01일 14:50",
-   "news": [
-    {
-     "title": "교정차랑 몰고 탈주한 美임산부 수감자 나흘만에 붙잡혀",
-     "url": "https://www.yna.co.kr/view/AKR20261130171000009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "교도관들 햄버거 사러 간 사이…임신한 26세 수감자 벌인 짓",
-     "url": "https://www.joongang.co.kr/article/25482782",
-     "source": "중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 해병대",
-   "traffic": "100+",
-   "when": "12월 01일 14:40",
-   "news": [
-    {
-     "title": "장관 이어 합참의장·지작사령관… 다시 육사 전진배치",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/01/T34WK342WFDO3CSL66VXNGL2EA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "해병대 55년만에 4성 장군 탄생… 軍 대장 보직 8곳중 6곳 교체",
-     "url": "https://www.donga.com/news/Politics/article/all/20261201/135118903/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "고종욱",
-   "traffic": "500+",
-   "when": "12월 01일 14:20",
-   "news": [
-    {
-     "title": "프로야구 키움, 외야수 고종욱 영입…8년 만에 친정 복귀",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612011437382aT",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀",
-     "url": "https://www.yna.co.kr/view/AKR20261201120300007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "모두의 ai",
-   "traffic": "200+",
-   "when": "12월 01일 14:20",
-   "news": [
-    {
-     "title": "'모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
-     "url": "https://www.yna.co.kr/view/AKR20261201099700017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "배경훈 부총리 \"세계 최초로 전 국민에 AI 비서 제공…모두의 AI, 12월 공개\"",
-     "url": "https://www.mt.co.kr/tech/2026/12/01/2026120115363679107",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "스타 벅스 리 유저 블컵",
-   "traffic": "1000+",
-   "when": "12월 01일 14:10",
-   "news": [
-    {
-     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
-     "url": "https://www.viva100.com/article/20261201500454",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
-     "source": "금강일보"
     }
    ]
   }
