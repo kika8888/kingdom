@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-01 23:23",
+ "updated": "2026-12-02 00:23",
  "items": [
+  {
+   "kw": "조호르",
+   "traffic": "100+",
+   "when": "12월 01일 23:00",
+   "news": [
+    {
+     "title": "싱가포르에서 조호르바루로 확산되는 데이터센터",
+     "url": "https://www.jsnews.co.kr/news/articleView.html?idxno=212376",
+     "source": "주간장성신문"
+    },
+    {
+     "title": "싱가포르 경제권과 맞물린 말레이시아 조호바",
+     "url": "https://www.antnews.org/news/564881",
+     "source": "개미신문"
+    }
+   ]
+  },
+  {
+   "kw": "대전 칼부림",
+   "traffic": "200+",
+   "when": "12월 01일 22:30",
+   "news": [
+    {
+     "title": "[속보] 대전서 여성 흉기로 찌르고 달아난 30대 남성 검거···피해자 사망",
+     "url": "https://www.khan.co.kr/article/202612012033001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[속보]퇴근길 대로변서 30대 여성 목에 흉기 찔려…신원 알수 없는 남성 추적 중",
+     "url": "https://www.munhwa.com/article/11635503",
+     "source": "문화일보"
+    }
+   ]
+  },
   {
    "kw": "fifa",
    "traffic": "200+",
@@ -36,53 +70,36 @@
    ]
   },
   {
-   "kw": "대전",
-   "traffic": "100+",
-   "when": "12월 01일 21:40",
-   "news": [
-    {
-     "title": "[속보] 대전서 여성 흉기로 찌르고 달아난 30대 남성 검거···피해자 사망",
-     "url": "https://www.khan.co.kr/article/202612012033001",
-     "source": "경향신문"
-    },
-    {
-     "title": "[속보] 대전 도안동서 30대 여성 흉기에 찔려 병원 이송",
-     "url": "https://www.newspim.com/news/view/20261201001278",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
    "kw": "김우빈",
    "traffic": "200+",
    "when": "12월 01일 21:30",
    "news": [
     {
-     "title": "틈만나면, : 유재석×유연석×김우빈×양현민, 더 커진 부담감 이겨내고 도전한 틈 미션 2단계",
-     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506331",
+     "title": "“파마하러 가셨죠?” 김우빈, ‘틈 주인’들과의 두터운 인연에 신기↗ (ft. 유연석)",
+     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506058?div=live_end",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "“최악이에요” 김우빈, 양현민이 대신 눌러준 스톱워치에 밥값 내기 당첨↘",
-     "url": "https://programs.sbs.co.kr/enter/teum/clip/82063/OC484506138",
-     "source": "programs.sbs.co.kr"
+     "title": "신민아가 말이 많았나..김우빈, 신혼이야기에 \"제가 출연한 줄\" 민망 ('틈만나면')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MVTDOMBYG43WGNZQGZSDQOBZMM/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "일산",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 01일 21:20",
    "news": [
     {
-     "title": "'25억 vs 5억이라니'…분당 집값 날아갈 때 일산 울었다",
-     "url": "https://www.hankyung.com/article/2026120126801",
-     "source": "한국경제"
+     "title": "포스코이앤씨 ‘더샵 일산센트로’, 오늘(1일)부터 이틀간 임차인 모집 청약 접수",
+     "url": "https://www.donga.com/news/Economy/article/all/20261201/135121115/1",
+     "source": "동아일보"
     },
     {
-     "title": "일산 아파트값 98주 연속 하락…분당과 양극화 심화 : 부동산",
-     "url": "https://news.jkn.co.kr/post/1138449",
-     "source": "재경일보"
+     "title": "전셋값은 10년 '동결', 집값은 지금 '잠금'…더샵 일산센트로, 2038년 내 집 값을 미리 정한다",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316712",
+     "source": "스트레이트뉴스"
     }
    ]
   },
@@ -92,14 +109,14 @@
    "when": "12월 01일 21:10",
    "news": [
     {
-     "title": "온라인발 열애설에…김지원 측 “사실무근, 사진 속 인물 아냐”·지창욱 측 “공식입장 無”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12222760",
-     "source": "매일경제"
-    },
-    {
      "title": "[공식] 김지원 측, 지창욱과 열애설 일축… “사진 속 여성, 김지원 아니다”",
      "url": "https://sports.khan.co.kr/article/202612011452003",
      "source": "스포츠경향"
+    },
+    {
+     "title": "‘AI가 불지핀 거짓 열애설’…김지원·지창욱, “사실무근”",
+     "url": "https://www.munhwa.com/article/11635465",
+     "source": "문화일보"
     }
    ]
   },
@@ -109,14 +126,14 @@
    "when": "12월 01일 20:50",
    "news": [
     {
-     "title": "매일유업, '매일두유' 모델로 배우 박진영 발탁",
-     "url": "https://www.yna.co.kr/view/AKR20261201047900030",
-     "source": "연합뉴스"
+     "title": "40% 밀린 JPY주가…박진영 “많이 괴롭다”",
+     "url": "https://www.munhwa.com/article/11635455",
+     "source": "문화일보"
     },
     {
-     "title": "매일유업, 매일두유 광고모델에 배우 박진영 발탁",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453379",
-     "source": "비즈니스포스트"
+     "title": "JYP 주가 9만원→4만원대…박진영 \"어마어마한 책임감, 많이 괴롭다\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03483366645674256&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -139,26 +156,9 @@
   },
   {
    "kw": "법률저널",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 01일 20:40",
    "news": []
-  },
-  {
-   "kw": "조호르 fc 대 대전",
-   "traffic": "5000+",
-   "when": "12월 01일 20:30",
-   "news": [
-    {
-     "title": "[현장라인업] K리그의 무덤에서 대전의 선택은 변칙 투톱...마사-서진수 선봉",
-     "url": "https://www.sportschosun.com/football/2026-12-01/202612010100009870000383",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "대전, ‘자국 리그 114경기 무패’ 지옥의 조호르 원정…ACLE 16강 진출 분수령",
-     "url": "https://www.kukinews.com/article/view/kuk202611300088",
-     "source": "쿠키뉴스"
-    }
-   ]
   }
  ]
 }
