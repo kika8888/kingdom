@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 19:22",
+ "updated": "2026-12-01 19:45",
  "items": [
   {
    "kw": "포항 대 상하이 하이강",
@@ -20,7 +20,7 @@
   },
   {
    "kw": "피의 게임",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 01일 18:10",
    "news": [
     {
@@ -37,7 +37,7 @@
   },
   {
    "kw": "mc 캉캉",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 01일 17:50",
    "news": [
     {
@@ -58,8 +58,8 @@
    "when": "12월 01일 17:50",
    "news": [
     {
-     "title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
-     "url": "https://www.yna.co.kr/view/AKR20261201162200083",
+     "title": "中, 韓日 등 49개국 무비자 정책 2년 더 연장…정부 \"환영\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261201162252083",
      "source": "연합뉴스"
     },
     {
@@ -97,9 +97,9 @@
      "source": "The Guardian"
     },
     {
-     "title": "Russia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn",
-     "url": "https://www.cbc.ca/news/world/russia-border-crossings-9.7441435",
-     "source": "CBC"
+     "title": "Why is Estonia closing all border crossings with Russia?",
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+     "source": "Al Jazeera"
     }
    ]
   },
@@ -121,6 +121,23 @@
    ]
   },
   {
+   "kw": "기소",
+   "traffic": "200+",
+   "when": "12월 01일 17:30",
+   "news": [
+    {
+     "title": "‘조작기소 특검’ 이임성 “원칙대로 공정하게 수사”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/01/3X47DN3BIZET7PSI3F6Y3FFFYU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
+     "url": "https://www.yna.co.kr/view/AKR20261201102100004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
    "kw": "bangladesh vs south africa",
    "traffic": "500+",
    "when": "12월 01일 17:30",
@@ -134,23 +151,6 @@
      "title": "Litton targets CWC27 build-up against South Africa",
      "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
      "source": "ICC"
-    }
-   ]
-  },
-  {
-   "kw": "기소",
-   "traffic": "200+",
-   "when": "12월 01일 17:30",
-   "news": [
-    {
-     "title": "‘조작기소 특검’ 이임성 “원칙대로 공정하게 수사”",
-     "url": "https://www.chosun.com/national/court_law/2026/12/01/3X47DN3BIZET7PSI3F6Y3FFFYU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612011843500447",
-     "source": "YTN"
     }
    ]
   },
