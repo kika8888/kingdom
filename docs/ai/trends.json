@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-02 05:23",
+ "updated": "2026-12-02 06:23",
  "items": [
   {
-   "kw": "강풍",
+   "kw": "코번트리 대 입스위치",
+   "traffic": "200+",
+   "when": "12월 02일 05:10",
+   "news": [
+    {
+     "title": "Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
+     "source": "BBC"
+    },
+    {
+     "title": "Coventry vs Ipswich LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13618401/coventry-vs-ipswich-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "kw": "실업",
+   "traffic": "500+",
+   "when": "12월 02일 05:10",
+   "news": [
+    {
+     "title": "건설현장 일용직 위장해 실업급여 8억 ‘꿀꺽’···노동당국, 79명 송치",
+     "url": "https://www.khan.co.kr/article/202611301713011",
+     "source": "경향신문"
+    },
+    {
+     "title": "중부노동청, 실업급여 부정수급 79명 적발…11억여원 반환명령",
+     "url": "https://www.yna.co.kr/view/AKR20261130140000065",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "상속",
    "traffic": "1000+",
+   "when": "12월 02일 05:00",
+   "news": [
+    {
+     "title": "“재산 아닌 기술의 승계”…전기공사업계, 국회에 제도 개선 호소",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375405",
+     "source": "전기신문"
+    },
+    {
+     "title": "가업상속공제 대상에 필수의료 병원은 유지",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/01/OXVIDX4YSBH7PKC5AGT5OUCTXA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "정책",
+   "traffic": "200+",
+   "when": "12월 02일 04:50",
+   "news": [
+    {
+     "title": "박정희의 '중화학공업' 산업정책으로 본 이재명 정부 'AI 메가프로젝트' 전망",
+     "url": "https://www.pressian.com/pages/articles/2026120115273809692",
+     "source": "프레시안"
+    },
+    {
+     "title": "\"박정희 산업화·DJ 정보화 연결… AI 시대 맞는 경제 도약 이뤄야\"",
+     "url": "https://www.chosun.com/economy/economy_general/2026/11/26/4AISWDLPEBEYNKVM2EW7BZ3J3Y/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "간호조무사",
+   "traffic": "200+",
+   "when": "12월 02일 04:20",
+   "news": [
+    {
+     "title": "아픈 병원장 간병하던 간호조무사…침대 밑 아내의 유품 발견하자 '슬쩍'",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60267",
+     "source": "주간조선"
+    },
+    {
+     "title": "“간병은 뒤로, 명품은 챙겼다”…원장 부인 명품 1억3천만원어치 훔친 간호조무사 실형",
+     "url": "https://www.kyeonggi.com/article/20261130580460",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "강풍",
+   "traffic": "2000+",
    "when": "12월 02일 04:10",
    "news": [
     {
@@ -20,35 +105,35 @@
   },
   {
    "kw": "기아",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 02일 04:00",
    "news": [
     {
-     "title": "현대차 14개월 연속 판매 감소‥기아는 9개월 연속 성장",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6870105_36932.html",
-     "source": "MBC 뉴스"
+     "title": "기아, 멕시코 진출 11년 만에 100만대… 브랜드 중 최단기간",
+     "url": "https://biz.chosun.com/industry/car/2026/12/01/BXYVXHTHB5DGRI423L3LBWOLYY/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "완성차 5개사, 11월 66만대로 1% 감소…내수 뒷걸음 속 수출로 버텨(종합)",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04270566645674256",
-     "source": "마켓인"
+     "title": "기아, 멕시코서 11년 만에 100만대 돌파…역대 완성차 최단 기록",
+     "url": "https://zdnet.co.kr/view/?no=20261201085301",
+     "source": "지디넷코리아"
     }
    ]
   },
   {
    "kw": "임영웅",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 02일 04:00",
    "news": [
     {
-     "title": "임영웅, 30만 팬심으로 빛난 정상…아이돌차트 300주 대기록 눈앞",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=849078",
+     "title": "임영웅, 소인국 속 거인으로 변신…2027 시즌그리팅 베일 벗었다.",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=848936",
      "source": "제민일보"
     },
     {
-     "title": "'찬또배기' 이찬원, 11월 3주 차 아이돌차트 평점 249주 연속 2위",
-     "url": "https://www.gpkorea.com/news/articleView.html?idxno=149138",
-     "source": "지피코리아"
+     "title": "임영웅, 꽃 들었네…청순 비주얼 '히어로'에 설렘 폭발",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/30/MY2TAODDGQ2DGM3FGRRTQZLCGI/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -71,7 +156,7 @@
   },
   {
    "kw": "고양이",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 02일 03:40",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "대구 북구 16평 주택 동물 152마리 구조...자매 직접 도움 요청",
      "url": "https://www.kyeonggi.com/article/20261201580562",
      "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "더와이즈그룹",
-   "traffic": "100+",
-   "when": "12월 02일 03:40",
-   "news": [
-    {
-     "title": "홈플러스 인수협상 대상자는 부동산 개발사 더와이즈그룹",
-     "url": "https://www.chosun.com/economy/market_trend/2026/12/01/GQF6OQX2MRECFFSAWRZBIPPWYE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "홈플러스 청라점 주상복합 개발 구상에 주민 반발 \"최악의 선례\"",
-     "url": "https://www.incheontoday.com/news/articleView.html?idxno=327176",
-     "source": "인천투데이"
-    }
-   ]
-  },
-  {
-   "kw": "암호화폐",
-   "traffic": "100+",
-   "when": "12월 02일 03:40",
-   "news": [
-    {
-     "title": "암호화폐 사기 신뢰 악용…거래소 역할",
-     "url": "https://kr.beincrypto.com/crypto-scams-how-exchanges-protect-users/",
-     "source": "BeInCrypto"
-    },
-    {
-     "title": "암호화폐 사업, 파트너 자금 이체업 면허로 운영 가능?",
-     "url": "https://news.bitcoin.com/ko/regulation-and-legal/amhwahwapye-saeop-pateuneo-jageum-icheeop-myeonheoro-unyeong-ganeung/",
-     "source": "Bitcoin News"
-    }
-   ]
-  },
-  {
-   "kw": "토토",
-   "traffic": "100+",
-   "when": "12월 02일 03:30",
-   "news": [
-    {
-     "title": "원정 강세에 웃은 단 한 명, 축구토토 1등 4억 7983만 원 '행운'",
-     "url": "https://news.tf.co.kr/read/toto/2394877.htm",
-     "source": "더팩트"
-    },
-    {
-     "title": "축구토토 승무패 72회차 1등 1건…적중금 4억7983만원",
-     "url": "https://sports.khan.co.kr/article/202611301409003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "전광훈",
-   "traffic": "1000+",
-   "when": "12월 02일 02:50",
-   "news": [
-    {
-     "title": "‘교회 자금 102억 불법 기부’ 전광훈, 구속영장 기각",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290055.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "[속보]‘불법 정치자금 혐의’ 전광훈 목사 구속영장 기각…“증거인멸·도주 우려 없어”",
-     "url": "https://www.khan.co.kr/article/202612011942001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "샌디스크",
-   "traffic": "200+",
-   "when": "12월 02일 02:50",
-   "news": [
-    {
-     "title": "마이크론 PER 4배·샌디스크 3배…월가의 메모리주 저가 매수론 [월가 업&다운]",
-     "url": "https://www.hankyung.com/article/202612012989i",
-     "source": "한국경제"
-    },
-    {
-     "title": "마이크론, 12월 실적 공개 앞두고 기대감 고조…AI 메모리 성장 주목",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=849051",
-     "source": "제민일보"
     }
    ]
   }
