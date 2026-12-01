@@ -1,21 +1,128 @@
 {
- "updated": "2026-12-01 14:23",
+ "updated": "2026-12-01 15:23",
  "items": [
   {
-   "kw": "유해란",
+   "kw": "고종욱",
+   "traffic": "200+",
+   "when": "12월 01일 14:20",
+   "news": [
+    {
+     "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀",
+     "url": "https://www.yna.co.kr/view/AKR20261201120300007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "프로야구 키움, 외야수 고종욱 영입…8년 만에 친정 복귀",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612011437382aT",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "모두의 ai",
+   "traffic": "100+",
+   "when": "12월 01일 14:20",
+   "news": [
+    {
+     "title": "李대통령 \"모두의 AI, 많이쓰면 혜택주는 '데이터배당' 어떤가\"",
+     "url": "https://www.yna.co.kr/view/AKR20261201128400001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "李 “무료 반대”…15일 첫선 '모두의 AI' 구독료, 지역화폐로 환급될까",
+     "url": "https://www.etnews.com/20261201000353",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "스타 벅스 리 유저 블컵",
    "traffic": "500+",
+   "when": "12월 01일 14:10",
+   "news": [
+    {
+     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
+     "url": "https://www.viva100.com/article/20261201500454",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+     "source": "금강일보"
+    }
+   ]
+  },
+  {
+   "kw": "재정",
+   "traffic": "100+",
+   "when": "12월 01일 14:10",
+   "news": [
+    {
+     "title": "[경기오피셜] 추미애 지사, 예산 심의 막판 국회 다시 찾아 “재정위기 극복 위해 국비 지원 절실” 호소",
+     "url": "https://gnews.gg.go.kr/news/news_detail_m.do?number=202611301602148918C071&s_code=C071",
+     "source": "경기도뉴스포털"
+    },
+    {
+     "title": "‘지역 상생’ 버거운 경기도… 기금 출연 제도의 역설",
+     "url": "https://www.kyeongin.com/article/1775692",
+     "source": "경인일보"
+    }
+   ]
+  },
+  {
+   "kw": "여자 기성전",
+   "traffic": "200+",
+   "when": "12월 01일 13:50",
+   "news": [
+    {
+     "title": "탈환이냐 새 챔피언이냐…오유진·김주아, 결승최종국으로",
+     "url": "https://www.cyberoro.com/news/news_view.oro?num=532995",
+     "source": "사이버오로"
+    },
+    {
+     "title": "김주아 4단, 승률 1%대 열세 딛고 오유진 꺾고 여자기성전 결승 1국 승리",
+     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=435935",
+     "source": "데일리스포츠한국"
+    }
+   ]
+  },
+  {
+   "kw": "박동원",
+   "traffic": "5000+",
+   "when": "12월 01일 13:30",
+   "news": [
+    {
+     "title": "\"밑으로 내려가라고 했다, 남쪽으로\" LG 2023년 우승 멤버였는데…FA 박동원에게 왜 이런 말을",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022710",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "2027 KBO FA 일정·현황 총정리",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196700",
+     "source": "금강일보"
+    }
+   ]
+  },
+  {
+   "kw": "유해란",
+   "traffic": "1000+",
    "when": "12월 01일 13:20",
    "news": [
     {
      "title": "유해란, 세계랭킹 3위 유지…김효주·김세영·최혜진·윤이나·황유민은? [LPGA]",
      "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022790",
      "source": "골프한국"
+    },
+    {
+     "title": "공의 출발 방향이 퍼트 성공 좌우 [톱골퍼 비밀노트]",
+     "url": "https://www.mk.co.kr/news/columnists/12220298",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "박해민",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 01일 13:20",
    "news": [
     {
@@ -31,59 +138,8 @@
    ]
   },
   {
-   "kw": "강유정",
-   "traffic": "1000+",
-   "when": "12월 01일 12:50",
-   "news": [
-    {
-     "title": "[단독]강유정, 세금 체납으로 아파트 압류 이력",
-     "url": "https://www.munhwa.com/article/11635339",
-     "source": "문화일보"
-    },
-    {
-     "title": "출판·영상업계 “강유정 문체장관 후보 지명 환영…현장 이해하는 전문가”",
-     "url": "https://www.khan.co.kr/article/202611301921001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "삼성전자",
-   "traffic": "10000+",
-   "when": "12월 01일 12:50",
-   "news": [
-    {
-     "title": "올해도 500억 통 크게 내놨다…이재용의 삼성 '1조 눈앞'",
-     "url": "https://www.hankyung.com/article/202612011482g",
-     "source": "한국경제"
-    },
-    {
-     "title": "삼성, 연말 이웃사랑 성금 기부 “약자와 동행”",
-     "url": "https://www.khan.co.kr/article/202612011200011",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "traffic": "200+",
-   "when": "12월 01일 12:50",
-   "news": [
-    {
-     "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
-     "url": "https://www.yna.co.kr/view/AKR20261201008200075",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방탄소년단, 美 빌보드 연말 '톱 듀오/그룹' 역대 최초 3회 1위",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889707",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
    "kw": "sk텔레콤",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 01일 12:50",
    "news": [
     {
@@ -99,70 +155,19 @@
    ]
   },
   {
-   "kw": "인플레이션",
-   "traffic": "200+",
+   "kw": "빌보드",
+   "traffic": "500+",
    "when": "12월 01일 12:50",
    "news": [
     {
-     "title": "[PLUS 경제] 금리는 인플레이션만 보고 결정되지 않는다- Ⅱ",
-     "url": "https://www.fpn119.co.kr/260266",
-     "source": "소방방재신문"
+     "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
+     "url": "https://www.yna.co.kr/view/AKR20261201008200075",
+     "source": "연합뉴스"
     },
     {
-     "title": "댓글 : [인사이트] 고금리 디플레에도 폭등할 시장이 있고, 여지없이 폭락할 시장이 있다 / 서울 아파트값 이거 하나만 알면 된다 (금 2부)",
-     "url": "https://contents.premium.naver.com/cryptolerance/ctolerance/comment/261127185410055wf",
-     "source": "네이버 프리미엄콘텐츠"
-    }
-   ]
-  },
-  {
-   "kw": "아시아나",
-   "traffic": "200+",
-   "when": "12월 01일 12:50",
-   "news": [
-    {
-     "title": "통합 대한항공, 정비 내재화·공동구매로 '규모의 경제' 구축",
-     "url": "https://www.newsis.com/view/NISX20261130_0003888741",
-     "source": "뉴시스"
-    },
-    {
-     "title": "경북보건대 스마트물류과 대한항공/아시아나항공 합병 주제 전문가 특강.. '여객 노선부터 항공화물 시장 재편까지'",
-     "url": "https://www.veritas-a.com/news/articleView.html?idxno=640245",
-     "source": "베리타스알파"
-    }
-   ]
-  },
-  {
-   "kw": "법학적성시험",
-   "traffic": "1000+",
-   "when": "12월 01일 12:50",
-   "news": [
-    {
-     "title": "'사망' 리트 만점자, 교도소에서 수능 공부했나...문제집 2권 반입",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612010840240372_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "[단독] 3년 전 수능 화학I 고득점?‥\"기초 원리도 몰랐다\" 진술",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869799_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스타벅스 헬로키티",
-   "traffic": "200+",
-   "when": "12월 01일 12:40",
-   "news": [
-    {
-     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
-     "url": "https://www.viva100.com/article/20261201500454",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
-     "source": "금강일보"
+     "title": "BTS, 빌보드 연말 결산 톱 아티스트 그룹 부문 1위…전체 18위",
+     "url": "https://www.donga.com/news/Culture/article/all/20261201/135121822/1",
+     "source": "동아일보"
     }
    ]
   }
