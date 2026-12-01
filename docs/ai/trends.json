@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-01 10:23",
+ "updated": "2026-12-01 11:23",
  "items": [
+  {
+   "kw": "커버드 콜",
+   "traffic": "100+",
+   "when": "12월 01일 10:20",
+   "news": [
+    {
+     "title": "신한운용, 'SOL 200타겟위클리커버드콜' 주당 110원 분배금 지급",
+     "url": "https://www.yna.co.kr/view/AKR20261201053700008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한화자산운용, 커버드콜 ETF 5개월 연속 비과세…12월부터 월중 분배",
+     "url": "https://www.newspim.com/news/view/20261130001308",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "우리카드",
+   "traffic": "200+",
+   "when": "12월 01일 10:20",
+   "news": [
+    {
+     "title": "[경제계 인사]우리자산신탁 外",
+     "url": "https://www.donga.com/news/Economy/article/all/20261129/135110963/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "대표는 바뀌어도 출신은 그대로…우리금융 순혈주의 인사 관행 도마",
+     "url": "https://contents.premium.naver.com/ledesk/agelimit/contents/261130114206139zu",
+     "source": "네이버 프리미엄콘텐츠"
+    }
+   ]
+  },
+  {
+   "kw": "한국장학재단",
+   "traffic": "500+",
+   "when": "12월 01일 10:00",
+   "news": [
+    {
+     "title": "창원시·장학재단, 중기 재직 청년 학자금대출 상환 지원 협약",
+     "url": "https://www.yna.co.kr/view/AKR20261130123000052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "창원시, 청년 학자금 대출 원금 지원",
+     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=599819",
+     "source": "경남매일"
+    }
+   ]
+  },
+  {
+   "kw": "탈세",
+   "traffic": "200+",
+   "when": "12월 01일 09:40",
+   "news": [
+    {
+     "title": "\"저 사람 탈세한 것 같아요\"…국세청 계장까지 끼어든 이유",
+     "url": "https://www.hankyung.com/article/2026113099251",
+     "source": "한국경제"
+    },
+    {
+     "title": "납세자연맹 “신고포상금 확대, 사회적 불신과 배신 부추긴다”",
+     "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61265",
+     "source": "세정일보"
+    }
+   ]
+  },
+  {
+   "kw": "염태영",
+   "traffic": "200+",
+   "when": "12월 01일 09:20",
+   "news": [
+    {
+     "title": "김민석, ‘소부장 기업’과 간담회…“반도체 성장 확산 방법 고민”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8726157",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "천안 기업 2곳, 첨단 소부장 투자지원 선정…2301억 원 투자",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/11/30/2026113050124.html",
+     "source": "뉴데일리 충청세종"
+    }
+   ]
+  },
   {
    "kw": "게임",
    "traffic": "1000+",
@@ -36,25 +121,8 @@
    ]
   },
   {
-   "kw": "염태영",
-   "traffic": "100+",
-   "when": "12월 01일 09:20",
-   "news": [
-    {
-     "title": "[경기오피셜] 추미애 지사, 예산 심의 막판 국회 다시 찾아 “재정위기 극복 위해 국비 지원 절실” 호소",
-     "url": "https://gnews.gg.go.kr/news/news_detail_m.do?number=202611301602148918C071&s_code=C071",
-     "source": "경기도뉴스포털"
-    },
-    {
-     "title": "‘지역 상생’ 버거운 경기도… 기금 출연 제도의 역설",
-     "url": "https://www.kyeongin.com/article/1775692",
-     "source": "경인일보"
-    }
-   ]
-  },
-  {
    "kw": "트와이스",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 01일 09:00",
    "news": [
     {
@@ -71,11 +139,11 @@
   },
   {
    "kw": "장례",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 01일 08:50",
    "news": [
     {
-     "title": "거실 냉장고에 부친 모셨다…아들이 10년 준비한 ‘9일 자택장’",
+     "title": "“어머니, 저승에 가둔 느낌” 영정사진 검은 띠 후회한 사연",
      "url": "https://www.joongang.co.kr/article/25483204",
      "source": "중앙일보"
     },
@@ -90,86 +158,7 @@
    "kw": "지진해일",
    "traffic": "100+",
    "when": "12월 01일 08:50",
-   "news": [
-    {
-     "title": "美 알래스카 인근 규모 7.5 강진‥쓰나미 경보",
-     "url": "https://imnews.imbc.com/news/2026/world/article/6869678_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[🔴속보] '불의 고리' 캄차카 규모 7.4 지진.. 짐작 불가능한 '대재앙' 오나 / SBS 실시간 라이브",
-     "url": "https://news.sbs.co.kr/news/live.do?videoId=MKeTxAZkXTg",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "일론 머스크",
-   "traffic": "500+",
-   "when": "12월 01일 08:20",
-   "news": [
-    {
-     "title": "스페이스X-테슬라 합병 추진...애먼 한국 테슬라 투자자 ‘세금폭탄’",
-     "url": "https://story.pay.naver.com/content/4072",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "머스크, 테슬라 의결권 20%→70%로?…스페이스X 합병 '노림수'",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01974566645674256",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "봉화군",
-   "traffic": "200+",
-   "when": "12월 01일 08:20",
-   "news": [
-    {
-     "title": "제5회 봉화군체육회장배 청소년 어울림 한마당 개최",
-     "url": "https://www.krcom.co.kr/news/articleView.html?idxno=283439",
-     "source": "도민연합뉴스"
-    },
-    {
-     "title": "봉화군, 올해 외국인 계절근로자 유치 마무리…전년 대비 46% 증가",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=723821",
-     "source": "뉴스타운"
-    }
-   ]
-  },
-  {
-   "kw": "lig 디펜스&에어로스페이스",
-   "traffic": "200+",
-   "when": "12월 01일 08:20",
-   "news": [
-    {
-     "title": "LIG D&A, 나토 품질보증 인증 획득…\"글로벌시장 공략 강화\"",
-     "url": "https://www.yna.co.kr/view/AKR20261201041300003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "LIG D&A, 나토 품질인증 획득… 해궁·신궁 유럽 수출 기반 확대",
-     "url": "https://biz.chosun.com/industry/company/2026/12/01/YU4DIZYUH5DWTK7GR3GSUBHM3I/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "연말정산",
-   "traffic": "100+",
-   "when": "12월 01일 08:20",
-   "news": [
-    {
-     "title": "[마이더스] 연말정산, 환급 아닌 점검의 시간",
-     "url": "https://www.yna.co.kr/view/AKR20261127066700980",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "자녀 키우는 직장인 주목···'13월의 월급' 올해 연말정산 뭐가 달라지나",
-     "url": "https://www.newsway.co.kr/news/view?ud=2026113014312417448",
-     "source": "뉴스웨이"
-    }
-   ]
+   "news": []
   }
  ]
 }
