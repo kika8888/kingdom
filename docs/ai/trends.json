@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-01 09:23",
+ "updated": "2026-12-01 10:23",
  "items": [
   {
-   "kw": "봉화군",
+   "kw": "게임",
+   "traffic": "1000+",
+   "when": "12월 01일 09:20",
+   "news": [
+    {
+     "title": "넷마블·카카오, 원화 스테이블코인으로 게임 결제 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261201030500017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "넷마블, 카카오그룹과 스테이블코인 생태계 구축 MOU 체결",
+     "url": "https://www.mt.co.kr/tech/2026/12/01/2026120109133699077",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "소방관",
    "traffic": "100+",
+   "when": "12월 01일 09:20",
+   "news": [
+    {
+     "title": "소방공무원 앞에 두고 \"파이팅 안 하는 놈 뭐냐\"...인천시의원 모욕 공방",
+     "url": "https://news.jtbc.co.kr/article/NB12330444",
+     "source": "JTBC"
+    },
+    {
+     "title": "‘막말’ 논란에 고개 숙인 윤재상 인천시의원…“소방공무원께 깊이 사과”",
+     "url": "https://www.kyeonggi.com/article/20261130580760",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "염태영",
+   "traffic": "100+",
+   "when": "12월 01일 09:20",
+   "news": [
+    {
+     "title": "[경기오피셜] 추미애 지사, 예산 심의 막판 국회 다시 찾아 “재정위기 극복 위해 국비 지원 절실” 호소",
+     "url": "https://gnews.gg.go.kr/news/news_detail_m.do?number=202611301602148918C071&s_code=C071",
+     "source": "경기도뉴스포털"
+    },
+    {
+     "title": "‘지역 상생’ 버거운 경기도… 기금 출연 제도의 역설",
+     "url": "https://www.kyeongin.com/article/1775692",
+     "source": "경인일보"
+    }
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "traffic": "200+",
+   "when": "12월 01일 09:00",
+   "news": [
+    {
+     "title": "트와이스 미나, 끈 하나로 아찔한 뒤태…파격 백리스 [DA★]",
+     "url": "https://sports.donga.com/ent/article/all/20261129/135108825/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매…다이어트 비법은",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886633",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "장례",
+   "traffic": "5000+",
+   "when": "12월 01일 08:50",
+   "news": [
+    {
+     "title": "거실 냉장고에 부친 모셨다…아들이 10년 준비한 ‘9일 자택장’",
+     "url": "https://www.joongang.co.kr/article/25483204",
+     "source": "중앙일보"
+    },
+    {
+     "title": "11월의 끝자락, 엄마의 기일에 부치는 안부",
+     "url": "https://brunch.co.kr/@00253398bd514bb/652",
+     "source": "브런치"
+    }
+   ]
+  },
+  {
+   "kw": "지진해일",
+   "traffic": "100+",
+   "when": "12월 01일 08:50",
+   "news": [
+    {
+     "title": "美 알래스카 인근 규모 7.5 강진‥쓰나미 경보",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6869678_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[🔴속보] '불의 고리' 캄차카 규모 7.4 지진.. 짐작 불가능한 '대재앙' 오나 / SBS 실시간 라이브",
+     "url": "https://news.sbs.co.kr/news/live.do?videoId=MKeTxAZkXTg",
+     "source": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "일론 머스크",
+   "traffic": "500+",
+   "when": "12월 01일 08:20",
+   "news": [
+    {
+     "title": "스페이스X-테슬라 합병 추진...애먼 한국 테슬라 투자자 ‘세금폭탄’",
+     "url": "https://story.pay.naver.com/content/4072",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "머스크, 테슬라 의결권 20%→70%로?…스페이스X 합병 '노림수'",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01974566645674256",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "봉화군",
+   "traffic": "200+",
    "when": "12월 01일 08:20",
    "news": [
     {
@@ -19,155 +138,36 @@
    ]
   },
   {
-   "kw": "일론 머스크",
-   "traffic": "500+",
-   "when": "12월 01일 08:20",
-   "news": [
-    {
-     "title": "머스크, 테슬라 의결권 20%→70%로?…스페이스X 합병 '노림수'",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01974566645674256",
-     "source": "마켓인"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447323",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
    "kw": "lig 디펜스&에어로스페이스",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 01일 08:20",
    "news": [
     {
-     "title": "LIG D&A, 임베디드SW 스쿨 4기 수료…특별채용 연계 - 머니투데이",
-     "url": "https://www.mt.co.kr/industry/2026/11/30/2026113009044147233",
-     "source": "머니투데이"
-    },
-    {
-     "title": "“방산 미래는 SW에 있다”… LIG, 28명 전원 채용 채비",
-     "url": "https://www.mk.co.kr/news/business/12221585",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "데블스 플랜",
-   "traffic": "1000+",
-   "when": "12월 01일 08:10",
-   "news": [
-    {
-     "title": "두뇌 서바이벌인데 정답 오류라니…‘데블스 플랜3’, 종영 6일 만에 사과",
-     "url": "https://www.mk.co.kr/news/hot-issues/12221956",
-     "source": "매일경제"
-    },
-    {
-     "title": "종영 6일 만에 고개 숙인 '데블스 플랜3'…심각한 정답 오류에 \"명백한 실수\"",
-     "url": "https://www.sportschosun.com/entertainment/2026-11-30/202611300100185170017230",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "변호사",
-   "traffic": "100+",
-   "when": "12월 01일 08:10",
-   "news": [
-    {
-     "title": "DB손보, 보행자사고 변호사 자문 특약 100만건 돌파…연 2회로 보장 확대",
-     "url": "https://www.etnews.com/20261201000021",
-     "source": "전자신문"
-    },
-    {
-     "title": "DB손보, '보행자사고 변호사자문 특약' 100만건 돌파…보장 확대",
-     "url": "https://www.news1.kr/finance/insurance-card/6371361",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "신유빈",
-   "traffic": "500+",
-   "when": "12월 01일 08:00",
-   "news": [
-    {
-     "title": "탁구 혼성단체 월드컵 2026: 신유빈, 장우진 출전 한국 대표팀 경기 결과 모아보기",
-     "url": "https://www.olympics.com/ko/news/team-korea-all-results-ittf-mixed-team-world-cup-2026",
-     "source": "Olympic Channel"
-    },
-    {
-     "title": "복귀 무대에서 '펄펄'‥에이스 신유빈 앞세워 2연승",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869811_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "2026",
-   "traffic": "200+",
-   "when": "12월 01일 08:00",
-   "news": [
-    {
-     "title": "2026 MAMA drives 5,000% surge in global searches and draws fans across 220 regions",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/01/U5ZSN6GFBZF2HNSDJBFDTARLDQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "2026 MAMA Awards Spark 5,000% Global Search Surge",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/01/STNJHATMARACDLSN2PBQ5V57OY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "코발트",
-   "traffic": "100+",
-   "when": "12월 01일 08:00",
-   "news": [
-    {
-     "title": "코발트 최대 생산국 콩고, 30일부터 코발트 수출 금지 발표",
-     "url": "https://www.newsis.com/view/NISX20261130_0003889553",
-     "source": "뉴시스"
-    },
-    {
-     "title": "콩고 코발트 수출 중단으로 양극재 업계 비상, 엘앤에프 대표 허제홍 LS그룹과 협력해 코발트 조달 추진",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
-     "source": "비즈니스포스트"
-    }
-   ]
-  },
-  {
-   "kw": "선진국",
-   "traffic": "200+",
-   "when": "12월 01일 07:40",
-   "news": [
-    {
-     "title": "\"신흥국, 2034년 선진국 추월해 전세계 GDP 과반 차지\"",
-     "url": "https://www.yna.co.kr/view/AKR20261130115300009",
+     "title": "LIG D&A, 나토 품질보증 인증 획득…\"글로벌시장 공략 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20261201041300003",
      "source": "연합뉴스"
     },
     {
-     "title": "\"2034년 신흥국, 세계경제 절반 넘는다\"…무게중심 亞로 이동",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03014326645650968",
-     "source": "마켓인"
+     "title": "LIG D&A, 나토 품질인증 획득… 해궁·신궁 유럽 수출 기반 확대",
+     "url": "https://biz.chosun.com/industry/company/2026/12/01/YU4DIZYUH5DWTK7GR3GSUBHM3I/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "주간조선",
-   "traffic": "500+",
-   "when": "12월 01일 07:30",
+   "kw": "연말정산",
+   "traffic": "100+",
+   "when": "12월 01일 08:20",
    "news": [
     {
-     "title": "“40대는 후드티·성수동 금지!“…’영포티 금지 목록’에 갑론을박",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261129155511yQf",
-     "source": "연합뉴스TV"
+     "title": "[마이더스] 연말정산, 환급 아닌 점검의 시간",
+     "url": "https://www.yna.co.kr/view/AKR20261127066700980",
+     "source": "연합뉴스"
     },
     {
-     "title": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60222",
-     "source": "주간조선"
+     "title": "자녀 키우는 직장인 주목···'13월의 월급' 올해 연말정산 뭐가 달라지나",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026113014312417448",
+     "source": "뉴스웨이"
     }
    ]
   }
