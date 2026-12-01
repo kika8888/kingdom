@@ -1,13 +1,132 @@
 {
- "updated": "2026-12-02 06:23",
+ "updated": "2026-12-02 07:23",
  "items": [
   {
-   "kw": "코번트리 대 입스위치",
+   "kw": "인공지능",
    "traffic": "200+",
+   "when": "12월 02일 06:20",
+   "news": [
+    {
+     "title": "반도체주 반등에 나스닥 상승, 11월은 하락 마감",
+     "url": "https://story.pay.naver.com/content/4103_2_C1",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "뉴욕증시, AI 투자심리 회복에 상승…나스닥 1.3%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261202010600072",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "뉴스",
+   "traffic": "1000+",
+   "when": "12월 02일 06:00",
+   "news": [
+    {
+     "title": "호르무즈 유조선 잇단 기뢰 피격에 국제유가 5% 가까이 급등",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6870190_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "호르무즈 해협서 같은 선박 또 때리는 이란…두 달간 최소 6척",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725396",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "kt",
+   "traffic": "100+",
+   "when": "12월 02일 06:00",
+   "news": [
+    {
+     "title": "Mobile carriers to alert 40 million users to cheaper plans amid high bills",
+     "url": "https://www.mt.co.kr/en/tech/2026/12/01/2026120115473587638",
+     "source": "머니투데이"
+    },
+    {
+     "title": "Korean mobile carriers to recommend cheaper plans as fraud penalties tighten",
+     "url": "https://biz.chosun.com/en/en-it/2026/12/01/ARJAEE2WIJABPPQCO5SQVM4FD4/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "삼성중공업",
+   "traffic": "200+",
+   "when": "12월 02일 05:40",
+   "news": [
+    {
+     "title": "커지는 FLNG 시장…'명가' 삼성중공업, 순풍 달까",
+     "url": "https://www.mt.co.kr/industry/2026/12/02/2026120115484888273",
+     "source": "머니투데이"
+    },
+    {
+     "title": "삼성중공업, LNG운반선·셔틀탱커 5천354억원에 수주",
+     "url": "https://www.yna.co.kr/view/AKR20261201045500003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "삼성sdi",
+   "traffic": "2000+",
+   "when": "12월 02일 05:30",
+   "news": [
+    {
+     "title": "삼성SDI, 소듐 배터리 수명 연장 기술 개발",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375538",
+     "source": "전기신문"
+    },
+    {
+     "title": "삼성SDI, 나트륨 전지 기술 장벽 넘는다…수명 18배 늘린 독자 기술 확보",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=849068",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "휴머노이드 로봇",
+   "traffic": "200+",
+   "when": "12월 02일 05:30",
+   "news": [
+    {
+     "title": "삼성전자, 내년 CES서 첫 휴머노이드 공개…현대차 ‘아틀라스’와 차이는?",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4048",
+     "source": "동아비즈니스리뷰"
+    },
+    {
+     "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁",
+     "url": "https://www.mt.co.kr/industry/2026/12/02/2026120119561134645",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "새만금",
+   "traffic": "100+",
+   "when": "12월 02일 05:30",
+   "news": [
+    {
+     "title": "새만금 'RE100 산단' 밑그림…재생에너지 선도단지 지정 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261201165100055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+     "url": "https://www.newsis.com/view/NISX20261202_0003891554",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "코번트리 대 입스위치",
+   "traffic": "500+",
    "when": "12월 02일 05:10",
    "news": [
     {
-     "title": "Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+     "title": "Coventry City vs Ipswich Town: Brandon Thomas-Asante double gives Sky Blues win",
      "url": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
      "source": "BBC"
     },
@@ -19,155 +138,36 @@
    ]
   },
   {
-   "kw": "실업",
-   "traffic": "500+",
+   "kw": "박항서",
+   "traffic": "100+",
    "when": "12월 02일 05:10",
    "news": [
     {
-     "title": "건설현장 일용직 위장해 실업급여 8억 ‘꿀꺽’···노동당국, 79명 송치",
-     "url": "https://www.khan.co.kr/article/202611301713011",
-     "source": "경향신문"
+     "title": "박항서 감독, 징계 복귀전서 3-0 완승…칸차나부리 1부 승격 도전 본격화",
+     "url": "https://www.goodmorningvietnam.co.kr/news/article.html?no=84900",
+     "source": "굿모닝베트남미디어"
     },
     {
-     "title": "중부노동청, 실업급여 부정수급 79명 적발…11억여원 반환명령",
-     "url": "https://www.yna.co.kr/view/AKR20261130140000065",
-     "source": "연합뉴스"
+     "title": "태국 국민들은 박항서 감독에 대한 '혐오'에서 '사랑'으로 마음이 바뀌었다.",
+     "url": "https://www.vietnam.vn/ko/nguoi-thai-lan-chuyen-tu-ghet-sang-yeu-huan-luyen-vien-park-hang-seo",
+     "source": "Vietnam.vn"
     }
    ]
   },
   {
-   "kw": "상속",
-   "traffic": "1000+",
-   "when": "12월 02일 05:00",
+   "kw": "천궁-2",
+   "traffic": "100+",
+   "when": "12월 02일 05:10",
    "news": [
     {
-     "title": "“재산 아닌 기술의 승계”…전기공사업계, 국회에 제도 개선 호소",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375405",
-     "source": "전기신문"
+     "title": "세계 방공망 11종 비교에 한국 천궁-II·L-SAM 올랐다…중동 실전 검증 효과",
+     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611300703403713fbbec65dfb_1",
+     "source": "글로벌이코노믹"
     },
     {
-     "title": "가업상속공제 대상에 필수의료 병원은 유지",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/01/OXVIDX4YSBH7PKC5AGT5OUCTXA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "정책",
-   "traffic": "200+",
-   "when": "12월 02일 04:50",
-   "news": [
-    {
-     "title": "박정희의 '중화학공업' 산업정책으로 본 이재명 정부 'AI 메가프로젝트' 전망",
-     "url": "https://www.pressian.com/pages/articles/2026120115273809692",
-     "source": "프레시안"
-    },
-    {
-     "title": "\"박정희 산업화·DJ 정보화 연결… AI 시대 맞는 경제 도약 이뤄야\"",
-     "url": "https://www.chosun.com/economy/economy_general/2026/11/26/4AISWDLPEBEYNKVM2EW7BZ3J3Y/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "간호조무사",
-   "traffic": "200+",
-   "when": "12월 02일 04:20",
-   "news": [
-    {
-     "title": "아픈 병원장 간병하던 간호조무사…침대 밑 아내의 유품 발견하자 '슬쩍'",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60267",
-     "source": "주간조선"
-    },
-    {
-     "title": "“간병은 뒤로, 명품은 챙겼다”…원장 부인 명품 1억3천만원어치 훔친 간호조무사 실형",
-     "url": "https://www.kyeonggi.com/article/20261130580460",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "강풍",
-   "traffic": "2000+",
-   "when": "12월 02일 04:10",
-   "news": [
-    {
-     "title": "이례적 12월 큰 산불‥'최강 엘니뇨'에 극과 극 치닫는 올겨울",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870118_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "장동혁 빠진 의총, ‘하명 징계’ 논란만 키운 국힘",
-     "url": "https://www.donga.com/news/Politics/article/all/20261202/135126027/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "기아",
-   "traffic": "1000+",
-   "when": "12월 02일 04:00",
-   "news": [
-    {
-     "title": "기아, 멕시코 진출 11년 만에 100만대… 브랜드 중 최단기간",
-     "url": "https://biz.chosun.com/industry/car/2026/12/01/BXYVXHTHB5DGRI423L3LBWOLYY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "기아, 멕시코서 11년 만에 100만대 돌파…역대 완성차 최단 기록",
-     "url": "https://zdnet.co.kr/view/?no=20261201085301",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅",
-   "traffic": "1000+",
-   "when": "12월 02일 04:00",
-   "news": [
-    {
-     "title": "임영웅, 소인국 속 거인으로 변신…2027 시즌그리팅 베일 벗었다.",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=848936",
-     "source": "제민일보"
-    },
-    {
-     "title": "임영웅, 꽃 들었네…청순 비주얼 '히어로'에 설렘 폭발",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/30/MY2TAODDGQ2DGM3FGRRTQZLCGI/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "톱스타뉴스",
-   "traffic": "1000+",
-   "when": "12월 02일 04:00",
-   "news": [
-    {
-     "title": "네이버 멤버십 개편…20대 초반이면 1년간 구독료 무료",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889839",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'네이버플러스 멤버십→네이버 멤버십' 리브랜딩…오프 확장 가속화",
-     "url": "https://www.mt.co.kr/tech/2026/12/01/2026120109163663593",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "고양이",
-   "traffic": "1000+",
-   "when": "12월 02일 03:40",
-   "news": [
-    {
-     "title": "16평 주택에 개·고양이 152마리…“얼마나 죽었는지조차 몰라”",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60312",
-     "source": "주간조선"
-    },
-    {
-     "title": "대구 북구 16평 주택 동물 152마리 구조...자매 직접 도움 요청",
-     "url": "https://www.kyeonggi.com/article/20261201580562",
-     "source": "경기일보"
+     "title": "中 무기 없는데 韓 천궁-Ⅱ·엘샘 나란히…아랍 매체가 주목한 방공체계 11종 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261130601022",
+     "source": "나우뉴스"
     }
    ]
   }
