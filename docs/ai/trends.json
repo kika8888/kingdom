@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-01 17:23",
+ "updated": "2026-12-01 18:23",
  "items": [
   {
+   "kw": "첫 출근",
+   "traffic": "200+",
+   "when": "12월 01일 17:20",
+   "news": [
+    {
+     "title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135113207/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1289709.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "청량리롯데캐슬하이루체",
+   "traffic": "500+",
+   "when": "12월 01일 17:00",
+   "news": [
+    {
+     "title": "15억 아파트가 8억대…청량리 롯데캐슬 2일 '줍줍' 청약",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890026",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html",
+     "source": "땅집고"
+    }
+   ]
+  },
+  {
+   "kw": "성과급",
+   "traffic": "2000+",
+   "when": "12월 01일 16:40",
+   "news": [
+    {
+     "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구…협상절차 본격화",
+     "url": "https://www.yna.co.kr/view/AKR20261201040800003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "삼전 노조 “비메모리 사기 진작 해달라”…전영현 “좋은 성과 낼 것”",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002118",
+     "source": "IT조선"
+    }
+   ]
+  },
+  {
+   "kw": "박보경",
+   "traffic": "200+",
+   "when": "12월 01일 16:40",
+   "news": [
+    {
+     "title": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
+     "url": "https://www.ytn.co.kr/_ln/0117_202611301028240783",
+     "source": "YTN"
+    },
+    {
+     "title": "나란히 청룡상 받은 신혜선·박보경, '대시'로 반가운 재회…이번엔 숙적",
+     "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011487290025",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "네이버페이",
+   "traffic": "1000+",
+   "when": "12월 01일 16:30",
+   "news": [
+    {
+     "title": "[대전 서구] 신규 '성심당 상품권' 추가 기념! 기부하고 네이버페이 2만원 받자!",
+     "url": "https://www.wegive.co.kr/event/eventDetail/874",
+     "source": "고향사랑기부제 위기브"
+    },
+    {
+     "title": "보령·서천에 15일까지 고향사랑기부하면 답례품 추가 증정",
+     "url": "https://www.yna.co.kr/view/AKR20261201064900063",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
    "kw": "모두의 카드",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 01일 16:20",
    "news": [
     {
@@ -36,8 +121,25 @@
    ]
   },
   {
+   "kw": "윤수일",
+   "traffic": "2000+",
+   "when": "12월 01일 16:00",
+   "news": [
+    {
+     "title": "[단독] 윤수일, 서울 아파트도 ‘아파트’도 없다···저작권 넘어가",
+     "url": "https://sports.khan.co.kr/article/202612011222003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "윤수일, '아파트' 저작재산권 이전…\"부당한 부분 있어 소송 중\"",
+     "url": "https://www.news1.kr/entertain/music/6372236",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
    "kw": "헬로 키티 리 유저 블컵",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 01일 16:00",
    "news": [
     {
@@ -63,111 +165,9 @@
      "source": "전자신문"
     },
     {
-     "title": "하이브리드로 돌아온 렉스턴…충전·주유 한 번에 1191㎞ 달린다",
-     "url": "https://www.chosun.com/economy/auto/2026/12/01/RRDG2IY3EBDKLEWRPOLRGJBEME/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "한화시스템",
-   "traffic": "100+",
-   "when": "12월 01일 16:00",
-   "news": [
-    {
-     "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
-     "url": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "\"전장 상황 AI가 분석해 지휘관 돕는다\"…한화시스템, 국방 AI 개발 주도",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889947",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "적금",
-   "traffic": "500+",
-   "when": "12월 01일 15:50",
-   "news": [
-    {
-     "title": "“주식은 무서워”…연4% 따박따박, 예금에 다시 눈길",
-     "url": "https://www.hani.co.kr/arti/economy/finance/1289829.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "우리은행, 예·적금 금리 최대 0.25%p 인상…최고 연 4.05%",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02004086645674256",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "식중독",
-   "traffic": "2000+",
-   "when": "12월 01일 15:40",
-   "news": [
-    {
-     "title": "[부산소식] 부산시, 식약처 식중독 예방관리 최우수기관",
-     "url": "https://www.yna.co.kr/view/AKR20261130014500051",
+     "title": "KGM, 차세대 플래그십 SUV '렉스턴 PHEV' 외장 디자인 공개",
+     "url": "https://www.yna.co.kr/view/RPR20261201001200353",
      "source": "연합뉴스"
-    },
-    {
-     "title": "진안군, 식중독 예방 관리 우수기관 선정…전북 시·군 중 유일",
-     "url": "https://www.news1.kr/local/jeonbuk/6371856",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "한국은행",
-   "traffic": "200+",
-   "when": "12월 01일 15:40",
-   "news": [
-    {
-     "title": "10월 거주자 외화예금 1,570억 달러 돌파…“달러화·기업예금 증가”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725994",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "기업들 ‘달러 곳간’ 또 채웠다…달러예금 1200억달러 첫 돌파",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02345206645650968",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "김보규",
-   "traffic": "500+",
-   "when": "12월 01일 15:20",
-   "news": [
-    {
-     "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
-     "url": "https://www.yna.co.kr/view/AKR20261201108000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "프라페",
-   "traffic": "500+",
-   "when": "12월 01일 15:00",
-   "news": [
-    {
-     "title": "\"초코칩인 줄 알았는데\"...천안 카페 프라페서 나온 알갱이의 정체 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202611301855308754",
-     "source": "YTN"
-    },
-    {
-     "title": "초코 프라페서 나온 검은 플라스틱 조각…\"토핑인줄\"",
-     "url": "https://www.newsis.com/view/NISX20261130_0003888934",
-     "source": "뉴시스"
     }
    ]
   }
