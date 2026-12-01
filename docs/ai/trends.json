@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-02 03:23",
+ "updated": "2026-12-02 04:23",
  "items": [
   {
-   "kw": "축산",
+   "kw": "전광훈",
+   "traffic": "500+",
+   "when": "12월 02일 02:50",
+   "news": [
+    {
+     "title": "‘교회 자금 102억 불법 기부’ 전광훈, 구속영장 기각",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290055.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "[속보]‘불법 정치자금 혐의’ 전광훈 목사 구속영장 기각…“증거인멸·도주 우려 없어”",
+     "url": "https://www.khan.co.kr/article/202612011942001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "샌디스크",
    "traffic": "100+",
+   "when": "12월 02일 02:50",
+   "news": [
+    {
+     "title": "마이크론 PER 4배·샌디스크 3배…월가의 메모리주 저가 매수론 [월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612012989i",
+     "source": "한국경제"
+    },
+    {
+     "title": "마이크론, 12월 실적 공개 앞두고 기대감 고조…AI 메모리 성장 주목",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=849051",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "michael caine",
+   "traffic": "200+",
+   "when": "12월 02일 02:30",
+   "news": [
+    {
+     "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93",
+     "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Michael Caine, icon of British cinema, dies aged 93",
+     "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "축산",
+   "traffic": "200+",
    "when": "12월 02일 01:30",
    "news": [
     {
@@ -12,9 +63,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "농관원, 친환경축산직불금 대상 77곳으로 확대…올해 22억원 지급",
-     "url": "https://www.kyeonggi.com/article/20261201580247",
-     "source": "경기일보"
+     "title": "“유기농이랑 무농약, 뭐가 달라?”…초록색 인증마크의 비밀[나유정]",
+     "url": "https://biz.heraldcorp.com/article/10952271",
+     "source": "헤럴드경제"
     }
    ]
   },
@@ -88,86 +139,35 @@
   },
   {
    "kw": "금융 거래",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 01일 23:40",
    "news": [
     {
-     "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
-     "url": "https://stock.mk.co.kr/news/view/1207922",
-     "source": "매일경제 마켓"
+     "title": "기념촬영하는 이억원-채병득",
+     "url": "https://mobile.newsis.com/photo/NISI20261201_0021551731",
+     "source": "뉴시스"
     },
     {
-     "title": "\"금융 거래과정 비효율 사라져…수수료 사업모델 변화 불가피\"",
-     "url": "https://www.hankyung.com/article/2026120126231",
-     "source": "한국경제"
+     "title": "계좌이체·상품가입까지… AI에 금융거래 맡기는 시대 온다",
+     "url": "https://www.mt.co.kr/finance/2026/12/02/2026120119503651684",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "youtube recap",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 01일 23:30",
    "news": [
-    {
-     "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
-     "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
-     "source": "The Verge"
-    },
     {
      "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
      "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
      "source": "YouTube Official Blog"
-    }
-   ]
-  },
-  {
-   "kw": "옷",
-   "traffic": "200+",
-   "when": "12월 01일 22:40",
-   "news": [
-    {
-     "title": "\"이거 사려고 1년 기다렸어요\"…43시간 만에 1000억 '잭팟' [트렌드+]",
-     "url": "https://www.hankyung.com/article/202611308364g",
-     "source": "한국경제"
     },
     {
-     "title": "코오롱몰 '큼' 통했다…블프 거래액 2배, 역대 최대 기록",
-     "url": "https://www.newsis.com/view/NISX20261126_0003884233",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "대전 칼부림",
-   "traffic": "500+",
-   "when": "12월 01일 22:30",
-   "news": [
-    {
-     "title": "[속보] 대전서 여성 흉기로 찌르고 달아난 30대 남성 검거···피해자 사망",
-     "url": "https://www.khan.co.kr/article/202612012033001",
-     "source": "경향신문"
-    },
-    {
-     "title": "대전 도심 주택가 한복판에서 흉기 피습...30대 여성 숨져",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612020234448201",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "fifa",
-   "traffic": "200+",
-   "when": "12월 01일 22:00",
-   "news": [
-    {
-     "title": "FIFA considers scrapping peace prize created a year ago and awarded to Trump",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/01/HG62AP2BFZFVZN5FO7YVXWUUGI/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Trump Was the First Winner of FIFA’s Peace Prize. He May Also Be the Last.",
-     "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
-     "source": "The New York Times"
+     "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
+     "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+     "source": "The Verge"
     }
    ]
   }
