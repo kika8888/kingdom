@@ -1,78 +1,163 @@
 {
- "updated": "2026-12-03 06:23",
+ "updated": "2026-12-03 07:23",
  "items": [
   {
-   "kw": "프리미어리그",
+   "kw": "배드민턴",
    "traffic": "500+",
-   "when": "12월 03일 05:20",
+   "when": "12월 03일 06:20",
    "news": [
     {
-     "title": "\"심판이 틀렸다\" vs \"심판이 옳았다\" 맨유 퇴장 논란 대반전...FA도 PL도 만장일치, 그런데 결론은 정반대",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/03/HA3TMNBWGZQTOMLEGFTGENTCGI/",
+     "title": "안세영 금메달 더 따야 하는데...\"올림픽 퇴출될 수도\" 배드민턴 호날두, BWF에 작심 발언! \"선수들이 최우선이어야\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/03/202612021510773979O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "한국 배드민턴 첫 메이저대회(수디르만컵) 유치 비하인드스토리…협회의 숨은 노력+자랑스런 한국선수, 전주시의 변심 우여곡절도",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/02/HA4DAMBSGU3WEMBSMM2DMMBZGY/",
      "source": "조선일보"
-    },
-    {
-     "title": "맨체스터 유나이티드 전문가는 어떻게 레니 요로가 징계를 피하도록 도왔을까요?",
-     "url": "https://www.vietnam.vn/ko/chuyen-gia-mu-giup-leny-yoro-thoat-an-phat-nhu-the-nao",
-     "source": "Vietnam.vn"
     }
    ]
   },
   {
-   "kw": "헐 시티 대 노팅엄 포레스트",
-   "traffic": "100+",
-   "when": "12월 03일 05:20",
+   "kw": "погода",
+   "traffic": "1000+",
+   "when": "12월 03일 06:20",
    "news": [
     {
-     "title": "경기 프리뷰: 헐 시티 vs 노팅엄, 12월 3일 오전 2시 30분: 홈팀, 승점 획득에 자신 있어.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-hull-city-vs-nottingham-2h30-ngay-3-12-chu-nha-tu-tin-co-diem",
-     "source": "Vietnam.vn"
+     "title": "Погода подарит хабаровчанам передышку от снегопадов",
+     "url": "https://pogoda.mail.ru/news/73301073/",
+     "source": "Погода Mail"
     },
     {
-     "title": "헐 시티 vs 노팅엄 포레스트 프리뷰: 우승 경쟁의 뜨거운 승부",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-hull-city-vs-nottingham-forest-diem-nong-cuoc-dua-top-dau",
-     "source": "Vietnam.vn"
+     "title": "Прогноз погоды в Хабаровске и крае на четверг, 3 декабря",
+     "url": "https://www.dvnovosti.ru/khab/2026/12/03/199981/",
+     "source": "Новости Хабаровска"
     }
    ]
   },
   {
-   "kw": "스포츠중계",
+   "kw": "天气",
    "traffic": "500+",
-   "when": "12월 03일 05:10",
+   "when": "12월 03일 06:20",
    "news": [
     {
-     "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6870414_36918.html",
-     "source": "MBC 뉴스"
+     "title": "冬日夏装登场",
+     "url": "https://cn.yna.co.kr/view/PYH20261201139300881",
+     "source": "韩联社"
     },
     {
-     "title": "“일단 사이트로 유인해”…‘공짜 웹툰’ 보려다 도박의 길로",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728606",
-     "source": "KBS 뉴스"
+     "title": "“这样下去冬季庆典就办不成了”……58年来最热的12月将至",
+     "url": "https://www.mk.co.kr/cn/society/12223436",
+     "source": "매일경제"
     }
    ]
   },
   {
-   "kw": "epl",
-   "traffic": "200+",
-   "when": "12월 03일 05:10",
+   "kw": "liverpool vs sunderland",
+   "traffic": "100+",
+   "when": "12월 03일 06:20",
    "news": [
     {
-     "title": "Chelsea vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
+     "title": "Liverpool 2-1 Sunderland: Bradley Barcola scores stoppage-time winner",
+     "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
      "source": "BBC"
     },
     {
-     "title": "Chelsea Could Face Relegation Battle if Form Fails to Improve — Alonso",
-     "url": "https://therealmediang.com/sports/chelsea-could-face-relegation-battle-if-form-fails-to-improve-alonso",
-     "source": "Real Broadcasting Network"
+     "title": "Premier League predictions & Jones Knows' best bets: Newcastle vs Manchester United, Liverpool vs Sunderland and more!",
+     "url": "https://www.skysports.com/football/news/13618637/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-manchester-united-liverpool-vs-sunderland-and-more",
+     "source": "Sky Sports"
     }
    ]
   },
   {
-   "kw": "축구중계",
-   "traffic": "500+",
-   "when": "12월 03일 05:10",
+   "kw": "머무르",
+   "traffic": "100+",
+   "when": "12월 03일 06:20",
+   "news": [
+    {
+     "title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "“꿈꾸던 어른이 되었나요?”라는 노래에 ‘뭉클’ … ‘AI 예술’ 어디까지 발전할까",
+     "url": "https://www.mk.co.kr/news/culture/12224029",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "예산",
+   "traffic": "100+",
+   "when": "12월 03일 06:20",
+   "news": [
+    {
+     "title": "역대 최대 '825조' 새해 예산안 국회 통과‥2년 연속 법정시한 준수",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6870483_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "825조 예산, 미래기금 손봤지만…\"빚 내 쌓는 구조 여전\" vs \"합리적 절충\"",
+     "url": "https://www.newsis.com/view/NISX20261202_0003893251",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "이소나",
+   "traffic": "200+",
+   "when": "12월 03일 06:10",
+   "news": [
+    {
+     "title": "[TV조선] 비밀 병기들의 대결",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/BO6ABHLDKNDI5KSTY3ICUL4HWA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "“교도소 드나들어” 이소나 비밀 병기 누군데? (미스트롯 포유)",
+     "url": "https://sports.donga.com/ent/article/all/20261202/135127490/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "real sociedad vs real madrid standings",
+   "traffic": "200+",
+   "when": "12월 03일 06:10",
+   "news": [
+    {
+     "title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
+     "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
+     "source": "BBC"
+    },
+    {
+     "title": "European football: Real Madrid bounce back with second-half blitz at Real Sociedad",
+     "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "치어리더",
+   "traffic": "200+",
+   "when": "12월 03일 06:10",
+   "news": [
+    {
+     "title": "'5연패' 친정팀 응원하러 김연경이 오자…눈빛부터 달라진(?) 흥국생명 선수들",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873997&plink=RSSLINK&cooper=GSTAND",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "[현장 포커스] 킨델란의 변신이 만든 기회…문지윤, 흥국생명 전술 변화의 열쇠",
+     "url": "https://www.newspim.com/news/view/20261203000023",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "한일전",
+   "traffic": "1000+",
+   "when": "12월 03일 06:10",
    "news": [
     {
      "title": "U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패",
@@ -83,91 +168,6 @@
      "title": "日 감독이 직접 밝힌 한일전 공략법 \"한국 11번 있는 쪽으로만 가려 했다\"... 결국 오른쪽에서만 3골 내줬다",
      "url": "https://www.mt.co.kr/sports/2026/12/02/2026120214185885616",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "black tv",
-   "traffic": "100+",
-   "when": "12월 03일 05:10",
-   "news": [
-    {
-     "title": "What’s New And Black On Netflix In December",
-     "url": "https://www.essence.com/entertainment/whats-new-and-black-on-netflix-december-2026/",
-     "source": "Essence"
-    },
-    {
-     "title": "New Black TV Shows, Movies to Watch in December 2026",
-     "url": "https://www.theroot.com/new-black-tv-shows-movies-to-watch-in-december-2000137644",
-     "source": "The Root"
-    }
-   ]
-  },
-  {
-   "kw": "premier league",
-   "traffic": "100+",
-   "when": "12월 03일 05:00",
-   "news": [
-    {
-     "title": "Premier League: Man Utd behind and bottom, Man City, Arsenal, Palace and Everton lead",
-     "url": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
-     "source": "BBC"
-    },
-    {
-     "title": "Team news: Saliba back in as one of five changes",
-     "url": "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX",
-     "source": "Arsenal.com"
-    }
-   ]
-  },
-  {
-   "kw": "한국경제신문사",
-   "traffic": "100+",
-   "when": "12월 03일 05:00",
-   "news": [
-    {
-     "title": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
-     "url": "https://www.hankyung.com/article/2026120251666",
-     "source": "한국경제"
-    },
-    {
-     "title": "다시 불붙은 반도체 랠리...20만 전자·130만 닉스 돌아왔다 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612021552458636",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "대치동은마아파트",
-   "traffic": "200+",
-   "when": "12월 03일 04:50",
-   "news": [
-    {
-     "title": "방화2구역 시공사 확정, 방화동 84㎡도 10억 원대로 (서울 상승률이 +0.18%로 낮아진 11월, 강서는 +0.67%)",
-     "url": "https://contents.premium.naver.com/plaform/bg/contents/261202171724001ud",
-     "source": "네이버 프리미엄콘텐츠"
-    },
-    {
-     "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html",
-     "source": "땅집고"
-    }
-   ]
-  },
-  {
-   "kw": "laliga",
-   "traffic": "100+",
-   "when": "12월 03일 04:50",
-   "news": [
-    {
-     "title": "Lee Kang-in Leads Atlético Front Line Against Barcelona",
-     "url": "https://www.chosun.com/english/sports-en/2026/12/03/OOFRR5JB5BEVVFFFKD7UKVJILM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "Flick to test a back four against Atlético Madrid at Camp Nou",
-     "url": "https://www.tufutbolero.com/en/news/flick-to-test-a-back-four-against-atletico-madrid-at-camp-cfdac4",
-     "source": "Tu Futbolero"
     }
    ]
   }
