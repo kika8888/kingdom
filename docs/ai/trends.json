@@ -1,20 +1,156 @@
 {
- "updated": "2026-12-03 04:23",
+ "updated": "2026-12-03 05:23",
  "items": [
   {
-   "kw": "real sociedad vs real madrid",
+   "kw": "뉴캐슬 대 맨유",
+   "traffic": "2000+",
+   "when": "12월 03일 04:20",
+   "news": [
+    {
+     "title": "‘포체티노 체제 2패 0-8’ 맨유, 꼴찌 추락 위기 벗어날까‘ 승리 절실’",
+     "url": "https://sports.donga.com/sports/article/all/20261202/135133451/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "EPL 맨유의 몰락…원인은?",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000432",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "포드",
    "traffic": "200+",
+   "when": "12월 03일 04:10",
+   "news": [
+    {
+     "title": "포드, 독일 ‘100년 역사’ 등지고 자동차 생산 중단···“높은 생산비용과 중국 업체 경쟁 탓”",
+     "url": "https://www.khan.co.kr/article/202612021645001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[광화문에서/박재명]지금 독일車 위기를 분석해야 할 이유",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261201/135125825/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "블루 아카이브",
+   "traffic": "200+",
+   "when": "12월 03일 03:50",
+   "news": [
+    {
+     "title": "핵심 개발정보 유출 의혹에…넥슨 노조 “동료 노력·신뢰 훼손”",
+     "url": "https://www.dt.co.kr/article/12098378",
+     "source": "www.dt.co.kr"
+    },
+    {
+     "title": "디나미스원, \"넥슨게임즈가 사실과 다른 주장을 하고 있다\"",
+     "url": "https://www.thisisgame.com/articles/433728",
+     "source": "디스이즈게임"
+    }
+   ]
+  },
+  {
+   "kw": "리버풀 대 선덜랜드",
+   "traffic": "1000+",
+   "when": "12월 03일 03:40",
+   "news": [
+    {
+     "title": "이라올라: 에버튼전 승리 못해 승점 2점 잃은 기분이지만, 승점 1점도 최악은 아니다",
+     "url": "https://m.dongqiudi.com/ko/article/100070957",
+     "source": "懂球帝"
+    },
+    {
+     "title": "프리미어 리그 13라운드 경기 일정: 리버풀과 맨시티의 경기, 맨유는 어려움에 직면.",
+     "url": "https://www.vietnam.vn/ko/lich-thi-dau-ngoai-hang-anh-vong-13-liverpool-man-city-ra-san-mu-gap-kho",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "맨 시티 대 리즈 유나이티드",
+   "traffic": "1000+",
+   "when": "12월 03일 03:40",
+   "news": [
+    {
+     "title": "Manchester City vs Leeds United: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt",
+     "source": "BBC"
+    },
+    {
+     "title": "Man City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "kw": "첼시 대 크리스털 팰리스",
+   "traffic": "500+",
+   "when": "12월 03일 03:40",
+   "news": [
+    {
+     "title": "성적 부진에 선수단 ‘불화설’까지…첼시 출신 프티 “엉망진창. 어린 선수들이 베테랑 존중하지 않아”",
+     "url": "https://sports.khan.co.kr/article/202612020919023",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "'리그 3연패' 첼시 11위 추락...알론소 경질 위기! 英 매체 \"감독 교체가 최선의 희망일 수도\", 팰리스-리버풀-맨시티-빌라 '운명의 4연전' 시작",
+     "url": "https://mydaily.co.kr/page/view/2026120212145885872",
+     "source": "마이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "관광객",
+   "traffic": "200+",
+   "when": "12월 03일 03:40",
+   "news": [
+    {
+     "title": "서울 방문 외국인 관광객 열달만에 1480만 명…역대 최다",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8728081",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[박동흠의 생활 속 회계이야기]한복 입고 지갑 여는 외국인들…관광대국이 수출강국 만든다",
+     "url": "https://www.khan.co.kr/article/202612012019005",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "검사",
+   "traffic": "500+",
+   "when": "12월 03일 03:30",
+   "news": [
+    {
+     "title": "법무부, 박상용 검사에 10일 검사징계위 출석 통보",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612021603259506",
+     "source": "YTN"
+    },
+    {
+     "title": "법무부, 오는 10일 '대북송금 수사' 박상용 검사 징계위",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870417_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "real sociedad vs real madrid",
+   "traffic": "500+",
    "when": "12월 03일 02:50",
    "news": [
     {
-     "title": "Directo Real-Real Madrid | Pablo Marín, titular",
-     "url": "https://www.noticiasdegipuzkoa.eus/reala/2026/12/02/directo-real-real-madrid-pablo-11822024.html",
-     "source": "Noticias de Gipuzkoa"
+     "title": "Real Sociedad – Real Madrid, en directo, el partido de LaLiga en vivo|Diomande y Guler regresan a la titularidad",
+     "url": "https://wedjfm.com/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivodiomande-y-guler-regresan-a-la-titularidad/",
+     "source": "Radio Latina 107.1"
     },
     {
-     "title": "Una gran sorpresa en un 'once' realista que sigue teniendo rotaciones constantes",
-     "url": "https://www.mundodeportivo.com/futbol/real-sociedad/20261202/1004258392/gran-sorpresa-once-realista-sigue-teniendo-rotaciones-constantes.html",
-     "source": "Mundo Deportivo"
+     "title": "Aihen y Pablo Marín novedades en la Real; Mourinho confía en Rudiger y Camavinga",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/02/aihen-y-pablo-marin-novedades-en-la-real-mourinho-confia-en-rudiger-y-camavinga/",
+     "source": "Infobae"
     }
    ]
   },
@@ -32,131 +168,6 @@
      "title": "2026/27 라리가, 12월 3일 새벽 1시에 열리는 레알 소시에다드 vs 레알 마드리드 경기 생중계 링크입니다.",
      "url": "https://www.vietnam.vn/ko/link-xem-truc-tiep-real-sociedad-vs-real-madrid-1h00-ngay-3-12-la-liga-2026-27",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "하츠투하츠 유하",
-   "traffic": "100+",
-   "when": "12월 03일 01:10",
-   "news": []
-  },
-  {
-   "kw": "gtc",
-   "traffic": "200+",
-   "when": "12월 03일 00:40",
-   "news": [
-    {
-     "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-     "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
-     "url": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9",
-     "source": "MarketWatch"
-    }
-   ]
-  },
-  {
-   "kw": "박재현",
-   "traffic": "500+",
-   "when": "12월 03일 00:20",
-   "news": [
-    {
-     "title": "'서프라이즈 간판' 박재현 \"月수입 150만원\" 이혼 생활고... 은퇴→베트남 카페서 50살에 '새 시작'",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRDIMBWMJRDIYRRMZTDIYRXHE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "박수홍",
-   "traffic": "500+",
-   "when": "12월 02일 23:10",
-   "news": [
-    {
-     "title": "박수홍, 친형 부부 상대 '98억 손배소' 1심 패소에 항소",
-     "url": "https://www.newsis.com/view/NISX20261202_0003892274",
-     "source": "뉴시스"
-    },
-    {
-     "title": "박수홍, 친형 부부 상대 '98억 소송' 끝까지 간다…1심 패소에 결국 항소",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/02/GEZWKNRSGEZWMNJWME2DIZDDMI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "서울지하철",
-   "traffic": "500+",
-   "when": "12월 02일 23:10",
-   "news": [
-    {
-     "title": "서울지하철 노사 협상 극적 타결… 불씨는 남겨",
-     "url": "https://news.skbroadband.com/news/articleView.html?idxno=244204",
-     "source": "SK브로드밴드 회사소개"
-    },
-    {
-     "title": "서울지하철, 파업 피했지만…'2인 1조' 과제는 여전",
-     "url": "http://www.inews24.com/view/2031604",
-     "source": "아이뉴스24"
-    }
-   ]
-  },
-  {
-   "kw": "선박",
-   "traffic": "500+",
-   "when": "12월 02일 23:10",
-   "news": [
-    {
-     "title": "인천항 선박 도착 예측 인공지능 활용 ‘오차 76% 감소’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8727995",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
-     "url": "https://dbr.donga.com/kfocus/view/article_no/4051",
-     "source": "동아비즈니스리뷰"
-    }
-   ]
-  },
-  {
-   "kw": "저스틴",
-   "traffic": "200+",
-   "when": "12월 02일 23:00",
-   "news": [
-    {
-     "title": "Justin and Hailey Bieber Can’t Keep Their Hands off Each Other in Sweet Vacation Photos",
-     "url": "https://people.com/justin-and-hailey-bieber-cant-keep-hands-off-each-other-sweet-photos-her-30th-birthday-the-bahamas-12288555",
-     "source": "People.com"
-    },
-    {
-     "title": "#TSRBaeWatch: #JustinBieber on the gram showing his wifey some loveeee 💗! ✍🏾: #TSRStaffST",
-     "url": "https://www.instagram.com/p/DgWBoOtjGbG/",
-     "source": "Instagram"
-    }
-   ]
-  },
-  {
-   "kw": "삼성디스플레이",
-   "traffic": "200+",
-   "when": "12월 02일 22:40",
-   "news": [
-    {
-     "title": "삼성디스플레이, 日 명품 모니터에 QD올레드 공급",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/02/AEJFWPF56ZFBZDBWXR5XUEJ534/",
-     "source": "조선일보"
-    },
-    {
-     "title": "삼성, 오스카 품은 日 에이조에 ‘QD-OLED’ 공급",
-     "url": "https://www.kmib.co.kr/article/20261201502158",
-     "source": "국민일보"
     }
    ]
   }
