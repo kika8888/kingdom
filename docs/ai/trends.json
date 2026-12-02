@@ -1,20 +1,111 @@
 {
- "updated": "2026-12-02 18:23",
+ "updated": "2026-12-02 19:23",
  "items": [
+  {
+   "kw": "fc 서울 대 멜버른 빅토리",
+   "traffic": "10000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "‘한 수 아래’ 옛말… 인도네시아에 완패한 한국 축구",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/OTPF3COHUJFOPLGWSQTQT33NZI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "K리그1 우승 대업 이룬 FC서울, ACL2 무대 총력…'무승부도 16강' 멜버른 상대 설욕 노린다",
+     "url": "https://www.sportschosun.com/football/2026-12-02/202612020100016610000917",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "전북 대 감바 오사카",
+   "traffic": "2000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘와 1위부터 4위까지 모두 J1리그다!’ 일본이 아챔 접수한 이유? 일본 감독에게 직접 들었다 [현장 인터뷰]",
+     "url": "https://www.mt.co.kr/sports/2026/12/01/202612011616774317O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "서울e 대 부산",
+   "traffic": "1000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "'비겨도 PO 생존' 최성용 대구 감독 \"무승부 생각 없다... 공·수 밸런스 유지할 것\" [대구 현장]",
+     "url": "https://www.mt.co.kr/sports/2026/12/02/2026120217075566269",
+     "source": "머니투데이"
+    },
+    {
+     "title": "비겨도 되는 서울E-이겨야 되는 부산, 준PO 외나무 승부...박재용-에울레르 VS 김진혁-가브리엘[현장 라인업]",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/GI2TKYRYGE2DCOLCHFRWGYTGMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "australia vs england",
+   "traffic": "500+",
+   "when": "12월 02일 17:50",
+   "news": [
+    {
+     "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
+     "url": "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
+     "source": "BBC"
+    },
+    {
+     "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+     "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+     "source": "Cricinfo"
+    }
+   ]
+  },
+  {
+   "kw": "cgv",
+   "traffic": "200+",
+   "when": "12월 02일 17:50",
+   "news": []
+  },
+  {
+   "kw": "지귀연",
+   "traffic": "500+",
+   "when": "12월 02일 17:40",
+   "news": [
+    {
+     "title": "'술접대 의혹' 지귀연 판사 측, 첫 재판서 \"공수처 기소권 없어\" 주장",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870364_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘술 접대 의혹’ 지귀연 부장판사, 오늘 재판 시작",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230456",
+     "source": "법률신문"
+    }
+   ]
+  },
   {
    "kw": "정년연장",
    "traffic": "500+",
    "when": "12월 02일 17:10",
    "news": [
     {
-     "title": "속보 민주 정년연장특위 \"노사 입장 차 좁히지 못 해\"",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612021154196380",
-     "source": "YTN"
+     "title": "2037년 정년 65살 연장…노사 합의 불발, 최종안 내일 확정",
+     "url": "https://www.hani.co.kr/arti/politics/assembly/1290156.html",
+     "source": "한겨레"
     },
     {
-     "title": "정부, 민주당 `정년연장法 발의` 결정에 \"존중\"…추진단 구성",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261202.99099000831",
-     "source": "국제신문"
+     "title": "정부, 與 정년연장 법안에 \"존중\"…'범정부 추진단' 꾸린다",
+     "url": "https://www.yna.co.kr/view/AKR20261202151600002",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -42,121 +133,19 @@
    ]
   },
   {
-   "kw": "스토킹",
-   "traffic": "100+",
-   "when": "12월 02일 16:10",
-   "news": [
-    {
-     "title": "숭실대 강의실서 여학생 폭행한 남학생 체포‥스토킹 혐의에 전자발찌 신청",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6870389_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[단독]대학 강의실서 수업중 여대생 폭행 20대男, 범행전 쪽지로 식사 요구",
-     "url": "https://www.donga.com/news/Society/article/all/20261202/135130858/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
    "kw": "mlb",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 16:10",
    "news": [
     {
-     "title": "MLB Enters Lockout Starting 2nd, 10th League Shutdown in History",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008874194",
-     "source": "news.sbs.co.kr"
+     "title": "MLB begins lockout as salary cap dispute stalls CBA talks",
+     "url": "https://biz.chosun.com/en/en-sports/2026/12/02/74OLKUFR45DU5OQNBOVVAVFVAY/",
+     "source": "Chosunbiz"
     },
     {
      "title": "Commissioner letter to fans December 2026",
      "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
      "source": "MLB.com"
-    }
-   ]
-  },
-  {
-   "kw": "대탈출",
-   "traffic": "200+",
-   "when": "12월 02일 16:00",
-   "news": [
-    {
-     "title": "김동현 공포에 질렸다…유병재 “인형이 살아서 도망갔어” (대탈출)",
-     "url": "https://sports.donga.com/ent/article/all/20261202/135126911/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "강호동 빠진 ‘대탈출’, 오늘(2일) 첫방…’음주운전 사고’ 고경표 분량은 삭제 조치[Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GI4DMMZVME2DSOBWME3DOZBUGE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "mlb 직장폐쇄",
-   "traffic": "200+",
-   "when": "12월 02일 15:40",
-   "news": [
-    {
-     "title": "MLB 5년 만에 문 걸어 잠근다...사무국, 직장 폐쇄 공식 선언",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/02/VYDDOTTMLNEDDHDTDLEUW73AKE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "오타니, 이정후 내년에 못 보나…MLB, 직장폐쇄 예고",
-     "url": "https://v.daum.net/v/Br6a3fLxTc",
-     "source": "Daum"
-    }
-   ]
-  },
-  {
-   "kw": "삼성 라이온즈",
-   "traffic": "10000+",
-   "when": "12월 02일 15:30",
-   "news": [
-    {
-     "title": "'FA 최대어' 구자욱 결국 불참, 왜 마음 바꿨을까…\"개인 사정으로 함께하지 못하게 됐다\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/02/MNTDGYZXHE2DQMLCGE4DIYLGGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "삼성 잔류? 두산 or SSG 이적? 'FA 200억설' 구자욱이 사라졌다…선수협 리얼글러브 어워드 불참 [오!쎈 장충]",
-     "url": "https://www.mt.co.kr/sports/2026/12/01/202612011206775681O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "성호전자",
-   "traffic": "500+",
-   "when": "12월 02일 15:30",
-   "news": [
-    {
-     "title": "성호전자 오너 일가, 불공정 혐의자 미포함… 박성재 부회장 “당국 조사에 협조 중”",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/02/M34JWL4FGJDDXA5UFQJI4VTJEE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261202100400002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "거점 국립 대학교",
-   "traffic": "1000+",
-   "when": "12월 02일 14:50",
-   "news": [
-    {
-     "title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지시",
-     "url": "https://www.donga.com/news/Politics/article/all/20261202/135128290/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "민주 대구시당 \"서울대 10개 만들기 경북대 추가에 대통령 긍정\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202069500053",
-     "source": "연합뉴스"
     }
    ]
   }
