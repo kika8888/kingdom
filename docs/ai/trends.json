@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-03 02:22",
+ "updated": "2026-12-03 03:23",
  "items": [
+  {
+   "kw": "레알 소시에다드 대 레알 마드리드",
+   "traffic": "1000+",
+   "when": "12월 03일 02:20",
+   "news": [
+    {
+     "title": "경기 프리뷰: 레알 소시에다드 vs 레알 마드리드, 12월 3일 새벽 1시: 기쁨을 되찾기 위한 노력.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-real-sociedad-vs-real-madrid-1h00-ngay-3-12-no-luc-tim-lai-niem-vui",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "2026/27 라리가, 12월 3일 새벽 1시에 열리는 레알 소시에다드 vs 레알 마드리드 경기 생중계 링크입니다.",
+     "url": "https://www.vietnam.vn/ko/link-xem-truc-tiep-real-sociedad-vs-real-madrid-1h00-ngay-3-12-la-liga-2026-27",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "하츠투하츠 유하",
+   "traffic": "100+",
+   "when": "12월 03일 01:10",
+   "news": []
+  },
   {
    "kw": "gtc",
    "traffic": "200+",
@@ -58,14 +81,14 @@
    "when": "12월 02일 23:10",
    "news": [
     {
-     "title": "서울지하철 노사 협상 극적 타결… 불씨는 남겨",
-     "url": "https://news.skbroadband.com/news/articleView.html?idxno=244204",
-     "source": "SK브로드밴드 회사소개"
+     "title": "지하철역 물품보관함 이용해 배송 서비스…주중 건당 7천400원",
+     "url": "https://www.yna.co.kr/view/AKR20261201083200004",
+     "source": "연합뉴스"
     },
     {
-     "title": "서울지하철, 파업 피했지만…'2인 1조' 과제는 여전",
-     "url": "http://www.inews24.com/view/2031604",
-     "source": "아이뉴스24"
+     "title": "서울교통공사, 지하철 물품보관함 활용 당일 배송",
+     "url": "https://www.sedaily.com/article/20121529",
+     "source": "서울경제"
     }
    ]
   },
@@ -127,47 +150,13 @@
    "news": [
     {
      "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…“즉시 중단”",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728243",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8728243",
      "source": "KBS 뉴스"
     },
     {
-     "title": "‘박보검 항공편 정보 팔아요~’에 본인 등판 “즉시 중단하라”",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290188.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "파울루 벤투",
-   "traffic": "1000+",
-   "when": "12월 02일 21:40",
-   "news": [
-    {
-     "title": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
-     "url": "https://sports.khan.co.kr/article/202612021115003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "韓 축구 역사상 최초의 사건 벌어지나…'日 역대 최고 승률 명장' 모리야스, K리그 부임설 속 직접 입 열었다 \"여러 곳에서 문의 주고 계셔\"",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022664",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "베스티",
-   "traffic": "1000+",
-   "when": "12월 02일 21:40",
-   "news": [
-    {
-     "title": "'유 퀴즈' 베스티, \"마지막 정산서에 마이너스 1억\"...해체 후 마주한 현실에 충격",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120214047241241",
+     "title": "박보검 항공편·숙소 정보까지 돈 받고 판다고?…결국 직접 나서 경고",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120216412683448",
      "source": "머니투데이"
-    },
-    {
-     "title": "13년 만에 차트 1위 찍더니…베스티 ‘연애의 조건’ 1억 스트리밍",
-     "url": "https://www.ytn.co.kr/_ln/0117_202612011124501646",
-     "source": "YTN"
     }
    ]
   }
