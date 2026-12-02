@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-02 19:23",
+ "updated": "2026-12-02 20:23",
  "items": [
   {
-   "kw": "fc 서울 대 멜버른 빅토리",
-   "traffic": "10000+",
-   "when": "12월 02일 18:20",
+   "kw": "배그",
+   "traffic": "200+",
+   "when": "12월 02일 19:10",
    "news": [
     {
-     "title": "‘한 수 아래’ 옛말… 인도네시아에 완패한 한국 축구",
-     "url": "https://www.chosun.com/sports/football/2026/12/02/OTPF3COHUJFOPLGWSQTQT33NZI/",
-     "source": "조선일보"
+     "title": "2026년 12월 상점 안내 - 뉴스 - PUBG: 배틀그라운드",
+     "url": "https://pubg.com/ko/news/11420",
+     "source": "PUBG: BATTLEGROUNDS"
     },
     {
-     "title": "K리그1 우승 대업 이룬 FC서울, ACL2 무대 총력…'무승부도 16강' 멜버른 상대 설욕 노린다",
-     "url": "https://www.sportschosun.com/football/2026-12-02/202612020100016610000917",
-     "source": "스포츠조선"
+     "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/GE4WENDBGI3GKYJTMM4GEN3CGI/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "전북 대 감바 오사카",
+   "kw": "구속영장",
+   "traffic": "500+",
+   "when": "12월 02일 18:50",
+   "news": [
+    {
+     "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
+     "url": "https://www.chosun.com/national/court_law/2026/12/02/6CQKW66O4JDEBADWOQGHRTYEPI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8728390",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "대구 대 화성",
    "traffic": "2000+",
-   "when": "12월 02일 18:20",
-   "news": [
-    {
-     "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
-     "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘와 1위부터 4위까지 모두 J1리그다!’ 일본이 아챔 접수한 이유? 일본 감독에게 직접 들었다 [현장 인터뷰]",
-     "url": "https://www.mt.co.kr/sports/2026/12/01/202612011616774317O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "서울e 대 부산",
-   "traffic": "1000+",
-   "when": "12월 02일 18:20",
+   "when": "12월 02일 18:30",
    "news": [
     {
      "title": "'비겨도 PO 생존' 최성용 대구 감독 \"무승부 생각 없다... 공·수 밸런스 유지할 것\" [대구 현장]",
@@ -46,8 +46,59 @@
      "source": "머니투데이"
     },
     {
-     "title": "비겨도 되는 서울E-이겨야 되는 부산, 준PO 외나무 승부...박재용-에울레르 VS 김진혁-가브리엘[현장 라인업]",
-     "url": "https://www.chosun.com/sports/football/2026/12/02/GI2TKYRYGE2DCOLCHFRWGYTGMQ/",
+     "title": "비겨도 되는 김도균 감독은 선제 득점을, 무조건 이겨야 하는 조성환 감독은 선제 실점을 강조했다[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/HAZGGM3DHEYWKMRXMJSTSYRSMY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "티오더",
+   "traffic": "200+",
+   "when": "12월 02일 18:30",
+   "news": [
+    {
+     "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+     "url": "https://www.mk.co.kr/news/business/12224361",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
+     "url": "https://www.newsis.com/view/NISX20261202_0003893233",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "fc 서울 대 멜버른 빅토리",
+   "traffic": "5000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "ACL TWO TALK: Victory’s Savarese and Ziereis speak on eve of group decider",
+     "url": "https://melbournevictory.com.au/news/acl-two-talk-victorys-savarese-and-ziereis-speak-on-eve-of-group-decider/",
+     "source": "Melbourne Victory Football Club"
+    },
+    {
+     "title": "Victory star ready to seize ‘high-pressure’ week",
+     "url": "https://aleagues.com.au/news/victory-star-ready-to-seize-high-pressure-week/",
+     "source": "A-Leagues"
+    }
+   ]
+  },
+  {
+   "kw": "전북 대 감바 오사카",
+   "traffic": "5000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "‘너무 아쉽다!’ 이동준 선제골 취소…전북, 감바와 전반전 0-0 무승부 [오!쎈 전주]",
+     "url": "https://www.mt.co.kr/sports/2026/12/02/202612021942776516O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/",
      "source": "조선일보"
     }
    ]
@@ -58,9 +109,9 @@
    "when": "12월 02일 17:50",
    "news": [
     {
-     "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
-     "url": "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
-     "source": "BBC"
+     "title": "Australia vs England, fifth T20, Manuka Oval, Canberra",
+     "url": "https://www.skysports.com/cricket/live-blog/13618863/australia-vs-england-fifth-t20-live-latest-cricket-score-and-updates-from-canberra-as-thomas-rew-makes-debut-and-tom-banton-captains",
+     "source": "Sky Sports"
     },
     {
      "title": "Curran hails 'special' performance after Crocombe final-over heroics",
@@ -93,61 +144,10 @@
    ]
   },
   {
-   "kw": "정년연장",
-   "traffic": "500+",
-   "when": "12월 02일 17:10",
-   "news": [
-    {
-     "title": "2037년 정년 65살 연장…노사 합의 불발, 최종안 내일 확정",
-     "url": "https://www.hani.co.kr/arti/politics/assembly/1290156.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "정부, 與 정년연장 법안에 \"존중\"…'범정부 추진단' 꾸린다",
-     "url": "https://www.yna.co.kr/view/AKR20261202151600002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
    "kw": "009150",
    "traffic": "1000+",
    "when": "12월 02일 16:50",
    "news": []
-  },
-  {
-   "kw": "아동수당",
-   "traffic": "200+",
-   "when": "12월 02일 16:40",
-   "news": [
-    {
-     "title": "[단독] 매달 받던 돈 두 배로, 돌 안 된 아기는 1000만원까지…내년 우리 아이는 얼마나 받을까",
-     "url": "https://view.asiae.co.kr/article/2026120210265211748",
-     "source": "아시아경제"
-    },
-    {
-     "title": "출산수당 앞서 `임신수당`…서영교, 저출생 대책 도입 제안",
-     "url": "https://www.imaeil.com/page/view/2026120212050302292",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "mlb",
-   "traffic": "200+",
-   "when": "12월 02일 16:10",
-   "news": [
-    {
-     "title": "MLB begins lockout as salary cap dispute stalls CBA talks",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/02/74OLKUFR45DU5OQNBOVVAVFVAY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Commissioner letter to fans December 2026",
-     "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
-     "source": "MLB.com"
-    }
-   ]
   }
  ]
 }
