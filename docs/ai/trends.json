@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-03 00:23",
+ "updated": "2026-12-03 01:23",
  "items": [
   {
-   "kw": "서울지하철",
+   "kw": "박재현",
    "traffic": "200+",
+   "when": "12월 03일 00:20",
+   "news": [
+    {
+     "title": "'서프라이즈 간판' 박재현 \"月수입 150만원\" 이혼 생활고... 은퇴→베트남 카페서 50살에 '새 시작'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRDIMBWMJRDIYRRMZTDIYRXHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
+     "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "서울지하철",
+   "traffic": "500+",
    "when": "12월 02일 23:10",
    "news": [
     {
@@ -20,7 +37,7 @@
   },
   {
    "kw": "박수홍",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 23:10",
    "news": [
     {
@@ -54,7 +71,7 @@
   },
   {
    "kw": "저스틴",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 23:00",
    "news": [
     {
@@ -80,15 +97,15 @@
      "source": "조선일보"
     },
     {
-     "title": "삼성, 오스카 품은 日 에이조에 ‘QD-OLED’ 공급",
-     "url": "https://www.kmib.co.kr/article/20261201502158",
-     "source": "국민일보"
+     "title": "삼성D, '모니터계의 명품' 日 에이조에 QD-OLED 공급…B2B 공략",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01977846645674256",
+     "source": "마켓인"
     }
    ]
   },
   {
    "kw": "박보검",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 22:20",
    "news": [
     {
@@ -105,7 +122,7 @@
   },
   {
    "kw": "파울루 벤투",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 21:40",
    "news": [
     {
@@ -121,53 +138,36 @@
    ]
   },
   {
-   "kw": "박윤영",
-   "traffic": "200+",
-   "when": "12월 02일 21:40",
-   "news": [
-    {
-     "title": "전국 식당 주문 태블릿에 ‘KT 저격’ 호소문… 티오더와 KT, 무슨 일이",
-     "url": "https://www.chosun.com/economy/tech_it/2026/11/26/H4M2FOZAQJGCDBEUGKZJZVFYSA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "테이블오더에 KT 비판 기사…박윤영 대표 호소문 게재 : 기업·산업",
-     "url": "https://news.jkn.co.kr/post/1141112",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
    "kw": "베스티",
    "traffic": "1000+",
    "when": "12월 02일 21:40",
    "news": [
     {
+     "title": "'유 퀴즈' 베스티, \"마지막 정산서에 마이너스 1억\"...해체 후 마주한 현실에 충격",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120214047241241",
+     "source": "머니투데이"
+    },
+    {
      "title": "13년 만에 차트 1위 찍더니…베스티 ‘연애의 조건’ 1억 스트리밍",
      "url": "https://www.ytn.co.kr/_ln/0117_202612011124501646",
      "source": "YTN"
-    },
-    {
-     "title": "베스티, 수익 0원·빚만 1억이었다...역주행에도 \"어제도 알바\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120222531570955",
-     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "spotify wrapped",
-   "traffic": "500+",
-   "when": "12월 02일 21:20",
+   "kw": "박윤영",
+   "traffic": "200+",
+   "when": "12월 02일 21:40",
    "news": [
     {
-     "title": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
-     "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
-     "source": "Spotify"
+     "title": "[단독] KT 40년 넘게 유지해온 '상무보' 직급 폐지, 박윤영 임원 감축 넘어 인사체계 손질",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453471",
+     "source": "비즈니스포스트"
     },
     {
-     "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-     "url": "https://www.bbc.com/news/articles/c6jrej28x8xro",
-     "source": "BBC"
+     "title": "박윤영 KT, 4일 임원 인사…상무보 승진 없애고 젊은 조직으로",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04352566645674584&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   }
