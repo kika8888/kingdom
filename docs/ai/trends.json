@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-02 20:23",
+ "updated": "2026-12-02 21:23",
  "items": [
+  {
+   "kw": "acl two",
+   "traffic": "200+",
+   "when": "12월 02일 20:00",
+   "news": [
+    {
+     "title": "Persib Bandung target sixth straight ACL 2 win at Viettel FC in Group E finale",
+     "url": "https://m.dongqiudi.com/en/news/304092",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Persib Bandung visit The Cong-Viettel in ACL 2 Group E finale, chasing perfect record",
+     "url": "https://m.dongqiudi.com/en/news/301909",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "티켓링크",
+   "traffic": "1000+",
+   "when": "12월 02일 19:40",
+   "news": [
+    {
+     "title": "[예매처의 진화]① 438억 수혈받은 NHN링크…공연 제작사까지 품었다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680207",
+     "source": "블로터"
+    },
+    {
+     "title": "이준호 팬콘서트 ‘Twilight’, 내년 1월 3일간 개최…티켓링크 단독 판매",
+     "url": "https://www.youthassembly.kr/news/1058374",
+     "source": "유스연합"
+    }
+   ]
+  },
+  {
+   "kw": "정을영",
+   "traffic": "5000+",
+   "when": "12월 02일 19:30",
+   "news": [
+    {
+     "title": "박정수, 정을영에 '230억 압구정 건물' 선물…유재석 감탄",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120215330336517",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"째려보고 시비 걸며 시작\"…박정수, '정경호 父' 정을영과 25년 '혐관 로맨스'",
+     "url": "https://www.newsis.com/view/NISX20261202_0003892426",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "배그",
    "traffic": "200+",
@@ -12,9 +63,9 @@
      "source": "PUBG: BATTLEGROUNDS"
     },
     {
-     "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/GE4WENDBGI3GKYJTMM4GEN3CGI/",
-     "source": "Chosunbiz"
+     "title": "아이브, 오늘 PUBG 협업 신곡 'Renegade' 발매 및MV 공개",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724252",
+     "source": "뉴스타운"
     }
    ]
   },
@@ -37,18 +88,18 @@
   },
   {
    "kw": "대구 대 화성",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 02일 18:30",
    "news": [
     {
-     "title": "'비겨도 PO 생존' 최성용 대구 감독 \"무승부 생각 없다... 공·수 밸런스 유지할 것\" [대구 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/02/2026120217075566269",
-     "source": "머니투데이"
+     "title": "내일 K리그2 준플레이오프...1부 리그 승격 전쟁 시작",
+     "url": "https://www.ytn.co.kr/_ln/0107_202612012346302844",
+     "source": "YTN"
     },
     {
-     "title": "비겨도 되는 김도균 감독은 선제 득점을, 무조건 이겨야 하는 조성환 감독은 선제 실점을 강조했다[현장 인터뷰]",
-     "url": "https://www.chosun.com/sports/football/2026/12/02/HAZGGM3DHEYWKMRXMJSTSYRSMY/",
-     "source": "조선일보"
+     "title": "대구FC '오직 승리 뿐'",
+     "url": "https://www.news1.kr/photos/8244664",
+     "source": "뉴스1"
     }
    ]
   },
@@ -63,26 +114,9 @@
      "source": "매일경제"
     },
     {
-     "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
-     "url": "https://www.newsis.com/view/NISX20261202_0003893233",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "fc 서울 대 멜버른 빅토리",
-   "traffic": "5000+",
-   "when": "12월 02일 18:20",
-   "news": [
-    {
-     "title": "ACL TWO TALK: Victory’s Savarese and Ziereis speak on eve of group decider",
-     "url": "https://melbournevictory.com.au/news/acl-two-talk-victorys-savarese-and-ziereis-speak-on-eve-of-group-decider/",
-     "source": "Melbourne Victory Football Club"
-    },
-    {
-     "title": "Victory star ready to seize ‘high-pressure’ week",
-     "url": "https://aleagues.com.au/news/victory-star-ready-to-seize-high-pressure-week/",
-     "source": "A-Leagues"
+     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹에 손님 정보·점주 비번 줄줄이 유출",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/02/4Q6NLVD5LNHNFBLAKADZWAEKLE/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -92,62 +126,50 @@
    "when": "12월 02일 18:20",
    "news": [
     {
+     "title": "[AFC축구 전적] 전북 1-0 감바 오사카",
+     "url": "https://www.yna.co.kr/view/AKR20261202186900007",
+     "source": "연합뉴스"
+    },
+    {
      "title": "‘너무 아쉽다!’ 이동준 선제골 취소…전북, 감바와 전반전 0-0 무승부 [오!쎈 전주]",
      "url": "https://www.mt.co.kr/sports/2026/12/02/202612021942776516O",
      "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "fc 서울 대 멜버른 빅토리",
+   "traffic": "5000+",
+   "when": "12월 02일 18:20",
+   "news": [
+    {
+     "title": "골대 향해 달리는 안데르손",
+     "url": "https://mobile.newsis.com/photo/NISI20261202_0021553436",
+     "source": "뉴시스"
     },
     {
-     "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
-     "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/",
+     "title": "[포토] 역전골 서울 정현우, 완벽한 마무리",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/02/MY3GKNRUMM3DGYJTGUZTCMZSGQ/",
      "source": "조선일보"
     }
    ]
   },
   {
    "kw": "australia vs england",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 02일 17:50",
    "news": [
     {
-     "title": "Australia vs England, fifth T20, Manuka Oval, Canberra",
-     "url": "https://www.skysports.com/cricket/live-blog/13618863/australia-vs-england-fifth-t20-live-latest-cricket-score-and-updates-from-canberra-as-thomas-rew-makes-debut-and-tom-banton-captains",
-     "source": "Sky Sports"
+     "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
+     "url": "https://www.bbc.com/sport/cricket/live/cy8dmnem23yt",
+     "source": "BBC"
     },
     {
-     "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-     "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+     "title": "Ball by Ball Commentary & Live Score - AUS vs ENG, 5th T20I",
+     "url": "https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-5th-t20i-1528710/ball-by-ball-commentary",
      "source": "Cricinfo"
     }
    ]
-  },
-  {
-   "kw": "cgv",
-   "traffic": "200+",
-   "when": "12월 02일 17:50",
-   "news": []
-  },
-  {
-   "kw": "지귀연",
-   "traffic": "500+",
-   "when": "12월 02일 17:40",
-   "news": [
-    {
-     "title": "'술접대 의혹' 지귀연 판사 측, 첫 재판서 \"공수처 기소권 없어\" 주장",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6870364_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘술 접대 의혹’ 지귀연 부장판사, 오늘 재판 시작",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230456",
-     "source": "법률신문"
-    }
-   ]
-  },
-  {
-   "kw": "009150",
-   "traffic": "1000+",
-   "when": "12월 02일 16:50",
-   "news": []
   }
  ]
 }
