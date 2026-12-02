@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-02 17:23",
+ "updated": "2026-12-02 17:51",
  "items": [
+  {
+   "kw": "아동수당",
+   "traffic": "200+",
+   "when": "12월 02일 16:40",
+   "news": [
+    {
+     "title": "[단독] 매달 받던 돈 두 배로, 돌 안 된 아기는 1000만원까지…내년 우리 아이는 얼마나 받을까",
+     "url": "https://view.asiae.co.kr/article/2026120210265211748",
+     "source": "아시아경제"
+    },
+    {
+     "title": "출산수당 앞서 `임신수당`…서영교 저출생 대책 도입 제안",
+     "url": "https://www.imaeil.com/page/view/2026120212050302292",
+     "source": "매일신문"
+    }
+   ]
+  },
   {
    "kw": "스토킹",
    "traffic": "100+",
@@ -12,15 +29,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "숭실대서 여학생 폭행한 남학생…경찰, 보호입원·전자발찌 신청",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874628&plink=RSSLINK&cooper=GSTAND",
-     "source": "news.sbs.co.kr"
+     "title": "[단독] 체포 하루만에 전자발찌⋯경찰, 스토킹 범죄 총력전",
+     "url": "https://www.kmib.co.kr/article/20261202501127",
+     "source": "국민일보"
     }
    ]
   },
   {
    "kw": "대탈출",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 16:00",
    "news": [
     {
@@ -37,7 +54,7 @@
   },
   {
    "kw": "mlb 직장폐쇄",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 15:40",
    "news": [
     {
@@ -46,9 +63,9 @@
      "source": "조선일보"
     },
     {
-     "title": "MLB 직장폐쇄 현실화…이정후·김하성 한국인 빅리거도 '불똥'",
-     "url": "https://www.mt.co.kr/sports/2026/12/02/2026120210532452227",
-     "source": "머니투데이"
+     "title": "'9년 6055억 계약' 스쿠발, 메츠 공식 입단…\"여기서 은퇴하겠다\"",
+     "url": "https://www.news1.kr/sports/overseas-baseball/6373740",
+     "source": "뉴스1"
     }
    ]
   },
@@ -71,18 +88,18 @@
   },
   {
    "kw": "성호전자",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 15:30",
    "news": [
     {
-     "title": "성호전자, 주가조작대응단 압수수색 소식에 15%대 급락 마감",
-     "url": "https://www.newsis.com/view/NISX20261202_0003892765",
-     "source": "뉴시스"
+     "title": "미공개 M&A 정보로 200억대 이득 혐의‥상장사·사모펀드 임원 적발",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6870309_36932.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "성호전자 2만6300원…3분기 누적 영업이익 144억원",
-     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242485",
-     "source": "잡포스트"
+     "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261202100400002",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -115,14 +132,14 @@
    "when": "12월 02일 14:40",
    "news": [
     {
-     "title": "이마트는 합치고 롯데는 나누고…'유통 맞수'의 다른 선택",
-     "url": "https://zdnet.co.kr/view/?no=20261201161201",
-     "source": "지디넷코리아"
+     "title": "[GO현장] 연말의 설렘을 완벽한 프레임에, 신세계그룹 크리스마스 포토스팟 투어",
+     "url": "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/",
+     "source": "신세계그룹 뉴스룸"
     },
     {
-     "title": "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202029700030",
-     "source": "연합뉴스"
+     "title": "[포토뉴스]소원 보내면 ‘AI 맞춤 답장’",
+     "url": "https://www.khan.co.kr/article/20261201202700A",
+     "source": "경향신문"
     }
    ]
   },
@@ -137,26 +154,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "래퍼 양홍원, 웃통 벗고 ’퍽퍽’…마포 길거리 대낮 몸싸움 왜",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261202170412KHy",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "로스 앤젤레스 fc",
-   "traffic": "1000+",
-   "when": "12월 02일 14:20",
-   "news": [
-    {
-     "title": "‘총력전 예고!’ 손흥민의 대활약이 절실하다, LAFC 감독 “사실상 결승전, 힘든 승부가 될 것” PO 3차전...",
-     "url": "https://sports.khan.co.kr/article/202612020909003",
+     "title": "[속보] ‘원현주와 이혼’ 양홍원, 상의 탈의한 채 길거리 난투극…결국 경찰 출동",
+     "url": "https://sports.khan.co.kr/article/202612021320003",
      "source": "스포츠경향"
-    },
-    {
-     "title": "69분 8km 뛴 손흥민, '존경'을 받다",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150072.html",
-     "source": "뉴데일리"
     }
    ]
   }
