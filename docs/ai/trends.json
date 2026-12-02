@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-02 14:23",
+ "updated": "2026-12-02 15:23",
  "items": [
   {
+   "kw": "로스 앤젤레스 fc",
+   "traffic": "1000+",
+   "when": "12월 02일 14:20",
+   "news": [
+    {
+     "title": "‘총력전 예고!’ 손흥민의 대활약이 절실하다, LAFC 감독 “사실상 결승전, 힘든 승부가 될 것” PO 3차전...",
+     "url": "https://sports.khan.co.kr/article/202612020909003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "멀티골 손흥민 부활…MLS \"완벽한 타이밍에 득점 감각 되살려\"",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889281",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "빈곤",
+   "traffic": "100+",
+   "when": "12월 02일 14:10",
+   "news": [
+    {
+     "title": "고령층, 지인과 만남 줄고 6.5년은 아픈 채 살아",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612021113581504",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "[2026 고령자의 삶] 연금 늘고 자산 쌓였지만, 고령자 35.9%는 빈곤",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20649",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "미래에셋",
+   "traffic": "100+",
+   "when": "12월 02일 14:10",
+   "news": [
+    {
+     "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+     "url": "https://www.yna.co.kr/view/AKR20261202071600008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "미래에셋증권, 영국 리테일 ETF 시장 유동성 공급 시작",
+     "url": "https://www.etnews.com/20261202000347",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "오마이뉴스",
+   "traffic": "200+",
+   "when": "12월 02일 13:40",
+   "news": [
+    {
+     "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "박용진, 유시민에 \"정권 비판에 너무 열심…'통계 없다'는 민망한 핑계\"",
+     "url": "https://www.news1.kr/politics/president/6373127",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "텔레비전",
+   "traffic": "200+",
+   "when": "12월 02일 13:40",
+   "news": [
+    {
+     "title": "싼 맛에 중국산 TV 사는 줄 알았는데…2030 '뜻밖의 선택' [텔레비전(戰)]",
+     "url": "https://www.hankyung.com/article/202612012715g",
+     "source": "한국경제"
+    },
+    {
+     "title": "[디지털 라이프] 115인치 TV로 레이싱 관람…성수에 펼쳐진 TCL '기술 놀이터'",
+     "url": "https://www.etnews.com/20261126000138",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "국채",
+   "traffic": "200+",
+   "when": "12월 02일 13:40",
+   "news": [
+    {
+     "title": "'825조 원' 예산안 합의‥미래대응기금 신설",
+     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6870289_36967.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "李대통령, 여야 예산안 합의에…\"훈훈한 모습, 잘 집행하겠다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202122500001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "경기남부광역철도",
+   "traffic": "500+",
+   "when": "12월 02일 13:30",
+   "news": [
+    {
+     "title": "성남 지나는 ‘GTX-D’ 5차 국가철도망 반영…도촌야탑역 신설 대안되나",
+     "url": "https://www.kyeongin.com/article/1775822",
+     "source": "경인일보"
+    },
+    {
+     "title": "대전시, CTX 서대전역까지 달린다…중·서부권 철도교통 새 전기",
+     "url": "https://www.etnews.com/20261202000357",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
    "kw": "이상화",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 02일 13:20",
    "news": [
     {
@@ -19,82 +138,14 @@
    ]
   },
   {
-   "kw": "일본",
-   "traffic": "200+",
-   "when": "12월 02일 13:10",
+   "kw": "영동 고속도로",
+   "traffic": "5000+",
+   "when": "12월 02일 13:20",
    "news": [
     {
-     "title": "K-농기자재, 일본·튀르키예서 116만 달러 수출협약···해외시장 공략",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=356178",
-     "source": "녹색경제신문"
-    },
-    {
-     "title": "농어촌公, 일본·튀르키예 농산업 박람회 참가...올해 마무리 무대",
-     "url": "https://www.mt.co.kr/policy/2026/12/02/2026120210153646614",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "구직",
-   "traffic": "100+",
-   "when": "12월 02일 13:10",
-   "news": [
-    {
-     "title": "“400명 뽑는데 800명 몰렸다”…쿠팡 물류센터로 쏠린 구직 열기, 왜?",
-     "url": "https://www.donga.com/news/Society/article/all/20261202/135126635/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "쿠팡CFS, 12월 전국 11차례 채용 페스타 연다",
-     "url": "https://www.etnews.com/20261201000405",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "이수현",
-   "traffic": "200+",
-   "when": "12월 02일 12:50",
-   "news": [
-    {
-     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "악뮤, 크리스마스 선물 같은 신곡 '손님' 공개…독창적 캐럴",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6373174",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "스포츠",
-   "traffic": "200+",
-   "when": "12월 02일 12:40",
-   "news": [
-    {
-     "title": "학교체육 디지털 전환 앞장선 에어패스, 스포츠산업대상 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261201025400007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "(주)에어패스, 제22회 대한민국 스포츠산업대상 ‘대통령 표창’ 수상",
-     "url": "https://biz.chosun.com/industry/business_info/2026/12/02/Z44QOWXKHZFWBPNC4OH5U7CV7I/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "영동고속도로",
-   "traffic": "2000+",
-   "when": "12월 02일 12:30",
-   "news": [
-    {
-     "title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
-     "url": "https://www.donga.com/news/Society/article/all/20261202/135126727/2",
-     "source": "동아일보"
+     "title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동승자 사망",
+     "url": "https://www.munhwa.com/article/11635565",
+     "source": "문화일보"
     },
     {
      "title": "영동고속도로서 역주행 2명 사망‥보행자 사고 잇따라",
@@ -104,70 +155,19 @@
    ]
   },
   {
-   "kw": "열차",
-   "traffic": "1000+",
-   "when": "12월 02일 12:30",
+   "kw": "일본",
+   "traffic": "500+",
+   "when": "12월 02일 13:10",
    "news": [
     {
-     "title": "달리는 지하철 운전실 문 연 중학생들…열쇠는 어디서 구했나?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8727964",
+     "title": "여대생 떠민 중국 유학생…일본서 다시 떠오른 ‘한국인 이수현’ [현장영상]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728140",
      "source": "KBS 뉴스"
     },
     {
-     "title": "10대에 뚫린 도시철도 기관실..'.아찔'",
-     "url": "https://news.knn.co.kr/news/article/195207",
-     "source": "부산경남대표방송 KNN 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "육군사관학교",
-   "traffic": "500+",
-   "when": "12월 02일 12:30",
-   "news": [
-    {
-     "title": "육사·해사·공사 통폐합…국민 10명 중 6명 이상 유지 원해",
-     "url": "https://www.kyeonggi.com/article/20261201580177",
-     "source": "경기일보"
-    },
-    {
-     "title": "국민 66.6% “현행 사관학교 유지”…생도들에겐 통합 찬반 안 물은 국방부",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02912646645674256&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "엔비디아",
-   "traffic": "2000+",
-   "when": "12월 02일 12:30",
-   "news": [
-    {
-     "title": "'4조 GPU 중국으로 밀수'...앨리스 황 추적",
-     "url": "https://story.pay.naver.com/content/4073",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "\"젠슨 황, 거래 금지 뒤에도 앨리스 황 만난 듯\"-NYT",
-     "url": "https://www.newsis.com/view/NISX20261202_0003891934",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "류현진",
-   "traffic": "100+",
-   "when": "12월 02일 12:30",
-   "news": [
-    {
-     "title": "한화 화끈 타선의 양면성···페라자가 OPS&출루율 1위였다",
-     "url": "https://sports.khan.co.kr/article/202612021204003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022937",
-     "source": "SPOTV NEWS"
+     "title": "도쿄 전철역 참변에…日서 ‘의인 故이수현’ 재조명",
+     "url": "https://www.donga.com/news/Inter/article/all/20261202/135127718/1",
+     "source": "동아일보"
     }
    ]
   }
