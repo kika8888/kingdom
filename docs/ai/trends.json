@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-02 17:51",
+ "updated": "2026-12-02 18:23",
  "items": [
+  {
+   "kw": "정년연장",
+   "traffic": "500+",
+   "when": "12월 02일 17:10",
+   "news": [
+    {
+     "title": "속보 민주 정년연장특위 \"노사 입장 차 좁히지 못 해\"",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612021154196380",
+     "source": "YTN"
+    },
+    {
+     "title": "정부, 민주당 `정년연장法 발의` 결정에 \"존중\"…추진단 구성",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261202.99099000831",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "009150",
+   "traffic": "1000+",
+   "when": "12월 02일 16:50",
+   "news": []
+  },
   {
    "kw": "아동수당",
    "traffic": "200+",
@@ -12,7 +35,7 @@
      "source": "아시아경제"
     },
     {
-     "title": "출산수당 앞서 `임신수당`…서영교 저출생 대책 도입 제안",
+     "title": "출산수당 앞서 `임신수당`…서영교, 저출생 대책 도입 제안",
      "url": "https://www.imaeil.com/page/view/2026120212050302292",
      "source": "매일신문"
     }
@@ -24,14 +47,31 @@
    "when": "12월 02일 16:10",
    "news": [
     {
-     "title": "숭실대 강의실서 여학생 폭행한 남학생 체포…스토킹 혐의도",
-     "url": "https://www.yna.co.kr/view/AKR20261202087100004",
-     "source": "연합뉴스"
+     "title": "숭실대 강의실서 여학생 폭행한 남학생 체포‥스토킹 혐의에 전자발찌 신청",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870389_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "[단독] 체포 하루만에 전자발찌⋯경찰, 스토킹 범죄 총력전",
-     "url": "https://www.kmib.co.kr/article/20261202501127",
-     "source": "국민일보"
+     "title": "[단독]대학 강의실서 수업중 여대생 폭행 20대男, 범행전 쪽지로 식사 요구",
+     "url": "https://www.donga.com/news/Society/article/all/20261202/135130858/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "mlb",
+   "traffic": "100+",
+   "when": "12월 02일 16:10",
+   "news": [
+    {
+     "title": "MLB Enters Lockout Starting 2nd, 10th League Shutdown in History",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008874194",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "Commissioner letter to fans December 2026",
+     "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
+     "source": "MLB.com"
     }
    ]
   },
@@ -63,26 +103,26 @@
      "source": "조선일보"
     },
     {
-     "title": "'9년 6055억 계약' 스쿠발, 메츠 공식 입단…\"여기서 은퇴하겠다\"",
-     "url": "https://www.news1.kr/sports/overseas-baseball/6373740",
-     "source": "뉴스1"
+     "title": "오타니, 이정후 내년에 못 보나…MLB, 직장폐쇄 예고",
+     "url": "https://v.daum.net/v/Br6a3fLxTc",
+     "source": "Daum"
     }
    ]
   },
   {
    "kw": "삼성 라이온즈",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 02일 15:30",
    "news": [
     {
-     "title": "\"구자욱·원태인에 1000억원이 묶여 있어서...\" 꽉 막힌 FA 시장, MLB 직장폐쇄 되면 정체 풀린다?",
-     "url": "http://www.spochoo.com/news/articleView.html?idxno=132600",
-     "source": "더게이트"
+     "title": "'FA 최대어' 구자욱 결국 불참, 왜 마음 바꿨을까…\"개인 사정으로 함께하지 못하게 됐다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/02/MNTDGYZXHE2DQMLCGE4DIYLGGM/",
+     "source": "조선일보"
     },
     {
-     "title": "'ML 직장폐쇄→이적시장 마감' FA 최대어 구자욱·원태인, 한국 잔류 확정…이제는 KBO의 시간이다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/02/GI4WIZJQGE3TEMJTG42GGZLCHA/",
-     "source": "조선일보"
+     "title": "삼성 잔류? 두산 or SSG 이적? 'FA 200억설' 구자욱이 사라졌다…선수협 리얼글러브 어워드 불참 [오!쎈 장충]",
+     "url": "https://www.mt.co.kr/sports/2026/12/01/202612011206775681O",
+     "source": "머니투데이"
     }
    ]
   },
@@ -92,9 +132,9 @@
    "when": "12월 02일 15:30",
    "news": [
     {
-     "title": "미공개 M&A 정보로 200억대 이득 혐의‥상장사·사모펀드 임원 적발",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6870309_36932.html",
-     "source": "MBC 뉴스"
+     "title": "성호전자 오너 일가, 불공정 혐의자 미포함… 박성재 부회장 “당국 조사에 협조 중”",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/02/M34JWL4FGJDDXA5UFQJI4VTJEE/",
+     "source": "Chosunbiz"
     },
     {
      "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
@@ -105,7 +145,7 @@
   },
   {
    "kw": "거점 국립 대학교",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 02일 14:50",
    "news": [
     {
@@ -117,46 +157,6 @@
      "title": "민주 대구시당 \"서울대 10개 만들기 경북대 추가에 대통령 긍정\"",
      "url": "https://www.yna.co.kr/view/AKR20261202069500053",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "더스쿠프",
-   "traffic": "500+",
-   "when": "12월 02일 14:50",
-   "news": []
-  },
-  {
-   "kw": "신세계백화점",
-   "traffic": "200+",
-   "when": "12월 02일 14:40",
-   "news": [
-    {
-     "title": "[GO현장] 연말의 설렘을 완벽한 프레임에, 신세계그룹 크리스마스 포토스팟 투어",
-     "url": "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/",
-     "source": "신세계그룹 뉴스룸"
-    },
-    {
-     "title": "[포토뉴스]소원 보내면 ‘AI 맞춤 답장’",
-     "url": "https://www.khan.co.kr/article/20261201202700A",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "하이프",
-   "traffic": "200+",
-   "when": "12월 02일 14:30",
-   "news": [
-    {
-     "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
-     "url": "https://www.yna.co.kr/view/AKR20261202122400004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[속보] ‘원현주와 이혼’ 양홍원, 상의 탈의한 채 길거리 난투극…결국 경찰 출동",
-     "url": "https://sports.khan.co.kr/article/202612021320003",
-     "source": "스포츠경향"
     }
    ]
   }
