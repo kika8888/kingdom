@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02 15:23",
+ "updated": "2026-12-02 16:23",
  "items": [
+  {
+   "kw": "더스쿠프",
+   "traffic": "200+",
+   "when": "12월 02일 14:50",
+   "news": []
+  },
+  {
+   "kw": "거점 국립 대학교",
+   "traffic": "500+",
+   "when": "12월 02일 14:50",
+   "news": [
+    {
+     "title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지시",
+     "url": "https://www.donga.com/news/Politics/article/all/20261202/135128290/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "민주 대구시당 \"서울대 10개 만들기 경북대 추가에 대통령 긍정\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202069500053",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "신세계백화점",
+   "traffic": "200+",
+   "when": "12월 02일 14:40",
+   "news": [
+    {
+     "title": "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202029700030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "신세계몰 홀로서기…그룹 내 패션·뷰티 플랫폼과 차별화 과제",
+     "url": "https://zdnet.co.kr/view/?no=20261201173058",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
   {
    "kw": "로스 앤젤레스 fc",
    "traffic": "1000+",
@@ -20,7 +60,7 @@
   },
   {
    "kw": "빈곤",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 14:10",
    "news": [
     {
@@ -37,7 +77,7 @@
   },
   {
    "kw": "미래에셋",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 02일 14:10",
    "news": [
     {
@@ -49,23 +89,6 @@
      "title": "미래에셋증권, 영국 리테일 ETF 시장 유동성 공급 시작",
      "url": "https://www.etnews.com/20261202000347",
      "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "오마이뉴스",
-   "traffic": "200+",
-   "when": "12월 02일 13:40",
-   "news": [
-    {
-     "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "박용진, 유시민에 \"정권 비판에 너무 열심…'통계 없다'는 민망한 핑계\"",
-     "url": "https://www.news1.kr/politics/president/6373127",
-     "source": "뉴스1"
     }
    ]
   },
@@ -87,87 +110,53 @@
    ]
   },
   {
+   "kw": "오마이뉴스",
+   "traffic": "200+",
+   "when": "12월 02일 13:40",
+   "news": [
+    {
+     "title": "'집사는 누구를 위해 일하나', 데이터저널리즘 어워드 수상",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290611",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "데이터저널리즘 어워드 수상작에 경향신문 선정",
+     "url": "https://www.khan.co.kr/article/202612021430001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
    "kw": "국채",
    "traffic": "200+",
    "when": "12월 02일 13:40",
    "news": [
     {
-     "title": "'825조 원' 예산안 합의‥미래대응기금 신설",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6870289_36967.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "李대통령, 여야 예산안 합의에…\"훈훈한 모습, 잘 집행하겠다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202122500001",
+     "title": "[게시판] 예탁원, 국채통합계좌 통합정보 플랫폼 개설",
+     "url": "https://www.yna.co.kr/view/AKR20261202042400008",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "경기남부광역철도",
-   "traffic": "500+",
-   "when": "12월 02일 13:30",
-   "news": [
-    {
-     "title": "성남 지나는 ‘GTX-D’ 5차 국가철도망 반영…도촌야탑역 신설 대안되나",
-     "url": "https://www.kyeongin.com/article/1775822",
-     "source": "경인일보"
     },
     {
-     "title": "대전시, CTX 서대전역까지 달린다…중·서부권 철도교통 새 전기",
-     "url": "https://www.etnews.com/20261202000357",
+     "title": "예탁결제원, 외국인 국채투자 문턱 낮춘다…정보 플랫폼 구축",
+     "url": "https://www.etnews.com/20261202000039",
      "source": "전자신문"
     }
    ]
   },
   {
-   "kw": "이상화",
-   "traffic": "10000+",
-   "when": "12월 02일 13:20",
+   "kw": "경기남부광역철도",
+   "traffic": "1000+",
+   "when": "12월 02일 13:30",
    "news": [
     {
-     "title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373",
-     "source": "머니투데이"
+     "title": "부울경 숙원 ‘동대구~창원~가덕도신공항 고속화철도’ 5차 국가철도망 반영",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.99099000544",
+     "source": "국제신문"
     },
     {
-     "title": "\"장인어른 불편\"…강남, 결혼 8년 차 고충 [소셜in]",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526528",
-     "source": "iMBC 연예"
-    }
-   ]
-  },
-  {
-   "kw": "영동 고속도로",
-   "traffic": "5000+",
-   "when": "12월 02일 13:20",
-   "news": [
-    {
-     "title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동승자 사망",
-     "url": "https://www.munhwa.com/article/11635565",
-     "source": "문화일보"
-    },
-    {
-     "title": "영동고속도로서 역주행 2명 사망‥보행자 사고 잇따라",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870185_37012.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "일본",
-   "traffic": "500+",
-   "when": "12월 02일 13:10",
-   "news": [
-    {
-     "title": "여대생 떠민 중국 유학생…일본서 다시 떠오른 ‘한국인 이수현’ [현장영상]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728140",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "도쿄 전철역 참변에…日서 ‘의인 故이수현’ 재조명",
-     "url": "https://www.donga.com/news/Inter/article/all/20261202/135127718/1",
-     "source": "동아일보"
+     "title": "당정, 5차 철도망에 GTX D·E·F 반영…하남 연장도 포함",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=922130",
+     "source": "경기신문"
     }
    ]
   }
