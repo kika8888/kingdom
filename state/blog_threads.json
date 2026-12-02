@@ -540,7 +540,8 @@
    "https://blog.naver.com/soduwk1209/224499433209",
    "https://blog.naver.com/soduwk1209/224395130362",
    "https://blog.naver.com/soduwk1209/224499436937",
-   "https://blog.naver.com/soduwk1209/224499438665"
+   "https://blog.naver.com/soduwk1209/224499438665",
+   "https://blog.naver.com/soduwk1209/224101158454"
   ],
   "started": true,
   "v": 2,
@@ -1090,10 +1091,8 @@
    "https://blog.naver.com/soduwk1209/224499436937",
    "https://blog.naver.com/soduwk1209/224499438665"
   ],
-  "backlog": [
-   "https://blog.naver.com/soduwk1209/224101158454"
-  ],
-  "last_old": 1796202177.9601119,
+  "backlog": [],
+  "last_old": 1796216576.3098419,
   "tone": "짧게",
   "hooks": [
    "와 임영웅 이런 일이 있었네",
@@ -1668,7 +1667,8 @@
    "https://blog.naver.com/dkdk521/224500085395",
    "https://blog.naver.com/dkdk521/223438798964",
    "https://blog.naver.com/dkdk521/224500098475",
-   "https://blog.naver.com/dkdk521/224500128081"
+   "https://blog.naver.com/dkdk521/224500128081",
+   "https://blog.naver.com/dkdk521/223438792665"
   ],
   "known": [
    "https://blog.naver.com/dkdk521/224437715076",
@@ -2422,7 +2422,6 @@
    "https://blog.naver.com/dkdk521/224500128081"
   ],
   "backlog": [
-   "https://blog.naver.com/dkdk521/223438792665",
    "https://blog.naver.com/dkdk521/223754846499",
    "https://blog.naver.com/dkdk521/223438265618",
    "https://blog.naver.com/dkdk521/223438230547",
@@ -2619,7 +2618,7 @@
    "https://blog.naver.com/dkdk521/223183698757",
    "https://blog.naver.com/dkdk521/223021978335"
   ],
-  "last_old": 1796202177.9601119,
+  "last_old": 1796216576.3098419,
   "tone": "짧게",
   "hooks": [
    "화제가 된 이유를 정리했어요",
