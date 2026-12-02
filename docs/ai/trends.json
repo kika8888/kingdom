@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-03 01:23",
+ "updated": "2026-12-03 02:22",
  "items": [
   {
-   "kw": "박재현",
+   "kw": "gtc",
    "traffic": "200+",
+   "when": "12월 03일 00:40",
+   "news": [
+    {
+     "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+     "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "kw": "박재현",
+   "traffic": "500+",
    "when": "12월 03일 00:20",
    "news": [
     {
@@ -19,25 +36,8 @@
    ]
   },
   {
-   "kw": "서울지하철",
-   "traffic": "500+",
-   "when": "12월 02일 23:10",
-   "news": [
-    {
-     "title": "지하철역 물품보관함 이용해 배송 서비스…주중 건당 7천400원",
-     "url": "https://www.yna.co.kr/view/AKR20261201083200004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "서울교통공사, 지하철 물품보관함 활용 당일 배송",
-     "url": "https://www.sedaily.com/article/20121529",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
    "kw": "박수홍",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 23:10",
    "news": [
     {
@@ -53,8 +53,25 @@
    ]
   },
   {
+   "kw": "서울지하철",
+   "traffic": "500+",
+   "when": "12월 02일 23:10",
+   "news": [
+    {
+     "title": "서울지하철 노사 협상 극적 타결… 불씨는 남겨",
+     "url": "https://news.skbroadband.com/news/articleView.html?idxno=244204",
+     "source": "SK브로드밴드 회사소개"
+    },
+    {
+     "title": "서울지하철, 파업 피했지만…'2인 1조' 과제는 여전",
+     "url": "http://www.inews24.com/view/2031604",
+     "source": "아이뉴스24"
+    }
+   ]
+  },
+  {
    "kw": "선박",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 23:10",
    "news": [
     {
@@ -114,15 +131,15 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "박보검 항공편·숙소 정보까지 돈 받고 판다고?…결국 직접 나서 경고",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120216412683448",
-     "source": "머니투데이"
+     "title": "‘박보검 항공편 정보 팔아요~’에 본인 등판 “즉시 중단하라”",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290188.html",
+     "source": "한겨레"
     }
    ]
   },
   {
    "kw": "파울루 벤투",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 02일 21:40",
    "news": [
     {
@@ -151,23 +168,6 @@
      "title": "13년 만에 차트 1위 찍더니…베스티 ‘연애의 조건’ 1억 스트리밍",
      "url": "https://www.ytn.co.kr/_ln/0117_202612011124501646",
      "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "박윤영",
-   "traffic": "200+",
-   "when": "12월 02일 21:40",
-   "news": [
-    {
-     "title": "[단독] KT 40년 넘게 유지해온 '상무보' 직급 폐지, 박윤영 임원 감축 넘어 인사체계 손질",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453471",
-     "source": "비즈니스포스트"
-    },
-    {
-     "title": "박윤영 KT, 4일 임원 인사…상무보 승진 없애고 젊은 조직으로",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04352566645674584&mediaCodeNo=257",
-     "source": "이데일리"
     }
    ]
   }
