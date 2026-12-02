@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-02 21:23",
+ "updated": "2026-12-02 22:23",
  "items": [
+  {
+   "kw": "spotify wrapped",
+   "traffic": "500+",
+   "when": "12월 02일 21:20",
+   "news": [
+    {
+     "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
+     "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Spotify’s Wrapped BTS wants to stamp out AI slop allegations",
+     "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+     "source": "Creative Bloq"
+    }
+   ]
+  },
+  {
+   "kw": "가결",
+   "traffic": "100+",
+   "when": "12월 02일 21:10",
+   "news": [
+    {
+     "title": "충남대, 공주대 통합 재투표 가결…찬성 58%",
+     "url": "https://www.chosun.com/national/education/2026/12/02/S2NLZK3OP5GSHOTIFINSFJI3TI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "충남대-공주대 통합, 충남대 구성원 찬반 재투표서 가결",
+     "url": "https://www.yna.co.kr/view/AKR20261202178700063",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전북 현대 대 감바 오사카 순위",
+   "traffic": "10000+",
+   "when": "12월 02일 21:00",
+   "news": [
+    {
+     "title": "[AFC축구 전적] 전북 1-0 감바 오사카",
+     "url": "https://www.yna.co.kr/view/AKR20261202186900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘결승골 작렬’ 모따 “김하준과 약속한 플레이가 완벽하게 나왔다” [현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/02/MRTDGNJXGVRDSN3CMVQTCMDBMY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "fc 서울 대 멜버른 빅토리 순위",
+   "traffic": "10000+",
+   "when": "12월 02일 21:00",
+   "news": [
+    {
+     "title": "[AFC축구 전적] 서울 2-2 멜버른",
+     "url": "https://www.yna.co.kr/view/AKR20261202186800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "골대 향해 달리는 안데르손",
+     "url": "https://mobile.newsis.com/photo/NISI20261202_0021553435",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "안젤리나 졸리",
+   "traffic": "500+",
+   "when": "12월 02일 20:30",
+   "news": [
+    {
+     "title": "헐렁한 청바지 말고, 안젤리나 졸리처럼 우아하게 입고 싶어요",
+     "url": "https://www.vogue.co.kr/2026/12/02/%ED%97%90%EB%A0%81%ED%95%9C-%EC%B2%AD%EB%B0%94%EC%A7%80-%EB%A7%90%EA%B3%A0-%EC%95%88%EC%A0%A4%EB%A6%AC%EB%82%98-%EC%A1%B8%EB%A6%AC%EC%B2%98%EB%9F%BC-%EC%9A%B0%EC%95%84%ED%95%98%EA%B2%8C-%EC%9E%85/",
+     "source": "Vogue korea"
+    },
+    {
+     "title": "Angelina Jolie gặp lại 2 chồng cũ",
+     "url": "https://www.vietnam.vn/ko/angelina-jolie-gap-lai-2-chong-cu",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "acl two",
    "traffic": "200+",
@@ -12,9 +97,9 @@
      "source": "懂球帝"
     },
     {
-     "title": "Persib Bandung visit The Cong-Viettel in ACL 2 Group E finale, chasing perfect record",
-     "url": "https://m.dongqiudi.com/en/news/301909",
-     "source": "懂球帝"
+     "title": "AFC Champions League Two - Group E: The Cong - Viettel FC (VIE) 0-1 Persib Bandung (IDN)",
+     "url": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn",
+     "source": "The AFC"
     }
    ]
   },
@@ -54,7 +139,7 @@
   },
   {
    "kw": "배그",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 02일 19:10",
    "news": [
     {
@@ -75,99 +160,14 @@
    "when": "12월 02일 18:50",
    "news": [
     {
-     "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
-     "url": "https://www.chosun.com/national/court_law/2026/12/02/6CQKW66O4JDEBADWOQGHRTYEPI/",
-     "source": "조선일보"
-    },
-    {
      "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8728390",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대구 대 화성",
-   "traffic": "5000+",
-   "when": "12월 02일 18:30",
-   "news": [
-    {
-     "title": "내일 K리그2 준플레이오프...1부 리그 승격 전쟁 시작",
-     "url": "https://www.ytn.co.kr/_ln/0107_202612012346302844",
-     "source": "YTN"
     },
     {
-     "title": "대구FC '오직 승리 뿐'",
-     "url": "https://www.news1.kr/photos/8244664",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "티오더",
-   "traffic": "200+",
-   "when": "12월 02일 18:30",
-   "news": [
-    {
-     "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
-     "url": "https://www.mk.co.kr/news/business/12224361",
-     "source": "매일경제"
-    },
-    {
-     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹에 손님 정보·점주 비번 줄줄이 유출",
-     "url": "https://biz.chosun.com/topics/topics_social/2026/12/02/4Q6NLVD5LNHNFBLAKADZWAEKLE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "전북 대 감바 오사카",
-   "traffic": "5000+",
-   "when": "12월 02일 18:20",
-   "news": [
-    {
-     "title": "[AFC축구 전적] 전북 1-0 감바 오사카",
-     "url": "https://www.yna.co.kr/view/AKR20261202186900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘너무 아쉽다!’ 이동준 선제골 취소…전북, 감바와 전반전 0-0 무승부 [오!쎈 전주]",
-     "url": "https://www.mt.co.kr/sports/2026/12/02/202612021942776516O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "fc 서울 대 멜버른 빅토리",
-   "traffic": "5000+",
-   "when": "12월 02일 18:20",
-   "news": [
-    {
-     "title": "골대 향해 달리는 안데르손",
-     "url": "https://mobile.newsis.com/photo/NISI20261202_0021553436",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[포토] 역전골 서울 정현우, 완벽한 마무리",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/02/MY3GKNRUMM3DGYJTGUZTCMZSGQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "australia vs england",
-   "traffic": "1000+",
-   "when": "12월 02일 17:50",
-   "news": [
-    {
-     "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
-     "url": "https://www.bbc.com/sport/cricket/live/cy8dmnem23yt",
-     "source": "BBC"
-    },
-    {
-     "title": "Ball by Ball Commentary & Live Score - AUS vs ENG, 5th T20I",
-     "url": "https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-5th-t20i-1528710/ball-by-ball-commentary",
-     "source": "Cricinfo"
+     "title": "선관위 특검, '150억 원대 납품 비리' 업체 대표 3명 영장 청구",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870419_36918.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
