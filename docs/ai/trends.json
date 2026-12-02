@@ -1,164 +1,175 @@
 {
- "updated": "2026-12-02 13:23",
+ "updated": "2026-12-02 14:23",
  "items": [
   {
-   "kw": "샌디에이고 파드리스",
+   "kw": "이상화",
+   "traffic": "5000+",
+   "when": "12월 02일 13:20",
+   "news": [
+    {
+     "title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"장인어른 불편\"…강남, 결혼 8년 차 고충 [소셜in]",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526528",
+     "source": "iMBC 연예"
+    }
+   ]
+  },
+  {
+   "kw": "일본",
    "traffic": "200+",
-   "when": "12월 02일 12:20",
+   "when": "12월 02일 13:10",
    "news": [
     {
-     "title": "샌디에이고, '특급 마무리' 밀러와 6년 1103억원 연장 계약",
-     "url": "https://www.newsis.com/view/NISX20261202_0003891613",
-     "source": "뉴시스"
+     "title": "K-농기자재, 일본·튀르키예서 116만 달러 수출협약···해외시장 공략",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=356178",
+     "source": "녹색경제신문"
     },
     {
-     "title": "MLB 샌디에이고, 마무리 메이슨 밀러와 '6년 1100억'에 계약",
-     "url": "https://www.news1.kr/sports/overseas-baseball/6373173",
-     "source": "뉴스1"
+     "title": "농어촌公, 일본·튀르키예 농산업 박람회 참가...올해 마무리 무대",
+     "url": "https://www.mt.co.kr/policy/2026/12/02/2026120210153646614",
+     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "청주국제공항",
-   "traffic": "200+",
-   "when": "12월 02일 12:10",
-   "news": [
-    {
-     "title": "에어로케이, 청주발 국제선 11월 13만명…누적 145만명 돌파",
-     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328350",
-     "source": "포인트데일리"
-    },
-    {
-     "title": "에어로케이항공, 청주~야마가타 부정기편 운항…일본 관광객 유치 확대",
-     "url": "http://www.cndnews.co.kr/464355",
-     "source": "뉴스충청인"
-    }
-   ]
-  },
-  {
-   "kw": "잠실 르엘",
-   "traffic": "2000+",
-   "when": "12월 02일 12:00",
-   "news": [
-    {
-     "title": "잠실르엘 48평 1주택자 종부세 공개···고지서에 찍힌 금액은?",
-     "url": "https://www.newsis.com/view/NISX20261201_0003891375",
-     "source": "뉴시스"
-    },
-    {
-     "title": "종부세 1500만원? \"집값 내가 올린 것도 아닌데\"…잠실 48평 1주택자에 '시끌'",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60327",
-     "source": "주간조선"
-    }
-   ]
-  },
-  {
-   "kw": "태연",
-   "traffic": "500+",
-   "when": "12월 02일 12:00",
-   "news": [
-    {
-     "title": "[가요소식] 태연 4집 '언스페셜', 아이튠즈 10개국 1위",
-     "url": "https://www.yna.co.kr/view/AKR20261201137100005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "태연, 4집 '언스페셜' 발매…\"지금의 정서 담아\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870937",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "더불어민주당",
-   "traffic": "200+",
-   "when": "12월 02일 12:00",
-   "news": [
-    {
-     "title": "勞 \"65세 앞당겨야\"·使 \"재고용 먼저\"…정년연장 특위 오늘 마지막 회의",
-     "url": "https://www.news1.kr/economy/trend/6372361",
-     "source": "뉴스1"
-    },
-    {
-     "title": "더불어민주당 회복과 성장을 위한 정년연장특별위원회 본위원회의",
-     "url": "https://mobile.newsis.com/photo/NISI20261202_0021552815",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "중국",
-   "traffic": "500+",
-   "when": "12월 02일 12:00",
-   "news": [
-    {
-     "title": "방중 둘쨋날 김정은 일정은? 추가 회담 할까?",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0104_202612020935479385_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
-     "url": "https://www.yna.co.kr/view/AKR20261202100500083",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "일본 환율",
+   "kw": "구직",
    "traffic": "100+",
-   "when": "12월 02일 11:50",
+   "when": "12월 02일 13:10",
    "news": [
     {
-     "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642",
-     "source": "연합인포맥스"
+     "title": "“400명 뽑는데 800명 몰렸다”…쿠팡 물류센터로 쏠린 구직 열기, 왜?",
+     "url": "https://www.donga.com/news/Society/article/all/20261202/135126635/1",
+     "source": "동아일보"
     },
     {
-     "title": "환시에도 산타 올까…달러-원, 12월마다 어디로 향했나",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447618",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "주주",
-   "traffic": "2000+",
-   "when": "12월 02일 11:40",
-   "news": [
-    {
-     "title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
-     "url": "https://www.etnews.com/20261201000440",
+     "title": "쿠팡CFS, 12월 전국 11차례 채용 페스타 연다",
+     "url": "https://www.etnews.com/20261201000405",
      "source": "전자신문"
-    },
-    {
-     "title": "“시가총액의 10%, 주주께 돌려드립니다”…역대급 주주환원책 발표한 한컴",
-     "url": "https://www.mk.co.kr/news/it/12223441",
-     "source": "매일경제"
     }
    ]
   },
   {
-   "kw": "남도일보",
+   "kw": "이수현",
    "traffic": "200+",
-   "when": "12월 02일 11:40",
+   "when": "12월 02일 12:50",
    "news": [
     {
-     "title": "호남 반도체 산단에 필요한 물···전남광주, 하루 30만t ‘하수’로 확보한다",
-     "url": "https://www.khan.co.kr/article/202612011534001",
-     "source": "경향신문"
+     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034",
+     "source": "SBS 뉴스"
     },
     {
-     "title": "민형배 전남광주시장 \"호남 반도체 붐업에 지역 역량 총결집\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202067500054",
-     "source": "연합뉴스"
+     "title": "악뮤, 크리스마스 선물 같은 신곡 '손님' 공개…독창적 캐럴",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6373174",
+     "source": "뉴스1"
     }
    ]
   },
   {
-   "kw": "hd한국조선해양",
+   "kw": "스포츠",
+   "traffic": "200+",
+   "when": "12월 02일 12:40",
+   "news": [
+    {
+     "title": "학교체육 디지털 전환 앞장선 에어패스, 스포츠산업대상 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261201025400007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "(주)에어패스, 제22회 대한민국 스포츠산업대상 ‘대통령 표창’ 수상",
+     "url": "https://biz.chosun.com/industry/business_info/2026/12/02/Z44QOWXKHZFWBPNC4OH5U7CV7I/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "영동고속도로",
+   "traffic": "2000+",
+   "when": "12월 02일 12:30",
+   "news": [
+    {
+     "title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
+     "url": "https://www.donga.com/news/Society/article/all/20261202/135126727/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "영동고속도로서 역주행 2명 사망‥보행자 사고 잇따라",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870185_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "열차",
+   "traffic": "1000+",
+   "when": "12월 02일 12:30",
+   "news": [
+    {
+     "title": "달리는 지하철 운전실 문 연 중학생들…열쇠는 어디서 구했나?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8727964",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "10대에 뚫린 도시철도 기관실..'.아찔'",
+     "url": "https://news.knn.co.kr/news/article/195207",
+     "source": "부산경남대표방송 KNN 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "육군사관학교",
+   "traffic": "500+",
+   "when": "12월 02일 12:30",
+   "news": [
+    {
+     "title": "육사·해사·공사 통폐합…국민 10명 중 6명 이상 유지 원해",
+     "url": "https://www.kyeonggi.com/article/20261201580177",
+     "source": "경기일보"
+    },
+    {
+     "title": "국민 66.6% “현행 사관학교 유지”…생도들에겐 통합 찬반 안 물은 국방부",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02912646645674256&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "엔비디아",
+   "traffic": "2000+",
+   "when": "12월 02일 12:30",
+   "news": [
+    {
+     "title": "'4조 GPU 중국으로 밀수'...앨리스 황 추적",
+     "url": "https://story.pay.naver.com/content/4073",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "\"젠슨 황, 거래 금지 뒤에도 앨리스 황 만난 듯\"-NYT",
+     "url": "https://www.newsis.com/view/NISX20261202_0003891934",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "류현진",
    "traffic": "100+",
-   "when": "12월 02일 11:40",
-   "news": []
+   "when": "12월 02일 12:30",
+   "news": [
+    {
+     "title": "한화 화끈 타선의 양면성···페라자가 OPS&출루율 1위였다",
+     "url": "https://sports.khan.co.kr/article/202612021204003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022937",
+     "source": "SPOTV NEWS"
+    }
+   ]
   }
  ]
 }
