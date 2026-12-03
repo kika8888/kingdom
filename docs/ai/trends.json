@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-03 12:23",
+ "updated": "2026-12-03 13:23",
  "items": [
   {
-   "kw": "이창동",
-   "traffic": "100+",
-   "when": "12월 03일 11:20",
+   "kw": "대한전선",
+   "traffic": "500+",
+   "when": "12월 03일 12:20",
    "news": [
     {
-     "title": "\"이창동 감독님, 뭐든 할게요\"‥한국말로 애원한 미국 여배우",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870546_37012.html",
-     "source": "MBC 뉴스"
+     "title": "대한전선, 글로벌 ESG 역량 입증…CDP 기후변화 평가서 ‘리더십’ 등급 획득",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375638",
+     "source": "전기신문"
     },
     {
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261203048251075",
+     "title": "KB·신한금융, CDP 기후변화 대응 평가서 3년 연속 최고 등급",
+     "url": "https://www.yna.co.kr/view/AKR20261203047700002",
      "source": "연합뉴스"
     }
    ]
   },
   {
-   "kw": "친위 쿠데타",
+   "kw": "lafc",
    "traffic": "200+",
-   "when": "12월 03일 11:10",
+   "when": "12월 03일 12:20",
    "news": [
     {
-     "title": "이 대통령 “육탄으로 친위쿠데타 저지한 국민…분골쇄신으로 위대한 한국 만들겠다”",
-     "url": "https://www.khan.co.kr/article/202612030922001",
-     "source": "경향신문"
+     "title": "LAFC trails St. Louis in decisive playoff game and faces elimination",
+     "url": "https://biz.chosun.com/en/en-sports/2026/12/03/GG2R2MS3HJBP5IC3INX3CEZA6Q/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "이 대통령 \"국민이 목숨걸고 싸워 성공 확률 90% 친위쿠데타 좌절시켜…위대한 대한국민께 감사\"",
-     "url": "https://news.jtbc.co.kr/article/NB12331096",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "sk텔레콤",
-   "traffic": "200+",
-   "when": "12월 03일 11:10",
-   "news": [
-    {
-     "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은?",
-     "url": "https://www.mt.co.kr/stock/2026/12/03/2026120300417035031",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[리포트 브리핑]SK텔레콤, 'AI 팩토리 타임라인이 보여줄 기회' Not Rated - KB증권",
-     "url": "https://www.newspim.com/news/view/20261203000120",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이 예매",
-   "traffic": "100+",
-   "when": "12월 03일 11:10",
-   "news": [
-    {
-     "title": "연말 극장가 최대 빅매치…’듄스데이’ 출격 대기",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261202130820toT",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "\"4DX부터 돌비 시네마까지\"…'어벤져스: 둠스데이', 오늘(3일) 예매 오픈",
-     "url": "https://www.chosun.com/entertainments/movie/2026/12/03/GA3DMZJSMZRTIOBTMIZWEZRRHA/",
+     "title": "Son Heung-min Ends 2026 Season With Zero Shots on Target",
+     "url": "https://www.chosun.com/english/sports-en/2026/12/03/LPR7GYQ6GRCG3IEE3OCNZPUSTI/",
      "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "일본 엔",
+   "kw": "죽음",
    "traffic": "200+",
-   "when": "12월 03일 10:50",
+   "when": "12월 03일 12:20",
    "news": [
     {
-     "title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
-     "url": "https://www.mk.co.kr/news/economy/12224716",
-     "source": "매일경제"
+     "title": "조이향의 울어도 괜찮은 질문 100",
+     "url": "https://www.welfarenews.net/news/articleView.html?idxno=213244",
+     "source": "웰페어뉴스"
     },
     {
-     "title": "엔화 160엔 돌파에…日재무상, 美베선트와 회담 추진",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02892966645674912",
+     "title": "[건강칼럼] 죽음을 보는 것이 삶의 시작이다",
+     "url": "https://www.sijung.co.kr/news/articleView.html?idxno=442622",
+     "source": "시정일보"
+    }
+   ]
+  },
+  {
+   "kw": "메가박스",
+   "traffic": "200+",
+   "when": "12월 03일 12:10",
+   "news": [
+    {
+     "title": "메가박스, 회생계획안 제출 15일로 연장…관계인 질의 반영",
+     "url": "https://marketin.edaily.co.kr/News/Read?newsId=03407926645674256",
      "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "보현산댐 출렁다리",
-   "traffic": "200+",
-   "when": "12월 03일 10:40",
-   "news": []
-  },
-  {
-   "kw": "보이스 피싱",
-   "traffic": "500+",
-   "when": "12월 03일 10:30",
-   "news": [
-    {
-     "title": "[단독] 전화금융 사기범, 도주 우려에도 영장 기각…결국 해외로 달아나",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8727950",
-     "source": "KBS 뉴스"
     },
     {
-     "title": "잡고도 놓친 외국인 범죄자, 허술한 울산 수사기관 공조체계",
-     "url": "https://www.kmib.co.kr/article/20261202502251",
-     "source": "국민일보"
+     "title": "메가박스, 회생계획안 제출기한 2주 연장…경영 정상화 향방은",
+     "url": "https://www.news1.kr/industry/distribution/6370176",
+     "source": "뉴스1"
     }
    ]
   },
   {
-   "kw": "아이폰 듀오",
+   "kw": "하이파이브",
    "traffic": "100+",
-   "when": "12월 03일 10:20",
+   "when": "12월 03일 12:10",
    "news": [
     {
-     "title": "애플 첫 폴더블폰, 화면 균열·힌지 문제 속출에 수리 부품마저 부족",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/03/KRK6FDZBG5H2XNW36ZRIAQRB5A/",
+     "title": "시몬스, ‘하이파이브 셰어링’ 참여 확산…에디슨 판매량 40%↑",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04421446645674584",
+     "source": "마켓인"
+    },
+    {
+     "title": "시몬스, 대한민국광고대상 2관왕…브랜드·ESG 캠페인 수상",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316856",
+     "source": "스트레이트뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "서울 경전철 위례신사선",
+   "traffic": "1000+",
+   "when": "12월 03일 12:00",
+   "news": [
+    {
+     "title": "GTX-D·E·F 노선 만든다… 국가철도망에 103조 투입",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/03/NBORQ45S6FFE5HTKKURZDQTZRQ/",
      "source": "조선일보"
     },
     {
-     "title": "애플 '아이폰 듀오' 화면 균열 속출…수리 부품 동났다",
-     "url": "https://zdnet.co.kr/view/?no=20261203080524",
-     "source": "지디넷코리아"
+     "title": "[속보]靑, 북중 회담에 \"어떤 경로로든 대화 물꼬 트는 게 우선…남북 관계 공간도 열릴 수 있어\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/03/2026120312290188465",
+     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "현대 싼타페",
-   "traffic": "2000+",
-   "when": "12월 03일 10:10",
+   "kw": "네이마르",
+   "traffic": "100+",
+   "when": "12월 03일 12:00",
    "news": [
     {
-     "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개 | 뉴스 | 현대자동차그룹",
-     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-new-santa-fe-teaser-image-first-reveal",
-     "source": "Hyundai Motor Group"
+     "title": "‘충격’ 네이마르, 음바페와 멀어진 이유가···“메시 합류 전까지 가장 친했는데 이후 태도 달라져”",
+     "url": "https://sports.khan.co.kr/article/202612021549003",
+     "source": "스포츠경향"
     },
     {
-     "title": "더 선명해진 ‘H’…달라지는 싼타페",
-     "url": "https://economist.co.kr/article/view/ecn202612030002",
-     "source": "이코노미스트"
+     "title": "'이강인 내 아들\" 네이마르 3년 만에 깜짝 고백 \"PSG 떠나기 싫었다\"",
+     "url": "https://www.sportschosun.com/football/2026-12-02/202612020100012610000553",
+     "source": "스포츠조선"
     }
    ]
   },
   {
-   "kw": "뉴올리언스 대 la 레이커스",
+   "kw": "홍창기",
+   "traffic": "5000+",
+   "when": "12월 03일 11:50",
+   "news": [
+    {
+     "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖]",
+     "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58920",
+     "source": "시사IN"
+    },
+    {
+     "title": "가을야구 끝나자 겨울야구… 팬들은 즐겁다",
+     "url": "https://www.donga.com/news/Sports/article/all/20261201/135118601/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "번 노어 블레이즈",
    "traffic": "500+",
-   "when": "12월 03일 10:10",
+   "when": "12월 03일 11:40",
    "news": [
     {
-     "title": "Los Angeles Lakers at New Orleans Pelicans - NBA Game Summary - Dec 02, 2026",
-     "url": "https://www.usatoday.com/sports/nba/event/2026/3018913/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=5",
-     "source": "USA Today"
+     "title": "쿠로게임즈의 PvE 액션 대작 '번 노어 블레이즈' 최초 공개",
+     "url": "https://www.thisisgame.com/articles/433737",
+     "source": "디스이즈게임"
     },
     {
-     "title": "Lakers Receive 3 Major Injury Updates Just Before Pelicans Game",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-receive-3-major-injury-010800718.html",
-     "source": "Yahoo Sports"
+     "title": "[최초공개] 쿠로 게임즈, 멀티플레이 액션 신작 '번 노어 블레이즈' 공개",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324037",
+     "source": "인벤"
+    }
+   ]
+  },
+  {
+   "kw": "수소",
+   "traffic": "200+",
+   "when": "12월 03일 11:40",
+   "news": [
+    {
+     "title": "비타민 C 녹인 물에 햇빛 쪼여 수소 만든다!",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375622",
+     "source": "전기신문"
+    },
+    {
+     "title": "외부전압없이 햇빛·비타민C로 수소 생산…UNIST·경북대, 태양광기술 개발",
+     "url": "https://www.newsis.com/view/NISX20261203_0003893618",
+     "source": "뉴시스"
     }
    ]
   }
