@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 01:23",
+ "updated": "2026-12-04 02:22",
  "items": [
   {
    "kw": "젠슨황 청문회",
@@ -7,14 +7,31 @@
    "when": "12월 03일 23:50",
    "news": [
     {
-     "title": "[현장영상+] 젠슨 황 미 상원 공개 청문회 시작...또 모르쇠 일관?",
-     "url": "https://www.ytn.co.kr/_ln/0104_202612040048579494",
-     "source": "YTN"
+     "title": "젠슨 황 \"엔비디아의 지정학적 위상 제대로 몰랐다\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/VUDVRI35CJGKXCCODCTDCU2BKA/",
+     "source": "조선일보"
     },
     {
-     "title": "젠슨 황, 불법행위 거듭 부인‥\"엔비디아 지정학적 위치 몰랐다\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/6870819_36925.html",
-     "source": "MBC 뉴스"
+     "title": "잠시 뒤 젠슨 황 공개 청문회...젠슨 황, 사흘 연속 의회 출석",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612032353431113",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "페덱",
+   "traffic": "100+",
+   "when": "12월 03일 22:50",
+   "news": [
+    {
+     "title": "‘308억’ 구자욱 떠난 지 하루 만에…삼성, 페덱마저 잃나 “日 요미우리행 유력” 보도",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/04/HA3DQZRZGEYTSZLGHAZTKNDDMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "초비상! \"460만 달러 한도에 발목\" 삼성 外人3인방 전원잔류 사실상 불가…후라도·디아즈 동결해도 페덱에 130만달러 밖에 못준다",
+     "url": "https://www.sportschosun.com/baseball/2026-12-02/202612020100010670000433",
+     "source": "스포츠조선"
     }
    ]
   },
@@ -80,9 +97,9 @@
      "source": "보안뉴스"
     },
     {
-     "title": "양자컴퓨터 대비 암호화 경고에 사이버보안주 상승",
-     "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2198413",
-     "source": "Investing.com 한국어"
+     "title": "양자컴퓨팅주 동반 랠리…美 정부 사이버 보안 위험 경고",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01105366645675240",
+     "source": "마켓인"
     }
    ]
   },
@@ -110,7 +127,7 @@
    "news": [
     {
      "title": "구미 금오산에 ‘하늘다리’ 열렸다",
-     "url": "http://san.chosun.com/news/articleView.html?idxno=26367",
+     "url": "https://san.chosun.com/news/articleView.html?idxno=26367",
      "source": "월간산"
     },
     {
@@ -148,26 +165,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "\"군대 안 갑니다!\" 아시안게임에선 사라지나",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876972",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이근",
-   "traffic": "500+",
-   "when": "12월 03일 21:00",
-   "news": [
-    {
-     "title": "[단독] 가세연 ‘폭로 장사’ 저문다…法 “이근에 위자료 5000만원 지급”",
-     "url": "https://www.sisajournal.com/news/articleView.html?idxno=395591",
-     "source": "시사저널"
-    },
-    {
-     "title": "法, \"김세의는 이근에게 5천만 원 물어줘라\" 판결",
-     "url": "https://www.pennmike.com/news/articleView.html?idxno=133054",
-     "source": "펜앤마이크"
+     "title": "\"군대 안 갑니다\" 과연? 아시안게임 병역특례 제외 권고",
+     "url": "https://news.jtbc.co.kr/article/NB12331213",
+     "source": "JTBC"
     }
    ]
   }
