@@ -1,173 +1,162 @@
 {
- "updated": "2026-12-03 21:23",
+ "updated": "2026-12-03 22:23",
  "items": [
   {
-   "kw": "xsmb",
-   "traffic": "500+",
-   "when": "12월 03일 20:20",
-   "news": [
-    {
-     "title": "Xổ số miền Nam ngày 3 tháng 12: Tin vui cho người trúng số đài Bình Thuận",
-     "url": "https://thanhnien.vn/xo-so-mien-nam-ngay-3-thang-12-tin-vui-cho-nguoi-trung-so-dai-binh-thuan-185261203095510638.htm",
-     "source": "Báo Thanh Niên"
-    },
-    {
-     "title": "XSQT 3/12 - Kết quả xổ số Quảng Trị hôm nay 3/12/2026",
-     "url": "https://cafef.vn/xsqt-3-12-ket-qua-xo-so-quang-tri-hom-nay-3-12-2026-188261203174811865.chn",
-     "source": "CafeF"
-    }
-   ]
-  },
-  {
-   "kw": "국민주권의날",
-   "traffic": "500+",
-   "when": "12월 03일 19:50",
-   "news": [
-    {
-     "title": "2년 전 ‘무장한 군경’ 막으려 모여든 그곳…국힘만 빠졌다",
-     "url": "https://news.jtbc.co.kr/article/NB12331258",
-     "source": "JTBC"
-    },
-    {
-     "title": "'국민주권의 날' 첫 기념식‥시민들이 지켜낸 민주주의",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870768_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "bitcoin",
+   "kw": "금융 포용",
    "traffic": "200+",
-   "when": "12월 03일 19:30",
+   "when": "12월 03일 21:20",
    "news": [
     {
-     "title": "Bitcoin plunges 11% as quantum security worries grow",
-     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "source": "CNBC"
+     "title": "[단독] 130만명 100조 빚 신용사면 추진…李, 포용금융 확대 주문",
+     "url": "https://www.mk.co.kr/news/politics/12225446",
+     "source": "매일경제"
     },
     {
-     "title": "Crypto prices tumble as US tech companies warn on quantum security",
-     "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-     "source": "Reuters"
+     "title": "[기자의 눈] 법정최고금리 상한 20%, 취약차주 보호 방편 맞나",
+     "url": "https://m.ekn.kr/view.php?key=20261202023207711",
+     "source": "에너지경제신문"
     }
    ]
   },
   {
-   "kw": "경주기행",
+   "kw": "금오산",
+   "traffic": "200+",
+   "when": "12월 03일 21:10",
+   "news": [
+    {
+     "title": "구미 금오산에 ‘하늘다리’ 열렸다",
+     "url": "https://san.chosun.com/news/articleView.html?idxno=26367",
+     "source": "월간산"
+    },
+    {
+     "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
+     "url": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/",
+     "source": "여행레저신문"
+    }
+   ]
+  },
+  {
+   "kw": "병역",
    "traffic": "100+",
-   "when": "12월 03일 19:30",
+   "when": "12월 03일 21:10",
    "news": [
     {
-     "title": "이정은·공효진·박소담 뭉친 '경주기행', 오늘(3일) 넷플릭스 공개",
-     "url": "https://www.starnewskorea.com/star/2026/12/03/2026120318382942387",
-     "source": "스타뉴스"
+     "title": "[단독] \"병역특례 아시안게임 제외, 올림픽 3위 이상 유지\"‥개편 권고",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "‘경주기행’ 김미조 감독, 여성 영화인축제 이어 청룡영화상 수상",
-     "url": "https://www.newsbrite.net/news/articleView.html?idxno=201812",
-     "source": "뉴스브라이트"
+     "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203214633tRd",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "고양 소노 대 서울 sk",
-   "traffic": "1000+",
-   "when": "12월 03일 19:00",
+   "kw": "상무지구",
+   "traffic": "100+",
+   "when": "12월 03일 21:10",
    "news": [
     {
-     "title": "'휴식 끝, 열전 어게인'재개하는 KBL리그 시작부터 관심 쏠쏠…치열한 선두-중위권 경쟁팀 '동상이몽' 매치 속출",
-     "url": "https://www.chosun.com/sports/basketball/2026/12/03/GQYDKNJTHEZDMZRXG5QTEMZSMI/",
-     "source": "조선일보"
+     "title": "[무잇슈] \"올해 뚫릴 예정이였지만\"···상무지구-첨단산단 도로 2년 연장",
+     "url": "https://m.mdilbo.com/detail/761123",
+     "source": "무등일보"
     },
     {
-     "title": "프로 데뷔도 전에 태극마크부터 단 ‘전체 1순위’…이동근, 이제 KBL 무대로",
-     "url": "https://sports.khan.co.kr/article/202612031410003",
-     "source": "스포츠경향"
+     "title": "오늘의 포토〉 상무~첨단 도로 개설사업 2년 연장",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089771",
+     "source": "진일보 | 전남일보"
     }
    ]
   },
   {
-   "kw": "창원 lg 대 안양 정관장",
-   "traffic": "500+",
-   "when": "12월 03일 19:00",
-   "news": [
-    {
-     "title": "'부상 병동' 한숨 내쉰 조상현 LG 감독 \"휴식기에도 회복 실패... 8명서 훈련했다\" [창원 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/03/2026120317340999613",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[사진] 양홍석, 수비 숲을 뚫고 골밑슛",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/GRRTEZRUMNQTOOBRGQ2TOYZZMM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "agf",
-   "traffic": "1000+",
-   "when": "12월 03일 19:00",
-   "news": [
-    {
-     "title": "Smilegate Hope Studio to Hold Charity Event for Underfed Children at AGF 2026",
-     "url": "https://www.invenglobal.com/articles/29448/smilegate-hope-studio-to-hold-charity-event-for-underfed-children-at-agf-2026",
-     "source": "Inven Global"
-    },
-    {
-     "title": "[AGF 26] Smilegate Hope Studio announces donation event for children facing food insecurity",
-     "url": "https://www.gamemeca.com/en/mv.php?gid=1784722",
-     "source": "게임메카"
-    }
-   ]
-  },
-  {
-   "kw": "비트코인",
+   "kw": "한준호",
    "traffic": "2000+",
-   "when": "12월 03일 18:50",
+   "when": "12월 03일 21:00",
    "news": [
     {
-     "title": "앤스로픽 AI가 '양자내성 암호' 흔들었다…비트코인 '종말론' 확산",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02601046645674912&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "‘연대 졸업’ 기재 한준호 “편입전 원광보건대 졸업”…학력자료 누락 사과",
+     "url": "https://www.donga.com/news/Politics/article/all/20261203/135139775/1",
+     "source": "동아일보"
     },
     {
-     "title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261203192900009",
+     "title": "한준호 “연세대 편입 전, 원광보건대 졸업 학력 누락”···청문회 앞두고 사과",
+     "url": "https://weekly.khan.co.kr/article/202612031811001",
+     "source": "주간경향"
+    }
+   ]
+  },
+  {
+   "kw": "인수 합병",
+   "traffic": "200+",
+   "when": "12월 03일 21:00",
+   "news": [
+    {
+     "title": "두 가지 인수합병 통제 메커니즘은 상호 작용이 부족하여 기업들이 거래 과정에서 어려움을 겪는다.",
+     "url": "https://www.vietnam.vn/ko/hai-co-che-kiem-soat-m-a-con-thieu-lien-thong-doanh-nghiep-gap-kho-khi-giao-dich",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "팟닷은 2026년 베트남 M&A 포럼에서 뛰어난 M&A 전략과 거래 성과를 인정받아 수상의 영예를 안았습니다.",
+     "url": "https://www.vietnam.vn/ko/phat-dat-duoc-vinh-danh-ve-chien-luoc-va-thuong-vu-m-a-tieu-bieu-tai-dien-dan-m-a-viet-nam-2026",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "정성숙",
+   "traffic": "100+",
+   "when": "12월 03일 21:00",
+   "news": [
+    {
+     "title": "“감사한 마음만큼은 남기고파”…정성숙 감독 사퇴에 입장문 낸 女유도팀[강홍구의 휘슬]",
+     "url": "https://www.donga.com/news/Sports/article/all/20261203/135135110/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "유도대표팀 지도자 재정비…정성숙 감독 물러나고 박다솔 합류",
+     "url": "https://www.yna.co.kr/view/AKR20261202165100007",
      "source": "연합뉴스"
     }
    ]
   },
   {
-   "kw": "서인영",
-   "traffic": "500+",
-   "when": "12월 03일 18:50",
+   "kw": "프놈펜 크라운 fc 대 강원",
+   "traffic": "2000+",
+   "when": "12월 03일 20:40",
+   "news": []
+  },
+  {
+   "kw": "3기 신도시",
+   "traffic": "200+",
+   "when": "12월 03일 20:40",
    "news": [
     {
-     "title": "서인영, 2000만원 드레스 입다가 터져...\"사고야, 사고\" 비명",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120306240928524",
-     "source": "머니투데이"
+     "title": "3기 신도시 분양 성적 극과 극…철도교통망에 희비 갈려",
+     "url": "https://www.newsis.com/view/NISX20261202_0003893182",
+     "source": "뉴시스"
     },
     {
-     "title": "서인영 몸 본 필라테스 원장 \"완전 콜라병…비율 끝장\"",
-     "url": "https://www.newsis.com/view/NISX20261202_0003893294",
-     "source": "뉴시스"
+     "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
+     "url": "https://www.hani.co.kr/arti/economy/property/1290198.html",
+     "source": "한겨레"
     }
    ]
   },
   {
-   "kw": "빗썸",
-   "traffic": "100+",
-   "when": "12월 03일 18:50",
+   "kw": "음악",
+   "traffic": "2000+",
+   "when": "12월 03일 20:40",
    "news": [
     {
-     "title": "빗썸, 전사 AI 내재화 속도…‘AI-Native 기업’ 도약 본격화",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375669",
-     "source": "전기신문"
+     "title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/",
+     "source": "조선일보"
     },
     {
-     "title": "빗썸, 내년 '1인 1 AI 에이전트' 시대 연다…일하는 방식부터 거래 환경까지 혁신",
-     "url": "https://www.newsis.com/view/NISX20261203_0003893565",
-     "source": "뉴시스"
+     "title": "‘이야기와 응답도 결국 사람의 몫’…AI 노래 ‘음방 1위’ 머무르 제작자",
+     "url": "https://www.hani.co.kr/arti/culture/music/1290180.html",
+     "source": "한겨레"
     }
    ]
   }
