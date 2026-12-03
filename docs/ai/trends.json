@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 02:22",
+ "updated": "2026-12-04 03:23",
  "items": [
   {
    "kw": "젠슨황 청문회",
@@ -7,14 +7,14 @@
    "when": "12월 03일 23:50",
    "news": [
     {
-     "title": "젠슨 황 \"엔비디아의 지정학적 위상 제대로 몰랐다\"",
-     "url": "https://www.chosun.com/international/international_general/2026/12/04/VUDVRI35CJGKXCCODCTDCU2BKA/",
+     "title": "한국선 의원들 공방만 몇 시간... 젠슨 황 청문회로 본 美 국회",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/UX7CNWK7VZFWFOFEA5KXJGVAZU/",
      "source": "조선일보"
     },
     {
-     "title": "잠시 뒤 젠슨 황 공개 청문회...젠슨 황, 사흘 연속 의회 출석",
-     "url": "https://www.ytn.co.kr/_ln/0104_202612032353431113",
-     "source": "YTN"
+     "title": "젠슨 황, 엔비디아 반도체 中밀수 인정…\"추적 신기술 도입\"(종합)",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895233",
+     "source": "뉴시스"
     }
    ]
   },
@@ -70,6 +70,23 @@
    ]
   },
   {
+   "kw": "금새록",
+   "traffic": "100+",
+   "when": "12월 03일 22:10",
+   "news": [
+    {
+     "title": "설인아, 대상포진에도 드라마 스케줄→쇼트트랙 훈련 강행",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6375596",
+     "source": "뉴스1"
+    },
+    {
+     "title": "'집순이' 연우, 쇼트트랙 실력 급성장…김동현 \"국대 선수 같다\" (무쇠소녀단3)",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526898",
+     "source": "iMBC 연예"
+    }
+   ]
+  },
+  {
    "kw": "이기인",
    "traffic": "200+",
    "when": "12월 03일 22:00",
@@ -87,23 +104,6 @@
    ]
   },
   {
-   "kw": "양자내성암호",
-   "traffic": "100+",
-   "when": "12월 03일 21:50",
-   "news": [
-    {
-     "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147740",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "양자컴퓨팅주 동반 랠리…美 정부 사이버 보안 위험 경고",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01105366645675240",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
    "kw": "금융 포용",
    "traffic": "500+",
    "when": "12월 03일 21:20",
@@ -114,9 +114,9 @@
      "source": "매일경제"
     },
     {
-     "title": "[기자의 눈] 법정최고금리 상한 20%, 취약차주 보호 방편 맞나",
-     "url": "https://m.ekn.kr/view.php?key=20261202023207711",
-     "source": "에너지경제신문"
+     "title": "정부, 6000억 규모 저금리 서민금융 '민생지킴대출' 내년 초 출시 가닥",
+     "url": "https://www.etnews.com/20261202000108",
+     "source": "전자신문"
     }
    ]
   },
@@ -126,31 +126,31 @@
    "when": "12월 03일 21:10",
    "news": [
     {
-     "title": "구미 금오산에 ‘하늘다리’ 열렸다",
-     "url": "https://san.chosun.com/news/articleView.html?idxno=26367",
-     "source": "월간산"
-    },
-    {
      "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
      "url": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/",
+     "source": "여행레저신문"
+    },
+    {
+     "title": "구미 금오산 하늘다리 개통…18억 원 들여 끊어진 등산로 잇다",
+     "url": "https://thetravelnews.co.kr/2026/11/gumi-geumosan-skybridge-walking-trail/",
      "source": "여행레저신문"
     }
    ]
   },
   {
    "kw": "상무지구",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 03일 21:10",
    "news": [
     {
-     "title": "[무잇슈] \"올해 뚫릴 예정이였지만\"···상무지구-첨단산단 도로 2년 연장",
-     "url": "https://m.mdilbo.com/detail/761123",
+     "title": "상무지구~첨단산단 도로사업 기간 2년 연장···2028년 말까지",
+     "url": "https://mdilbo.com/detail/761099",
      "source": "무등일보"
     },
     {
-     "title": "오늘의 포토〉 상무~첨단 도로 개설사업 2년 연장",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089771",
-     "source": "진일보 | 전남일보"
+     "title": "쓰레기에 발목 잡힌 상무~첨단 도로… 1공구 준공 22개월 지연",
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=33262",
+     "source": "한국신용신문"
     }
    ]
   },
