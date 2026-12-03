@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-03 17:23",
+ "updated": "2026-12-03 18:23",
  "items": [
   {
-   "kw": "김상욱",
-   "traffic": "1000+",
-   "when": "12월 03일 16:20",
+   "kw": "신인감독 김연경 2",
+   "traffic": "200+",
+   "when": "12월 03일 17:00",
    "news": [
     {
-     "title": "울산시민행동 \"김상욱 시장에 대한 정치적 공세 이제 그만\"",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290970",
-     "source": "OhmyNews"
+     "title": "Kim Yeon-koung’s Wonderdogs face V League powerhouse Hyundai Engineering & Construction",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/03/GXO7HZTHMRGCVDNRRJC7LVLWK4/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "선거법 부담 턴 김상욱 \"본분에 집중\"…시민사회 \"초당적 협력\" 촉구",
-     "url": "https://www.news1.kr/local/ulsan/6375301",
-     "source": "뉴스1"
+     "title": "'신인감독 김연경2' 첫 해외 원정서 4연승…화제성·시청률 모두 정상",
+     "url": "https://m.imbc.com/enews/view/526565",
+     "source": "MBC"
     }
    ]
   },
   {
-   "kw": "홍서범",
+   "kw": "rsa",
+   "traffic": "200+",
+   "when": "12월 03일 17:00",
+   "news": [
+    {
+     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "source": "National Security Agency (NSA) (.gov)"
+    },
+    {
+     "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "lg tv 사업부 매각",
    "traffic": "2000+",
-   "when": "12월 03일 15:40",
+   "when": "12월 03일 16:50",
    "news": [
     {
-     "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154",
-     "source": "머니투데이"
-    },
-    {
-     "title": "“상가 임대 안 돼 딸에게 맡겼는데 결국…” 김구라가 전한 홍서범 일산 상권 잔혹사!",
-     "url": "https://www.sportsseoul.com/news/read/1654169",
-     "source": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "kw": "lg 전자 tv 매각",
-   "traffic": "1000+",
-   "when": "12월 03일 15:40",
-   "news": [
-    {
-     "title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
+     "title": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
      "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921",
      "source": "머니투데이"
     },
@@ -53,8 +53,76 @@
    ]
   },
   {
-   "kw": "비트코인 시세",
+   "kw": "항소",
+   "traffic": "5000+",
+   "when": "12월 03일 16:30",
+   "news": [
+    {
+     "title": "‘대장동 항소포기’ 비판하다 강등된 정유미, 2심도 인사취소 판결",
+     "url": "https://www.donga.com/news/Society/article/all/20261203/135137279/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘대장동 항소 포기’ 비판한 정유미 검사…‘부당 인사’ 소송 2심도 승소",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290406.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "김상욱",
+   "traffic": "5000+",
+   "when": "12월 03일 16:20",
+   "news": [
+    {
+     "title": "‘조희대 탄핵 반대’ 김상욱 “민주, 정계은퇴 정도 책임질 각오로 신중해야”",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1290309.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "김상욱 “민주당, 조희대 탄핵 실패하면 정계 은퇴할 각오로 추진해야”",
+     "url": "https://ichannela.com/news/detail/000000562837.do",
+     "source": "채널A"
+    }
+   ]
+  },
+  {
+   "kw": "박용택",
    "traffic": "200+",
+   "when": "12월 03일 16:10",
+   "news": [
+    {
+     "title": "‘존경 받는 선배’와 ‘아는 형님’의 차이 [김대호의 야구생각]",
+     "url": "https://news.tf.co.kr/read/column/2396270.htm",
+     "source": "더팩트"
+    },
+    {
+     "title": "‘자선 행사’도 아닌 ‘예능 프로그램’에 골절 부상 선수까지 참가하다니…롯데팬 단단히 뿔났다",
+     "url": "https://www.chosun.com/sports/baseball/2026/11/30/GM4WKNBUGMYTQYTEMM2DCYZSGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "홍서범",
+   "traffic": "2000+",
+   "when": "12월 03일 15:40",
+   "news": [
+    {
+     "title": "'아들 외도 구설' 홍서범, 딸 가게 폐업…\"일산 부동산 손실\"",
+     "url": "https://www.newsis.com/view/NISX20261203_0003894295",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "비트코인 시세",
+   "traffic": "500+",
    "when": "12월 03일 15:40",
    "news": [
     {
@@ -70,23 +138,6 @@
    ]
   },
   {
-   "kw": "고속철도",
-   "traffic": "100+",
-   "when": "12월 03일 15:40",
-   "news": [
-    {
-     "title": "라오스 ‘빚더미 철도’ 본 베트남의 손절… 중국 일대일로 남진 막혔다",
-     "url": "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "베트남 첫번째 고속철 밑그림 한국이 짠다",
-     "url": "https://www.mk.co.kr/news/society/12224196",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
    "kw": "태권도",
    "traffic": "200+",
    "when": "12월 03일 15:30",
@@ -97,9 +148,9 @@
      "source": "YTN"
     },
     {
-     "title": "태권도, 결국 유네스코 인류무형문화유산 북한 단독 등재",
-     "url": "https://news.jtbc.co.kr/article/NB12331153",
-     "source": "JTBC"
+     "title": "태권도, 北 인류무형유산 됐다... 공동 등재 결국 무산",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/RNRM6RAY6ZHVNNYFE34DP3VKOY/",
+     "source": "조선일보"
     }
    ]
   },
@@ -114,49 +165,9 @@
      "source": "동아일보"
     },
     {
-     "title": "이마트는 합치고 롯데는 나누고…'유통 맞수'의 다른 선택",
-     "url": "https://zdnet.co.kr/view/?no=20261201161201",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘",
-   "traffic": "200+",
-   "when": "12월 03일 15:20",
-   "news": []
-  },
-  {
-   "kw": "최형우",
-   "traffic": "200+",
-   "when": "12월 03일 15:20",
-   "news": [
-    {
-     "title": "'이럴수가' 12년 만에 우승했는데 왕조 꿈 물거품되나…'300억썰까지' 삼성, '구원 듀오' 지킬 수 있을까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/03/MJRWKNJQG5SDCMRUGU3TENZQGA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘구원 듀오’ 잔류에 사활 거는 삼성, ‘금돼지’ 최형우도 제안했다 “두번째 우승 반지 끼게 해줄게”",
-     "url": "https://sports.khan.co.kr/article/202612021459003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "아동수당",
-   "traffic": "500+",
-   "when": "12월 03일 15:10",
-   "news": [
-    {
-     "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026120307322552250",
-     "source": "부산일보"
-    },
-    {
-     "title": "복지부 내년 예산 153조원…올해보다 11.5%↑",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729447",
-     "source": "KBS 뉴스"
+     "title": "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202029700030",
+     "source": "연합뉴스"
     }
    ]
   }
