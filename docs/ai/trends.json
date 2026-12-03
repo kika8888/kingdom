@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-03 18:23",
+ "updated": "2026-12-03 19:23",
  "items": [
   {
-   "kw": "신인감독 김연경 2",
+   "kw": "한우",
    "traffic": "200+",
+   "when": "12월 03일 18:00",
+   "news": [
+    {
+     "title": "입사 지원한 ‘동거인 딸’에 만점 준 기관장…책임 못 묻는다는 정부",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8727949",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "채용 특혜 논란에…민경천 한우자조금관리위원장 사의",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876192",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "홈플러스",
+   "traffic": "1000+",
+   "when": "12월 03일 17:50",
+   "news": [
+    {
+     "title": "홈플러스 점포 4곳 또 휴점…영업 재개 불투명",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727829",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "홈플러스, 이달 M&A 실사 전망…가격차·자금력에 성사 '미지수'",
+     "url": "https://stock.mk.co.kr/news/view/1210848",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "신인감독 김연경 2",
+   "traffic": "500+",
    "when": "12월 03일 17:00",
    "news": [
     {
@@ -20,7 +54,7 @@
   },
   {
    "kw": "rsa",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 03일 17:00",
    "news": [
     {
@@ -29,9 +63,9 @@
      "source": "National Security Agency (NSA) (.gov)"
     },
     {
-     "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-     "source": "The Guardian"
+     "title": "'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances",
+     "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+     "source": "Reuters"
     }
    ]
   },
@@ -80,15 +114,21 @@
      "source": "한겨레"
     },
     {
-     "title": "김상욱 “민주당, 조희대 탄핵 실패하면 정계 은퇴할 각오로 추진해야”",
-     "url": "https://ichannela.com/news/detail/000000562837.do",
-     "source": "채널A"
+     "title": "조희대 자질 비판한 김상욱 울산시장, 민주당에 '정계 은퇴' 각오 주문",
+     "url": "https://www.pressian.com/pages/articles/2026120317274875820",
+     "source": "프레시안"
     }
    ]
   },
   {
+   "kw": "롯데손해보험",
+   "traffic": "100+",
+   "when": "12월 03일 16:20",
+   "news": []
+  },
+  {
    "kw": "박용택",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 03일 16:10",
    "news": [
     {
@@ -105,7 +145,7 @@
   },
   {
    "kw": "홍서범",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 03일 15:40",
    "news": [
     {
@@ -117,57 +157,6 @@
      "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
      "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "비트코인 시세",
-   "traffic": "500+",
-   "when": "12월 03일 15:40",
-   "news": [
-    {
-     "title": "비트코인, 6만달러 붕괴…한 달 새 23% 넘게 하락",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=849545",
-     "source": "제민일보"
-    },
-    {
-     "title": "美 고용 둔화에 가상자산 약세… 비트코인 0.67% 하락",
-     "url": "https://biz.chosun.com/stock/finance/2026/12/03/FUGYYGZ3NJBJFCAMUPUDFZJW4U/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "태권도",
-   "traffic": "200+",
-   "when": "12월 03일 15:30",
-   "news": [
-    {
-     "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란",
-     "url": "https://www.ytn.co.kr/_ln/0106_202612031255584220",
-     "source": "YTN"
-    },
-    {
-     "title": "태권도, 北 인류무형유산 됐다... 공동 등재 결국 무산",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/RNRM6RAY6ZHVNNYFE34DP3VKOY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "정용진",
-   "traffic": "200+",
-   "when": "12월 03일 15:20",
-   "news": [
-    {
-     "title": "문 닫은 홈플러스, 내일부터 점포당 5명만 남긴다…최소 운영체제 돌입",
-     "url": "https://www.donga.com/news/Economy/article/all/20261203/135136218/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202029700030",
-     "source": "연합뉴스"
     }
    ]
   }
