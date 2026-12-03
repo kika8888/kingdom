@@ -1,20 +1,37 @@
 {
- "updated": "2026-12-03 23:23",
+ "updated": "2026-12-04 00:23",
  "items": [
   {
+   "kw": "최요삼",
+   "traffic": "500+",
+   "when": "12월 03일 22:30",
+   "news": [
+    {
+     "title": "승리의 순간 쓰러진 복서 최요삼X등굣길 사고 18세 소녀…'꼬꼬무', 두 가족의 데칼코마니 운명",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876693",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "'꼬꼬무', 복싱 챔피언과 한 여고생에게 닥친 비극…두 가족의 어려운 결정",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120317377237474",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "acl two",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 03일 22:20",
    "news": [
     {
-     "title": "FC Seoul Advances to ACL2 Knockout Stage After Turnaround",
-     "url": "https://www.chosun.com/english/sports-en/2026/12/02/777TMV3YPFDWDNII47FV5EURBY/",
-     "source": "조선일보"
+     "title": "Tolic salutes perfect Persib",
+     "url": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/tolic-salutes-perfect-persib",
+     "source": "The AFC"
     },
     {
-     "title": "Australia's Melbourne Victory Football Club Misses Out on Round of 16 After Losing Out to Seoul; Coach Says, “We Were Just One Goal Short” [MK Sangam]",
-     "url": "https://www.mk.co.kr/en/sports/12224454",
-     "source": "매일경제"
+     "title": "Today's ACL 2 Schedule, Latest Standings, and Persib Bandung's Chance for a Perfect Record",
+     "url": "https://aktualita.co/en/sports/persib-bandung-acl-2-schedule-standings",
+     "source": "Aktualita.co"
     }
    ]
   },
@@ -37,7 +54,7 @@
   },
   {
    "kw": "이기인",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 03일 22:00",
    "news": [
     {
@@ -71,7 +88,7 @@
   },
   {
    "kw": "금융 포용",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 03일 21:20",
    "news": [
     {
@@ -93,7 +110,7 @@
    "news": [
     {
      "title": "구미 금오산에 ‘하늘다리’ 열렸다",
-     "url": "https://san.chosun.com/news/articleView.html?idxno=26367",
+     "url": "http://san.chosun.com/news/articleView.html?idxno=26367",
      "source": "월간산"
     },
     {
@@ -138,36 +155,19 @@
    ]
   },
   {
-   "kw": "한준호",
-   "traffic": "5000+",
-   "when": "12월 03일 21:00",
+   "kw": "홍신애",
+   "traffic": "100+",
+   "when": "12월 03일 21:10",
    "news": [
     {
-     "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/03/OI5BYSLHHBHKZGXCUA3PTG3GVU/",
-     "source": "조선일보"
+     "title": "요리연구가 홍신애, 암 투병 근황…\"난 자랑스러운 생존자\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120309213490513",
+     "source": "머니투데이"
     },
     {
-     "title": "‘연대 졸업’ 기재 한준호 “편입전 원광보건대 졸업”…학력자료 누락 사과",
-     "url": "https://www.donga.com/news/Politics/article/all/20261203/135139775/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "인수 합병",
-   "traffic": "500+",
-   "when": "12월 03일 21:00",
-   "news": [
-    {
-     "title": "두 가지 인수합병 통제 메커니즘은 상호 작용이 부족하여 기업들이 거래 과정에서 어려움을 겪는다.",
-     "url": "https://www.vietnam.vn/ko/hai-co-che-kiem-soat-m-a-con-thieu-lien-thong-doanh-nghiep-gap-kho-khi-giao-dich",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "실질적인 현금 흐름의 시대.",
-     "url": "https://www.vietnam.vn/ko/thoi-cua-dong-tien-thuc",
-     "source": "Vietnam.vn"
+     "title": "’수요미식회’ 홍신애, 암 투병 근황…“나는 자랑스러운 암 생존자“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203100426My6",
+     "source": "연합뉴스TV"
     }
    ]
   }
