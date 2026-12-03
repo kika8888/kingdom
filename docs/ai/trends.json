@@ -1,15 +1,111 @@
 {
- "updated": "2026-12-03 16:23",
+ "updated": "2026-12-03 17:23",
  "items": [
   {
-   "kw": "엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘",
+   "kw": "김상욱",
+   "traffic": "1000+",
+   "when": "12월 03일 16:20",
+   "news": [
+    {
+     "title": "울산시민행동 \"김상욱 시장에 대한 정치적 공세 이제 그만\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290970",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "선거법 부담 턴 김상욱 \"본분에 집중\"…시민사회 \"초당적 협력\" 촉구",
+     "url": "https://www.news1.kr/local/ulsan/6375301",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "홍서범",
+   "traffic": "2000+",
+   "when": "12월 03일 15:40",
+   "news": [
+    {
+     "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154",
+     "source": "머니투데이"
+    },
+    {
+     "title": "“상가 임대 안 돼 딸에게 맡겼는데 결국…” 김구라가 전한 홍서범 일산 상권 잔혹사!",
+     "url": "https://www.sportsseoul.com/news/read/1654169",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
+   "kw": "lg 전자 tv 매각",
+   "traffic": "1000+",
+   "when": "12월 03일 15:40",
+   "news": [
+    {
+     "title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
+     "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921",
+     "source": "머니투데이"
+    },
+    {
+     "title": "LG전자, 中 BOE와 TV사업 매각 협상설에 \"사실무근\"",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314759",
+     "source": "FETV"
+    }
+   ]
+  },
+  {
+   "kw": "비트코인 시세",
    "traffic": "200+",
-   "when": "12월 03일 15:20",
-   "news": []
+   "when": "12월 03일 15:40",
+   "news": [
+    {
+     "title": "비트코인, 6만달러 붕괴…한 달 새 23% 넘게 하락",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=849545",
+     "source": "제민일보"
+    },
+    {
+     "title": "美 고용 둔화에 가상자산 약세… 비트코인 0.67% 하락",
+     "url": "https://biz.chosun.com/stock/finance/2026/12/03/FUGYYGZ3NJBJFCAMUPUDFZJW4U/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "고속철도",
+   "traffic": "100+",
+   "when": "12월 03일 15:40",
+   "news": [
+    {
+     "title": "라오스 ‘빚더미 철도’ 본 베트남의 손절… 중국 일대일로 남진 막혔다",
+     "url": "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "베트남 첫번째 고속철 밑그림 한국이 짠다",
+     "url": "https://www.mk.co.kr/news/society/12224196",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "태권도",
+   "traffic": "200+",
+   "when": "12월 03일 15:30",
+   "news": [
+    {
+     "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란",
+     "url": "https://www.ytn.co.kr/_ln/0106_202612031255584220",
+     "source": "YTN"
+    },
+    {
+     "title": "태권도, 결국 유네스코 인류무형문화유산 북한 단독 등재",
+     "url": "https://news.jtbc.co.kr/article/NB12331153",
+     "source": "JTBC"
+    }
+   ]
   },
   {
    "kw": "정용진",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 03일 15:20",
    "news": [
     {
@@ -25,6 +121,12 @@
    ]
   },
   {
+   "kw": "엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘",
+   "traffic": "200+",
+   "when": "12월 03일 15:20",
+   "news": []
+  },
+  {
    "kw": "최형우",
    "traffic": "200+",
    "when": "12월 03일 15:20",
@@ -35,9 +137,9 @@
      "source": "조선일보"
     },
     {
-     "title": "\"자욱아… 태인아… 보고 있겠지?\" 박진만 감독의 절절한 외침, 구자욱 어떤 대답 남겼나",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023316",
-     "source": "SPOTV NEWS"
+     "title": "‘구원 듀오’ 잔류에 사활 거는 삼성, ‘금돼지’ 최형우도 제안했다 “두번째 우승 반지 끼게 해줄게”",
+     "url": "https://sports.khan.co.kr/article/202612021459003",
+     "source": "스포츠경향"
     }
    ]
   },
@@ -52,111 +154,9 @@
      "source": "부산일보"
     },
     {
-     "title": "출생 초기 ‘몰아주기’, 내년부터 아동기 ‘나눠주기’로 바뀐다",
-     "url": "https://www.hani.co.kr/arti/society/rights/1290387.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "오정태",
-   "traffic": "2000+",
-   "when": "12월 03일 15:00",
-   "news": [
-    {
-     "title": "\"유난이라 생각했는데\"… 오정태, 딸 카이스트 조기 입학에 미소",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310413722903",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'졸리면 책상 바꿨다'…오정태 딸, 카이스트 조기입학 비결",
-     "url": "https://www.hankyung.com/article/202612037174H",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "홍명보",
-   "traffic": "2000+",
-   "when": "12월 03일 14:50",
-   "news": [
-    {
-     "title": "관심 초집중… 홍명보 감독 ‘여기로’ 복귀할 수 있다는 가능성이 제기됐다",
-     "url": "https://www.wikitree.co.kr/articles/1180002",
-     "source": "위키트리"
-    },
-    {
-     "title": "홍명보 감독, 일본에서 부활하나!...\"월드컵 탈락의 희생양, 한국보다 J리그 복귀 가능성 있어\"",
-     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553752289",
-     "source": "스포탈코리아"
-    }
-   ]
-  },
-  {
-   "kw": "로펌",
-   "traffic": "500+",
-   "when": "12월 03일 14:50",
-   "news": [
-    {
-     "title": "대형로펌대표가… ‘반도체 기술유출 가담’ 충격",
-     "url": "https://www.munhwa.com/article/11636025",
-     "source": "문화일보"
-    },
-    {
-     "title": "‘삼성 자회사 반도체 기술 유출’ 가담한 로펌 대표변호사 구속",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230483",
-     "source": "법률신문"
-    }
-   ]
-  },
-  {
-   "kw": "육아",
-   "traffic": "1000+",
-   "when": "12월 03일 14:40",
-   "news": [
-    {
-     "title": "부가부, 미혼모·한부모 가정에 2년 연속 육아용품 기부",
-     "url": "https://fashionbiz.co.kr/article/231561",
-     "source": "패션비즈"
-    },
-    {
-     "title": "부가부, 미혼모 보호시설에 2000만원 상당 육아용품 기부",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2026517",
-     "source": "매일일보"
-    }
-   ]
-  },
-  {
-   "kw": "자동차산업",
-   "traffic": "1000+",
-   "when": "12월 03일 14:40",
-   "news": [
-    {
-     "title": "안방서 절반도 못 채운 국산 전기차‥가격 경쟁력 높일까",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870448_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "(설명자료)전기차 국내생산세액공제 공제액은 현재 검토 중으로, 결정된 바 없습니다",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977114",
-     "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "노시환 계약",
-   "traffic": "500+",
-   "when": "12월 03일 14:40",
-   "news": [
-    {
-     "title": "‘307억 거포’ 노시환, 메이저리거 꿈 좌절…MLB는 직장폐쇄 돌입",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728694",
+     "title": "복지부 내년 예산 153조원…올해보다 11.5%↑",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729447",
      "source": "KBS 뉴스"
-    },
-    {
-     "title": "노시환의 빅리그 도전, 왜 불발됐나…‘홈런’ 외 한 방 부족 [이창섭의 MLB와이드]",
-     "url": "https://www.hani.co.kr/arti/sports/baseball/1290183.html",
-     "source": "한겨레"
     }
    ]
   }
