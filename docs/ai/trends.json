@@ -1,26 +1,60 @@
 {
- "updated": "2026-12-03 14:23",
+ "updated": "2026-12-03 15:23",
  "items": [
   {
-   "kw": "엔씨다이노스",
-   "traffic": "200+",
-   "when": "12월 03일 13:20",
+   "kw": "피클",
+   "traffic": "1000+",
+   "when": "12월 03일 14:10",
    "news": [
     {
-     "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147734",
-     "source": "보안뉴스"
+     "title": "\"치킨 한 마리 1만3000원에 주문했어요\"…쿠팡이 긴장한 이유 [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612023674i",
+     "source": "한국경제"
     },
     {
-     "title": "NC다이노스 홈피서 회원 개인정보 유출",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894318",
-     "source": "뉴시스"
+     "title": "피클, 국내 AI 앱 신규 설치 3위…제미나이 제쳤다",
+     "url": "https://www.khan.co.kr/article/202612030722001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "태풍",
+   "traffic": "200+",
+   "when": "12월 03일 14:10",
+   "news": [
+    {
+     "title": "‘우랄 블로킹’에 ‘태풍’까지…올가을 요동쳤다",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729292",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "올해 제주 가을 역대 세 번째로 기온 높고 비 잦았다",
+     "url": "https://app.ihalla.com/article.php?aid=1796276796793555044",
+     "source": "한라일보"
+    }
+   ]
+  },
+  {
+   "kw": "롯데시네마",
+   "traffic": "500+",
+   "when": "12월 03일 13:40",
+   "news": [
+    {
+     "title": "롯데시네마 가자…하비에르 바르뎀 ‘노인을 위한 나라는 없다’ 9일 재개봉",
+     "url": "https://www.sportsworldi.com/newsView/20261202510624",
+     "source": "스포츠월드"
+    },
+    {
+     "title": "재개봉 '노인을 위한 나라는 없다' 메인 포스터·예고편 공개",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612020154",
+     "source": "bnt뉴스"
     }
    ]
   },
   {
    "kw": "디에이치 반포124",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 03일 13:20",
    "news": [
     {
@@ -36,25 +70,42 @@
    ]
   },
   {
+   "kw": "엔씨다이노스",
+   "traffic": "200+",
+   "when": "12월 03일 13:20",
+   "news": [
+    {
+     "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147734",
+     "source": "보안뉴스"
+    },
+    {
+     "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612030014",
+     "source": "서울경제TV"
+    }
+   ]
+  },
+  {
    "kw": "n서울타워",
-   "traffic": "2000+",
+   "traffic": "10000+",
    "when": "12월 03일 13:10",
    "news": [
+    {
+     "title": "\"서울에 혼문 열린 거 아냐?\"…남산타워 검은 자국 정체는",
+     "url": "https://www.mt.co.kr/society/2026/12/03/2026120314022229747",
+     "source": "머니투데이"
+    },
     {
      "title": "남산타워 옆구리가 터졌다?…정체 알고 보니 [소셜픽]",
      "url": "https://news.jtbc.co.kr/article/NB12331074",
      "source": "JTBC"
-    },
-    {
-     "title": "\"남산타워 옆구리가 왜 그래?\" 사진에 술렁…알고보니",
-     "url": "https://tv.edaily.co.kr/News/NewsRead?NewsId=02817526645674912&Kind=257",
-     "source": "이데일리TV"
     }
    ]
   },
   {
    "kw": "배기성",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 03일 13:10",
    "news": [
     {
@@ -71,18 +122,18 @@
   },
   {
    "kw": "김성태",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 03일 13:00",
    "news": [
     {
-     "title": "대법 “김성태 ‘대북송금 뇌물’ 이중기소 아냐”…1심 다시",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290340.html",
-     "source": "한겨레"
+     "title": "대법, 김성태 ’대북송금 뇌물’ 공소기각 파기…1심 다시",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203113419V3O",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "대법 \"김성태 대북송금 뇌물 혐의 이중기소 아냐\"…1심 재판 다시 받는다",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60372",
-     "source": "주간조선"
+     "title": "국힘 “대북송금 이중기소 아님 확정한 대법…李대통령, 죄 없다면 떳떳이 재판받아야”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261203/135137644/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -92,14 +143,14 @@
    "when": "12월 03일 13:00",
    "news": [
     {
-     "title": "San Jose Earthquakes, Houston Dynamo brace for dramatic series finale",
-     "url": "https://www.mlssoccer.com/news/san-jose-houston-brace-for-dramatic-series-finale",
-     "source": "MLSsoccer.com"
+     "title": "New dad Judd, Bouda propel Quakes past Houston, into West semifinals",
+     "url": "https://www.mercurynews.com/2026/12/02/san-jose-earthquakes-houston-dynamo-final-score-mls-playoffs-game-3/",
+     "source": "The Mercury News"
     },
     {
-     "title": "You can watch San Jose Quakes vs. Houston Dynamo Game 3 for free tonight - Here’s how",
-     "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-san-jose-quakes-vs-houston-dynamo-game-3-for-free-tonight-heres-how.html",
-     "source": "OregonLive.com"
+     "title": "Earthquakes past Dynamo to set up semifinal clash with top-seeded Whitecaps",
+     "url": "https://abc7news.com/post/earthquakes-past-dynamo-set-semifinal-clash-top-seeded-whitecaps/20112659/",
+     "source": "ABC7 Bay Area"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "\"기를 좀 죽여야\"…장영란 놀라게 한 용산 '고급 주택', 변기 옆 에르메스 ('A급')",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/GIZDAOBQMEYWINRSGVRDKZLBGA/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "김혜윤",
-   "traffic": "2000+",
-   "when": "12월 03일 12:40",
-   "news": [
-    {
-     "title": "“돈 냈는데 한 달간 메시지 0건”…김혜윤, 소통 부족 논란 속 유료 서비스 종료",
-     "url": "https://www.mk.co.kr/news/hot-issues/12224847",
-     "source": "매일경제"
-    },
-    {
-     "title": "김혜윤, 팬들 불만에 결국 ‘월 5000원 유료 소통’ 종료",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261203/135135770/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "손흥민",
-   "traffic": "10000+",
-   "when": "12월 03일 12:40",
-   "news": [
-    {
-     "title": "손흥민 골 침묵 LAFC, PO 3차전서 0대1 패배...MLS 시즌 마감",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/03/4IMJVGS3DZHJLLUNZOQNOEXE7A/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'손흥민 침묵' LAFC, 세인트루이스에 0-1 패배…MLS컵 탈락",
-     "url": "https://www.yna.co.kr/view/AKR20261203103000007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "정국",
-   "traffic": "100+",
-   "when": "12월 03일 12:40",
-   "news": [
-    {
-     "title": "코드 쿤스트, 오늘 정규 6집 '프랭크스타'…BTS 정국 피처링",
-     "url": "https://www.yna.co.kr/view/AKR20261203045800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "BTS 정국·DPR IAN과 손잡았다…코드 쿤스트, 새 정규 'Prankstar'",
-     "url": "https://www.etnews.com/20261203000075",
-     "source": "전자신문"
     }
    ]
   }
