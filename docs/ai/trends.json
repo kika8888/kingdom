@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-04 03:23",
+ "updated": "2026-12-04 04:23",
  "items": [
+  {
+   "kw": "조명우",
+   "traffic": "100+",
+   "when": "12월 04일 03:00",
+   "news": [
+    {
+     "title": "조명우 ‘3쿠션월드컵 왕중왕’ 2연패 유력…후르가다대회 남겨놓고 2위 멕스와 52점차",
+     "url": "https://mkbn.mk.co.kr/news/sports/12224872",
+     "source": "mkbn.mk.co.kr"
+    },
+    {
+     "title": "'천재' 코드로가 월드컵 당구에 복귀한다: 트란 꾸옛 치엔과의 대결을 기다리고 있는가?",
+     "url": "https://www.vietnam.vn/ko/thien-tai-caudron-tai-xuat-world-cup-billiards-cho-man-dung-do-tran-quyet-chien",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "슈퍼맨이 돌아왔다",
+   "traffic": "200+",
+   "when": "12월 04일 02:50",
+   "news": [
+    {
+     "title": "'46세' 한다감, 출산 50일만 둘째 계획?…\"또 준비해야\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120308244288034",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘47세 출산’ 한다감, 출산 50일 만 둘째 계획 고백 “지금부터라도”",
+     "url": "https://sports.khan.co.kr/article/202612022321003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
   {
    "kw": "젠슨황 청문회",
    "traffic": "10000+",
@@ -12,11 +46,17 @@
      "source": "조선일보"
     },
     {
-     "title": "젠슨 황, 엔비디아 반도체 中밀수 인정…\"추적 신기술 도입\"(종합)",
-     "url": "https://www.newsis.com/view/NISX20261204_0003895233",
-     "source": "뉴시스"
+     "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729840",
+     "source": "KBS 뉴스"
     }
    ]
+  },
+  {
+   "kw": "북악산",
+   "traffic": "500+",
+   "when": "12월 03일 23:40",
+   "news": []
   },
   {
    "kw": "페덱",
@@ -36,19 +76,36 @@
    ]
   },
   {
+   "kw": "이더리움",
+   "traffic": "100+",
+   "when": "12월 03일 22:40",
+   "news": [
+    {
+     "title": "비트코인·이더리움·솔라나: 2022년 이후 최악의 한 달… 그래도 고래는 산다",
+     "url": "https://kr.investing.com/news/cryptocurrency-news/article-2193846",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "이더리움재단 연계 지갑, 이더리움 2800개 매도…420만弗 규모",
+     "url": "https://bloomingbit.io/feed/news/125815",
+     "source": "블루밍비트"
+    }
+   ]
+  },
+  {
    "kw": "최요삼",
    "traffic": "500+",
    "when": "12월 03일 22:30",
    "news": [
     {
+     "title": "꼬리에 꼬리를 무는 그날 이야기 : 치명적인 턱 부상 입고도 투혼으로 세계 챔피언 벨트 따낸 ‘복싱 선수’ 최요삼",
+     "url": "https://programs.sbs.co.kr/culture/thetail/clip/70242/OC484538360",
+     "source": "programs.sbs.co.kr"
+    },
+    {
      "title": "'꼬꼬무', 복싱 챔피언과 한 여고생에게 닥친 비극…두 가족의 어려운 결정",
      "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120317377237474",
      "source": "머니투데이"
-    },
-    {
-     "title": "꼬리에 꼬리를 무는 그날 이야기 : 치명적인 턱 부상 입고도 투혼으로 세계 챔피언 벨트 따낸 ‘복싱 선수’ 최요삼",
-     "url": "https://programs.sbs.co.kr/culture/thetail/clip/70242/OC484538360?div=live_end",
-     "source": "programs.sbs.co.kr"
     }
    ]
   },
@@ -100,74 +157,6 @@
      "title": "국민주권의 날 기념식 사전행사 발언하는 이기인 비대위원장",
      "url": "https://mobile.newsis.com/photo/NISI20261203_0021555161",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "금융 포용",
-   "traffic": "500+",
-   "when": "12월 03일 21:20",
-   "news": [
-    {
-     "title": "[단독] 130만명 100조 빚 신용사면 추진…李, 포용금융 확대 주문",
-     "url": "https://www.mk.co.kr/news/politics/12225446",
-     "source": "매일경제"
-    },
-    {
-     "title": "정부, 6000억 규모 저금리 서민금융 '민생지킴대출' 내년 초 출시 가닥",
-     "url": "https://www.etnews.com/20261202000108",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "금오산",
-   "traffic": "1000+",
-   "when": "12월 03일 21:10",
-   "news": [
-    {
-     "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
-     "url": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/",
-     "source": "여행레저신문"
-    },
-    {
-     "title": "구미 금오산 하늘다리 개통…18억 원 들여 끊어진 등산로 잇다",
-     "url": "https://thetravelnews.co.kr/2026/11/gumi-geumosan-skybridge-walking-trail/",
-     "source": "여행레저신문"
-    }
-   ]
-  },
-  {
-   "kw": "상무지구",
-   "traffic": "500+",
-   "when": "12월 03일 21:10",
-   "news": [
-    {
-     "title": "상무지구~첨단산단 도로사업 기간 2년 연장···2028년 말까지",
-     "url": "https://mdilbo.com/detail/761099",
-     "source": "무등일보"
-    },
-    {
-     "title": "쓰레기에 발목 잡힌 상무~첨단 도로… 1공구 준공 22개월 지연",
-     "url": "https://www.creditnews.kr/news/articleView.html?idxno=33262",
-     "source": "한국신용신문"
-    }
-   ]
-  },
-  {
-   "kw": "병역",
-   "traffic": "200+",
-   "when": "12월 03일 21:10",
-   "news": [
-    {
-     "title": "[단독] \"병역특례 아시안게임 제외, 올림픽 3위 이상 유지\"‥개편 권고",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"군대 안 갑니다\" 과연? 아시안게임 병역특례 제외 권고",
-     "url": "https://news.jtbc.co.kr/article/NB12331213",
-     "source": "JTBC"
     }
    ]
   }
