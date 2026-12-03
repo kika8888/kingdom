@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-03 09:22",
+ "updated": "2026-12-03 10:23",
  "items": [
   {
-   "kw": "thứ hạng của newcastle gặp man utd",
-   "traffic": "500+",
-   "when": "12월 03일 08:10",
+   "kw": "ive renegade",
+   "traffic": "100+",
+   "when": "12월 03일 09:00",
    "news": [
     {
-     "title": "MU có thắng Newcastle 9-0 vẫn chưa thoát nhóm xuống hạng",
-     "url": "https://znews.vn/mu-co-thang-newcastle-9-0-van-chua-thoat-nhom-xuong-hang-post1700362.html",
-     "source": "Znews"
+     "title": "IVE Releases New Song 'Renegade' in PUBG Collaboration",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/02/OZ6Q7C4JUVHHXK4WX2TNMMFKV4/",
+     "source": "조선일보"
     },
     {
-     "title": "\"Manchester United bị hạ hạng năm 1974 đã chiến đấu nhiều hơn bây giờ\"... Pochettino lại thua, Man United thua 1-2 trên sân Newcastle, 11 trận liên tiếp không thắng ở giải đấu, xếp hạng 19",
-     "url": "https://www.starnewskorea.com/vi/sports/2026/12/03/2026120306311184285",
-     "source": "스타뉴스"
+     "title": "Krafton's 'PUBG' teams up with IVE for new song, unveils music project 'The Squad'",
+     "url": "https://www.mt.co.kr/en/tech/2026/11/25/2026112510055992206",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "필라데피아 대 덴버",
+   "traffic": "500+",
+   "when": "12월 03일 08:50",
+   "news": [
+    {
+     "title": "Sixers' Joel Embiid, Jaylen Brown out, LeBron James doubtful against Nuggets",
+     "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
+     "source": "ESPN"
+    },
+    {
+     "title": "Denver Nuggets vs. Philadelphia 76ers Live NBA Updates, Scores and Highlights",
+     "url": "https://bleacherreport.com/liveblogs/25540541-denver-nuggets-vs-philadelphia-76ers-live-nba-updates-scores-and-highlights",
+     "source": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "kw": "비건뉴스",
+   "traffic": "500+",
+   "when": "12월 03일 08:50",
+   "news": [
+    {
+     "title": "호주 뉴사우스웨일스, 환경평가 한 번으로…연방 최종 승인 유지",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=415492",
+     "source": "비건뉴스"
+    },
+    {
+     "title": "김건희 ’매관매직’ 대법 선고 생중계…2심 징역 5년",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612030516363yP",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "apple",
+   "traffic": "100+",
+   "when": "12월 03일 08:30",
+   "news": [
+    {
+     "title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "Apple retail stores face iPhone Duo parts shortages, Bloomberg News reports",
+     "url": "https://www.reuters.com/business/retail-consumer/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-2026-12-02/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "kw": "삼성그룹",
+   "traffic": "5000+",
+   "when": "12월 03일 08:20",
+   "news": [
+    {
+     "title": "\"이러다 부장 못 달라\"…삼성 임직원들 주말에도 몰리는 곳",
+     "url": "https://www.hankyung.com/article/2026120254931",
+     "source": "한국경제"
+    },
+    {
+     "title": "[단독]삼성전자 DX, ‘경영효율화-대형 M&A’ 투트랙 체질 개선",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4062",
+     "source": "동아비즈니스리뷰"
+    }
+   ]
+  },
+  {
+   "kw": "정년연장",
+   "traffic": "1000+",
+   "when": "12월 03일 08:20",
+   "news": [
+    {
+     "title": "與 ‘69년생부터 정년 단계적 연장, 73년생 65세 보장’ 오늘 발의",
+     "url": "https://www.donga.com/news/Society/article/all/20261202/135133796/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘재고용 원칙’ 허문 여당 정년연장법안",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238049",
+     "source": "매일노동뉴스"
     }
    ]
   },
@@ -37,7 +122,7 @@
   },
   {
    "kw": "별자리",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 03일 08:00",
    "news": [
     {
@@ -53,110 +138,31 @@
    ]
   },
   {
+   "kw": "como vs cremonese",
+   "traffic": "100+",
+   "when": "12월 03일 08:00",
+   "news": [
+    {
+     "title": "Preview: Como vs Cremonese - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html",
+     "source": "Sports Mole"
+    },
+    {
+     "title": "Fabregas: ‘Como will have same mentality in first Coppa Italia test’",
+     "url": "https://football-italia.net/fabregas-como-same-mentality-coppa-italia/",
+     "source": "Football Italia"
+    }
+   ]
+  },
+  {
    "kw": "구룡마을",
-   "traffic": "2000+",
-   "when": "12월 03일 07:50",
-   "news": []
-  },
-  {
-   "kw": "미인 대회",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 03일 07:50",
    "news": [
     {
-     "title": "韓·베트남 혼혈 최초 미인대회 입상 \"한국 대학원 가고 싶다, 교사가 꿈\"",
-     "url": "https://www.chosun.com/international/international_general/2026/12/03/F67BGRRSFBH25OOJR3H6M32AJA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
-     "url": "https://www.hankyung.com/article/2026113076807",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "fc barcelona vs atlético madrid standings",
-   "traffic": "1000+",
-   "when": "12월 03일 07:50",
-   "news": [
-    {
-     "title": "Barcelona beats Atletico Madrid 2-1 to extend lead as Lee Kang-in exits early",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/03/6MN3AN6ZYNH3HGWMZ4ESR2DT3M/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Lee Kang-in starts as Atletico face Barcelona in La Liga title clash",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/03/C6OCX44L5NGTFNNEAFVVSFI32Y/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "이삭토스트",
-   "traffic": "200+",
-   "when": "12월 03일 07:50",
-   "news": [
-    {
-     "title": "\"사장님은 전생에 나라를 구했나?\"...600만 뷰 알바생 [나우쇼츠]",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612021222316790",
-     "source": "YTN"
-    },
-    {
-     "title": "’어떻게 굽길래?’ 토스트 영상 하나로 650만여 뷰…“1인 3역“ 알바생",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261202142245bSe",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "보조금",
-   "traffic": "200+",
-   "when": "12월 03일 07:40",
-   "news": [
-    {
-     "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870528_37012.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"테슬라 사려고 했는데\" 1000만원 못 받나...보조금 '중단' 가능성",
-     "url": "https://www.mt.co.kr/economy/2026/12/03/2026120219280349287",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "오마이 뉴스",
-   "traffic": "200+",
-   "when": "12월 03일 07:40",
-   "news": [
-    {
-     "title": "“유시민, 정권 비판에 너무 열심···진단·대안이 정치권이나 언론이 늘 하던 소리”",
-     "url": "https://weekly.khan.co.kr/article/202612022305001",
-     "source": "주간경향"
-    },
-    {
-     "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525",
-     "source": "OhmyNews"
-    }
-   ]
-  },
-  {
-   "kw": "상장폐지",
-   "traffic": "2000+",
-   "when": "12월 03일 07:20",
-   "news": [
-    {
-     "title": "AES Corporation, NYSE 상장폐지 예정…SEC 공시 의무 중단 추진",
-     "url": "https://kr.investing.com/news/sec-filings/article-93CH-2196878",
-     "source": "Investing.com 한국어"
-    },
-    {
-     "title": "AES, GIP·EQT 컨소시엄 인수 완료로 비상장사 전환…신임 CEO에 리카르도 팔루",
-     "url": "https://www.datatooza.com/article/20261203005637893052ef3fcdd1_80",
-     "source": "데이터투자"
+     "title": "[단독]법원 “구룡마을 판잣집은 비주택, 분양권 공급 대상 아냐” 첫 판결",
+     "url": "https://www.khan.co.kr/article/202612030600021",
+     "source": "경향신문"
     }
    ]
   }
