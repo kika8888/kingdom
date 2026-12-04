@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-04 10:23",
+ "updated": "2026-12-04 11:23",
  "items": [
+  {
+   "kw": "교통량",
+   "traffic": "200+",
+   "when": "12월 04일 09:40",
+   "news": [
+    {
+     "title": "교통량 감소 몰라…제주시 13억 ‘깜깜이 감면’",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=849577",
+     "source": "제민일보"
+    },
+    {
+     "title": "인천 남동근린공원 주차장, 250억원 들였는데 불법 주차 그대로",
+     "url": "https://www.kyeonggi.com/article/20261201580570",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "미군",
+   "traffic": "1000+",
+   "when": "12월 04일 09:30",
+   "news": [
+    {
+     "title": "안보 위협 현실화?…\"엔비디아칩 훈련 中위성, 美기지 공격 활용\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204074731SbQ",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "미국 언론 \"엔비디아 칩으로 훈련한 중국 위성, 이란 미군기지 공격에 활용\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877457",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "엔화",
+   "traffic": "2000+",
+   "when": "12월 04일 09:30",
+   "news": [
+    {
+     "title": "美-日 개입 기대감은 실망으로…엔화 왜 더 약해졌나",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447984",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "엔화, 美 장기금리 상승에 1달러=160엔대 후반 하락 출발",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895624",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "타자",
+   "traffic": "100+",
+   "when": "12월 04일 09:30",
+   "news": [
+    {
+     "title": "구자욱, 스포츠서울 올해의 선수…김도영 타자·고영표 투수상",
+     "url": "https://www.yna.co.kr/view/AKR20261203106700007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'FA 관심폭발' 인터뷰 고사한 구자욱…이종열 단장은 \"자욱아, 내년에도 같이 해보자\" 열렬한 구애",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/03/HE3DSMRXMFTDMMTEMRTDEZLFGA/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "100 일 의 거짓말",
    "traffic": "100+",
    "when": "12월 04일 09:20",
    "news": [
     {
-     "title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
-     "url": "https://www.mk.co.kr/news/hot-issues/12225241",
-     "source": "매일경제"
+     "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6376067",
+     "source": "뉴스1"
     },
     {
-     "title": "새드엔딩 잊게 만든 ‘필립소란’ 근황…김현주♥이무생, 사복 투샷에 환호",
-     "url": "https://sports.khan.co.kr/article/202612031004003",
-     "source": "스포츠경향"
+     "title": "[단독] '100일의 거짓말' 박정연, 최현욱과 '그린라이트'..초고속 차기작 확정 '주연 도약'",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/MU3DQMBWG5QTEZRSMQ4DQNBVGM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "롯데글로벌로지스",
+   "traffic": "200+",
+   "when": "12월 04일 08:20",
+   "news": [
+    {
+     "title": "이퀄베이스가 개발하는 여주 벤츠 BTS 물류센터 .. 롯데글로벌로지스도 공동 투자",
+     "url": "https://seoulpi.io/article/00624963187155152896",
+     "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
+    },
+    {
+     "title": "공실 넘쳐나던 곳인데…부동산 큰손들 수천억씩 쏟아붓는 이유",
+     "url": "https://www.hankyung.com/article/202612036404i",
+     "source": "한국경제"
     }
    ]
   },
@@ -39,56 +124,28 @@
    "kw": "jtbc",
    "traffic": "200+",
    "when": "12월 04일 08:00",
-   "news": [
-    {
-     "title": "JTBC's 'Divine Orb' Production Presentation Held",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/STW7K44PTJCVZDUITDXCLPBCEQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "Ahn Bo-hyun and Lee Sung-min Team Up in 'Sacred Jewel' for Year-End TV",
-     "url": "https://www.mk.co.kr/en/broadcasting-service/12225201",
-     "source": "매일경제"
-    }
-   ]
+   "news": []
   },
   {
    "kw": "서울 지하철 5호선",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 04일 07:50",
    "news": [
-    {
-     "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
-     "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492",
-     "source": "머니투데이"
-    },
     {
      "title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
      "url": "https://www.kyeonggi.com/article/20261203580304",
      "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "도박",
-   "traffic": "200+",
-   "when": "12월 04일 07:50",
-   "news": [
-    {
-     "title": "中 기존법 묶었을 뿐인데…韓카지노주만 '과민 반응'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447691",
-     "source": "연합인포맥스"
     },
     {
-     "title": "중국 도박 규제 국내 호텔업계 ‘불똥’…업계 “다른 국가보다 과잉반응“",
-     "url": "https://www.donga.com/news/Economy/article/all/20261202/135129181/1",
-     "source": "동아일보"
+     "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
+     "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "차두리",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 04일 07:50",
    "news": [
     {
@@ -99,74 +156,6 @@
     {
      "title": "준 PO 탈락에도 박수갈채... '차두리볼' 단 2년 만에 K리그2 뒤흔들었다",
      "url": "https://www.mt.co.kr/sports/2026/12/04/2026120221074231349",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "크래프톤",
-   "traffic": "100+",
-   "when": "12월 04일 07:50",
-   "news": [
-    {
-     "title": "THE SQUAD feat. IVE - 뉴스 - PUBG: 배틀그라운드",
-     "url": "https://pubg.com/ko/news/11404",
-     "source": "PUBG: BATTLEGROUNDS"
-    },
-    {
-     "title": "[게임스냅] 크래프톤, '배틀그라운드'에 5대5 모드 도입",
-     "url": "https://www.yna.co.kr/view/AKR20261203063900017",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "juventus vs sassuolo",
-   "traffic": "100+",
-   "when": "12월 04일 07:40",
-   "news": [
-    {
-     "title": "Milik back in Juventus squad for Sassuolo Coppa Italia tie",
-     "url": "https://www.tufutbolero.com/en/news/milik-back-in-juventus-squad-for-sassuolo-coppa-italia-tie-ab4441",
-     "source": "Tu Futbolero"
-    },
-    {
-     "title": "Juventus: Spalletti forgave Kolo Muani",
-     "url": "https://frenchfootballweekly.com/2026/12/03/juventus-spalletti-forgave-kolo-muani/",
-     "source": "French Football Weekly"
-    }
-   ]
-  },
-  {
-   "kw": "기상청",
-   "traffic": "500+",
-   "when": "12월 04일 07:40",
-   "news": [
-    {
-     "title": "아침 영하권, 낮 최고 19도…15도 안팎 일교차 ‘뭘 입어야 하나’",
-     "url": "https://www.hani.co.kr/arti/society/environment/1290501.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "토~일 제법 많은 비…기온은 계속 온화",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730013",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "군수산업",
-   "traffic": "2000+",
-   "when": "12월 04일 07:30",
-   "news": [
-    {
-     "title": "정찰·화력부터 드론·우주까지… K방산 미래로, 47개국 모인다",
-     "url": "https://www.munhwa.com/article/11636203",
-     "source": "문화일보"
-    },
-    {
-     "title": "법무법인 세종, 국내 로펌 최초 '2026 K-DEX' 참가",
-     "url": "https://www.mt.co.kr/society/2026/12/02/2026120209500510241",
      "source": "머니투데이"
     }
    ]
