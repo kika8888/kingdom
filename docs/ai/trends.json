@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-05 02:22",
+ "updated": "2026-12-05 03:22",
  "items": [
+  {
+   "kw": "안성훈",
+   "traffic": "200+",
+   "when": "12월 05일 02:10",
+   "news": [
+    {
+     "title": "‘미스터트롯2’ 진 안성훈, 티엠이그룹과 전속계약...진해성과 ‘투맨쇼’ 선보여",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/EHGD6WJ3ZZHUNHU3KA43LFPAWU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "안성훈, 티엠이그룹과 전속계약…한솥밥 진해성과 콘서트까지 연다",
+     "url": "https://www.news1.kr/entertain/music/6375994",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "노인 돌봄",
+   "traffic": "100+",
+   "when": "12월 05일 02:00",
+   "news": [
+    {
+     "title": "호찌민시, 5,700㎡ 부지에 주간 노인 돌봄센터 설립 추진",
+     "url": "https://chaovietnam.co.kr/196274/",
+     "source": "씬짜오베트남"
+    },
+    {
+     "title": "고령화 사회에 \"대처\"할 수 있는 장기 요양 시스템 구축.",
+     "url": "https://www.vietnam.vn/ko/xay-dung-he-thong-cham-soc-dai-han-de-doi-mat-voi-gia-hoa-dan-so",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "박관천",
    "traffic": "200+",
@@ -29,9 +63,26 @@
      "source": "MEDI:GATE NEWS"
     },
     {
-     "title": "빅5 레지던트 지원율 136%…내과·소청과 미달",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943375",
+     "title": "레지던트 지원율 100% 넘었지만 지방병원 ‘줄미달’",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943379",
      "source": "데일리메디"
+    }
+   ]
+  },
+  {
+   "kw": "재혼",
+   "traffic": "100+",
+   "when": "12월 05일 00:10",
+   "news": [
+    {
+     "title": "‘12월 재혼’ 서인영, 훤칠한 예비 신랑과 웨딩 화보 공개…청순 그 자체",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261202/135131126/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
+     "url": "https://biz.heraldcorp.com/article/10957419",
+     "source": "헤럴드경제"
     }
    ]
   },
@@ -41,14 +92,14 @@
    "when": "12월 04일 23:40",
    "news": [
     {
-     "title": "‘나 혼자 산다’ 이선민, 금연의 뜻밖의 후폭풍…101kg 찍고 구성환 추월",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=849863",
-     "source": "제민일보"
+     "title": "이선민 “금연 시작 후 몸무게 101kg 찍어”…‘닭다리 발골’ 먹방까지",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261204/135141633/1",
+     "source": "동아일보"
     },
     {
      "title": "\"담배 피우다 걸리면 1억 기부\"…구성환, 스튜디오 발칵 뒤집은 '역대급 금연' 선언 ('나혼산')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GM4DCNJSMNQWKMTGGBRTGYRUG4/",
-     "source": "조선일보"
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/04/MFRDCZDEGRSGINRRGQYGGYJVMQ/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "경북체육회장 중징계 요구·소송 패소…도의회 \"보조금 감액 검토\"",
      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373465",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "sbs",
-   "traffic": "200+",
-   "when": "12월 04일 21:50",
-   "news": [
-    {
-     "title": "Jun Hyun-moo to Host MBC and SBS Entertainment Awards on Consecutive Days",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/04/YK34RLURIBG35BVH73VJY3IUKM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "Jun Hyun-moo, Cha Tae-hyun and Joo Woo-jae Confirmed as the 3 MCs for the 2026 SBS Entertainment Awards",
-     "url": "https://www.mk.co.kr/en/broadcasting-service/12225037",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "조관우",
-   "traffic": "1000+",
-   "when": "12월 04일 21:30",
-   "news": [
-    {
-     "title": "조관우, 이혼 후 홀로 두 아들 양육…\"45일간 패스트푸드 먹여\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120323431467532",
-     "source": "머니투데이"
-    },
-    {
-     "title": "황정민 옆 배우, 유명 가수였다..조관우, 성대결절로 방황→홀로 두 아들 키운 사연 ('특종세상')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GRRGGMTFMIYWGMLFGRTGCYLCGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "한지민",
-   "traffic": "100+",
-   "when": "12월 04일 21:30",
-   "news": [
-    {
-     "title": "박정수, 한지민에 이서진 잡도리 꿀팁 전수…비결 뭘까 (그사친)",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/04/GA2DMZBVGYZGEY3DGZRWGMTCME/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "농담? 선 넘었다...\"갱년기\" \"나도 미혼\" 이서진·성시경 비판받은 이유",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120215222743592",
-     "source": "머니투데이"
     }
    ]
   }
