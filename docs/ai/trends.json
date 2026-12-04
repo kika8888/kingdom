@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-04 12:22",
+ "updated": "2026-12-04 13:23",
  "items": [
   {
-   "kw": "소방관",
-   "traffic": "200+",
-   "when": "12월 04일 11:00",
+   "kw": "openai",
+   "traffic": "100+",
+   "when": "12월 04일 12:20",
    "news": [
     {
-     "title": "하이트진로, 소방공무원 유가족에 생계비 지원…9년째 동행",
-     "url": "https://view.asiae.co.kr/article/2026120409385854165",
-     "source": "아시아경제"
+     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+     "source": "WSJ"
     },
     {
-     "title": "하이트진로, 순직 소방공무원 유가족 9년간 100가구 이상 지원",
-     "url": "https://www.news1.kr/industry/distribution/6375866",
-     "source": "뉴스1"
+     "title": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+     "source": "Reuters"
     }
    ]
   },
   {
-   "kw": "달러 환율",
+   "kw": "과천시",
    "traffic": "200+",
-   "when": "12월 04일 10:50",
+   "when": "12월 04일 12:10",
    "news": [
     {
-     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-     "url": "https://www.khan.co.kr/article/202612032015005",
+     "title": "과천시, '2026년 지역여성 화합의 장' 열려… 소통과 화합으로 한 해 마무리",
+     "url": "https://www.koreatimenews.com/news/article.html?no=1337982",
+     "source": "코리아타임뉴스"
+    },
+    {
+     "title": "과천시, 지역여성 화합의 장 열어",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319101",
+     "source": "전국매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "타이거 우즈",
+   "traffic": "100+",
+   "when": "12월 04일 12:10",
+   "news": [
+    {
+     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/IQFEYCVRNFA3PJWNWLMYTOS7KQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "타이거 우즈, 867일만의 복귀전 ‘꼴찌’···PGA 이벤트 대회 첫날, 보기 6개 쏟아내",
+     "url": "https://www.khan.co.kr/article/202612041040011",
      "source": "경향신문"
-    },
-    {
-     "title": "\"매크로 안 봐요\"…수급장이 만든 달라진 환시 풍경",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448058",
-     "source": "연합인포맥스"
     }
    ]
   },
   {
-   "kw": "경기남부광역철도",
-   "traffic": "200+",
-   "when": "12월 04일 10:30",
+   "kw": "구속영장",
+   "traffic": "2000+",
+   "when": "12월 04일 12:00",
    "news": [
     {
-     "title": "국토부, 2035년까지 국가철도망에 236조 투입‥GTX D·E·F 구축",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6870934_36932.html",
-     "source": "MBC 뉴스"
+     "title": "'세무사 수석' 구속영장 기각...한양대 커닝 20대 \"사업 목적으로 범행\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612040939057026",
+     "source": "YTN"
     },
     {
-     "title": "골드라인 의존 벗어날까…김포 광역철도망 ‘대전환’",
-     "url": "http://www.incheonilbo.com/news/articleView.html?idxno=1338602",
-     "source": "인천일보"
+     "title": "‘AI 부정행위 자수’ 세무사시험 수석 구속영장 기각…“증거인멸 염려 적어”",
+     "url": "https://www.khan.co.kr/article/202612032034001",
+     "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "교통량",
+   "kw": "토스뱅크",
+   "traffic": "100+",
+   "when": "12월 04일 12:00",
+   "news": [
+    {
+     "title": "[단독]토스뱅크, 애플페이 오늘 시작",
+     "url": "https://www.etnews.com/20261203000065",
+     "source": "전자신문"
+    },
+    {
+     "title": "토스뱅크 체크카드, 애플페이로 쓴다…국내외 결제 지원",
+     "url": "https://www.yna.co.kr/view/AKR20261203115700002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "온천",
+   "traffic": "2000+",
+   "when": "12월 04일 11:50",
+   "news": [
+    {
+     "title": "북항 바다 수로 넘어 육지 온천까지 진출한 ‘부캉이’…부산 대표 캐릭터 ‘부기’ 위상 넘보나",
+     "url": "https://www.munhwa.com/article/11636207",
+     "source": "문화일보"
+    },
+    {
+     "title": "'온천 문화와 도시 브랜드 잇다' 부산 브랜드숍, 롯데백화점서 팝업",
+     "url": "https://www.fnnews.com/news/202612041022147521",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "nep vs ita",
+   "traffic": "2000+",
+   "when": "12월 04일 11:40",
+   "news": [
+    {
+     "title": "Everything you need to know as eight teams chase World Cup lifeline in Kathmandu",
+     "url": "https://kathmandupost.com/cricket/2026/12/03/everything-you-need-to-know-as-eight-teams-chase-world-cup-lifeline-in-kathmandu",
+     "source": "The Kathmandu Post"
+    },
+    {
+     "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/",
+     "source": "The National"
+    }
+   ]
+  },
+  {
+   "kw": "대한노인회",
+   "traffic": "100+",
+   "when": "12월 04일 11:40",
+   "news": [
+    {
+     "title": "[대한노인회 이중근]⑤ ‘일자리 발굴부터 권익 보호까지’ 대한노인회의 과제",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20522",
+     "source": "이투데이"
+    },
+    {
+     "title": "서민의 주거사다리 역할… 지금까지 1조2200억 기부",
+     "url": "https://www.chosun.com/special/special_section/2026/11/26/N3ACK2ESKBFP3ERZCDIFVBDJAY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "한화에어로스페이스",
    "traffic": "500+",
-   "when": "12월 04일 09:40",
+   "when": "12월 04일 11:20",
    "news": [
     {
-     "title": "[그래픽] 주말 고속도로, 비 소식에 교통량 감소…서울→부산 5시간30분",
-     "url": "https://mobile.newsis.com/photo/NISI20261204_0002310343",
-     "source": "뉴시스"
+     "title": "2026년 재외공관 업무보고 - 사진 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74618",
+     "source": "대한민국 정책브리핑"
     },
     {
-     "title": "추위에 나들이 차량 감소…부산→서울 6시간 10분",
-     "url": "https://www.newspim.com/news/view/20261129000040",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "미군",
-   "traffic": "2000+",
-   "when": "12월 04일 09:30",
-   "news": [
-    {
-     "title": "철수하는 미군 설득… 8인치 포와 30년치 노하우 얻어냈다",
-     "url": "https://www.chosun.com/international/2026/12/04/4EDNVJFO4NAZHNPLORERX3ZYNE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "\"엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용\"",
-     "url": "https://www.yna.co.kr/view/AKR20261204015600091",
+     "title": "재외공관장들, 방산·첨단산업 현장 방문…\"주재국과 협력 지원\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261203168751504",
      "source": "연합뉴스"
     }
    ]
   },
   {
-   "kw": "엔화",
-   "traffic": "2000+",
-   "when": "12월 04일 09:30",
-   "news": [
-    {
-     "title": "美-日 개입 기대감은 실망으로…엔화 왜 더 약해졌나",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447984",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "엔화, 美 장기금리 상승에 1달러=160엔대 후반 하락 출발",
-     "url": "https://www.newsis.com/view/NISX20261204_0003895624",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "타자",
-   "traffic": "100+",
-   "when": "12월 04일 09:30",
-   "news": [
-    {
-     "title": "구자욱, 스포츠서울 올해의 선수…김도영 타자·고영표 투수상",
-     "url": "https://www.yna.co.kr/view/AKR20261203106700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'FA 관심폭발' 인터뷰 고사한 구자욱…이종열 단장은 \"자욱아, 내년에도 같이 해보자\" 열렬한 구애",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/03/HE3DSMRXMFTDMMTEMRTDEZLFGA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "100 일 의 거짓말",
-   "traffic": "100+",
-   "when": "12월 04일 09:20",
-   "news": [
-    {
-     "title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
-     "url": "https://www.mk.co.kr/news/hot-issues/12225241",
-     "source": "매일경제"
-    },
-    {
-     "title": "의상 바뀔 때마다 두 팔 번쩍…김유정이 남긴 '100일의 거짓말' 여운",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120410593032169",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "롯데글로벌로지스",
+   "kw": "박승수",
    "traffic": "200+",
-   "when": "12월 04일 08:20",
+   "when": "12월 04일 11:20",
    "news": [
     {
-     "title": "이퀄베이스가 개발하는 여주 벤츠 BTS 물류센터 .. 롯데글로벌로지스도 공동 투자",
-     "url": "https://seoulpi.io/article/00624963187155152896",
-     "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
+     "title": "이기혁·양민혁·박승수 군대 갈 뻔…AG 한국전 선제골 '중국 메시', 유럽 첫 팀서 조규성과 한솥밥→덴마크 미트윌란 이적 임박",
+     "url": "https://www.xportsnews.com/article/2225598",
+     "source": "엑스포츠뉴스"
     },
     {
-     "title": "공실 넘쳐나던 곳인데…부동산 큰손들 수천억씩 쏟아붓는 이유",
-     "url": "https://www.hankyung.com/article/202612036404i",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "유조선",
-   "traffic": "200+",
-   "when": "12월 04일 08:10",
-   "news": [
-    {
-     "title": "그리스 캐피탈탱커스, 초대형 유조선 14척 확보…15억달러 투자",
-     "url": "http://www.haesanews.com/news/articleView.html?idxno=153576",
-     "source": "해사신문"
-    },
-    {
-     "title": "Capital Tankers, 계열사의 신조 탱커 14척 인수",
-     "url": "https://www.shippingvoice.kr/news/articleView.html?idxno=12006",
-     "source": "해운의소리"
+     "title": "\"이번엔 한국인이 아닙니다\" 中 최고 유망주, '조규성-홍현석 소속팀' 미트윌란 이적 임박…\"계약 성사되기 직전\"",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699856",
+     "source": "인터풋볼"
     }
    ]
   }
