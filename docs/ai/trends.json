@@ -1,13 +1,47 @@
 {
- "updated": "2026-12-04 23:23",
+ "updated": "2026-12-05 00:23",
  "items": [
   {
+   "kw": "온통대전",
+   "traffic": "100+",
+   "when": "12월 04일 23:00",
+   "news": [
+    {
+     "title": "[기획]온통대전 2.0, 성적표는 '합격점'… 진짜 승부는 지금부터",
+     "url": "https://www.dtnews24.com/news/articleView.html?idxno=818052",
+     "source": "디트NEWS24"
+    },
+    {
+     "title": "대전시, 온통대전 연말 동행 소비 이벤트…\"소상공인에 활력\"",
+     "url": "https://www.news1.kr/local/daejeon-chungnam/6374275",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "부자 아빠 가난한 아빠",
+   "traffic": "100+",
+   "when": "12월 04일 22:30",
+   "news": [
+    {
+     "title": "은행도 정부도 필요 없다더니…“재산 0원 될 수도” 비트코인 종말론 다시 고개 [이윤정 기자의 소소월드]",
+     "url": "https://www.khan.co.kr/article/202612041022001",
+     "source": "경향신문"
+    },
+    {
+     "title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60452",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
    "kw": "박철규",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 04일 22:10",
    "news": [
     {
-     "title": "\"분유 먹이느라 늦어\" 박철규 아나, 생방송 중 9개월 딸 안고 등장",
+     "title": "\"분유 먹이느라\" 생방송 지각?...9개월 딸 안고 등장한 박철규 아나",
      "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417353075590",
      "source": "머니투데이"
     },
@@ -20,18 +54,18 @@
   },
   {
    "kw": "경상북도",
-   "traffic": "500+",
+   "traffic": "200+",
    "when": "12월 04일 22:10",
    "news": [
     {
-     "title": "103.6조 신규 철도사업 추진…5차 철도망 계획안 공개",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375695",
-     "source": "전기신문"
+     "title": "[산청소식]군, 산청향교 기로연 등",
+     "url": "https://www.newsis.com/view/NISX20261203_0003894448",
+     "source": "뉴시스"
     },
     {
-     "title": "GTX-D·E·F 추진 공식화…신도시 출근 고통 덜어지나?",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730639",
-     "source": "KBS 뉴스"
+     "title": "경북도 새마을지도자대회 열려…종합평가 대상에 청도군",
+     "url": "https://www.yna.co.kr/view/AKR20261204057200053",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -58,14 +92,31 @@
    "when": "12월 04일 21:30",
    "news": [
     {
-     "title": "박정수, 한지민에 이서진 잡도리 꿀팁 전수…비결 뭘까 (그사친)",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/04/GA2DMZBVGYZGEY3DGZRWGMTCME/",
-     "source": "Chosunbiz"
+     "title": "\"떨어져 있고 싶어\" 한지민, '갱년기' 발언한 이서진에 거리두기",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GRSWKNRTMQ2DGYZSHBQTIOJXMI/",
+     "source": "조선일보"
     },
     {
-     "title": "암스테르담 첫날 비 변수…‘그냥사람친구’ 2회 여행",
-     "url": "https://www.jejutwn.com/news/article.html?no=465210",
-     "source": "제주교통복지신문"
+     "title": "김용건 때문에 여행 시작부터 삐걱…박정수 분노 (그냥사람친구)",
+     "url": "https://sports.donga.com/ent/article/all/20261204/135142097/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "최형우",
+   "traffic": "200+",
+   "when": "12월 04일 21:20",
+   "news": [
+    {
+     "title": "구자욱 떠나보낸 최형우…FA 선배의 묵직한 조언",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261204235430xKS",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "'우승 청부사' 삼성 최형우 \"태인아, 대구에서 스타로 오래 남자\"",
+     "url": "https://www.news1.kr/sports/baseball/6376785",
+     "source": "뉴스1"
     }
    ]
   },
@@ -88,7 +139,7 @@
   },
   {
    "kw": "문희경",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 04일 20:50",
    "news": [
     {
@@ -117,57 +168,6 @@
      "title": "박정수 230억 빌딩, 정을영 명의로 바꾸면?…증여세가 '헉'",
      "url": "https://www.hankyung.com/article/202612037235H",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "내일 날씨",
-   "traffic": "200000+",
-   "when": "12월 04일 20:40",
-   "news": [
-    {
-     "title": "20도 넘는 고온에 '겨울 장마'까지?‥주말 120mm 이상 폭우",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871084_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "내일 전국에 많은 비…기온은 온화",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730438",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "south africa vs bangladesh",
-   "traffic": "1000+",
-   "when": "12월 04일 20:40",
-   "news": [
-    {
-     "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
-     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Tristan Stubbs expects Bangladesh to hit back at St George’s Park",
-     "url": "https://theherald.co.za/sport/cricket/2026-12-03-stubbs-expects-bangladesh-backlash-at-st-george-s/",
-     "source": "HeraldLIVE"
-    }
-   ]
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "500+",
-   "when": "12월 04일 20:40",
-   "news": [
-    {
-     "title": "BMKG: Cuaca Jakarta Besok 5 Desember, Jaksel dan Jaktim Berpotensi Hujan Sedang",
-     "url": "https://megapolitan.kompas.com/read/2026/12/04/19443921/bmkg-cuaca-jakarta-besok-5-desember-jaksel-dan-jaktim-berpotensi-hujan",
-     "source": "Kompas.com"
-    },
-    {
-     "title": "Cuaca Jakarta Hari Ini: Mayoritas Wilayah Berawan, Suhu Capai 31 Derajat Celsius",
-     "url": "https://www.jejakkata.news/2026/12/04/cuaca-jakarta-hari-ini-mayoritas-wilayah-berawan-suhu-capai-31-derajat-celsius/",
-     "source": "jejak kata"
     }
    ]
   }
