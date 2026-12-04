@@ -1,90 +1,44 @@
 {
- "updated": "2026-12-04 21:22",
+ "updated": "2026-12-04 22:23",
  "items": [
   {
-   "kw": "박주호",
+   "kw": "정연",
    "traffic": "200+",
-   "when": "12월 04일 20:00",
+   "when": "12월 04일 21:10",
    "news": [
     {
-     "title": "'암 극복' 안나, 네 아이 엄마 됐다…박주호♥안나 득녀",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120406282739270",
-     "source": "머니투데이"
+     "title": "트와이스 정연, 슬림해지니 청순미 폭발..시선강탈",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/HFSDGZBWMJRGMNBXMM3TGN3GGQ/",
+     "source": "조선일보"
     },
     {
-     "title": "‘박주호♥’ 안나, 넷째 딸 출산…“저희 여섯 식구 됐어요” - 스타투데이",
-     "url": "https://www.mk.co.kr/news/hot-issues/12225619",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "왈츠앤잼",
-   "traffic": "100+",
-   "when": "12월 04일 20:00",
-   "news": [
-    {
-     "title": "크래프톤 플라이웨이게임즈, '왈츠앤잼' PC·콘솔 글로벌 출시",
-     "url": "https://www.etnews.com/20261203000364",
-     "source": "전자신문"
-    },
-    {
-     "title": "[ZD e게임] 포근한 탐험에 액션감 더한 보스전…크래프톤 '왈츠앤잼' 해보니",
-     "url": "https://zdnet.co.kr/view/?no=20261203135711",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "박명수",
-   "traffic": "500+",
-   "when": "12월 04일 19:50",
-   "news": [
-    {
-     "title": "박명수 \"커닝해서 대학 간 연예인 몇 명 안다…말하면 끝나\"",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896050",
-     "source": "뉴시스"
-    },
-    {
-     "title": "‘AI 커닝 비판’ 박명수, 이번엔 “연예인도 커닝으로 대학” 폭로",
-     "url": "https://sports.khan.co.kr/article/202612041410013",
+     "title": "트와이스 아닌 배우 유정연, 허광한과 설렘 케미",
+     "url": "https://sports.khan.co.kr/article/202612041713003",
      "source": "스포츠경향"
     }
    ]
   },
   {
-   "kw": "정전",
+   "kw": "김용건",
    "traffic": "200+",
-   "when": "12월 04일 19:50",
+   "when": "12월 04일 20:50",
    "news": [
     {
-     "title": "2026년 12월 4일부터 6일까지 람동 지역 정전 일정: 어떤 지역이 정전의 영향을 받을까요?",
-     "url": "https://www.vietnam.vn/ko/lich-cup-dien-lam-dong-tu-ngay-4-6-12-2026-nhung-khu-vuc-nao-se-nam-trong-danh-sach-bi-mat-dien",
-     "source": "Vietnam.vn"
+     "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120320541450505",
+     "source": "머니투데이"
     },
     {
-     "title": "까마우(구 박리우) 지역 2026년 12월 4일~6일 정전 일정: 많은 주거 지역에서 아침부터 늦은 저녁까지 정전이 지속될 예정입니다.",
-     "url": "https://www.vietnam.vn/ko/lich-cup-dien-ca-mau-bac-lieu-cu-tu-ngay-4-6-12-2026-cup-dien-tu-sang-keo-dai-den-chieu-toi-nhieu-khu-dan-cu",
-     "source": "Vietnam.vn"
+     "title": "박정수 230억 빌딩, 정을영 명의로 바꾸면?…증여세가 '헉'",
+     "url": "https://www.hankyung.com/article/202612037235H",
+     "source": "한국경제"
     }
    ]
   },
   {
-   "kw": "수원 kt 대 울산 현대모비스",
-   "traffic": "500+",
-   "when": "12월 04일 19:10",
-   "news": [
-    {
-     "title": "LG Sakers v Daegu Pegasus Odds",
-     "url": "https://sportsbook.fanduel.com/basketball/korean-kbl/lg-sakers-v-daegu-pegasus-36398676",
-     "source": "FanDuel Sportsbook"
-    }
-   ]
-  },
-  {
-   "kw": "강수량",
-   "traffic": "1000+",
-   "when": "12월 04일 19:00",
+   "kw": "내일 날씨",
+   "traffic": "200000+",
+   "when": "12월 04일 20:40",
    "news": [
     {
      "title": "주말 최고 120㎜ 이상 많은 비…내주 중반까지 '겨울 장마'",
@@ -92,66 +46,128 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[날씨] 주말 내내 전국 강한 비‥많은 곳 120mm ↑",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871095_37004.html",
-     "source": "MBC 뉴스"
+     "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
+     "url": "https://www.ytn.co.kr/_ln/0108_202612042150364798",
+     "source": "YTN"
     }
    ]
   },
   {
-   "kw": "문현빈",
-   "traffic": "200+",
-   "when": "12월 04일 18:40",
+   "kw": "south africa vs bangladesh",
+   "traffic": "1000+",
+   "when": "12월 04일 20:40",
    "news": [
     {
-     "title": "\"한화 이글스 핵심으로 우뚝 선 이도윤·문현빈, 북일고 50주년 잔치 빛낸다\"",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772144",
-     "source": "국제뉴스"
+     "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
+     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
+     "source": "Cricinfo"
     },
     {
-     "title": "'한화 결단' 문현빈 2루수 복귀 없다, 2027년에도 외야수로…타순 변화 가능성은 열어놓는다",
-     "url": "https://www.mt.co.kr/sports/2026/12/03/202612030541770769O",
-     "source": "머니투데이"
+     "title": "Bangladesh Elects to Bowl as South Africa Changes Three Players",
+     "url": "https://cwibc.co.id/en/bangladesh-bowl-south-africa-changes",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
-   "kw": "김건학",
-   "traffic": "2000+",
-   "when": "12월 04일 18:10",
-   "news": [
-    {
-     "title": "운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인",
-     "url": "https://www.khan.co.kr/article/202612041339011",
-     "source": "경향신문"
-    },
-    {
-     "title": "’49회 스토킹’ 세종 흉기난동 김건학…“기분 나빠 범행“",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261204210334925",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "굿모닝충청",
+   "kw": "cuaca besok",
    "traffic": "500+",
-   "when": "12월 04일 18:00",
-   "news": []
-  },
-  {
-   "kw": "주사",
-   "traffic": "2000+",
-   "when": "12월 04일 17:40",
+   "when": "12월 04일 20:40",
    "news": [
     {
-     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896139",
-     "source": "뉴시스"
+     "title": "BMKG Peringatkan Hujan di Jabodetabek 5-6 Desember, Bogor hingga Jakarta Waspada",
+     "url": "https://megapolitan.kompas.com/read/2026/12/04/20013071/bmkg-peringatkan-hujan-di-jabodetabek-5-6-desember-bogor-hingga-jakarta",
+     "source": "Kompas.com"
     },
     {
-     "title": "‘주사이모’ 지목 A씨 또 전현무 저격 “SBS ‘연예대상’ MC는 언론 카르텔”",
-     "url": "https://sports.khan.co.kr/article/202612041743003",
-     "source": "스포츠경향"
+     "title": "Kalsel Terancam Hujan Petir Hari Ini, Bagaimana Cuaca Kaltim dan Kalteng?",
+     "url": "https://www.eksposkaltim.com/berita-19636-kalsel-terancam-hujan-petir-hari-ini-bagaimana-cuaca-kaltim-dan-kalteng-.html",
+     "source": "EKSPOSKALTIM"
+    }
+   ]
+  },
+  {
+   "kw": "조윤희",
+   "traffic": "100+",
+   "when": "12월 04일 20:40",
+   "news": [
+    {
+     "title": "\"딸, 아빠 닮아 고맙다\"…'이혼' 조윤희, 전남편 이동건 언급",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120409164223537",
+     "source": "머니투데이"
+    },
+    {
+     "title": "조윤희, 훌쩍 자란 딸 로아 공개…전남편 이동건에 \"고맙다\"",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896189",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "weather tomorrow",
+   "traffic": "5000+",
+   "when": "12월 04일 20:30",
+   "news": [
+    {
+     "title": "Milwaukee weather: Afternoon and evening showers",
+     "url": "https://www.fox6now.com/video/fmc-lnju8hxb65o557mi",
+     "source": "FOX6 News Milwaukee"
+    },
+    {
+     "title": "Soaking rain moves in as temperatures remain mild",
+     "url": "https://fox11online.com/weather/weather-stories/soaking-rain-moves-in-as-temperatures-remain-mild",
+     "source": "WLUK"
+    }
+   ]
+  },
+  {
+   "kw": "thời tiết ngày mai",
+   "traffic": "2000+",
+   "when": "12월 04일 20:30",
+   "news": [
+    {
+     "title": "Ngày 5/12 có sương mù và sương mù nhẹ rải rác, ngày trời nắng",
+     "url": "https://baocaobang.vn/ngay-5-12-co-suong-mu-va-suong-mu-nhe-rai-rac-ngay-troi-nang-3195120.html",
+     "source": "Báo Cao Bằng"
+    },
+    {
+     "title": "Dự báo thời tiết ở TPHCM và Nam Bộ ngày 5.12",
+     "url": "https://laodong.vn/ldt/moi-truong/du-bao-thoi-tiet-o-tphcm-va-nam-bo-ngay-512-1811517.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "погода завтра",
+   "traffic": "1000+",
+   "when": "12월 04일 20:30",
+   "news": [
+    {
+     "title": "В выходные в Иркутске прогнозируют до -25 градусов",
+     "url": "https://www.irk.ru/news/20261204/weather/",
+     "source": "Твой Иркутск"
+    },
+    {
+     "title": "Морозы до −45 градусов и температурные качели: синоптики дали прогноз на декабрь в Приангарье",
+     "url": "https://bst.bratsk.ru/news/83124",
+     "source": "Братская студия телевидения"
+    }
+   ]
+  },
+  {
+   "kw": "xsmb",
+   "traffic": "500+",
+   "when": "12월 04일 20:30",
+   "news": [
+    {
+     "title": "XSMB 4/12 - Kết quả xổ số miền Bắc hôm nay 4/12/2026",
+     "url": "https://cafef.vn/xsmb-4-12-ket-qua-xo-so-mien-bac-hom-nay-4-12-2026-188261204175947044.chn",
+     "source": "CafeF"
+    },
+    {
+     "title": "kết quả 200 ngày xổ số miền bắc - Ứng dụng trên Google Play",
+     "url": "https://www.haui.edu.vn/diemdanh-20261204/ket-qua-200-ngay-xo-so-mien-bac/",
+     "source": "ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI"
     }
    ]
   }
