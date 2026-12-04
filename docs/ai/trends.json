@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-04 16:23",
+ "updated": "2026-12-04 16:49",
  "items": [
   {
-   "kw": "유수호",
+   "kw": "반품",
    "traffic": "200+",
+   "when": "12월 04일 15:40",
+   "news": [
+    {
+     "title": "반품 택배 속 ’가출 냥이’…965km 여정의 결말은",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203114051jF2",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "반품 택배상자에 숨은 반려묘…900여㎞ 떠돌다가 무사 귀가",
+     "url": "https://www.donga.com/news/Inter/article/all/20261204/135143240/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "유수호",
+   "traffic": "500+",
    "when": "12월 04일 15:20",
    "news": [
     {
@@ -12,9 +29,9 @@
      "source": "경향신문"
     },
     {
-     "title": "하일성·오관영과 호흡 맞춘 유수호 전 KBS 스포츠 캐스터 별세",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896356",
-     "source": "뉴시스"
+     "title": "'스포츠 중계의 전설' 유수호 前 KBS 캐스터 별세…향년 79세",
+     "url": "https://www.newspim.com/news/view/20261204000715",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -53,23 +70,6 @@
    ]
   },
   {
-   "kw": "오픈ai 매출",
-   "traffic": "100+",
-   "when": "12월 04일 14:40",
-   "news": [
-    {
-     "title": "오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
-     "url": "https://www.newsis.com/view/NISX20261204_0003895931",
-     "source": "뉴시스"
-    },
-    {
-     "title": "OpenAI, GPT-6.2 부진에 4분기 매출 목표 미달 - WSJ",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2199133",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
    "kw": "lg전자",
    "traffic": "1000+",
    "when": "12월 04일 14:40",
@@ -87,8 +87,25 @@
    ]
   },
   {
+   "kw": "오픈ai 매출",
+   "traffic": "100+",
+   "when": "12월 04일 14:40",
+   "news": [
+    {
+     "title": "오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895931",
+     "source": "뉴시스"
+    },
+    {
+     "title": "오픈AI, 매출둔화·적자확대 '재무 빨간불'…내년 IPO도 차질",
+     "url": "https://www.mt.co.kr/world/2026/12/04/2026120415034645410",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "번개",
-   "traffic": "2000+",
+   "traffic": "500+",
    "when": "12월 04일 14:30",
    "news": [
     {
@@ -97,15 +114,15 @@
      "source": "조선일보"
     },
     {
-     "title": "주말 전국에 돌풍·번개 동반한 강한 비…평년 3배 쏟아질 듯",
-     "url": "https://www.donga.com/news/Society/article/all/20261204/135142489/1",
-     "source": "동아일보"
+     "title": "주말부터 사흘간 전국에 많은 비",
+     "url": "https://www.ytn.co.kr/_ln/0108_202612041149150087",
+     "source": "YTN"
     }
    ]
   },
   {
    "kw": "하이마트",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 04일 14:20",
    "news": [
     {
@@ -139,7 +156,7 @@
   },
   {
    "kw": "판결",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 04일 14:10",
    "news": [
     {
@@ -148,26 +165,9 @@
      "source": "JTBC"
     },
     {
-     "title": "[속보] 전국법원장회의서 '사법권 독립' 집중 논의키로",
-     "url": "https://www.mt.co.kr/society/2026/12/04/2026120416013887799",
+     "title": "[속보]'평양 무인기' 윤석열·김용현, 징역 30년→징역 23년",
+     "url": "https://www.mt.co.kr/society/2026/12/04/2026120413473784186",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "미국 항공 우주국",
-   "traffic": "200+",
-   "when": "12월 04일 14:10",
-   "news": [
-    {
-     "title": "미 NASA 달 탐사차 바퀴 중고장터 올렸다 덜미···전직 공군, 절도 혐의 인정",
-     "url": "https://www.khan.co.kr/article/202612041122011",
-     "source": "경향신문"
-    },
-    {
-     "title": "NASA 전 직원, 달 탐사 로버 바퀴 훔쳐 페이스북서 팔려다 덜미",
-     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905658",
-     "source": "뉴스웍스"
     }
    ]
   }
