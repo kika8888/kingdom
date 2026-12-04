@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-04 19:22",
+ "updated": "2026-12-04 20:23",
  "items": [
   {
+   "kw": "수원 kt 대 울산 현대모비스",
+   "traffic": "200+",
+   "when": "12월 04일 19:10",
+   "news": []
+  },
+  {
+   "kw": "문현빈",
+   "traffic": "200+",
+   "when": "12월 04일 18:40",
+   "news": [
+    {
+     "title": "\"한화 이글스 핵심으로 우뚝 선 이도윤·문현빈, 북일고 50주년 잔치 빛낸다\"",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772144",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "'한화 결단' 문현빈 2루수 복귀 없다, 2027년에도 외야수로…타순 변화 가능성은 열어놓는다",
+     "url": "https://www.mt.co.kr/sports/2026/12/03/202612030541770769O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "김건학",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 04일 18:10",
    "news": [
     {
@@ -13,7 +36,7 @@
     },
     {
      "title": "세종 피의자 '35살 김건학'...피해자 2년 넘게 스토킹",
-     "url": "https://www.ytn.co.kr/_ln/0115_202612041853048103",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612041853048103_005.html",
      "source": "YTN"
     }
    ]
@@ -26,7 +49,7 @@
   },
   {
    "kw": "주사",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 04일 17:40",
    "news": [
     {
@@ -43,18 +66,18 @@
   },
   {
    "kw": "김병만",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 04일 17:20",
    "news": [
     {
-     "title": "\"아들 좀 살려줘라\"…김병만, 13년만에 아내 만났다",
-     "url": "https://www.newsis.com/view/NISX20261201_0003889770",
-     "source": "뉴시스"
+     "title": "김병만 \"뉴질랜드 땅 45만평 2억원에 100년 장기임대\"",
+     "url": "https://www.fnnews.com/news/202612010759333876",
+     "source": "파이낸셜뉴스"
     },
     {
-     "title": "'재혼' 김병만 \"현 아내, 母 권유로 다시 만나\"",
-     "url": "https://www.segye.com/newsView/20261201501515",
-     "source": "세계일보"
+     "title": "김병만 “집에서는 내가 막내”…두 아이와 친구처럼 지내는 이유",
+     "url": "https://www.donga.com/news/Culture/article/all/20261201/135120355/2",
+     "source": "동아일보"
     }
    ]
   },
@@ -64,14 +87,14 @@
    "when": "12월 04일 17:10",
    "news": [
     {
-     "title": "6거래일간 17% 오른 코스피, 하루 만에 5%↓…증시 부진 이어질까",
+     "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
      "url": "https://www.mt.co.kr/stock/2026/12/04/2026120416220724557",
      "source": "머니투데이"
     },
     {
-     "title": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6870993_36932.html",
-     "source": "MBC 뉴스"
+     "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1290572.html",
+     "source": "한겨레"
     }
    ]
   },
@@ -98,54 +121,31 @@
    "when": "12월 04일 16:50",
    "news": [
     {
-     "title": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
-     "url": "https://www.khan.co.kr/article/202612041554001",
-     "source": "경향신문"
+     "title": "\"2024년 9월부터 움직였다\"…또 깨진 지귀연 판단",
+     "url": "https://news.jtbc.co.kr/article/NB12331454",
+     "source": "JTBC"
     },
     {
-     "title": "‘평양 무인기 작전’ 윤석열 2심서 징역 23년…7년 감형",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730485",
-     "source": "KBS 뉴스"
+     "title": "\"평양 무인기 침투는 계엄 명분\" 윤석열 항소심서도 중형",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871071_37004.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "kw": "조희대 탄핵",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 04일 16:40",
    "news": [
     {
-     "title": "[속보] 전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290618.html",
-     "source": "한겨레"
+     "title": "전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무",
+     "url": "https://newstapa.org/article/oEKkI",
+     "source": "뉴스타파"
     },
     {
-     "title": "침묵 깬 조희대 “헌법 책무 다할 것”…전국법원장 “부당탄핵 단호히 반대”",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730487",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "001440",
-   "traffic": "200+",
-   "when": "12월 04일 16:40",
-   "news": []
-  },
-  {
-   "kw": "욕망의 덫",
-   "traffic": "500+",
-   "when": "12월 04일 16:20",
-   "news": [
-    {
-     "title": "“ 사실은 나도... ” 전혜원에게 입양 사실을 고백하는 윤해영 [욕망의 덫] | KBS 261203 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026197380-01-000_MFSC1&program_code=T2026-0209&program_id=PS-2026197380-01-000&section_code=03&broadcast_complete_yn=N&section_id=27853",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "KBS2 일일드라마 '욕망의 덫' 70회 줄거리·71회 예고",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771710",
-     "source": "국제뉴스"
+     "title": "전국법원장회의 \"부당한 탄핵 단호히 반대\" 이례적 강경입장",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871069_37004.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
