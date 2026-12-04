@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-05 05:23",
+ "updated": "2026-12-05 06:23",
  "items": [
+  {
+   "kw": "폐암",
+   "traffic": "200+",
+   "when": "12월 05일 05:20",
+   "news": [
+    {
+     "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?",
+     "url": "https://www.khan.co.kr/article/202612041321001",
+     "source": "경향신문"
+    },
+    {
+     "title": "WHO FCTC 수장 \"한국, '로고 없는' 표준담뱃갑 도입할 때…판촉도 막아야\"",
+     "url": "https://www.mt.co.kr/thebio/2026/12/04/2026120411071824909",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "김주애",
+   "traffic": "100+",
+   "when": "12월 05일 05:00",
+   "news": [
+    {
+     "title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0101_202612042303434809_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60455",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "치어리더",
+   "traffic": "2000+",
+   "when": "12월 05일 04:50",
+   "news": [
+    {
+     "title": "25점 차를 뒤집었다! '종료 2초 전 신동혁 위닝샷' 삼성, KCC에 94-93 대역전승...단독 선두 질주",
+     "url": "https://www.mt.co.kr/sports/2026/12/05/202612050037778908O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "프로농구 삼성, KCC에 25점 뒤지다 역전승…2연승+선두 질주",
+     "url": "https://www.donga.com/news/Sports/article/all/20261205/135147257/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "아시안 게임",
+   "traffic": "1000+",
+   "when": "12월 05일 04:50",
+   "news": [
+    {
+     "title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘전역모 세레모니’ 영향 미쳤나…AG 金 병특 폐지, 올림픽은 유지",
+     "url": "https://www.koreadaily.com/article/20261203011810854",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "대공황",
+   "traffic": "200+",
+   "when": "12월 05일 04:30",
+   "news": [
+    {
+     "title": "[비트코인 폭락] \"비트코인 720만개, 양자컴 위협 노출\"",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002629",
+     "source": "IT조선"
+    },
+    {
+     "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204120551017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "툴루즈 대 psg",
+   "traffic": "1000+",
+   "when": "12월 05일 04:10",
+   "news": [
+    {
+     "title": "축구: PSG, 2026년 리그 1 첫 30경기에서 모두 득점",
+     "url": "https://www.sortiraparis.com/ko/palieseo-hal-il/psg/articles/360343-chuggu-psg-2026nyeon-ligeu-1-cheos-30gyeong-gieseo-deugjeom",
+     "source": "Sortir à Paris"
+    },
+    {
+     "title": "툴루즈 vs 파리 생제르맹 경기 예측: 우승 경쟁의 뜨거운 승부",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-toulouse-vs-paris-saint-germain-diem-nong-cuoc-dua-top-dau",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "쇼트트랙",
+   "traffic": "100+",
+   "when": "12월 05일 04:10",
+   "news": [
+    {
+     "title": "쇼트트랙 최민정, 월드투어 5차대회 첫날 전종목 1위 예선 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261204171200007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "쇼트트랙 최민정, 월드투어 1000m 5연속 우승 도전…전 종목 예선 통과",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896752",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "정찰위성",
    "traffic": "200+",
@@ -20,7 +139,7 @@
   },
   {
    "kw": "바이에른 대 파더보른",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 05일 03:40",
    "news": [
     {
@@ -37,137 +156,18 @@
   },
   {
    "kw": "철도망",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 05일 03:40",
    "news": [
     {
-     "title": "제2의 동탄은 어디? GTX-D·E·F 담긴 ‘5차 철도망’ 발표",
-     "url": "https://story.pay.naver.com/content/4145_3_C1",
-     "source": "네이버페이 머니스토리"
+     "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/",
+     "source": "조선일보"
     },
     {
      "title": "서울 지하철 2호선 김포까지 연장…6호선 남양주·위례선 하남 연장",
      "url": "https://www.newsis.com/view/NISX20261204_0003896448",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "전북 현대 모터스 fc",
-   "traffic": "100+",
-   "when": "12월 05일 03:40",
-   "news": [
-    {
-     "title": "'손끝으로 빚어낸 세상' 전북현대, 전북맹아학교 미술전시회 '도마뱀이 된 코끼리' 후원",
-     "url": "https://www.mt.co.kr/sports/2026/12/04/202612041410773032O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "코끼리는 왜 도마뱀이 됐을까...시각장애 학생들이 표현한 세상",
-     "url": "https://www.ppss.kr/news/articleView.html?idxno=322885",
-     "source": "https://www.ppss.kr/"
-    }
-   ]
-  },
-  {
-   "kw": "알나스르 대 알콰디시야흐",
-   "traffic": "500+",
-   "when": "12월 05일 02:30",
-   "news": [
-    {
-     "title": "Al Nassr vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
-     "source": "BBC"
-    },
-    {
-     "title": "Video: Another step towards 1,000 as Ronaldo ends Eastern Province curse and celebrates with the Saudi ardah",
-     "url": "https://www.goal.com/en/news/video-another-step-towards-1-000-as-ronaldo-ends-eastern-province-curse-and-celebrates-with-the-saudi-ardah/bltf2c1f03ca42d7bee",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "안성훈",
-   "traffic": "500+",
-   "when": "12월 05일 02:10",
-   "news": [
-    {
-     "title": "‘미스터트롯2’ 진 안성훈, 티엠이그룹과 전속계약...진해성과 ‘투맨쇼’ 선보여",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/EHGD6WJ3ZZHUNHU3KA43LFPAWU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "안성훈, 티엠이그룹과 전속계약…한솥밥 진해성과 콘서트까지 연다",
-     "url": "https://www.news1.kr/entertain/music/6375994",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "노인 돌봄",
-   "traffic": "200+",
-   "when": "12월 05일 02:00",
-   "news": [
-    {
-     "title": "호찌민시, 5,700㎡ 부지에 주간 노인 돌봄센터 설립 추진",
-     "url": "https://chaovietnam.co.kr/196274/",
-     "source": "씬짜오베트남"
-    },
-    {
-     "title": "고령화 사회에 \"대처\"할 수 있는 장기 요양 시스템 구축.",
-     "url": "https://www.vietnam.vn/ko/xay-dung-he-thong-cham-soc-dai-han-de-doi-mat-voi-gia-hoa-dan-so",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "박관천",
-   "traffic": "500+",
-   "when": "12월 05일 00:50",
-   "news": [
-    {
-     "title": "[단독] 국감 뒤 항의…‘처신 논란’ 박관천 靑경호처 정책관 사표",
-     "url": "https://www.joongang.co.kr/article/25484750",
-     "source": "중앙일보"
-    },
-    {
-     "title": "[단독] 現 경호처 실세, 尹정부 횡령 수사 책임자 면담 논란",
-     "url": "https://www.nocutnews.co.kr/news/6616923",
-     "source": "노컷뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전공의",
-   "traffic": "500+",
-   "when": "12월 05일 00:50",
-   "news": [
-    {
-     "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
-     "url": "https://www.medigatenews.com/news/866731859",
-     "source": "MEDI:GATE NEWS"
-    },
-    {
-     "title": "레지던트 지원율 100% 넘었지만 지방병원 ‘줄미달’",
-     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943379",
-     "source": "데일리메디"
-    }
-   ]
-  },
-  {
-   "kw": "재혼",
-   "traffic": "100+",
-   "when": "12월 05일 00:10",
-   "news": [
-    {
-     "title": "'굿파트너2' 장나라, 대상 받고 대표 되더니 레벨업",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407007259063",
-     "source": "머니투데이"
-    },
-    {
-     "title": "굿파트너2 : [6회 예고] 장나라, 김혜윤과 함께 유나 보호하기 위해 맡은 지승현 이혼 사건",
-     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484555530",
-     "source": "programs.sbs.co.kr"
     }
    ]
   }
