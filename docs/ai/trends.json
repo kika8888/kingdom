@@ -1,10 +1,112 @@
 {
- "updated": "2026-12-04 13:23",
+ "updated": "2026-12-04 14:23",
  "items": [
   {
-   "kw": "openai",
+   "kw": "기상",
+   "traffic": "200+",
+   "when": "12월 04일 13:10",
+   "news": [
+    {
+     "title": "기상측기 검정 통합 관리, 기상관측자료의 신뢰도 높인다",
+     "url": "https://www.krcom.co.kr/news/articleView.html?idxno=287417",
+     "source": "도민연합뉴스"
+    },
+    {
+     "title": "주말부터 사흘간 전국에 많은 비",
+     "url": "https://www.ytn.co.kr/_ln/0108_202612041149150087",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "머랭롤",
    "traffic": "100+",
-   "when": "12월 04일 12:20",
+   "when": "12월 04일 13:10",
+   "news": [
+    {
+     "title": "디저트 열풍에… 제과점 올해 4140곳 오픈 역대최대",
+     "url": "https://www.donga.com/news/Economy/article/all/20261202/135133034/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "두쫀쿠에서 피자설기까지… 디저트 유행 길어야 ‘한달’[피플 & 스타일]",
+     "url": "https://www.munhwa.com/article/11636215",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "한경",
+   "traffic": "200+",
+   "when": "12월 04일 13:00",
+   "news": [
+    {
+     "title": "밸류체인 투자지도 한경 프리미엄9서 한눈에",
+     "url": "https://www.hankyung.com/article/2026120383071",
+     "source": "한국경제"
+    },
+    {
+     "title": "인터넷 암호 바꾸면 누가 돈 벌까…방화벽부터 서버 칩까지 [오기자의 미주ㅊㅊ+]",
+     "url": "https://www.hankyung.com/article/202612049729i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "이현중",
+   "traffic": "200+",
+   "when": "12월 04일 13:00",
+   "news": [
+    {
+     "title": "이현중, NBA G리그서 연장전 역전 결승 3점포 폭발",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730314",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "G리그 이현중, 연장전 끝내기 결승 3점포…3점슛 5개 포함 17점 7리바운드 활약",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877865",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "스마트폰",
+   "traffic": "500+",
+   "when": "12월 04일 12:50",
+   "news": [
+    {
+     "title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
+     "url": "https://www.hankyung.com/article/202612037928g",
+     "source": "한국경제"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할인",
+     "url": "https://www.yna.co.kr/view/AKR20261203157500030",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "보안",
+   "traffic": "1000+",
+   "when": "12월 04일 12:50",
+   "news": [
+    {
+     "title": "소문 무성했던 ‘AI발 암호 붕괴설’…앤트로픽 발표에 한숨 돌렸다",
+     "url": "https://www.technologyreview.kr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%97%B0%EA%B5%AC%EC%84%9C-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EB%8F%8C%ED%8C%8C%EA%B5%AC/",
+     "source": "MIT 테크놀로지 리뷰"
+    },
+    {
+     "title": "AI발 암호화 취약성 우려에 아시아 사이버보안주 상승",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2199154",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  {
+   "kw": "open ai",
+   "traffic": "200+",
+   "when": "12월 04일 12:40",
    "news": [
     {
      "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
@@ -12,162 +114,60 @@
      "source": "WSJ"
     },
     {
-     "title": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
-     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
-     "source": "Reuters"
+     "title": "\"Concerns over OpenAI's slowing revenue growth and funding instability drag KOSPI lower\"",
+     "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "장윤정",
+   "traffic": "5000+",
+   "when": "12월 04일 12:30",
+   "news": [
+    {
+     "title": "“네 노래냐?”…장윤정, 선배 곡 ‘자기 노래’처럼 부르는 후배들에 일침",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225848",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"선배 노래가 네 거야?\" 장윤정, 트로트 후배들에 일침",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407000850582",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "강재준",
+   "traffic": "100+",
+   "when": "12월 04일 12:30",
+   "news": [
+    {
+     "title": "이은형, 두 돌 子에 초코과자 먹인 ♥강재준에 분노 \"최대한 늦추려 했는데\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100028810001912",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "’영포티 금지 목록 돌파’ 강재준...“이렇게 입으면 안 되나“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203091732ZEY",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "kw": "과천시",
-   "traffic": "200+",
-   "when": "12월 04일 12:10",
-   "news": [
-    {
-     "title": "과천시, '2026년 지역여성 화합의 장' 열려… 소통과 화합으로 한 해 마무리",
-     "url": "https://www.koreatimenews.com/news/article.html?no=1337982",
-     "source": "코리아타임뉴스"
-    },
-    {
-     "title": "과천시, 지역여성 화합의 장 열어",
-     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319101",
-     "source": "전국매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "타이거 우즈",
-   "traffic": "100+",
-   "when": "12월 04일 12:10",
-   "news": [
-    {
-     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
-     "url": "https://www.chosun.com/international/international_general/2026/12/04/IQFEYCVRNFA3PJWNWLMYTOS7KQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "타이거 우즈, 867일만의 복귀전 ‘꼴찌’···PGA 이벤트 대회 첫날, 보기 6개 쏟아내",
-     "url": "https://www.khan.co.kr/article/202612041040011",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "구속영장",
-   "traffic": "2000+",
-   "when": "12월 04일 12:00",
-   "news": [
-    {
-     "title": "'세무사 수석' 구속영장 기각...한양대 커닝 20대 \"사업 목적으로 범행\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612040939057026",
-     "source": "YTN"
-    },
-    {
-     "title": "‘AI 부정행위 자수’ 세무사시험 수석 구속영장 기각…“증거인멸 염려 적어”",
-     "url": "https://www.khan.co.kr/article/202612032034001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "토스뱅크",
-   "traffic": "100+",
-   "when": "12월 04일 12:00",
-   "news": [
-    {
-     "title": "[단독]토스뱅크, 애플페이 오늘 시작",
-     "url": "https://www.etnews.com/20261203000065",
-     "source": "전자신문"
-    },
-    {
-     "title": "토스뱅크 체크카드, 애플페이로 쓴다…국내외 결제 지원",
-     "url": "https://www.yna.co.kr/view/AKR20261203115700002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "온천",
-   "traffic": "2000+",
-   "when": "12월 04일 11:50",
-   "news": [
-    {
-     "title": "북항 바다 수로 넘어 육지 온천까지 진출한 ‘부캉이’…부산 대표 캐릭터 ‘부기’ 위상 넘보나",
-     "url": "https://www.munhwa.com/article/11636207",
-     "source": "문화일보"
-    },
-    {
-     "title": "'온천 문화와 도시 브랜드 잇다' 부산 브랜드숍, 롯데백화점서 팝업",
-     "url": "https://www.fnnews.com/news/202612041022147521",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "nep vs ita",
-   "traffic": "2000+",
-   "when": "12월 04일 11:40",
-   "news": [
-    {
-     "title": "Everything you need to know as eight teams chase World Cup lifeline in Kathmandu",
-     "url": "https://kathmandupost.com/cricket/2026/12/03/everything-you-need-to-know-as-eight-teams-chase-world-cup-lifeline-in-kathmandu",
-     "source": "The Kathmandu Post"
-    },
-    {
-     "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
-     "url": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/",
-     "source": "The National"
-    }
-   ]
-  },
-  {
-   "kw": "대한노인회",
-   "traffic": "100+",
-   "when": "12월 04일 11:40",
-   "news": [
-    {
-     "title": "[대한노인회 이중근]⑤ ‘일자리 발굴부터 권익 보호까지’ 대한노인회의 과제",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20522",
-     "source": "이투데이"
-    },
-    {
-     "title": "서민의 주거사다리 역할… 지금까지 1조2200억 기부",
-     "url": "https://www.chosun.com/special/special_section/2026/11/26/N3ACK2ESKBFP3ERZCDIFVBDJAY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "한화에어로스페이스",
    "traffic": "500+",
-   "when": "12월 04일 11:20",
+   "when": "12월 04일 12:10",
    "news": [
     {
-     "title": "2026년 재외공관 업무보고 - 사진 | 멀티미디어",
-     "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74618",
-     "source": "대한민국 정책브리핑"
+     "title": "“내 집 앞 눈 치우기 동참해 주세요”…과천시, 대설 대비 안전 캠페인",
+     "url": "https://www.kyeonggi.com/article/20261204580122",
+     "source": "경기일보"
     },
     {
-     "title": "재외공관장들, 방산·첨단산업 현장 방문…\"주재국과 협력 지원\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261203168751504",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박승수",
-   "traffic": "200+",
-   "when": "12월 04일 11:20",
-   "news": [
-    {
-     "title": "이기혁·양민혁·박승수 군대 갈 뻔…AG 한국전 선제골 '중국 메시', 유럽 첫 팀서 조규성과 한솥밥→덴마크 미트윌란 이적 임박",
-     "url": "https://www.xportsnews.com/article/2225598",
-     "source": "엑스포츠뉴스"
-    },
-    {
-     "title": "\"이번엔 한국인이 아닙니다\" 中 최고 유망주, '조규성-홍현석 소속팀' 미트윌란 이적 임박…\"계약 성사되기 직전\"",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699856",
-     "source": "인터풋볼"
+     "title": "경기도, 도민의 안전한 출퇴근길 위해 제설전진기지 현장 점검",
+     "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72153",
+     "source": "경기도뉴스포털"
     }
    ]
   }
