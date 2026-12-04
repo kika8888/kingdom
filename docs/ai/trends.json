@@ -1,37 +1,88 @@
 {
- "updated": "2026-12-04 11:23",
+ "updated": "2026-12-04 12:22",
  "items": [
   {
-   "kw": "교통량",
+   "kw": "소방관",
    "traffic": "200+",
+   "when": "12월 04일 11:00",
+   "news": [
+    {
+     "title": "하이트진로, 소방공무원 유가족에 생계비 지원…9년째 동행",
+     "url": "https://view.asiae.co.kr/article/2026120409385854165",
+     "source": "아시아경제"
+    },
+    {
+     "title": "하이트진로, 순직 소방공무원 유가족 9년간 100가구 이상 지원",
+     "url": "https://www.news1.kr/industry/distribution/6375866",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "달러 환율",
+   "traffic": "200+",
+   "when": "12월 04일 10:50",
+   "news": [
+    {
+     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
+     "url": "https://www.khan.co.kr/article/202612032015005",
+     "source": "경향신문"
+    },
+    {
+     "title": "\"매크로 안 봐요\"…수급장이 만든 달라진 환시 풍경",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448058",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "경기남부광역철도",
+   "traffic": "200+",
+   "when": "12월 04일 10:30",
+   "news": [
+    {
+     "title": "국토부, 2035년까지 국가철도망에 236조 투입‥GTX D·E·F 구축",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6870934_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "골드라인 의존 벗어날까…김포 광역철도망 ‘대전환’",
+     "url": "http://www.incheonilbo.com/news/articleView.html?idxno=1338602",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "교통량",
+   "traffic": "500+",
    "when": "12월 04일 09:40",
    "news": [
     {
-     "title": "교통량 감소 몰라…제주시 13억 ‘깜깜이 감면’",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=849577",
-     "source": "제민일보"
+     "title": "[그래픽] 주말 고속도로, 비 소식에 교통량 감소…서울→부산 5시간30분",
+     "url": "https://mobile.newsis.com/photo/NISI20261204_0002310343",
+     "source": "뉴시스"
     },
     {
-     "title": "인천 남동근린공원 주차장, 250억원 들였는데 불법 주차 그대로",
-     "url": "https://www.kyeonggi.com/article/20261201580570",
-     "source": "경기일보"
+     "title": "추위에 나들이 차량 감소…부산→서울 6시간 10분",
+     "url": "https://www.newspim.com/news/view/20261129000040",
+     "source": "뉴스핌"
     }
    ]
   },
   {
    "kw": "미군",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 04일 09:30",
    "news": [
     {
-     "title": "안보 위협 현실화?…\"엔비디아칩 훈련 中위성, 美기지 공격 활용\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204074731SbQ",
-     "source": "연합뉴스TV"
+     "title": "철수하는 미군 설득… 8인치 포와 30년치 노하우 얻어냈다",
+     "url": "https://www.chosun.com/international/2026/12/04/4EDNVJFO4NAZHNPLORERX3ZYNE/",
+     "source": "조선일보"
     },
     {
-     "title": "미국 언론 \"엔비디아 칩으로 훈련한 중국 위성, 이란 미군기지 공격에 활용\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877457",
-     "source": "SBS 뉴스"
+     "title": "\"엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204015600091",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -75,14 +126,14 @@
    "when": "12월 04일 09:20",
    "news": [
     {
-     "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6376067",
-     "source": "뉴스1"
+     "title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225241",
+     "source": "매일경제"
     },
     {
-     "title": "[단독] '100일의 거짓말' 박정연, 최현욱과 '그린라이트'..초고속 차기작 확정 '주연 도약'",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/MU3DQMBWG5QTEZRSMQ4DQNBVGM/",
-     "source": "Chosunbiz"
+     "title": "의상 바뀔 때마다 두 팔 번쩍…김유정이 남긴 '100일의 거짓말' 여운",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120410593032169",
+     "source": "머니투데이"
     }
    ]
   },
@@ -117,46 +168,6 @@
      "title": "Capital Tankers, 계열사의 신조 탱커 14척 인수",
      "url": "https://www.shippingvoice.kr/news/articleView.html?idxno=12006",
      "source": "해운의소리"
-    }
-   ]
-  },
-  {
-   "kw": "jtbc",
-   "traffic": "200+",
-   "when": "12월 04일 08:00",
-   "news": []
-  },
-  {
-   "kw": "서울 지하철 5호선",
-   "traffic": "1000+",
-   "when": "12월 04일 07:50",
-   "news": [
-    {
-     "title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
-     "url": "https://www.kyeonggi.com/article/20261203580304",
-     "source": "경기일보"
-    },
-    {
-     "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
-     "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "차두리",
-   "traffic": "500+",
-   "when": "12월 04일 07:50",
-   "news": [
-    {
-     "title": "이랜드 첫 승격이냐, 대구의 복귀냐…5일 K리그1 직행 걸고 격돌",
-     "url": "https://www.yna.co.kr/view/AKR20261203101000007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "준 PO 탈락에도 박수갈채... '차두리볼' 단 2년 만에 K리그2 뒤흔들었다",
-     "url": "https://www.mt.co.kr/sports/2026/12/04/2026120221074231349",
-     "source": "머니투데이"
     }
    ]
   }
