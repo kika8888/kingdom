@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-04 22:23",
+ "updated": "2026-12-04 23:23",
  "items": [
+  {
+   "kw": "박철규",
+   "traffic": "1000+",
+   "when": "12월 04일 22:10",
+   "news": [
+    {
+     "title": "\"분유 먹이느라 늦어\" 박철규 아나, 생방송 중 9개월 딸 안고 등장",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417353075590",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘아침마당’ 박철규 아나운서에 스타 패널 4명…아빠 5명 모두 아이 안고 생방송 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GZSDQZBUG4YTEMDCMFSWMYZTMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "경상북도",
+   "traffic": "500+",
+   "when": "12월 04일 22:10",
+   "news": [
+    {
+     "title": "103.6조 신규 철도사업 추진…5차 철도망 계획안 공개",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375695",
+     "source": "전기신문"
+    },
+    {
+     "title": "GTX-D·E·F 추진 공식화…신도시 출근 고통 덜어지나?",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730639",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "sbs",
+   "traffic": "200+",
+   "when": "12월 04일 21:50",
+   "news": [
+    {
+     "title": "Jun Hyun-moo to Host MBC and SBS Entertainment Awards on Consecutive Days",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/04/YK34RLURIBG35BVH73VJY3IUKM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "Jun Hyun-moo, Cha Tae-hyun and Joo Woo-jae Confirmed as the 3 MCs for the 2026 SBS Entertainment Awards",
+     "url": "https://www.mk.co.kr/en/broadcasting-service/12225037",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "한지민",
+   "traffic": "100+",
+   "when": "12월 04일 21:30",
+   "news": [
+    {
+     "title": "박정수, 한지민에 이서진 잡도리 꿀팁 전수…비결 뭘까 (그사친)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/04/GA2DMZBVGYZGEY3DGZRWGMTCME/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "암스테르담 첫날 비 변수…‘그냥사람친구’ 2회 여행",
+     "url": "https://www.jejutwn.com/news/article.html?no=465210",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
   {
    "kw": "정연",
    "traffic": "200+",
@@ -15,6 +83,23 @@
      "title": "트와이스 아닌 배우 유정연, 허광한과 설렘 케미",
      "url": "https://sports.khan.co.kr/article/202612041713003",
      "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "문희경",
+   "traffic": "500+",
+   "when": "12월 04일 20:50",
+   "news": [
+    {
+     "title": "61세 문희경, 라인댄스 세계대회 1위…‘나잇살’ 관리에도 도움 될까 [바디플랜]",
+     "url": "https://www.donga.com/news/Culture/article/all/20261204/135143023/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "992회",
+     "url": "https://m.imbc.com/VOD/VodView?progCode=1000794100000100000&broadcastID=1000794103402100002&type=Clip",
+     "source": "MBC"
     }
    ]
   },
@@ -41,14 +126,14 @@
    "when": "12월 04일 20:40",
    "news": [
     {
-     "title": "주말 최고 120㎜ 이상 많은 비…내주 중반까지 '겨울 장마'",
-     "url": "https://www.yna.co.kr/view/AKR20261204148900530",
-     "source": "연합뉴스"
+     "title": "20도 넘는 고온에 '겨울 장마'까지?‥주말 120mm 이상 폭우",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871084_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
-     "url": "https://www.ytn.co.kr/_ln/0108_202612042150364798",
-     "source": "YTN"
+     "title": "내일 전국에 많은 비…기온은 온화",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730438",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -63,9 +148,9 @@
      "source": "Cricinfo"
     },
     {
-     "title": "Bangladesh Elects to Bowl as South Africa Changes Three Players",
-     "url": "https://cwibc.co.id/en/bangladesh-bowl-south-africa-changes",
-     "source": "cwibc.co.id"
+     "title": "Tristan Stubbs expects Bangladesh to hit back at St George’s Park",
+     "url": "https://theherald.co.za/sport/cricket/2026-12-03-stubbs-expects-bangladesh-backlash-at-st-george-s/",
+     "source": "HeraldLIVE"
     }
    ]
   },
@@ -75,99 +160,14 @@
    "when": "12월 04일 20:40",
    "news": [
     {
-     "title": "BMKG Peringatkan Hujan di Jabodetabek 5-6 Desember, Bogor hingga Jakarta Waspada",
-     "url": "https://megapolitan.kompas.com/read/2026/12/04/20013071/bmkg-peringatkan-hujan-di-jabodetabek-5-6-desember-bogor-hingga-jakarta",
+     "title": "BMKG: Cuaca Jakarta Besok 5 Desember, Jaksel dan Jaktim Berpotensi Hujan Sedang",
+     "url": "https://megapolitan.kompas.com/read/2026/12/04/19443921/bmkg-cuaca-jakarta-besok-5-desember-jaksel-dan-jaktim-berpotensi-hujan",
      "source": "Kompas.com"
     },
     {
-     "title": "Kalsel Terancam Hujan Petir Hari Ini, Bagaimana Cuaca Kaltim dan Kalteng?",
-     "url": "https://www.eksposkaltim.com/berita-19636-kalsel-terancam-hujan-petir-hari-ini-bagaimana-cuaca-kaltim-dan-kalteng-.html",
-     "source": "EKSPOSKALTIM"
-    }
-   ]
-  },
-  {
-   "kw": "조윤희",
-   "traffic": "100+",
-   "when": "12월 04일 20:40",
-   "news": [
-    {
-     "title": "\"딸, 아빠 닮아 고맙다\"…'이혼' 조윤희, 전남편 이동건 언급",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120409164223537",
-     "source": "머니투데이"
-    },
-    {
-     "title": "조윤희, 훌쩍 자란 딸 로아 공개…전남편 이동건에 \"고맙다\"",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896189",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "weather tomorrow",
-   "traffic": "5000+",
-   "when": "12월 04일 20:30",
-   "news": [
-    {
-     "title": "Milwaukee weather: Afternoon and evening showers",
-     "url": "https://www.fox6now.com/video/fmc-lnju8hxb65o557mi",
-     "source": "FOX6 News Milwaukee"
-    },
-    {
-     "title": "Soaking rain moves in as temperatures remain mild",
-     "url": "https://fox11online.com/weather/weather-stories/soaking-rain-moves-in-as-temperatures-remain-mild",
-     "source": "WLUK"
-    }
-   ]
-  },
-  {
-   "kw": "thời tiết ngày mai",
-   "traffic": "2000+",
-   "when": "12월 04일 20:30",
-   "news": [
-    {
-     "title": "Ngày 5/12 có sương mù và sương mù nhẹ rải rác, ngày trời nắng",
-     "url": "https://baocaobang.vn/ngay-5-12-co-suong-mu-va-suong-mu-nhe-rai-rac-ngay-troi-nang-3195120.html",
-     "source": "Báo Cao Bằng"
-    },
-    {
-     "title": "Dự báo thời tiết ở TPHCM và Nam Bộ ngày 5.12",
-     "url": "https://laodong.vn/ldt/moi-truong/du-bao-thoi-tiet-o-tphcm-va-nam-bo-ngay-512-1811517.ldo",
-     "source": "Laodong.vn"
-    }
-   ]
-  },
-  {
-   "kw": "погода завтра",
-   "traffic": "1000+",
-   "when": "12월 04일 20:30",
-   "news": [
-    {
-     "title": "В выходные в Иркутске прогнозируют до -25 градусов",
-     "url": "https://www.irk.ru/news/20261204/weather/",
-     "source": "Твой Иркутск"
-    },
-    {
-     "title": "Морозы до −45 градусов и температурные качели: синоптики дали прогноз на декабрь в Приангарье",
-     "url": "https://bst.bratsk.ru/news/83124",
-     "source": "Братская студия телевидения"
-    }
-   ]
-  },
-  {
-   "kw": "xsmb",
-   "traffic": "500+",
-   "when": "12월 04일 20:30",
-   "news": [
-    {
-     "title": "XSMB 4/12 - Kết quả xổ số miền Bắc hôm nay 4/12/2026",
-     "url": "https://cafef.vn/xsmb-4-12-ket-qua-xo-so-mien-bac-hom-nay-4-12-2026-188261204175947044.chn",
-     "source": "CafeF"
-    },
-    {
-     "title": "kết quả 200 ngày xổ số miền bắc - Ứng dụng trên Google Play",
-     "url": "https://www.haui.edu.vn/diemdanh-20261204/ket-qua-200-ngay-xo-so-mien-bac/",
-     "source": "ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI"
+     "title": "Cuaca Jakarta Hari Ini: Mayoritas Wilayah Berawan, Suhu Capai 31 Derajat Celsius",
+     "url": "https://www.jejakkata.news/2026/12/04/cuaca-jakarta-hari-ini-mayoritas-wilayah-berawan-suhu-capai-31-derajat-celsius/",
+     "source": "jejak kata"
     }
    ]
   }
