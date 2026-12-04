@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-04 14:23",
+ "updated": "2026-12-04 15:23",
  "items": [
   {
-   "kw": "기상",
+   "kw": "인도네시아 대통령",
+   "traffic": "100+",
+   "when": "12월 04일 14:20",
+   "news": [
+    {
+     "title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
+     "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "인니 위기설 일축 프라보워 대통령 \"광물·금융으로 도약\"",
+     "url": "https://www.fnnews.com/news/202612041223506363",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "판결",
    "traffic": "200+",
+   "when": "12월 04일 14:10",
+   "news": [
+    {
+     "title": "서울버스 통상임금 기준 ‘209시간’ 인정…기사 1인당 2776만원 추가지급",
+     "url": "https://news.jtbc.co.kr/article/NB12331335",
+     "source": "JTBC"
+    },
+    {
+     "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261204052253004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "미국 항공 우주국",
+   "traffic": "100+",
+   "when": "12월 04일 14:10",
+   "news": [
+    {
+     "title": "미 NASA 달 탐사차 바퀴 중고장터 올렸다 덜미···전직 공군, 절도 혐의 인정",
+     "url": "https://www.khan.co.kr/article/202612041122011",
+     "source": "경향신문"
+    },
+    {
+     "title": "NASA 전 직원, 달 탐사 로버 바퀴 훔쳐 페이스북서 팔려다 덜미",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905658",
+     "source": "뉴스웍스"
+    }
+   ]
+  },
+  {
+   "kw": "qwen4",
+   "traffic": "100+",
+   "when": "12월 04일 13:40",
+   "news": [
+    {
+     "title": "Qwen4 MoE Leak: vLLM Is Preparing a Small Open-Weight Model",
+     "url": "https://www.orcarouter.ai/blog/qwen4-moe-vllm-leak",
+     "source": "OrcaRouter"
+    },
+    {
+     "title": "Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines",
+     "url": "https://www.unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines/",
+     "source": "Unite.AI"
+    }
+   ]
+  },
+  {
+   "kw": "롯데하이마트",
+   "traffic": "1000+",
+   "when": "12월 04일 13:30",
+   "news": [
+    {
+     "title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
+     "url": "https://www.hankyung.com/article/202612037928g",
+     "source": "한국경제"
+    },
+    {
+     "title": "롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할인",
+     "url": "https://www.yna.co.kr/view/AKR20261203157500030",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "킨텍스",
+   "traffic": "500+",
+   "when": "12월 04일 13:30",
+   "news": [
+    {
+     "title": "일러스트 화집 살펴보는 관람객들",
+     "url": "https://www.newsis.com/view/NISI20261204_0021555893",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'아스트라에 오라티오' 개발진 \"내년 전세계 동시 출시 목표\"",
+     "url": "https://stock.mk.co.kr/news/view/1211577",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "기상",
+   "traffic": "500+",
    "when": "12월 04일 13:10",
    "news": [
     {
@@ -12,9 +114,9 @@
      "source": "도민연합뉴스"
     },
     {
-     "title": "주말부터 사흘간 전국에 많은 비",
-     "url": "https://www.ytn.co.kr/_ln/0108_202612041149150087",
-     "source": "YTN"
+     "title": "최대 120㎜...주말 전국에 겨울비 쏟아진다",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/04/UVNP2DQSARGG3IH73RQGX6RAAU/",
+     "source": "조선일보"
     }
    ]
   },
@@ -37,18 +139,18 @@
   },
   {
    "kw": "한경",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 04일 13:00",
    "news": [
     {
-     "title": "밸류체인 투자지도 한경 프리미엄9서 한눈에",
-     "url": "https://www.hankyung.com/article/2026120383071",
+     "title": "대학 등록금 벌려 집 벽면에 광고 붙인 美 17세…몇 주 만에 1만8000달러 벌어",
+     "url": "https://www.hankyung.com/article/202612048845i",
      "source": "한국경제"
     },
     {
-     "title": "인터넷 암호 바꾸면 누가 돈 벌까…방화벽부터 서버 칩까지 [오기자의 미주ㅊㅊ+]",
-     "url": "https://www.hankyung.com/article/202612049729i",
-     "source": "한국경제"
+     "title": "예상 밖 톈진 장기체류‥김정은 뭘 보고 갔나?",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870885_37012.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
@@ -58,116 +160,14 @@
    "when": "12월 04일 13:00",
    "news": [
     {
-     "title": "이현중, NBA G리그서 연장전 역전 결승 3점포 폭발",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730314",
+     "title": "이현중, 연장전 역전 결승 3점슛 작렬…‘임팩트 남겼다’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730361",
      "source": "KBS 뉴스"
     },
     {
-     "title": "G리그 이현중, 연장전 끝내기 결승 3점포…3점슛 5개 포함 17점 7리바운드 활약",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877865",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스마트폰",
-   "traffic": "500+",
-   "when": "12월 04일 12:50",
-   "news": [
-    {
-     "title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
-     "url": "https://www.hankyung.com/article/202612037928g",
-     "source": "한국경제"
-    },
-    {
-     "title": "롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할인",
-     "url": "https://www.yna.co.kr/view/AKR20261203157500030",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "보안",
-   "traffic": "1000+",
-   "when": "12월 04일 12:50",
-   "news": [
-    {
-     "title": "소문 무성했던 ‘AI발 암호 붕괴설’…앤트로픽 발표에 한숨 돌렸다",
-     "url": "https://www.technologyreview.kr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%97%B0%EA%B5%AC%EC%84%9C-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EB%8F%8C%ED%8C%8C%EA%B5%AC/",
-     "source": "MIT 테크놀로지 리뷰"
-    },
-    {
-     "title": "AI발 암호화 취약성 우려에 아시아 사이버보안주 상승",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2199154",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
-   "kw": "open ai",
-   "traffic": "200+",
-   "when": "12월 04일 12:40",
-   "news": [
-    {
-     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-     "source": "WSJ"
-    },
-    {
-     "title": "\"Concerns over OpenAI's slowing revenue growth and funding instability drag KOSPI lower\"",
-     "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "장윤정",
-   "traffic": "5000+",
-   "when": "12월 04일 12:30",
-   "news": [
-    {
-     "title": "“네 노래냐?”…장윤정, 선배 곡 ‘자기 노래’처럼 부르는 후배들에 일침",
-     "url": "https://www.mk.co.kr/news/hot-issues/12225848",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"선배 노래가 네 거야?\" 장윤정, 트로트 후배들에 일침",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407000850582",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "강재준",
-   "traffic": "100+",
-   "when": "12월 04일 12:30",
-   "news": [
-    {
-     "title": "이은형, 두 돌 子에 초코과자 먹인 ♥강재준에 분노 \"최대한 늦추려 했는데\"",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100028810001912",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "’영포티 금지 목록 돌파’ 강재준...“이렇게 입으면 안 되나“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203091732ZEY",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "과천시",
-   "traffic": "500+",
-   "when": "12월 04일 12:10",
-   "news": [
-    {
-     "title": "“내 집 앞 눈 치우기 동참해 주세요”…과천시, 대설 대비 안전 캠페인",
-     "url": "https://www.kyeonggi.com/article/20261204580122",
-     "source": "경기일보"
-    },
-    {
-     "title": "경기도, 도민의 안전한 출퇴근길 위해 제설전진기지 현장 점검",
-     "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72153",
-     "source": "경기도뉴스포털"
+     "title": "'NBA 도전' 이현중, 밸리전서 위닝샷 폭발…3점 5개와 함께 17점",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896117",
+     "source": "뉴시스"
     }
    ]
   }
