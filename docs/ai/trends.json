@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04 09:23",
+ "updated": "2026-12-04 10:23",
  "items": [
   {
-   "kw": "아시안 게임",
-   "traffic": "500+",
-   "when": "12월 04일 08:10",
+   "kw": "100 일 의 거짓말",
+   "traffic": "100+",
+   "when": "12월 04일 09:20",
    "news": [
     {
-     "title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html",
-     "source": "MBC 뉴스"
+     "title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225241",
+     "source": "매일경제"
     },
     {
-     "title": "\"군대 안 갑니다\" 과연? 아시안게임 병역특례 제외 권고",
-     "url": "https://news.jtbc.co.kr/article/NB12331213",
-     "source": "JTBC"
+     "title": "새드엔딩 잊게 만든 ‘필립소란’ 근황…김현주♥이무생, 사복 투샷에 환호",
+     "url": "https://sports.khan.co.kr/article/202612031004003",
+     "source": "스포츠경향"
     }
    ]
   },
   {
    "kw": "유조선",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 04일 08:10",
    "news": [
     {
@@ -41,31 +41,48 @@
    "when": "12월 04일 08:00",
    "news": [
     {
-     "title": "JTBC sale accepts late bids for due diligence amid weak buyer interest",
-     "url": "https://biz.chosun.com/en/en-finance/2026/12/03/WBLLGLHFTZB35EYYMQGD5DOIOA/",
-     "source": "Chosunbiz"
+     "title": "JTBC's 'Divine Orb' Production Presentation Held",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/STW7K44PTJCVZDUITDXCLPBCEQ/",
+     "source": "조선일보"
     },
     {
-     "title": "South Korea's JTBC Sale Lowers Bar for Letters of Intent as Big Conglomerates Like CJ Stay Cool",
-     "url": "https://finance.biggo.com/news/b701e82a-2ebd-4fd5-b468-70772532d034",
-     "source": "BigGo Finance"
+     "title": "Ahn Bo-hyun and Lee Sung-min Team Up in 'Sacred Jewel' for Year-End TV",
+     "url": "https://www.mk.co.kr/en/broadcasting-service/12225201",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "서울 지하철 5호선",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 04일 07:50",
    "news": [
+    {
+     "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
+     "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492",
+     "source": "머니투데이"
+    },
     {
      "title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
      "url": "https://www.kyeonggi.com/article/20261203580304",
      "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "도박",
+   "traffic": "200+",
+   "when": "12월 04일 07:50",
+   "news": [
+    {
+     "title": "中 기존법 묶었을 뿐인데…韓카지노주만 '과민 반응'",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447691",
+     "source": "연합인포맥스"
     },
     {
-     "title": "이기형 김포시장 “입주 전에 교통망부터”…국토부에 4대 대책 건의",
-     "url": "https://view.asiae.co.kr/article/2026120407573009240",
-     "source": "아시아경제"
+     "title": "중국 도박 규제 국내 호텔업계 ‘불똥’…업계 “다른 국가보다 과잉반응“",
+     "url": "https://www.donga.com/news/Economy/article/all/20261202/135129181/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -87,19 +104,19 @@
    ]
   },
   {
-   "kw": "도박",
+   "kw": "크래프톤",
    "traffic": "100+",
    "when": "12월 04일 07:50",
    "news": [
     {
-     "title": "中 기존법 묶었을 뿐인데…韓카지노주만 '과민 반응'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447691",
-     "source": "연합인포맥스"
+     "title": "THE SQUAD feat. IVE - 뉴스 - PUBG: 배틀그라운드",
+     "url": "https://pubg.com/ko/news/11404",
+     "source": "PUBG: BATTLEGROUNDS"
     },
     {
-     "title": "중국 도박 규제 국내 호텔업계 ‘불똥’…업계 “다른 국가보다 과잉반응“",
-     "url": "https://www.donga.com/news/Economy/article/all/20261202/135129181/1",
-     "source": "동아일보"
+     "title": "[게임스냅] 크래프톤, '배틀그라운드'에 5대5 모드 도입",
+     "url": "https://www.yna.co.kr/view/AKR20261203063900017",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -109,9 +126,9 @@
    "when": "12월 04일 07:40",
    "news": [
     {
-     "title": "Juventus 2-1 Sassuolo: Juve reach Coppa Italia quarter-finals to face Roma or Verona",
-     "url": "https://twaslnews1.twaslnews.com/8793377/",
-     "source": "شبكة تواصل الإخبارية"
+     "title": "Milik back in Juventus squad for Sassuolo Coppa Italia tie",
+     "url": "https://www.tufutbolero.com/en/news/milik-back-in-juventus-squad-for-sassuolo-coppa-italia-tie-ab4441",
+     "source": "Tu Futbolero"
     },
     {
      "title": "Juventus: Spalletti forgave Kolo Muani",
@@ -126,9 +143,9 @@
    "when": "12월 04일 07:40",
    "news": [
     {
-     "title": "[오늘 날씨] 출근길 '쌀쌀' 두툼한 외투 챙기세요…일교차 15도",
-     "url": "https://www.mt.co.kr/society/2026/12/04/2026120317151066773",
-     "source": "머니투데이"
+     "title": "아침 영하권, 낮 최고 19도…15도 안팎 일교차 ‘뭘 입어야 하나’",
+     "url": "https://www.hani.co.kr/arti/society/environment/1290501.html",
+     "source": "한겨레"
     },
     {
      "title": "토~일 제법 많은 비…기온은 계속 온화",
@@ -143,31 +160,14 @@
    "when": "12월 04일 07:30",
    "news": [
     {
-     "title": "[특징주] 방산주, 연말 수주확대 기대감에 강세(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261203090751008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[단독]유용원 “K-방산 수출액 11월말 기준 작년 대비 절반”…2030년 200억불 목표 달성 불투명",
-     "url": "https://www.munhwa.com/article/11635801",
+     "title": "정찰·화력부터 드론·우주까지… K방산 미래로, 47개국 모인다",
+     "url": "https://www.munhwa.com/article/11636203",
      "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "대우건설",
-   "traffic": "200+",
-   "when": "12월 04일 07:30",
-   "news": [
-    {
-     "title": "\"경험에 기술 전문인력까지\"… 대우건설의 '30년' 원전 저력",
-     "url": "https://www.mt.co.kr/estate/2026/12/03/2026120314260646012",
-     "source": "머니투데이"
     },
     {
-     "title": "대우건설, 체코 원전 협약 종료에도…국내외 원전 사업 확대 추진",
-     "url": "https://www.ajunews.com/view/20261203174048045",
-     "source": "아주경제"
+     "title": "법무법인 세종, 국내 로펌 최초 '2026 K-DEX' 참가",
+     "url": "https://www.mt.co.kr/society/2026/12/02/2026120209500510241",
+     "source": "머니투데이"
     }
    ]
   }
