@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-05 01:23",
+ "updated": "2026-12-05 01:54",
  "items": [
+  {
+   "kw": "박관천",
+   "traffic": "100+",
+   "when": "12월 05일 00:50",
+   "news": [
+    {
+     "title": "[단독] 국감 뒤 항의…‘처신 논란’ 박관천 靑경호처 정책관 사표",
+     "url": "https://www.joongang.co.kr/article/25484750",
+     "source": "중앙일보"
+    },
+    {
+     "title": "[단독] 現 경호처 실세, 尹정부 횡령 수사 책임자 면담 논란",
+     "url": "https://www.nocutnews.co.kr/news/6616923",
+     "source": "노컷뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전공의",
+   "traffic": "200+",
+   "when": "12월 05일 00:50",
+   "news": [
+    {
+     "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
+     "url": "https://www.medigatenews.com/news/866731859",
+     "source": "MEDI:GATE NEWS"
+    },
+    {
+     "title": "빅5 레지던트 지원율 136%…내과·소청과 미달",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943375",
+     "source": "데일리메디"
+    }
+   ]
+  },
   {
    "kw": "이선민",
    "traffic": "100+",
@@ -37,7 +71,7 @@
   },
   {
    "kw": "부자 아빠 가난한 아빠",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 04일 22:30",
    "news": [
     {
@@ -75,14 +109,14 @@
    "when": "12월 04일 22:10",
    "news": [
     {
-     "title": "[산청소식]군, 산청향교 기로연 등",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894448",
-     "source": "뉴시스"
+     "title": "경북도의회 예결특위, 2027년도 도교육청 예산안 심사 실시",
+     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261203500275",
+     "source": "서울Pn"
     },
     {
-     "title": "경북도 새마을지도자대회 열려…종합평가 대상에 청도군",
-     "url": "https://www.yna.co.kr/view/AKR20261204057200053",
-     "source": "연합뉴스"
+     "title": "경북체육회장 중징계 요구·소송 패소…도의회 \"보조금 감액 검토\"",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373465",
+     "source": "뉴스1"
     }
    ]
   },
@@ -115,8 +149,8 @@
     },
     {
      "title": "황정민 옆 배우, 유명 가수였다..조관우, 성대결절로 방황→홀로 두 아들 키운 사연 ('특종세상')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GRRGGMTFMIYWGMLFGRTGCYLCGY/",
-     "source": "조선일보"
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/HFQWKZLEMYYTGOBUGMZGMYTBHE/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -134,40 +168,6 @@
      "title": "농담? 선 넘었다...\"갱년기\" \"나도 미혼\" 이서진·성시경 비판받은 이유",
      "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120215222743592",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "정연",
-   "traffic": "200+",
-   "when": "12월 04일 21:10",
-   "news": [
-    {
-     "title": "트와이스 정연, 슬림해지니 청순미 폭발..시선강탈",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/HFSDGZBWMJRGMNBXMM3TGN3GGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "트와이스 아닌 배우 유정연, 허광한과 설렘 케미",
-     "url": "https://sports.khan.co.kr/article/202612041713003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "문희경",
-   "traffic": "1000+",
-   "when": "12월 04일 20:50",
-   "news": [
-    {
-     "title": "61세 문희경, 라인댄스 세계대회 1위…‘나잇살’ 관리에도 도움 될까 [바디플랜]",
-     "url": "https://www.donga.com/news/Culture/article/all/20261204/135143023/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "992회",
-     "url": "https://m.imbc.com/VOD/VodView?progCode=1000794100000100000&broadcastID=1000794103402100002&type=Clip",
-     "source": "MBC"
     }
    ]
   }
