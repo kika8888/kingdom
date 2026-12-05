@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-06 07:22",
+ "updated": "2026-12-06 08:11",
  "items": [
   {
-   "kw": "적금",
+   "kw": "옥주현",
+   "traffic": "500+",
+   "when": "12월 06일 06:40",
+   "news": [
+    {
+     "title": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417151332484",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의 온도차 [박지현의 아트월드]",
+     "url": "https://www.fnnews.com/news/202612050214269159",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "부산날씨",
    "traffic": "100+",
+   "when": "12월 06일 06:40",
+   "news": [
+    {
+     "title": "경남에 최고 96㎜ 비…나무 쓰러지고 낙뢰로 507가구 한때 정전",
+     "url": "https://www.yna.co.kr/view/AKR20261206006900052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "부산, 흐리고 비…예상강수량 5~40㎜",
+     "url": "https://www.newsis.com/view/NISX20261206_0003897238",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "적금",
+   "traffic": "500+",
    "when": "12월 06일 06:10",
    "news": [
     {
@@ -19,8 +53,25 @@
    ]
   },
   {
+   "kw": "대구날씨",
+   "traffic": "100+",
+   "when": "12월 06일 06:00",
+   "news": [
+    {
+     "title": "캠핑카 3대 고립돼 시민 3명 구조…대구·경북 곳곳에 폭우",
+     "url": "https://www.yna.co.kr/view/AKR20261206003400053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "기상청 \"울릉읍 인근 시간당 100mm 폭우‥안전 확보해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871239_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "예방 접종",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 06일 05:50",
    "news": [
     {
@@ -36,19 +87,36 @@
    ]
   },
   {
+   "kw": "조진웅",
+   "traffic": "200+",
+   "when": "12월 06일 05:50",
+   "news": [
+    {
+     "title": "'두번째 시그널', 캐릭터 티저·포스터 공개…조진웅 흔적 싹 지웠다",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612030948172773",
+     "source": "YTN"
+    },
+    {
+     "title": "김혜수, '소년범 은퇴' 조진웅 탓 6개월 꾹 참았다..이틀간 쏟아낸 '시그널2'·19장 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G43DOY3BGI3WIYZVG4ZGKMJQMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "맨시티",
    "traffic": "200+",
    "when": "12월 06일 05:50",
    "news": [
     {
-     "title": "흔들리는 EPL ‘빅6’ 구도…이제는 ‘빅3’ 시대?",
-     "url": "https://sports.khan.co.kr/article/202612031422003",
-     "source": "스포츠경향"
+     "title": "홀란드, 프리미어리그 통산 득점 단독 20위 등극",
+     "url": "https://kr.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63932106",
+     "source": "Manchester City FC"
     },
     {
-     "title": "아스널 또 무승부…프리미어리그 순위는?",
-     "url": "https://www.etoday.co.kr/news/view/2656104",
-     "source": "이투데이"
+     "title": "\"마음 따뜻한 바이킹\"…골보다 빛난 엘링 홀란의 인성, 팬들 감동",
+     "url": "https://www.sportschosun.com/football/2026-12-05/202612050100032250002288",
+     "source": "스포츠조선"
     }
    ]
   },
@@ -88,86 +156,18 @@
   },
   {
    "kw": "barcelona vs celta",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 06일 05:10",
    "news": [
     {
-     "title": "Once del Barça con sonoras sorpresas ante el Celta",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259577/once-barca-sonoras-sorpresas-celta.html",
-     "source": "Mundo Deportivo"
+     "title": "Barcelona 4-1 Celta: Diferencia con el Real Madrid en La Liga tras la goleada azulgrana",
+     "url": "https://twaslnews1.twaslnews.com/8928311/",
+     "source": "شبكة تواصل الإخبارية"
     },
     {
-     "title": "Flick explica por qué deja fuera a Pedri y Raphinha y teme las armas de la segunda parte",
-     "url": "https://es-us.noticias.yahoo.com/deportes/flick-explica-deja-pedri-raphinha-202322783.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "kw": "xrp",
-   "traffic": "200+",
-   "when": "12월 06일 05:10",
-   "news": [
-    {
-     "title": "XRP Is Back Below 75 Cents: What Has Changed Since It Last Traded Here?",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/xrp-is-back-below-75-cents-what-has-changed-since-it-last-traded-here/",
-     "source": "24/7 Wall St."
-    },
-    {
-     "title": "A Historical Range Edge Frames XRP's $0.71 Market Reading in CMC Data",
-     "url": "https://coinmarketcap.com/top-stories/6b143cbc8eb07325744e3297/",
-     "source": "CoinMarketCap"
-    }
-   ]
-  },
-  {
-   "kw": "루크 라일리",
-   "traffic": "100+",
-   "when": "12월 06일 05:10",
-   "news": [
-    {
-     "title": "Gabriel Santos | Powered By Positivity",
-     "url": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
-     "source": "UFC.com"
-    },
-    {
-     "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
-     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "브렌트퍼드 대 맨 시티",
-   "traffic": "2000+",
-   "when": "12월 06일 04:30",
-   "news": [
-    {
-     "title": "Brentford vs Manchester City Confirmed Lineups",
-     "url": "https://www.whoscored.com/news/ATXHYEp8OEWKz_aQD33D2g/show/cng112-20261205-brentford-vs-manchester-city-confirmed-lineup-1796496988",
-     "source": "WhoScored.com"
-    },
-    {
-     "title": "Licensable picture: Premier League - Brentford v Manchester City",
-     "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzUxTFFIVDA",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "세리에 a",
-   "traffic": "100+",
-   "when": "12월 06일 03:30",
-   "news": [
-    {
-     "title": "[스포츠 영상] AS로마 소울레 완벽한 감아차기‥'이걸 누가 막아?'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869815_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
-     "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
-     "source": "Vietnam.vn"
+     "title": "Gavi abre con un golazo: ¡el Barça suma sin apuros su 8.ª victoria seguida!",
+     "url": "https://onefootball.com/es/noticias/gavi-abre-con-un-golazo-el-barca-suma-sin-apuros-su-8-victoria-seguida-43905977",
+     "source": "OneFootball"
     }
    ]
   }
