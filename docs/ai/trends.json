@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-05 22:23",
+ "updated": "2026-12-05 23:23",
  "items": [
+  {
+   "kw": "뉴욕",
+   "traffic": "200+",
+   "when": "12월 05일 22:10",
+   "news": [
+    {
+     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
+     "url": "https://www.khan.co.kr/article/202612051824001",
+     "source": "경향신문"
+    },
+    {
+     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
+     "url": "https://www.donga.com/news/Inter/article/all/20261205/135148076/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "지예은",
+   "traffic": "200+",
+   "when": "12월 05일 22:00",
+   "news": [
+    {
+     "title": "지예은, 바타와 결혼 앞두고 좋은 소식 전했다… ‘올해의 인기스타상’ 수상[Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MQ3WEN3DHFRTQYJVG5RDEMRUGE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "결혼 코앞인데! 지예은♥바타, 겹경사 터졌다..2026년 제대로 꽃길 [핫피플]",
+     "url": "https://www.koreadaily.com/article/20261204070434391",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "브리스틀 시티 대 스완지 시티",
+   "traffic": "500+",
+   "when": "12월 05일 21:40",
+   "news": [
+    {
+     "title": "Bristol City v Swansea City: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cq36g4ygj9j7t",
+     "source": "BBC"
+    },
+    {
+     "title": "It's our job to turn this around - City's Skubala",
+     "url": "https://www.magzter.com/stories/newspaper/Western-Daily-Press/ITS-OUR-JOB-TO-TURN-THIS-AROUND-CITYS-SKUBALA",
+     "source": "Magzter"
+    }
+   ]
+  },
+  {
+   "kw": "sbs",
+   "traffic": "200+",
+   "when": "12월 05일 21:40",
+   "news": [
+    {
+     "title": "Heavy Winter Rain Breaks December Daily Records Across Seoul Metropolitan Area",
+     "url": "https://www.chosun.com/english/national-en/2026/12/05/REJZENPPUJFZVDBK5R6A3GI4GM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "Winter Rain Accompanied by Gusts Nationwide; Caution Urged Against Flooding",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879238",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "chelsea đấu với liverpool",
+   "traffic": "200+",
+   "when": "12월 05일 21:30",
+   "news": [
+    {
+     "title": "Jadwal sepak bola hari ini, 5 Desember: Pertandingan utama adalah Chelsea vs. Liverpool.",
+     "url": "https://www.vietnam.vn/id/lich-bong-da-hom-nay-5-12-tam-diem-chelsea-liverpool",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "Bài toán khó của Xabi Alonso trước Liverpool",
+     "url": "https://znews.vn/bai-toan-kho-cua-xabi-alonso-truoc-liverpool-post1701315.html",
+     "source": "Znews"
+    }
+   ]
+  },
   {
    "kw": "1박3식찜질방",
    "traffic": "200+",
@@ -20,41 +105,30 @@
   },
   {
    "kw": "굿파트너2",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 05일 21:10",
    "news": [
     {
-     "title": "굿파트너2 : [6회 선공개] “그건 안 됩니다” 장나라, 합의 위해 찾아온 박해진 단칼에 거절!",
-     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484550359",
+     "title": "굿파트너2 : 장나라×표지훈, 날카로운 통찰력으로 아이의 거짓말 속에 숨겨진 진실 찾아내며 바꾼 흐름!",
+     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484565227",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "‘굿파트너2’ 지승현, 두 번째 이혼 앞두고 SNS에 “파국이다” 선언",
-     "url": "https://sports.khan.co.kr/article/202612042352003",
-     "source": "스포츠경향"
+     "title": "“재산 분할 포기하시죠” 김혜윤×장나라, 박해진×김소은 앞에 들이민 초강수 조정안★",
+     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484565354",
+     "source": "programs.sbs.co.kr"
     }
    ]
   },
   {
    "kw": "공공기관",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 21:10",
-   "news": [
-    {
-     "title": "위성곤 지사, 지방시대위원장에 공공기관 제주 이전 건의",
-     "url": "https://www.fnnews.com/news/202612040933093951",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "위성곤 지사, 박정현 위원장 만나…\"공공기관 제주 이전을\"",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894933",
-     "source": "뉴시스"
-    }
-   ]
+   "news": []
   },
   {
    "kw": "chelsea vs liverpool",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 05일 21:00",
    "news": [
     {
@@ -63,15 +137,15 @@
      "source": "BBC"
     },
     {
-     "title": "Chelsea must turn home strength into points",
-     "url": "https://www.dawan.africa/news/chelsea-must-turn-home-strength-into-points",
-     "source": "Dawan Africa"
+     "title": "Chelsea vs Liverpool LIVE! Premier League match updates, news and score",
+     "url": "https://www.skysports.com/football/live-blog/13619528/chelsea-vs-liverpool-live-premier-league-match-updates-news-and-score",
+     "source": "Sky Sports"
     }
    ]
   },
   {
    "kw": "เชลซี พบ ลิเวอร์พูล",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 05일 21:00",
    "news": [
     {
@@ -83,91 +157,6 @@
      "title": "ตารางการแข่งขันฟุตบอลยุโรป: เชลซี พบกับ ลิเวอร์พูล, แมนฯ ยูไนเต็ด ต้องการชัยชนะ",
      "url": "https://www.vietnam.vn/th/lich-truc-tiep-bong-da-chau-au-chelsea-dai-chien-liverpool-man-united-tim-tran-thang",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "류효영",
-   "traffic": "100+",
-   "when": "12월 05일 21:00",
-   "news": [
-    {
-     "title": "이태성·류효영, 사석에서도 단둘이 만났다…“흔들리다 못해 지진 나는 중”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135148031/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "“마음을 더 들킨 것 같은 느낌” 솔직하게 나눠보는 서로의 눈빛♥",
-     "url": "https://ichannela.com/program/clip/000000563087.do",
-     "source": "채널A"
-    }
-   ]
-  },
-  {
-   "kw": "로또1253",
-   "traffic": "1000+",
-   "when": "12월 05일 20:50",
-   "news": [
-    {
-     "title": "로또 1등 '16억'씩 16명…자동 선택 9곳·수동 선택 6곳·반자동 1곳",
-     "url": "https://www.news1.kr/society/incident-accident/6377276",
-     "source": "뉴스1"
-    },
-    {
-     "title": "[속보] 로또 1등 16명 16억8천만원씩...당첨자 수 전주와 같아",
-     "url": "https://www.kyeonggi.com/article/20261205580142",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "첼시 대 리버풀",
-   "traffic": "10000+",
-   "when": "12월 05일 20:40",
-   "news": [
-    {
-     "title": "프로토 승부식 144회차 발매…3연패 끊은 첼시, 4경기 무패 리버풀까지 막아낼까",
-     "url": "https://sports.donga.com/sports/article/all/20261203/135138961/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "안방 불패 첼시냐, 원정 무패 리버풀이냐…주말 EPL 빅매치, 프로토 승부식 144회차로 즐긴다",
-     "url": "https://www.mk.co.kr/news/sports/12224994",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "xsmb",
-   "traffic": "1000+",
-   "when": "12월 05일 20:30",
-   "news": [
-    {
-     "title": "bảng thống kê kết quả xổ số miền bắc 2022 - Ứng dụng trên Google Play",
-     "url": "https://www.haui.edu.vn/diemdanh-20261205/bang-thong-ke-ket-qua-xo-so-mien-bac-2022/",
-     "source": "ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI"
-    },
-    {
-     "title": "Phân tích thống kê XSMB Chủ nhật Ngày 06/12/2026 - Chốt Số Vàng May Mắn",
-     "url": "https://homeup.vn/tin-tuc/phan-tich-thong-ke-xsmb-chu-nhat-ngay-06122026-chot-so-vang-may-man-p7495",
-     "source": "HomeUp"
-    }
-   ]
-  },
-  {
-   "kw": "백수련",
-   "traffic": "100+",
-   "when": "12월 05일 20:20",
-   "news": [
-    {
-     "title": "90세 백수련, 100억 빚 고백…\"돈 꿔준 배우들 명단\" 눈물",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120513205670013",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/05/VCORPTJGTFCZPBSPRW7SGYJU5A/",
-     "source": "조선일보"
     }
    ]
   }
