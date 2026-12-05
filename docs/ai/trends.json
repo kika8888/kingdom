@@ -1,9 +1,66 @@
 {
- "updated": "2026-12-05 14:23",
+ "updated": "2026-12-05 15:23",
  "items": [
   {
-   "kw": "소연",
+   "kw": "고양 소노 대 안양 정관장",
    "traffic": "200+",
+   "when": "12월 05일 14:10",
+   "news": [
+    {
+     "title": "[D리그] ‘프로 첫 두자릿수 득점’ 장지민 “의지할 수 있는 선수가 되고 싶다“",
+     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065590569432333&dt=m",
+     "source": "점프볼"
+    },
+    {
+     "title": "[D리그] 소준혁 18점 활약 소노, 72-56으로 정관장에 승리",
+     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065589765599592&dt=m",
+     "source": "점프볼"
+    }
+   ]
+  },
+  {
+   "kw": "창원 lg 대 대구 한국가스공사",
+   "traffic": "500+",
+   "when": "12월 05일 14:00",
+   "news": []
+  },
+  {
+   "kw": "김천상무 대 포항",
+   "traffic": "2000+",
+   "when": "12월 05일 13:30",
+   "news": [
+    {
+     "title": "[현장인터뷰]'역사적 엔딩' 주승진 감독 \"하루하루 쌓이다 보면 포텐은 터질 것\" vs '시즌 끝' 김성재 대행 \"마지막이지만 2027년의 스타트\"",
+     "url": "https://www.chosun.com/sports/football/2026/12/05/GE3WCZRYGVRTGYJSGY2TIOJRGI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "K리그 경쟁 뒤흔드는 상무 축구단, 공정성→형평성 논란…이제라도 '정체성' 찾아야 한다는 목소리",
+     "url": "https://www.sportschosun.com/football/2026-12-03/202612020100015130000833",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "이규한",
+   "traffic": "200+",
+   "when": "12월 05일 13:30",
+   "news": [
+    {
+     "title": "솔비♥이규한, 결혼 앞두고 매니저에 통 큰 선물…“고마운 마음”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225582",
+     "source": "매일경제"
+    },
+    {
+     "title": "이규한♥솔비, 양가 어머니와 첫 여행 공개",
+     "url": "https://www.ytn.co.kr/_ln/0117_202612040926309118",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "소연",
+   "traffic": "500+",
    "when": "12월 05일 13:10",
    "news": [
     {
@@ -20,24 +77,24 @@
   },
   {
    "kw": "치지직컵",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 05일 13:10",
    "news": [
-    {
-     "title": "[테크스냅] 네이버 치지직컵, 5∼6일 롤파크서 플레이오프",
-     "url": "https://stock.mk.co.kr/news/view/1211595",
-     "source": "매일경제 마켓"
-    },
     {
      "title": "네이버, 이번 주말 '치지직컵' 개최…롤파크서 스트리머 맞붙는다",
      "url": "https://www.etnews.com/20261204000215",
      "source": "전자신문"
+    },
+    {
+     "title": "[테크스냅] 네이버 치지직컵, 5∼6일 롤파크서 플레이오프",
+     "url": "https://stock.mk.co.kr/news/view/1211595",
+     "source": "매일경제 마켓"
     }
    ]
   },
   {
    "kw": "어벤져스: 둠스데이",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 13:10",
    "news": [
     {
@@ -53,8 +110,42 @@
    ]
   },
   {
+   "kw": "고려항공",
+   "traffic": "100+",
+   "when": "12월 05일 13:10",
+   "news": [
+    {
+     "title": "비핵화 입 다문 중국, 무얼 계산하고 있나",
+     "url": "https://h21.hani.co.kr/arti/world/world_general/60278.html",
+     "source": "한겨레21"
+    },
+    {
+     "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612042045217370",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "개그콘서트",
+   "traffic": "100+",
+   "when": "12월 05일 13:10",
+   "news": [
+    {
+     "title": "장민호, '개그콘서트' 공개재판 피고석 앉은 사연은?",
+     "url": "https://www.etnews.com/20261204000079",
+     "source": "전자신문"
+    },
+    {
+     "title": "장민호, 과거 신분 세탁 논란? 아이돌 시절 무대 소환 (개콘)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/04/GBSGMMRTG5SWCNJZMYYGGNDEGU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
    "kw": "캐디",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 05일 13:00",
    "news": [
     {
@@ -66,97 +157,6 @@
      "title": "\"박세리도 실수하는데\"...골퍼들 위로받았다는 이 장면",
      "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120117294696590",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "오픈ai",
-   "traffic": "5000+",
-   "when": "12월 05일 12:30",
-   "news": [
-    {
-     "title": "\"젠슨 황 없으면 엔비디아도 없어\"‥주가 급락",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871129_37012.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "재건축",
-   "traffic": "2000+",
-   "when": "12월 05일 12:20",
-   "news": [
-    {
-     "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부동산]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645675568&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 법정단체도 아닌 상가, 22일 총회 열고 통합 참여 ‘몽니’",
-     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "르브론 제임스",
-   "traffic": "100+",
-   "when": "12월 05일 12:20",
-   "news": [
-    {
-     "title": "르브론 28득점에도 주인공은 위긴스! 4쿼터에만 18득점 집중→애틀랜타, 필라델피아 꺾고 NBA컵 4강행",
-     "url": "https://www.mydaily.co.kr/page/view/2026120512504741674",
-     "source": "마이데일리"
-    },
-    {
-     "title": "4Q에 혼자 무려 18점! 식스맨 깜짝 원맨쇼... GSW 대업 위협한 슈퍼팀 클러치 무패 깨졌다! 르브론 분투에도 역전패",
-     "url": "http://m.rookie.co.kr/news/articleView.html?idxno=131719",
-     "source": "m.rookie.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "블리자드 엔터테인먼트",
-   "traffic": "200+",
-   "when": "12월 05일 12:00",
-   "news": []
-  },
-  {
-   "kw": "어머니",
-   "traffic": "20000+",
-   "when": "12월 05일 11:40",
-   "news": [
-    {
-     "title": "연락도 안 되던 큰형, 엄마 장례식 끝나자 수억원 빼갔다…\"집도 내 것\"",
-     "url": "https://www.mt.co.kr/society/2026/12/05/2026120508432823455",
-     "source": "머니투데이"
-    },
-    {
-     "title": "母 통장서 수억 원 '증발'…영정 앞 통곡하던 큰형 \"집은 나한테 주겠다고 하셨어\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612040114112106",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "전북특별자치도교육청",
-   "traffic": "500+",
-   "when": "12월 05일 11:40",
-   "news": [
-    {
-     "title": "전북교육청, 현장 실천 중심 교육영상 콘텐츠 개발 지원",
-     "url": "https://nuriilbo.com/news/article.html?no=955449",
-     "source": "누리일보"
-    },
-    {
-     "title": "전북교육청, 교육영상자료 개발위원 공개 모집",
-     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2403260",
-     "source": "웹이코노미"
     }
    ]
   }
