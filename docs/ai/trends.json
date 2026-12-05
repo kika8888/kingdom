@@ -1,9 +1,117 @@
 {
- "updated": "2026-12-05 08:50",
+ "updated": "2026-12-05 09:23",
  "items": [
   {
-   "kw": "김호령",
+   "kw": "인공지능",
+   "traffic": "500+",
+   "when": "12월 05일 08:20",
+   "news": [
+    {
+     "title": "\"젠슨 황 없으면 엔비디아도 없어\"‥주가 급락",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871129_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "서울지하철",
+   "traffic": "100+",
+   "when": "12월 05일 08:20",
+   "news": []
+  },
+  {
+   "kw": "업비트",
+   "traffic": "200+",
+   "when": "12월 05일 08:10",
+   "news": [
+    {
+     "title": "업비트 거래소에서 금일 가장 주목 받는 가상화폐는…",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311067",
+     "source": "경향게임스"
+    },
+    {
+     "title": "업비트 거래소에서 금일 가장 주목 받는 가상화폐는…",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310876",
+     "source": "경향게임스"
+    }
+   ]
+  },
+  {
+   "kw": "일본",
+   "traffic": "100+",
+   "when": "12월 05일 08:10",
+   "news": [
+    {
+     "title": "대마도 '스시자로' 없어지나?...일본 우정당국도 냉장 택배 중단",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612041105032911",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "마운자로 제조사, '한국인 원정구매'에 \"日당뇨환자 공급부담 우려\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205013700009",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "우승",
    "traffic": "2000+",
+   "when": "12월 05일 07:50",
+   "news": [
+    {
+     "title": "조명우도 꺾었다…고교생 김현우, 당구 한국오픈 우승",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204162830eWB",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "김현우, 세계 2위 조명우 제치고 한국오픈 캐롬 초대 우승",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=849937",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "국민주권",
+   "traffic": "200+",
+   "when": "12월 05일 07:50",
+   "news": [
+    {
+     "title": "윤석열, '국민주권의 날' 제정에 \"참 잘 만들었다\"‥또 계엄 정당화",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870953_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "옥중 윤석열 \"국민주권의 날, 그거참 잘 만들었다\"…감히?",
+     "url": "https://news.jtbc.co.kr/article/NB12331360",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "vix",
+   "traffic": "200+",
+   "when": "12월 05일 07:50",
+   "news": [
+    {
+     "title": "Fear Index Plunges at Historic Speed, Santa Rally Hopes Rise",
+     "url": "https://www.chosun.com/english/market-money-en/2026/12/03/YLWQ3IEY3JAL7H5FTW3QAJUXFM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "VIX Rebounds as Futures Signal Market Risks Through 2027",
+     "url": "https://cwibc.co.id/en/vix-futures-market-risks-2027",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "kw": "김호령",
+   "traffic": "5000+",
    "when": "12월 05일 07:40",
    "news": [
     {
@@ -49,125 +157,6 @@
      "title": "IonQ Stock Rises 20.3% on US Agency Encryption Push (Dec 3)",
      "url": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-4-2026/",
      "source": "Gotrade"
-    }
-   ]
-  },
-  {
-   "kw": "nvda",
-   "traffic": "1000+",
-   "when": "12월 05일 07:20",
-   "news": [
-    {
-     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-     "source": "WSJ"
-    },
-    {
-     "title": "OpenAI revenue concerns rattle AI stocks",
-     "url": "https://www.donga.com/en/article/all/20261205/6490255/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "s&p 500",
-   "traffic": "200+",
-   "when": "12월 05일 07:20",
-   "news": [
-    {
-     "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-     "url": "https://www.investing.com/news/stock-market-news/cheniere-energy-roivant-sciences-set-to-join-sp-500-in-quarterly-rebalance-5068266",
-     "source": "Investing.com"
-    },
-    {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4",
-     "source": "MarketWatch"
-    }
-   ]
-  },
-  {
-   "kw": "이다해",
-   "traffic": "1000+",
-   "when": "12월 05일 07:10",
-   "news": [
-    {
-     "title": "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120405110937658",
-     "source": "머니투데이"
-    },
-    {
-     "title": "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12225069",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "cj그룹",
-   "traffic": "200+",
-   "when": "12월 05일 07:10",
-   "news": [
-    {
-     "title": "중앙일보 인수 나선 CJ, 그룹내 전담부서 신설",
-     "url": "https://www.donga.com/news/People/article/all/20261204/135147004/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "CJ, 수장 대신 부문장 교체…이재현의 '핀셋 인사'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448118",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "天気",
-   "traffic": "200+",
-   "when": "12월 05일 06:50",
-   "news": [
-    {
-     "title": "明日6日～8日は九州北部～北陸で警報級の大雨 総雨量が200ミリ超の所も(気象予報士 牧 良幸 2026年12月05日)",
-     "url": "https://tenki.jp/forecaster/y_maki/2026/12/05/41541.html",
-     "source": "tenki.jp"
-    },
-    {
-     "title": "【気象解説動画】季節外れの大雨に注意",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
-     "source": "NHKニュース"
-    }
-   ]
-  },
-  {
-   "kw": "날씨",
-   "traffic": "500000+",
-   "when": "12월 05일 06:40",
-   "news": [
-    {
-     "title": "[오늘 날씨] 전국 '최대 120㎜' 요란한 비…낮 기온 10~18도 포근",
-     "url": "https://www.mt.co.kr/society/2026/12/05/2026120417172695609",
-     "source": "머니투데이"
-    },
-    {
-     "title": "12월에 반소매…주말 120㎜ 이례적 ’겨울장마’",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612050810074c5",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "weather",
-   "traffic": "2000+",
-   "when": "12월 05일 06:40",
-   "news": [
-    {
-     "title": "Weather Alert: Potential storms threaten Central Ohio Sunday",
-     "url": "https://abc6onyourside.com/news/local/weather-alert-potential-storm-threatens-central-ohio-sunday-temperatures-meteorologist-toys-for-tots-saturday-high-winds-dry-dew-points-moisture-surge-low-pressure-system-cold-front",
-     "source": "WSYX"
-    },
-    {
-     "title": "Warm weekend brings fog, showers and a Sunday storm threat",
-     "url": "https://www.fox10tv.com/2026/12/04/warm-weekend-brings-fog-showers-sunday-storm-threat/",
-     "source": "Fox 10 News"
     }
    ]
   }
