@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-06 05:22",
+ "updated": "2026-12-06 06:22",
  "items": [
+  {
+   "kw": "barcelona vs celta",
+   "traffic": "200+",
+   "when": "12월 06일 05:10",
+   "news": [
+    {
+     "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo",
+     "url": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
+     "source": "EL PAÍS"
+    },
+    {
+     "title": "Flick explica las rotaciones de Pedri y Raphinha: \"Tenemos que tener cuidado\"",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259611/flick-explica-rotaciones-pedri-raphinha-cuidado.html",
+     "source": "Mundo Deportivo"
+    }
+   ]
+  },
+  {
+   "kw": "루크 라일리",
+   "traffic": "100+",
+   "when": "12월 06일 05:10",
+   "news": [
+    {
+     "title": "Gabriel Santos | Powered By Positivity",
+     "url": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
+     "source": "UFC.com"
+    },
+    {
+     "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "브렌트퍼드 대 맨 시티",
+   "traffic": "1000+",
+   "when": "12월 06일 04:30",
+   "news": [
+    {
+     "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
+     "source": "BBC"
+    },
+    {
+     "title": "Brentford vs. Man City LIVE: Premier League score, updates and commentary",
+     "url": "https://www.espn.com/football/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "ufc fight night",
+   "traffic": "100+",
+   "when": "12월 06일 03:30",
+   "news": [
+    {
+     "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "source": "Sherdog"
+    },
+    {
+     "title": "Roman Kopylov Is Stepping In To Steal The Show",
+     "url": "https://jp.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
+     "source": "UFC.com"
+    }
+   ]
+  },
   {
    "kw": "세리에 a",
    "traffic": "200+",
@@ -15,6 +83,23 @@
      "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
      "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
      "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "비야레알 대 레알 소시에다드",
+   "traffic": "200+",
+   "when": "12월 06일 03:10",
+   "news": [
+    {
+     "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt",
+     "source": "BBC"
+    },
+    {
+     "title": "Villarreal vs. Real Sociedad - Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50694124/villarreal-vs-real-sociedad-game-highlights",
+     "source": "ESPN"
     }
    ]
   },
@@ -41,14 +126,14 @@
    "when": "12월 06일 02:20",
    "news": [
     {
-     "title": "Nottingham Forest 0-0 Brighton & Hove Albion: Both spurn chances in goalless Premier League draw",
-     "url": "https://www.bbc.com/sport/football/live/cm4gnwynk9r3t",
-     "source": "BBC"
+     "title": "Nottingham Forest 0-0 Brighton: Seagulls held at City Ground and now four Premier League games without a win or a goal",
+     "url": "https://www.skysports.com/football/news/13619629/nottingham-forest-0-0-brighton-seagulls-held-at-city-ground-and-now-four-premier-league-games-without-a-win-or-a-goal",
+     "source": "Sky Sports"
     },
     {
-     "title": "Nottingham Forest vs Brighton - Premier League match updates, news and score",
-     "url": "https://www.skysports.com/football/live-blog/13619584/nottingham-forest-vs-brighton-live-premier-league-match-updates-news-and-score",
-     "source": "Sky Sports"
+     "title": "Nottingham Forest 0-0 Brighton: What Glasner said",
+     "url": "https://www.bbc.com/sport/football/articles/cjy5x79eg9g4o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+     "source": "BBC"
     }
    ]
   },
@@ -75,88 +160,14 @@
    "when": "12월 06일 01:50",
    "news": [
     {
-     "title": "Frosinone vs Inter Milan: Italian Serie A stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/crn80xq0369vt",
-     "source": "BBC"
+     "title": "Drake vs. Michigan State (Dec 5, 2026) Live Score",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925758",
+     "source": "ESPN"
     },
     {
-     "title": "Inter draws 4-4 in Serie A spectacle and Schick grabs Bundesliga hat trick as substitute",
-     "url": "https://www.wral.com/news/ap/726ac-inter-draws-4-4-in-serie-a-spectacle-and-schick-grabs-bundesliga-hat-trick-as-substitute/",
-     "source": "WRAL"
-    }
-   ]
-  },
-  {
-   "kw": "liga inggris",
-   "traffic": "100+",
-   "when": "12월 06일 01:30",
-   "news": [
-    {
-     "title": "Chelsea Nomor Satu: Xabi Alonso Kesampingkan Liverpool Usai Menumbangkannya",
-     "url": "https://twaslnews1.twaslnews.com/8911736/",
-     "source": "شبكة تواصل الإخبارية"
-    },
-    {
-     "title": "Video: Dari Transfer yang Gagal Menjadi Mimpi Buruk, Caicedo Buka Luka Liverpool",
-     "url": "https://www.goal.com/id/berita/video-dari-transfer-yang-gagal-menjadi-mimpi-buruk-caicedo-buka-luka-liverpool/blte813afbd6dc360ae",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "아데산야",
-   "traffic": "200+",
-   "when": "12월 06일 01:00",
-   "news": [
-    {
-     "title": "[격투기] '前 챔피언' 아데산야·'긴급 대타' 코필로프, 사우디서 '한 방'전 예고",
-     "url": "https://www.newspim.com/news/view/20261205000083",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "4연패 아데산야, 대회 사흘 앞두고 날벼락…‘샤라 불렛’ 건강 문제로 이탈 수순",
-     "url": "https://www.kukinews.com/article/view/kuk202612030171",
-     "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "ufc",
-   "traffic": "5000+",
-   "when": "12월 06일 00:40",
-   "news": [
-    {
-     "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia",
-     "url": "https://www.mmafighting.com/ufc/523992/mairon-santos-out-to-prove-dana-white-wrong-at-ufc-saudi-arabia",
-     "source": "MMA Fighting"
-    },
-    {
-     "title": "Akbar Abdullaev: Dana White Called Him DWCS' Greatest Talent in 10 Years. His UFC Debut Lasted Just 44 Seconds Into Round 2",
-     "url": "https://athlonsports.com/mma/akbar-abdullaev-dana-white-called-him-dwcs-greatest-talent-in-10-years-his-ufc-debut-lasted-just-44-seconds-into-round-2",
-     "source": "Athlon Sports"
-    }
-   ]
-  },
-  {
-   "kw": "챔피언십",
-   "traffic": "100+",
-   "when": "12월 06일 00:40",
-   "news": []
-  },
-  {
-   "kw": "스포츠중계",
-   "traffic": "500+",
-   "when": "12월 06일 00:30",
-   "news": [
-    {
-     "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6870414_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "불법도박 범죄, 조직의 규모보다 중요한 개인의 책임",
-     "url": "https://www.tsisalaw.com/mobile/article.html?no=31199",
-     "source": "더시사법률"
+     "title": "Brescia Bearcats vs. Chattanooga Mocs: Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50695165/game-highlights",
+     "source": "ESPN"
     }
    ]
   }
