@@ -1,15 +1,100 @@
 {
- "updated": "2026-12-05 13:23",
+ "updated": "2026-12-05 14:23",
  "items": [
   {
+   "kw": "소연",
+   "traffic": "200+",
+   "when": "12월 05일 13:10",
+   "news": [
+    {
+     "title": "''결혼 4년 만 임신' 소연, 아들맘인 거 진작 알았다…\"10주부터 엄청난 존재감\"",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/MFTDOZLEME4DINTDGQ2TCYTBMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'조유민♥' 소연, 임신 10주부터 아들맘 알았다..\"엄청난 존재감으로\"[핫피플]",
+     "url": "https://www.koreadaily.com/article/20261203221903938",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "치지직컵",
+   "traffic": "500+",
+   "when": "12월 05일 13:10",
+   "news": [
+    {
+     "title": "[테크스냅] 네이버 치지직컵, 5∼6일 롤파크서 플레이오프",
+     "url": "https://stock.mk.co.kr/news/view/1211595",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "네이버, 이번 주말 '치지직컵' 개최…롤파크서 스트리머 맞붙는다",
+     "url": "https://www.etnews.com/20261204000215",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스: 둠스데이",
+   "traffic": "100+",
+   "when": "12월 05일 13:10",
+   "news": [
+    {
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "url": "https://www.yna.co.kr/view/AKR20261204162700005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "아이언맨인 줄 알았는데 빌런?…’어벤져스: 둠스데이’ 20분 분량 예고편 공개",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205084303TuZ",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "캐디",
+   "traffic": "5000+",
+   "when": "12월 05일 13:00",
+   "news": [
+    {
+     "title": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
+     "url": "https://www.hankyung.com/article/202612023066i",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"박세리도 실수하는데\"...골퍼들 위로받았다는 이 장면",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120117294696590",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "오픈ai",
+   "traffic": "5000+",
+   "when": "12월 05일 12:30",
+   "news": [
+    {
+     "title": "\"젠슨 황 없으면 엔비디아도 없어\"‥주가 급락",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871129_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "재건축",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 05일 12:20",
    "news": [
     {
-     "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01886006645675568",
-     "source": "마켓인"
+     "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부동산]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645675568&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
      "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 법정단체도 아닌 상가, 22일 총회 열고 통합 참여 ‘몽니’",
@@ -43,24 +128,24 @@
   },
   {
    "kw": "어머니",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 05일 11:40",
    "news": [
     {
-     "title": "평생 어머니 혼자 일군 재산…집나간 아버지에게 뺏길 위기 처한 아들 [결혼과 이혼]",
-     "url": "http://www.inews24.com/view/2032912",
-     "source": "아이뉴스24"
+     "title": "연락도 안 되던 큰형, 엄마 장례식 끝나자 수억원 빼갔다…\"집도 내 것\"",
+     "url": "https://www.mt.co.kr/society/2026/12/05/2026120508432823455",
+     "source": "머니투데이"
     },
     {
-     "title": "[지식의 발견] 바람피운 배우자가 내 명의 집을 나눠 달라고 하면? ft. 이숙캠 변호사",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876785",
-     "source": "SBS 뉴스"
+     "title": "母 통장서 수억 원 '증발'…영정 앞 통곡하던 큰형 \"집은 나한테 주겠다고 하셨어\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612040114112106",
+     "source": "YTN"
     }
    ]
   },
   {
    "kw": "전북특별자치도교육청",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 05일 11:40",
    "news": [
     {
@@ -72,91 +157,6 @@
      "title": "전북교육청, 교육영상자료 개발위원 공개 모집",
      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2403260",
      "source": "웹이코노미"
-    }
-   ]
-  },
-  {
-   "kw": "이삭토스트",
-   "traffic": "200+",
-   "when": "12월 05일 11:40",
-   "news": [
-    {
-     "title": "1천만 뷰 돌파한 ’토스트 달인’ 영상에…본사 ’일당백 상’ 포상",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205105427fC2",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "1000만뷰 터진 '이삭' 알바생 영상...\"500만원 포상\" 본사도 나섰다",
-     "url": "https://www.mt.co.kr/society/2026/12/05/2026120422315814073",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "오경미",
-   "traffic": "2000+",
-   "when": "12월 05일 11:20",
-   "news": [
-    {
-     "title": "오경미 대법관 기조강연문에 나온 시 \"아, 입이 없는 것들...\"",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291565",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "원민경 장관, 현대사회와 성범죄 연구의 공개토론회 참석",
-     "url": "https://www.news1.kr/photos/8248974",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "이찬원",
-   "traffic": "2000+",
-   "when": "12월 05일 11:20",
-   "news": [
-    {
-     "title": "‘전지적 참견 시점’ 이찬원, 부모님께 선물한 새 보금자리…대구 본가서 빛난 효심",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=849865",
-     "source": "제민일보"
-    },
-    {
-     "title": "'전참시' 이찬원, 해병대 축제 출격...특급 팬서비스",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120509007296683",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "보이스 피싱",
-   "traffic": "500+",
-   "when": "12월 05일 11:20",
-   "news": [
-    {
-     "title": "서울 명문대 다니는 중국인 유학생 “생활비 벌려고···” 보이스피싱 수거책 가담",
-     "url": "https://www.khan.co.kr/article/202612050816001",
-     "source": "경향신문"
-    },
-    {
-     "title": "일당 16만원에 혹했다가 ‘날벼락’…서울 명문대생의 위험한 알바 뭐길래",
-     "url": "https://www.mk.co.kr/news/society/12226778",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "부산 날씨",
-   "traffic": "100+",
-   "when": "12월 05일 11:10",
-   "news": [
-    {
-     "title": "부산·울산·경남 30∼80㎜ 강한 비…강풍 유의",
-     "url": "https://www.yna.co.kr/view/AKR20261205009100051",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "부산, 대체로 맑은 날씨…낮 최고기온 19도",
-     "url": "https://www.newsis.com/view/NISX20261204_0003895260",
-     "source": "뉴시스"
     }
    ]
   }
