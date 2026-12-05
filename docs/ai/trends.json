@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-06 01:23",
+ "updated": "2026-12-06 02:05",
  "items": [
+  {
+   "kw": "ufc",
+   "traffic": "2000+",
+   "when": "12월 06일 00:40",
+   "news": [
+    {
+     "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "source": "Sherdog"
+    },
+    {
+     "title": "UFC Saudi Arabia Start Time, Full Fight Card Details",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-start-time-112900675.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "챔피언십",
+   "traffic": "100+",
+   "when": "12월 06일 00:40",
+   "news": [
+    {
+     "title": "스마일게이트, ‘CFS 2026 그랜드 파이널’ 챔피언십 스테이지 돌입",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317001",
+     "source": "스트레이트뉴스"
+    },
+    {
+     "title": "올게이머스, 1:2 클러치로 10:8 승리 이끌며 브래킷행",
+     "url": "https://www.thisisgame.com/articles/433565",
+     "source": "디스이즈게임"
+    }
+   ]
+  },
+  {
+   "kw": "스포츠중계",
+   "traffic": "500+",
+   "when": "12월 06일 00:30",
+   "news": [
+    {
+     "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
+     "url": "https://www.khan.co.kr/article/202612041346001",
+     "source": "경향신문"
+    },
+    {
+     "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크를’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730430",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
   {
    "kw": "코모",
    "traffic": "100+",
@@ -24,31 +75,14 @@
    "when": "12월 06일 00:00",
    "news": [
     {
-     "title": "원로 연극배우 이호재 별세…'햄릿'·'에쿠우스' 출연",
-     "url": "https://www.yna.co.kr/view/AKR20261205054400005",
+     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261205054452005",
      "source": "연합뉴스"
     },
     {
      "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
      "url": "https://www.newsis.com/view/NISX20261206_0003897218",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "chelsea f.c. vs liverpool f.c. standings",
-   "traffic": "2000+",
-   "when": "12월 06일 00:00",
-   "news": [
-    {
-     "title": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
-     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
-     "source": "BBC"
-    },
-    {
-     "title": "Chelsea vs Liverpool LIVE! Premier League match updates, news and score",
-     "url": "https://www.skysports.com/football/live-blog/13619528/chelsea-vs-liverpool-live-premier-league-match-updates-news-and-score",
-     "source": "Sky Sports"
     }
    ]
   },
@@ -88,7 +122,7 @@
   },
   {
    "kw": "man utd vs coventry city",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 05일 23:40",
    "news": [
     {
@@ -97,9 +131,9 @@
      "source": "Manchester United"
     },
     {
-     "title": "Premier League: Palace 3-0 up at Villa, Hull lead Bournemouth, Leeds also in front",
-     "url": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt",
-     "source": "BBC"
+     "title": "Will Man Utd be relegated? Opta and Sky Sports supercomputers rate probability of going down before Coventry clash",
+     "url": "https://www.skysports.com/football/news/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
+     "source": "Sky Sports"
     }
    ]
   },
@@ -114,9 +148,9 @@
      "source": "스포츠경향"
     },
     {
-     "title": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 '충격 버막'...\"어디에도 가지 못하게 해라\" 시위→포체티노 직접 내렸다",
-     "url": "https://www.mt.co.kr/sports/2026/12/05/202612052237778691O",
-     "source": "머니투데이"
+     "title": "'맨유 감독' 포체티노, '주장' B.페르난데스 향해 따끔한 한 마디...\"예의 갖추고 침착해야\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/05/ME2TKMZUMUYGEZTFMEZDENJWG4/",
+     "source": "조선일보"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 05일 23:30",
    "news": [
     {
-     "title": "Wolverhampton Wanderers v Southampton: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c804wgywqpqvt",
+     "title": "Championship: Wolves 4-1 up against Southampton and heading top; Stoke and West Brom also winning",
+     "url": "https://www.bbc.com/sport/football/live/ckvg29n25p30t",
      "source": "BBC"
     },
     {
-     "title": "How to watch Wolves vs Saints",
-     "url": "https://www.southamptonfc.com/en/news/article/how-to-watch-wolves-vs-saints-2627",
-     "source": "Southampton FC Official Site"
-    }
-   ]
-  },
-  {
-   "kw": "레버쿠젠 대 묀헨글라트바흐",
-   "traffic": "200+",
-   "when": "12월 05일 23:30",
-   "news": [
-    {
-     "title": "Bayer 04 Leverkusen vs Borussia M'gladbach: German Bundesliga stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cwvg27m29e74t",
-     "source": "BBC"
-    },
-    {
-     "title": "Leverkusen vs Gladbach, Rhineland derby: confirmed lineups",
-     "url": "https://www.tufutbolero.com/en/news/leverkusen-vs-gladbach-rhineland-derby-confirmed-lineups-654c95",
-     "source": "Tu Futbolero"
-    }
-   ]
-  },
-  {
-   "kw": "리즈 유나이티드 대 입스위치",
-   "traffic": "1000+",
-   "when": "12월 05일 23:20",
-   "news": [
-    {
-     "title": "Leeds vs Ipswich LIVE! Premier League match updates, news and score",
-     "url": "https://www.skysports.com/football/live-blog/13619566/leeds-vs-ipswich-live-premier-league-match-updates-news-and-score",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
-     "url": "https://www.leedsunited.com/en/news/i-feel-for-him-farke-reveals-fresh-injury-blow-and-leeds-face-gudmundsson-wait",
-     "source": "Leeds United | Official Website"
+     "title": "Wolves vs Southampton LIVE, Latest Score and Updates in EFL Championship (4-1)",
+     "url": "https://www.vavel.com/en/football/2026/12/05/1282161-wolves-vs-southampton-live-latest-score-goals-and-efl-championship-updates.html",
+     "source": "VAVEL.com"
     }
    ]
   }
