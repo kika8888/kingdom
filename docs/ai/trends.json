@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-06 04:23",
+ "updated": "2026-12-06 05:22",
  "items": [
+  {
+   "kw": "세리에 a",
+   "traffic": "200+",
+   "when": "12월 06일 03:30",
+   "news": [
+    {
+     "title": "[스포츠 영상] AS로마 소울레 완벽한 감아차기‥'이걸 누가 막아?'",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869815_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
+     "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "김훈",
    "traffic": "200+",
@@ -12,9 +29,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
-     "url": "https://www.newsis.com/view/NISX20261205_0003897193",
-     "source": "뉴시스"
+     "title": "히트곡 ‘오라리오’ 부른 가수 김훈 별세",
+     "url": "https://www.mk.co.kr/news/society/12226938",
+     "source": "매일경제"
     }
    ]
   },
@@ -24,12 +41,12 @@
    "when": "12월 06일 02:20",
    "news": [
     {
-     "title": "Nottingham Forest vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+     "title": "Nottingham Forest 0-0 Brighton & Hove Albion: Both spurn chances in goalless Premier League draw",
      "url": "https://www.bbc.com/sport/football/live/cm4gnwynk9r3t",
      "source": "BBC"
     },
     {
-     "title": "Nottingham Forest vs Brighton LIVE! Premier League match updates, news and score",
+     "title": "Nottingham Forest vs Brighton - Premier League match updates, news and score",
      "url": "https://www.skysports.com/football/live-blog/13619584/nottingham-forest-vs-brighton-live-premier-league-match-updates-news-and-score",
      "source": "Sky Sports"
     }
@@ -63,26 +80,9 @@
      "source": "BBC"
     },
     {
-     "title": "Napoli vs Lecce Serie A: How to watch and live stream for FREE and without cable",
-     "url": "https://www.goal.com/en-us/news/watch-live-stream-napoli-lecce-free/bltcf53aab3ee2c97fd",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "mu vs",
-   "traffic": "200+",
-   "when": "12월 06일 01:40",
-   "news": [
-    {
-     "title": "Premier League LIVE: Build-up, team news, live text, radio & score updates as it happens from across the Premier League",
-     "url": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt",
-     "source": "BBC"
-    },
-    {
-     "title": "Club statement: United v Coventry City",
-     "url": "https://www.manutd.com/en/news/club-statement-united-v-coventry-city",
-     "source": "Manchester United"
+     "title": "Inter draws 4-4 in Serie A spectacle and Schick grabs Bundesliga hat trick as substitute",
+     "url": "https://www.wral.com/news/ap/726ac-inter-draws-4-4-in-serie-a-spectacle-and-schick-grabs-bundesliga-hat-trick-as-substitute/",
+     "source": "WRAL"
     }
    ]
   },
@@ -92,14 +92,14 @@
    "when": "12월 06일 01:30",
    "news": [
     {
-     "title": "Panel KMI Dukung Kartu Merah Leny Yoro Saat Hadapi Liverpool",
-     "url": "https://twaslnews1.twaslnews.com/8914656/",
+     "title": "Chelsea Nomor Satu: Xabi Alonso Kesampingkan Liverpool Usai Menumbangkannya",
+     "url": "https://twaslnews1.twaslnews.com/8911736/",
      "source": "شبكة تواصل الإخبارية"
     },
     {
-     "title": "Polisi membuka jalan, MU tiba di Old Trafford untuk bermain pada tengah malam.",
-     "url": "https://www.vietnam.vn/id/canh-sat-mo-duong-m-u-den-san-old-trafford-thi-dau-luc-0-gio",
-     "source": "Vietnam.vn"
+     "title": "Video: Dari Transfer yang Gagal Menjadi Mimpi Buruk, Caicedo Buka Luka Liverpool",
+     "url": "https://www.goal.com/id/berita/video-dari-transfer-yang-gagal-menjadi-mimpi-buruk-caicedo-buka-luka-liverpool/blte813afbd6dc360ae",
+     "source": "Goal.com"
     }
    ]
   },
@@ -121,36 +121,19 @@
    ]
   },
   {
-   "kw": "epl",
-   "traffic": "1000+",
-   "when": "12월 06일 00:50",
-   "news": [
-    {
-     "title": "Premier League Predictions: Arsenal at Rivals Tottenham, Chelsea Entertain Liverpool",
-     "url": "https://www.si.com/soccer/premier-league-predictions-arsenal-rivals-tottenham-chelsea-liverpool-gameweek-14-2026-27",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Premier League Soccer Betting Odds, Picks: Liverpool heads to Stamford Bridge",
-     "url": "https://news.sportsinteraction.com/soccer/premier-league/story/premier-league-soccer-betting-odds-picks-liverpool-heads-to-stamford-bridge-164889",
-     "source": "Sports Interaction"
-    }
-   ]
-  },
-  {
    "kw": "ufc",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 06일 00:40",
    "news": [
     {
-     "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
-     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
-     "source": "Sherdog"
+     "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia",
+     "url": "https://www.mmafighting.com/ufc/523992/mairon-santos-out-to-prove-dana-white-wrong-at-ufc-saudi-arabia",
+     "source": "MMA Fighting"
     },
     {
-     "title": "UFC Saudi Arabia Start Time, Full Fight Card Details",
-     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-start-time-112900675.html",
-     "source": "Yahoo Sports"
+     "title": "Akbar Abdullaev: Dana White Called Him DWCS' Greatest Talent in 10 Years. His UFC Debut Lasted Just 44 Seconds Into Round 2",
+     "url": "https://athlonsports.com/mma/akbar-abdullaev-dana-white-called-him-dwcs-greatest-talent-in-10-years-his-ufc-debut-lasted-just-44-seconds-into-round-2",
+     "source": "Athlon Sports"
     }
    ]
   },
@@ -159,6 +142,23 @@
    "traffic": "100+",
    "when": "12월 06일 00:40",
    "news": []
+  },
+  {
+   "kw": "스포츠중계",
+   "traffic": "500+",
+   "when": "12월 06일 00:30",
+   "news": [
+    {
+     "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870414_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "불법도박 범죄, 조직의 규모보다 중요한 개인의 책임",
+     "url": "https://www.tsisalaw.com/mobile/article.html?no=31199",
+     "source": "더시사법률"
+    }
+   ]
   }
  ]
 }
