@@ -1,27 +1,10 @@
 {
- "updated": "2026-12-05 18:22",
+ "updated": "2026-12-05 19:23",
  "items": [
   {
-   "kw": "청년",
-   "traffic": "100+",
-   "when": "12월 05일 17:10",
-   "news": [
-    {
-     "title": "계란 수급·가격 안정과 지역 경제 활성화에 기여하는 태백 스마트축산단지를 조성하겠습니다.",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977238",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=850137",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "박정수 배우",
-   "traffic": "200+",
-   "when": "12월 05일 17:10",
+   "kw": "김용건",
+   "traffic": "500+",
+   "when": "12월 05일 18:20",
    "news": [
     {
      "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
@@ -32,6 +15,57 @@
      "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
      "url": "https://www.newsis.com/view/NISX20261203_0003893370",
      "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "어린이",
+   "traffic": "100+",
+   "when": "12월 05일 18:10",
+   "news": [
+    {
+     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨지고 2명 부상",
+     "url": "https://www.khan.co.kr/article/202612051234001",
+     "source": "경향신문"
+    },
+    {
+     "title": "경남 거제시 캠핑장에서 SUV가 어린이들 들이받아‥1명 사망",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871200_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "눈꽃",
+   "traffic": "200+",
+   "when": "12월 05일 17:50",
+   "news": [
+    {
+     "title": "\"곤돌라 15분에 걸어서 20분이면 눈꽃 정상이라니\"… 입장 무료에 주차까지 되는 겨울 국립공원",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22419",
+     "source": "아던트뉴스"
+    },
+    {
+     "title": "15화 16. 덕유산과의 불시착",
+     "url": "https://brunch.co.kr/@sun0707-a519/103",
+     "source": "브런치"
+    }
+   ]
+  },
+  {
+   "kw": "청년",
+   "traffic": "100+",
+   "when": "12월 05일 17:10",
+   "news": [
+    {
+     "title": "여전히 갈 길 멀다…청년 10명 중 6명 “육아휴직 쓰기 어려워요”",
+     "url": "https://www.khan.co.kr/article/202612051623001",
+     "source": "경향신문"
+    },
+    {
+     "title": "갈 길 먼 ’육아휴직·근로시간 단축’…청년 10명 중 6명 “쓰기 어려워“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205150857ziC",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -54,18 +88,18 @@
   },
   {
    "kw": "제주공항",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 16:40",
    "news": [
+    {
+     "title": "제주 강풍에 쓰러진 나무",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0002311593&pID=1&cID=&sID=1&type=photoMain&idx=1",
+     "source": "뉴시스"
+    },
     {
      "title": "제주 전역 강풍특보…강풍 피해 10건 접수",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8730975",
      "source": "KBS 뉴스"
-    },
-    {
-     "title": "남해 먼바다에 풍랑주의보…제주도산지 등 10곳 강풍주의보 유지",
-     "url": "https://www.yna.co.kr/view/AKR20261205037500527",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -80,9 +114,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
-     "url": "https://www.mt.co.kr/society/2026/12/05/2026120517442871096",
-     "source": "머니투데이"
+     "title": "부산 도시철도 객실에 라이터로 방화 시도…20대 남성 검거",
+     "url": "https://www.yna.co.kr/view/AKR20261205029200051",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -92,14 +126,14 @@
    "when": "12월 05일 16:30",
    "news": [
     {
-     "title": "[AI프리뷰] 5일 KBL 원주 DB-서울 SK전, 엘런슨과 워니의 화력 대결",
-     "url": "https://www.newspim.com/news/view/20261204001157",
-     "source": "뉴스핌"
+     "title": "[프로축구 안양전적] 안양 1-0 광주",
+     "url": "https://www.yna.co.kr/view/AKR20261205040200007",
+     "source": "연합뉴스"
     },
     {
-     "title": "[웜업터뷰] ′신인 이채형 선발 출전!′ 이규섭 감독 ＂우리 팀에 가장 잘 맞는 선수가 왔다＂",
-     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065597210579475",
-     "source": "점프볼"
+     "title": "[프로축구 서귀포전적] 제주 3-0 부천",
+     "url": "https://www.yna.co.kr/view/AKR20261205039700007",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -114,60 +148,26 @@
      "source": "게임메카"
     },
     {
-     "title": "배그 아버지 스튜디오 파산...크래프톤도 10% 주주",
-     "url": "http://www.gamey.kr/news/articleView.html?idxno=3020201",
-     "source": "게임와이"
-    }
-   ]
-  },
-  {
-   "kw": "태권도",
-   "traffic": "200+",
-   "when": "12월 05일 16:20",
-   "news": [
-    {
-     "title": "SNS",
-     "url": "https://www.president.go.kr/social-media/Atzc25UE",
-     "source": "대한민국 청와대"
-    },
-    {
-     "title": "21차 유네스코 무형유산위원회 폐막…‘北 태권도’ 단독 등재",
-     "url": "https://www.donga.com/news/Politics/article/all/20261205/135147865/1",
-     "source": "동아일보"
+     "title": "야심작 ‘아르테미스’ 빛 못 봤다... 배틀로얄 게임의 신화 브랜든 그린 '플레이어언노운 프로덕션' 파산",
+     "url": "http://www.gamefocus.co.kr/detail.php?number=181066",
+     "source": "게임포커스"
     }
    ]
   },
   {
    "kw": "서호정",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 16:20",
    "news": [
-    {
-     "title": "아빠에게 주식 302억 어치 증여받은 딸부부",
-     "url": "https://www.munhwa.com/article/11636393",
-     "source": "문화일보"
-    },
     {
      "title": "'아모레' 서경배 지분 50% 아래로…차녀 부부에 홀딩스 주식 증여",
      "url": "https://www.newspim.com/news/view/20261204000459",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "jersey vs uae",
-   "traffic": "100+",
-   "when": "12월 05일 16:20",
-   "news": [
-    {
-     "title": "UAE Beats Jersey by Eight Wickets in Qualifier",
-     "url": "https://wisevoter.com/world/2026/12/05/uae-beats-jersey-eight-wickets-world-cup-qualifier",
-     "source": "Wisevoter"
     },
     {
-     "title": "United Arab Emirates vs Jersey Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
-     "url": "https://www.thestatszone.com/united-arab-emirates-vs-jersey-preview-prediction-icc-mens-cricket-world-cup-qualifier-play-off-round-robin-246464",
-     "source": "The Stats Zone"
+     "title": "둘째딸·사위에 지주사 주식 300억원대 증여, 첫째는 \"장기 휴직 중\"…유력 후계자 누구?",
+     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026113015302781392",
+     "source": "아시아경제"
     }
    ]
   }
