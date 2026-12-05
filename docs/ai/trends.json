@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-05 20:22",
+ "updated": "2026-12-05 21:23",
  "items": [
   {
+   "kw": "브래드 갈링하우스",
+   "traffic": "200+",
+   "when": "12월 05일 20:00",
+   "news": [
+    {
+     "title": "리플 CEO \"양자컴퓨터 위협 현실…내년까지 대응 서두를 것\"",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02460006645675240",
+     "source": "마켓인"
+    },
+    {
+     "title": "XRP 원장, 2026년 알파넷서 ML-DSA 시험…하반기 데브넷 병행 거쳐 전면 전환",
+     "url": "https://www.wikitree.co.kr/articles/1180264",
+     "source": "위키트리"
+    }
+   ]
+  },
+  {
+   "kw": "육군사관학교",
+   "traffic": "500+",
+   "when": "12월 05일 20:00",
+   "news": [
+    {
+     "title": "폐교 없다더니… 분노하는 軍 원로들",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60402",
+     "source": "주간조선"
+    },
+    {
+     "title": "국군사관학교 창설 기본계획 수정안 쉽게 정리해드립니다 - 영상 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977074",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
+  {
+   "kw": "김간지",
+   "traffic": "200+",
+   "when": "12월 05일 19:50",
+   "news": [
+    {
+     "title": "\"민희진 나온다\" 예고편 공개한 토크쇼…돌연 불방 선언 무슨일?",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120514061843977",
+     "source": "머니투데이"
+    },
+    {
+     "title": "구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”",
+     "url": "https://www.hani.co.kr/arti/culture/culture_general/1290653.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "루원시티",
+   "traffic": "100+",
+   "when": "12월 05일 19:20",
+   "news": [
+    {
+     "title": "인천 서해구의회 공정숙 위원장, \"재정위기 극복 지역경제 활성화에서 해법 찾아야\"",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808639",
+     "source": "일간투데이"
+    },
+    {
+     "title": "서해구의회, 제284회 정례회 제3차 본회의서 안건 50건 의결",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772766",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
    "kw": "실버팰리스",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 05일 18:50",
    "news": [
     {
@@ -37,7 +105,7 @@
   },
   {
    "kw": "김용건",
-   "traffic": "500+",
+   "traffic": "200+",
    "when": "12월 05일 18:20",
    "news": [
     {
@@ -58,14 +126,14 @@
    "when": "12월 05일 18:20",
    "news": [
     {
-     "title": "대구 달성군 창고 화재 4시간여만에 불길 잡아…인명피해 없어",
-     "url": "https://www.yna.co.kr/view/AKR20261205013600053",
-     "source": "연합뉴스"
+     "title": "대구의료계 '80년 역사' 한눈에",
+     "url": "https://www.news1.kr/photos/8249357",
+     "source": "뉴스1"
     },
     {
-     "title": "대구 봉촌리 창고서 불 5시간만에 진화...인명피해 없어",
-     "url": "https://www.newspim.com/news/view/20261205000037",
-     "source": "뉴스핌"
+     "title": "'대구시의사회 창립 80주년 기획전시' 경북대 박물관서 개막",
+     "url": "https://www.news1.kr/photos/8249363",
+     "source": "뉴스1"
     }
    ]
   },
@@ -75,14 +143,14 @@
    "when": "12월 05일 18:10",
    "news": [
     {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨지고 2명 부상",
-     "url": "https://www.khan.co.kr/article/202612051234001",
-     "source": "경향신문"
-    },
-    {
      "title": "캠핑장서 SUV가 앉아있던 아이들 치어…6살 여아 사망",
      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261205161001dX9",
      "source": "연합뉴스TV"
+    },
+    {
+     "title": "경남 거제시 캠핑장에서 SUV가 어린이들 들이받아‥1명 사망",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871200_36918.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
@@ -100,74 +168,6 @@
      "title": "15화 16. 덕유산과의 불시착",
      "url": "https://brunch.co.kr/@sun0707-a519/103",
      "source": "브런치"
-    }
-   ]
-  },
-  {
-   "kw": "청년",
-   "traffic": "200+",
-   "when": "12월 05일 17:10",
-   "news": [
-    {
-     "title": "20·30대 10명 중 6명 \"육아휴직·근로시간 단축 쓰기 어렵다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261205025400530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "서로 다른 생각, 함께 찾은 해법… '청년 공존·공감위원회' 1년",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=460741",
-     "source": "서울Pn"
-    }
-   ]
-  },
-  {
-   "kw": "주가",
-   "traffic": "20000+",
-   "when": "12월 05일 16:40",
-   "news": [
-    {
-     "title": "[경제뭔데]오너들은 왜 주가 오르는 게 싫었을까···‘주가누르기 방지법’ 통과로 달라질까",
-     "url": "https://www.khan.co.kr/article/202612050600091",
-     "source": "경향신문"
-    },
-    {
-     "title": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①]",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896034",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "제주공항",
-   "traffic": "100+",
-   "when": "12월 05일 16:40",
-   "news": [
-    {
-     "title": "제주 강풍에 쓰러진 나무",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0002311593&pID=1&cID=&sID=1&type=photoMain&idx=1",
-     "source": "뉴시스"
-    },
-    {
-     "title": "제주 전역 강풍특보…강풍 피해 10건 접수",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730975",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "부산 도시철도",
-   "traffic": "200+",
-   "when": "12월 05일 16:40",
-   "news": [
-    {
-     "title": "부산도시철도 전동차 방화 시도…20대 남성 긴급체포 [지금뉴스]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730951",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
-     "url": "https://www.mt.co.kr/society/2026/12/05/2026120517442871096",
-     "source": "머니투데이"
     }
    ]
   }
