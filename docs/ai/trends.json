@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-05 12:23",
+ "updated": "2026-12-05 13:23",
  "items": [
+  {
+   "kw": "재건축",
+   "traffic": "1000+",
+   "when": "12월 05일 12:20",
+   "news": [
+    {
+     "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01886006645675568",
+     "source": "마켓인"
+    },
+    {
+     "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 법정단체도 아닌 상가, 22일 총회 열고 통합 참여 ‘몽니’",
+     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "르브론 제임스",
+   "traffic": "100+",
+   "when": "12월 05일 12:20",
+   "news": [
+    {
+     "title": "르브론 28득점에도 주인공은 위긴스! 4쿼터에만 18득점 집중→애틀랜타, 필라델피아 꺾고 NBA컵 4강행",
+     "url": "https://www.mydaily.co.kr/page/view/2026120512504741674",
+     "source": "마이데일리"
+    },
+    {
+     "title": "4Q에 혼자 무려 18점! 식스맨 깜짝 원맨쇼... GSW 대업 위협한 슈퍼팀 클러치 무패 깨졌다! 르브론 분투에도 역전패",
+     "url": "http://m.rookie.co.kr/news/articleView.html?idxno=131719",
+     "source": "m.rookie.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "블리자드 엔터테인먼트",
+   "traffic": "200+",
+   "when": "12월 05일 12:00",
+   "news": []
+  },
+  {
+   "kw": "어머니",
+   "traffic": "10000+",
+   "when": "12월 05일 11:40",
+   "news": [
+    {
+     "title": "평생 어머니 혼자 일군 재산…집나간 아버지에게 뺏길 위기 처한 아들 [결혼과 이혼]",
+     "url": "http://www.inews24.com/view/2032912",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "[지식의 발견] 바람피운 배우자가 내 명의 집을 나눠 달라고 하면? ft. 이숙캠 변호사",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876785",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전북특별자치도교육청",
+   "traffic": "200+",
+   "when": "12월 05일 11:40",
+   "news": [
+    {
+     "title": "전북교육청, 현장 실천 중심 교육영상 콘텐츠 개발 지원",
+     "url": "https://nuriilbo.com/news/article.html?no=955449",
+     "source": "누리일보"
+    },
+    {
+     "title": "전북교육청, 교육영상자료 개발위원 공개 모집",
+     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2403260",
+     "source": "웹이코노미"
+    }
+   ]
+  },
+  {
+   "kw": "이삭토스트",
+   "traffic": "200+",
+   "when": "12월 05일 11:40",
+   "news": [
+    {
+     "title": "1천만 뷰 돌파한 ’토스트 달인’ 영상에…본사 ’일당백 상’ 포상",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205105427fC2",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "1000만뷰 터진 '이삭' 알바생 영상...\"500만원 포상\" 본사도 나섰다",
+     "url": "https://www.mt.co.kr/society/2026/12/05/2026120422315814073",
+     "source": "머니투데이"
+    }
+   ]
+  },
   {
    "kw": "오경미",
    "traffic": "2000+",
@@ -20,7 +111,7 @@
   },
   {
    "kw": "이찬원",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 05일 11:20",
    "news": [
     {
@@ -53,121 +144,19 @@
    ]
   },
   {
-   "kw": "로봇",
-   "traffic": "2000+",
-   "when": "12월 05일 11:00",
+   "kw": "부산 날씨",
+   "traffic": "100+",
+   "when": "12월 05일 11:10",
    "news": [
     {
-     "title": "“포복하고 로봇늑대 지휘”…中, 휴머노이드 병사 첫 공개",
-     "url": "https://www.donga.com/news/Inter/article/all/20261204/135145099/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "중국, 휴머노이드 병사 군사훈련 장면 첫 공개",
-     "url": "https://www.ytn.co.kr/_ln/0104_202612041507134834",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "삼성바이오로직스",
-   "traffic": "200+",
-   "when": "12월 05일 11:00",
-   "news": [
-    {
-     "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산",
-     "url": "https://www.yna.co.kr/view/AKR20261204145600017",
+     "title": "부산·울산·경남 30∼80㎜ 강한 비…강풍 유의",
+     "url": "https://www.yna.co.kr/view/AKR20261205009100051",
      "source": "연합뉴스"
     },
     {
-     "title": "삼성바이오, 알테오젠 ‘아이럭스비’ 생산 수주…글로벌 공급망 확대",
-     "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64615",
-     "source": "산경투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김병만",
-   "traffic": "500+",
-   "when": "12월 05일 11:00",
-   "news": [
-    {
-     "title": "김병만 \"뉴질랜드 땅 45만평 2억원에 100년 장기임대\"",
-     "url": "https://www.fnnews.com/news/202612010759333876",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "김병만 “집에서는 내가 막내”…두 아이와 친구처럼 지내는 이유",
-     "url": "https://www.donga.com/news/Culture/article/all/20261201/135120355/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "단체교섭",
-   "traffic": "200+",
-   "when": "12월 05일 10:40",
-   "news": [
-    {
-     "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
-     "url": "https://www.hankyung.com/article/202612025356i",
-     "source": "한국경제"
-    },
-    {
-     "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
-     "url": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "이란",
-   "traffic": "1000+",
-   "when": "12월 05일 10:30",
-   "news": [
-    {
-     "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
-     "url": "https://www.khan.co.kr/article/202612050828001",
-     "source": "경향신문"
-    },
-    {
-     "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
-     "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "학교 폭력",
-   "traffic": "100+",
-   "when": "12월 05일 10:30",
-   "news": [
-    {
-     "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
-     "source": "뉴스타운"
-    },
-    {
-     "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
-     "source": "일간투데이"
-    }
-   ]
-  },
-  {
-   "kw": "방탄소년단",
-   "traffic": "200+",
-   "when": "12월 05일 10:20",
-   "news": [
-    {
-     "title": "코드 쿤스트, 배우 김고은 지원사격도 받았다…비주얼 아트워크 공개",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135147625/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
-     "source": "KBS 뉴스"
+     "title": "부산, 대체로 맑은 날씨…낮 최고기온 19도",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895260",
+     "source": "뉴시스"
     }
    ]
   }
