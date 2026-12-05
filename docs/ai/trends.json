@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-05 23:23",
+ "updated": "2026-12-06 00:23",
  "items": [
   {
-   "kw": "뉴욕",
-   "traffic": "200+",
-   "when": "12월 05일 22:10",
-   "news": [
-    {
-     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
-     "url": "https://www.khan.co.kr/article/202612051824001",
-     "source": "경향신문"
-    },
-    {
-     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
-     "url": "https://www.donga.com/news/Inter/article/all/20261205/135148076/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "지예은",
-   "traffic": "200+",
-   "when": "12월 05일 22:00",
-   "news": [
-    {
-     "title": "지예은, 바타와 결혼 앞두고 좋은 소식 전했다… ‘올해의 인기스타상’ 수상[Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MQ3WEN3DHFRTQYJVG5RDEMRUGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "결혼 코앞인데! 지예은♥바타, 겹경사 터졌다..2026년 제대로 꽃길 [핫피플]",
-     "url": "https://www.koreadaily.com/article/20261204070434391",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "브리스틀 시티 대 스완지 시티",
+   "kw": "리즈 유나이티드 대 입스위치",
    "traffic": "500+",
-   "when": "12월 05일 21:40",
+   "when": "12월 05일 23:20",
    "news": [
     {
-     "title": "Bristol City v Swansea City: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cq36g4ygj9j7t",
+     "title": "Leeds United vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cke896m90q37t",
      "source": "BBC"
     },
     {
-     "title": "It's our job to turn this around - City's Skubala",
-     "url": "https://www.magzter.com/stories/newspaper/Western-Daily-Press/ITS-OUR-JOB-TO-TURN-THIS-AROUND-CITYS-SKUBALA",
-     "source": "Magzter"
+     "title": "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
+     "url": "https://www.leedsunited.com/en/news/i-feel-for-him-farke-reveals-fresh-injury-blow-and-leeds-face-gudmundsson-wait",
+     "source": "Leeds United | Official Website"
     }
    ]
   },
   {
-   "kw": "sbs",
+   "kw": "man utd đấu với coventry",
    "traffic": "200+",
-   "when": "12월 05일 21:40",
+   "when": "12월 05일 23:20",
    "news": [
     {
-     "title": "Heavy Winter Rain Breaks December Daily Records Across Seoul Metropolitan Area",
-     "url": "https://www.chosun.com/english/national-en/2026/12/05/REJZENPPUJFZVDBK5R6A3GI4GM/",
-     "source": "조선일보"
+     "title": "CĐV MU quá khích chặn cửa sân tập, không cho đội bóng tới Old Trafford",
+     "url": "https://www.24h.com.vn/bong-da/cdv-mu-qua-khich-chan-cua-san-tap-khong-cho-doi-bong-toi-old-trafford-c48a1816742.html",
+     "source": "Tin tức 24h"
     },
     {
-     "title": "Winter Rain Accompanied by Gusts Nationwide; Caution Urged Against Flooding",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879238",
-     "source": "SBS 뉴스"
+     "title": "Xe bus của MU bị fan chặn lại, không cho đá trận gặp Coventry",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/xe-bus-cua-mu-bi-fan-chan-lai-khong-cho-da-tran-gap-coventry-5309332612.html",
+     "source": "Tạp chí Bóng đá"
     }
    ]
   },
   {
-   "kw": "chelsea đấu với liverpool",
+   "kw": "아우크스부르크 대 쾰른",
    "traffic": "200+",
-   "when": "12월 05일 21:30",
+   "when": "12월 05일 23:20",
    "news": [
     {
-     "title": "Jadwal sepak bola hari ini, 5 Desember: Pertandingan utama adalah Chelsea vs. Liverpool.",
-     "url": "https://www.vietnam.vn/id/lich-bong-da-hom-nay-5-12-tam-diem-chelsea-liverpool",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "Bài toán khó của Xabi Alonso trước Liverpool",
-     "url": "https://znews.vn/bai-toan-kho-cua-xabi-alonso-truoc-liverpool-post1701315.html",
-     "source": "Znews"
-    }
-   ]
-  },
-  {
-   "kw": "1박3식찜질방",
-   "traffic": "200+",
-   "when": "12월 05일 21:20",
-   "news": [
-    {
-     "title": "양평 '1박 3식 찜질방', 솥뚜껑 닭볶음탕에 무한리필 바비큐까지",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773317",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "'극한직업' 양평 찜질방은 하루 400명 밥상 차리고, 코미디 무대 뒤에선 밤샘 사투",
-     "url": "https://www.nc.press/news/articleView.html?idxno=632577",
-     "source": "뉴스컬처"
-    }
-   ]
-  },
-  {
-   "kw": "굿파트너2",
-   "traffic": "500+",
-   "when": "12월 05일 21:10",
-   "news": [
-    {
-     "title": "굿파트너2 : 장나라×표지훈, 날카로운 통찰력으로 아이의 거짓말 속에 숨겨진 진실 찾아내며 바꾼 흐름!",
-     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484565227",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "“재산 분할 포기하시죠” 김혜윤×장나라, 박해진×김소은 앞에 들이민 초강수 조정안★",
-     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484565354",
-     "source": "programs.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "200+",
-   "when": "12월 05일 21:10",
-   "news": []
-  },
-  {
-   "kw": "chelsea vs liverpool",
-   "traffic": "2000+",
-   "when": "12월 05일 21:00",
-   "news": [
-    {
-     "title": "Chelsea vs Liverpool: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+     "title": "Augsburg vs Köln: German Bundesliga stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cjx2rdwr0eqpt",
      "source": "BBC"
     },
     {
-     "title": "Chelsea vs Liverpool LIVE! Premier League match updates, news and score",
-     "url": "https://www.skysports.com/football/live-blog/13619528/chelsea-vs-liverpool-live-premier-league-match-updates-news-and-score",
+     "title": "Leverkusen vs Gladbach Live Stream, TV Channel, Kick-off & Line-ups (Bundesliga) | All Football",
+     "url": "https://m.dongqiudi.com/en/live/leverkusen-vs-gladbach/50000806-50000814",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "맨유 경기",
+   "traffic": "200+",
+   "when": "12월 05일 23:20",
+   "news": [
+    {
+     "title": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 '충격 버막'...\"어디에도 가지 못하게 해라\" 시위→포체티노 직접 내렸다",
+     "url": "https://www.mt.co.kr/sports/2026/12/05/202612052237778691O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'맨유 감독' 포체티노, '주장' B.페르난데스 향해 따끔한 한 마디...\"예의 갖추고 침착해야\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/05/ME2TKMZUMUYGEZTFMEZDENJWG4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "애스턴 빌라 대 크리스털 팰리스",
+   "traffic": "500+",
+   "when": "12월 05일 23:10",
+   "news": [
+    {
+     "title": "Aston Villa vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/crjwj9gj7yqyt",
+     "source": "BBC"
+    },
+    {
+     "title": "Live Commentary - Aston Villa vs C Palace | 05.12.2026",
+     "url": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
      "source": "Sky Sports"
     }
    ]
   },
   {
-   "kw": "เชลซี พบ ลิเวอร์พูล",
-   "traffic": "1000+",
-   "when": "12월 05일 21:00",
+   "kw": "man utd vs coventry",
+   "traffic": "500+",
+   "when": "12월 05일 23:10",
    "news": [
     {
-     "title": "Pedro Neto, Alexis Mac Allister และ Bradley Barcola เสี่ยงแบนเกม Chelsea พบ Liverpool",
-     "url": "https://m.dongqiudi.com/th/news/328536",
-     "source": "懂球帝"
+     "title": "Club statement: United v Coventry City",
+     "url": "https://www.manutd.com/en/news/club-statement-united-v-coventry-city",
+     "source": "Manchester United"
     },
     {
-     "title": "ตารางการแข่งขันฟุตบอลยุโรป: เชลซี พบกับ ลิเวอร์พูล, แมนฯ ยูไนเต็ด ต้องการชัยชนะ",
-     "url": "https://www.vietnam.vn/th/lich-truc-tiep-bong-da-chau-au-chelsea-dai-chien-liverpool-man-united-tim-tran-thang",
-     "source": "Vietnam.vn"
+     "title": "Manchester United vs Coventry City: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "kw": "liverpool",
+   "traffic": "100+",
+   "when": "12월 05일 23:10",
+   "news": [
+    {
+     "title": "Premier League: Calvert-Lewin puts Leeds in front as three games under way",
+     "url": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt",
+     "source": "BBC"
+    },
+    {
+     "title": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
+     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "kw": "라이프치히 대 마인츠 05",
+   "traffic": "1000+",
+   "when": "12월 05일 23:00",
+   "news": [
+    {
+     "title": "RB Leipzig vs Mainz 05: German Bundesliga stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cr1ew3ywdn6gt",
+     "source": "BBC"
+    },
+    {
+     "title": "All the key quotes from RBL head coach Martín Demicheils ahead of the home game against 1. FSV Mainz 05.",
+     "url": "https://rbleipzig.com/en/news/press-conference-martin-demichelis-rb-leipzig-vs-fsv-mainz-05-bundesliga-4th-december-2026",
+     "source": "RB Leipzig"
+    }
+   ]
+  },
+  {
+   "kw": "첼시 대 리버풀 라인업",
+   "traffic": "100+",
+   "when": "12월 05일 23:00",
+   "news": [
+    {
+     "title": "Chelsea v Liverpool: Team news",
+     "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "‘We Have to Change’—Andoni Iraola Offers Worrying Alexander Isak Fitness Update Before Chelsea",
+     "url": "https://www.si.com/soccer/andoni-iraola-worrying-alexander-isak-fitness-update-chelsea",
+     "source": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "kw": "바르콜라",
+   "traffic": "200+",
+   "when": "12월 05일 22:50",
+   "news": [
+    {
+     "title": "리버풀, 선덜랜드 2대1 제압…바르콜라 후반 추가시간 결승골",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=849749",
+     "source": "제민일보"
+    },
+    {
+     "title": "\"후반 추가시간 5분 바르콜라 극장골\"…리버풀, 선덜랜드 2-1 꺾고 3위 도약",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772111",
+     "source": "국제뉴스"
     }
    ]
   }
