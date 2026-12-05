@@ -1,26 +1,128 @@
 {
- "updated": "2026-12-05 17:24",
+ "updated": "2026-12-05 18:22",
  "items": [
   {
-   "kw": "파산",
+   "kw": "청년",
+   "traffic": "100+",
+   "when": "12월 05일 17:10",
+   "news": [
+    {
+     "title": "계란 수급·가격 안정과 지역 경제 활성화에 기여하는 태백 스마트축산단지를 조성하겠습니다.",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977238",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=850137",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "박정수 배우",
+   "traffic": "200+",
+   "when": "12월 05일 17:10",
+   "news": [
+    {
+     "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120320541450505",
+     "source": "머니투데이"
+    },
+    {
+     "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
+     "url": "https://www.newsis.com/view/NISX20261203_0003893370",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "주가",
+   "traffic": "10000+",
+   "when": "12월 05일 16:40",
+   "news": [
+    {
+     "title": "[경제뭔데]오너들은 왜 주가 오르는 게 싫었을까···‘주가누르기 방지법’ 통과로 달라질까",
+     "url": "https://www.khan.co.kr/article/202612050600091",
+     "source": "경향신문"
+    },
+    {
+     "title": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①]",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896034",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "제주공항",
+   "traffic": "100+",
+   "when": "12월 05일 16:40",
+   "news": [
+    {
+     "title": "제주 전역 강풍특보…강풍 피해 10건 접수",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730975",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "남해 먼바다에 풍랑주의보…제주도산지 등 10곳 강풍주의보 유지",
+     "url": "https://www.yna.co.kr/view/AKR20261205037500527",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "부산 도시철도",
+   "traffic": "200+",
+   "when": "12월 05일 16:40",
+   "news": [
+    {
+     "title": "부산도시철도 전동차 방화 시도…20대 남성 긴급체포 [지금뉴스]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730951",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
+     "url": "https://www.mt.co.kr/society/2026/12/05/2026120517442871096",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "원주 db 대 서울 sk",
    "traffic": "500+",
+   "when": "12월 05일 16:30",
+   "news": [
+    {
+     "title": "[AI프리뷰] 5일 KBL 원주 DB-서울 SK전, 엘런슨과 워니의 화력 대결",
+     "url": "https://www.newspim.com/news/view/20261204001157",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "[웜업터뷰] ′신인 이채형 선발 출전!′ 이규섭 감독 ＂우리 팀에 가장 잘 맞는 선수가 왔다＂",
+     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065597210579475",
+     "source": "점프볼"
+    }
+   ]
+  },
+  {
+   "kw": "파산",
+   "traffic": "1000+",
    "when": "12월 05일 16:20",
    "news": [
     {
-     "title": "빚을 못 갚으면 왜 파산을 신청할까 [이석기 변호사의 도산제도 알아보기]",
-     "url": "https://www.hankyung.com/article/202612040857i",
-     "source": "한국경제"
+     "title": "배그의 아버지 '플레이어언노운' 개발사 파산",
+     "url": "https://www.gamemeca.com/view.php?gid=1784932",
+     "source": "게임메카"
     },
     {
-     "title": "천만원대 채무도 개인회생 검토 가능… 소득·재산·상환 능력 살펴야",
-     "url": "https://www.cwn.kr/news/articleView.html?idxno=63287",
-     "source": "CWN"
+     "title": "배그 아버지 스튜디오 파산...크래프톤도 10% 주주",
+     "url": "http://www.gamey.kr/news/articleView.html?idxno=3020201",
+     "source": "게임와이"
     }
    ]
   },
   {
    "kw": "태권도",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 16:20",
    "news": [
     {
@@ -36,138 +138,36 @@
    ]
   },
   {
+   "kw": "서호정",
+   "traffic": "100+",
+   "when": "12월 05일 16:20",
+   "news": [
+    {
+     "title": "아빠에게 주식 302억 어치 증여받은 딸부부",
+     "url": "https://www.munhwa.com/article/11636393",
+     "source": "문화일보"
+    },
+    {
+     "title": "'아모레' 서경배 지분 50% 아래로…차녀 부부에 홀딩스 주식 증여",
+     "url": "https://www.newspim.com/news/view/20261204000459",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
    "kw": "jersey vs uae",
    "traffic": "100+",
    "when": "12월 05일 16:20",
    "news": [
     {
-     "title": "UAE Restricts Jersey to 87/7 in World Cup Qualifier",
-     "url": "https://wisevoter.com/world/2026/12/05/uae-restricts-jersey-87-7-cricket-world-cup-qualifier",
+     "title": "UAE Beats Jersey by Eight Wickets in Qualifier",
+     "url": "https://wisevoter.com/world/2026/12/05/uae-beats-jersey-eight-wickets-world-cup-qualifier",
      "source": "Wisevoter"
     },
     {
      "title": "United Arab Emirates vs Jersey Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
      "url": "https://www.thestatszone.com/united-arab-emirates-vs-jersey-preview-prediction-icc-mens-cricket-world-cup-qualifier-play-off-round-robin-246464",
      "source": "The Stats Zone"
-    }
-   ]
-  },
-  {
-   "kw": "fc 안양 대 광주 fc 순위",
-   "traffic": "2000+",
-   "when": "12월 05일 16:10",
-   "news": [
-    {
-     "title": "승강PO 앞둔 K리그1 '꼴찌' 광주, 최종전서 안양에 0-1 석패",
-     "url": "https://www.yna.co.kr/view/AKR20261205040900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'구단 첫 승격→2연속 8위' 유병훈 안양 감독 다짐 \"더 강해져서 돌아오겠다\" [안양 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/05/2026120512454178639",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "장유빈",
-   "traffic": "200+",
-   "when": "12월 05일 16:10",
-   "news": [
-    {
-     "title": "오승택·박상하·안성현·이상희, PGA 투어 Q스쿨 최종전 진출",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878871",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "[PGA] 오승택·박상하, Q스쿨 최종전 진출 확정…'韓 상금왕' 장유빈 탈락",
-     "url": "https://www.newspim.com/news/view/20261205000039",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "aaa 2026",
-   "traffic": "100+",
-   "when": "12월 05일 16:00",
-   "news": [
-    {
-     "title": "[Photo] MONSTA X's Joohoney heads out for AAA",
-     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/04/JOXAGW5AUJEW7B4IN6H234A3LY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[Photo] RESCENE departs for AAA, promising a spectacular performance",
-     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/03/M3JSIN2AJZG57IU6I5IPRC7QYU/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "서울e 대 대구",
-   "traffic": "2000+",
-   "when": "12월 05일 15:40",
-   "news": [
-    {
-     "title": "\"배움보다 중요한 건 결과\" 최성용 대구 감독, 승격 걸린 단판 승부 앞두고 출사표...\"선수들과 용기 있게 부딪히겠다\" [현장 인터뷰]",
-     "url": "https://www.mt.co.kr/sports/2026/12/05/202612051512772388O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"하기 싫어요, 진짜 하기 싫어요\" 김도균 감독의 솔직한 고백...3년 연속 PO, 이제는 승격으로 끝내고 싶다 [현장 인터뷰]",
-     "url": "https://www.mt.co.kr/sports/2026/12/05/202612051559777924O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "이서진",
-   "traffic": "5000+",
-   "when": "12월 05일 15:30",
-   "news": [
-    {
-     "title": "'까칠' 이서진, 화사 실물에 감탄…\"화장 안 해서 그런가?\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507585492298",
-     "source": "머니투데이"
-    },
-    {
-     "title": "무엇이든 해줄지니 - 비서진 : 이서진, ‘my 스타’ 화사의 안무 수발 요청에 인간 리프트로 연습 안무 지원",
-     "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC484555910",
-     "source": "programs.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "억만장자",
-   "traffic": "500+",
-   "when": "12월 05일 15:20",
-   "news": [
-    {
-     "title": "재산 1조3000억원 넘는 억만장자, 전세계 3302명.. 한국인은 몇 명?",
-     "url": "https://www.chosun.com/international/international_general/2026/12/05/LEQEOYSJ7VGYFEMCDDFVS5B5DQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "전 세계 억만장자 ‘3000명’ 넘겨 사상 최다···한국은 몇 명?",
-     "url": "https://www.khan.co.kr/article/202612041556001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "김보민",
-   "traffic": "500+",
-   "when": "12월 05일 15:20",
-   "news": [
-    {
-     "title": "김남일♥김보민, 샹들리에·벽난로 갖춘 저택 공개",
-     "url": "https://www.newsis.com/view/NISX20261205_0003896967",
-     "source": "뉴시스"
-    },
-    {
-     "title": "김남일, ♥김보민 퇴근 기다리는 백수 됐다..\"아내 출근복 다림질\"(살림남)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MQYWIMRXMZTDSNDBG44GCNJYG4/",
-     "source": "조선일보"
     }
    ]
   }
