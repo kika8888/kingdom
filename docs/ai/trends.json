@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-05 19:23",
+ "updated": "2026-12-05 20:22",
  "items": [
+  {
+   "kw": "실버팰리스",
+   "traffic": "1000+",
+   "when": "12월 05일 18:50",
+   "news": [
+    {
+     "title": "출시 앞둔 中 신작게임 시연에 최장 3시간 대기…韓팬심 공략",
+     "url": "https://www.yna.co.kr/view/AKR20261204146500017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "엘리멘타, 신작 RPG '실버 팰리스' 12월 5일 프리뷰 특별 방송",
+     "url": "https://zdnet.co.kr/view/?no=20261204150942",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "이종범",
+   "traffic": "100+",
+   "when": "12월 05일 18:40",
+   "news": [
+    {
+     "title": "[포토] 정윤진 감독, 지도자 부문 아마특별상",
+     "url": "https://www.mt.co.kr/sports/2026/12/03/2026120315452010834",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[포토] 인사말하는 이종범 한은회 회장",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/MZRGMNTBMJTGKMBQHFRDEZTEMI/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "김용건",
    "traffic": "500+",
@@ -19,8 +53,25 @@
    ]
   },
   {
-   "kw": "어린이",
+   "kw": "대구",
    "traffic": "100+",
+   "when": "12월 05일 18:20",
+   "news": [
+    {
+     "title": "대구 달성군 창고 화재 4시간여만에 불길 잡아…인명피해 없어",
+     "url": "https://www.yna.co.kr/view/AKR20261205013600053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대구 봉촌리 창고서 불 5시간만에 진화...인명피해 없어",
+     "url": "https://www.newspim.com/news/view/20261205000037",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "어린이",
+   "traffic": "200+",
    "when": "12월 05일 18:10",
    "news": [
     {
@@ -29,9 +80,9 @@
      "source": "경향신문"
     },
     {
-     "title": "경남 거제시 캠핑장에서 SUV가 어린이들 들이받아‥1명 사망",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6871200_36918.html",
-     "source": "MBC 뉴스"
+     "title": "캠핑장서 SUV가 앉아있던 아이들 치어…6살 여아 사망",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261205161001dX9",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -54,24 +105,24 @@
   },
   {
    "kw": "청년",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 05일 17:10",
    "news": [
     {
-     "title": "여전히 갈 길 멀다…청년 10명 중 6명 “육아휴직 쓰기 어려워요”",
-     "url": "https://www.khan.co.kr/article/202612051623001",
-     "source": "경향신문"
+     "title": "20·30대 10명 중 6명 \"육아휴직·근로시간 단축 쓰기 어렵다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205025400530",
+     "source": "연합뉴스"
     },
     {
-     "title": "갈 길 먼 ’육아휴직·근로시간 단축’…청년 10명 중 6명 “쓰기 어려워“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205150857ziC",
-     "source": "연합뉴스TV"
+     "title": "서로 다른 생각, 함께 찾은 해법… '청년 공존·공감위원회' 1년",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=460741",
+     "source": "서울Pn"
     }
    ]
   },
   {
    "kw": "주가",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 05일 16:40",
    "news": [
     {
@@ -88,7 +139,7 @@
   },
   {
    "kw": "제주공항",
-   "traffic": "200+",
+   "traffic": "100+",
    "when": "12월 05일 16:40",
    "news": [
     {
@@ -114,60 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "부산 도시철도 객실에 라이터로 방화 시도…20대 남성 검거",
-     "url": "https://www.yna.co.kr/view/AKR20261205029200051",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "원주 db 대 서울 sk",
-   "traffic": "500+",
-   "when": "12월 05일 16:30",
-   "news": [
-    {
-     "title": "[프로축구 안양전적] 안양 1-0 광주",
-     "url": "https://www.yna.co.kr/view/AKR20261205040200007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[프로축구 서귀포전적] 제주 3-0 부천",
-     "url": "https://www.yna.co.kr/view/AKR20261205039700007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "파산",
-   "traffic": "1000+",
-   "when": "12월 05일 16:20",
-   "news": [
-    {
-     "title": "배그의 아버지 '플레이어언노운' 개발사 파산",
-     "url": "https://www.gamemeca.com/view.php?gid=1784932",
-     "source": "게임메카"
-    },
-    {
-     "title": "야심작 ‘아르테미스’ 빛 못 봤다... 배틀로얄 게임의 신화 브랜든 그린 '플레이어언노운 프로덕션' 파산",
-     "url": "http://www.gamefocus.co.kr/detail.php?number=181066",
-     "source": "게임포커스"
-    }
-   ]
-  },
-  {
-   "kw": "서호정",
-   "traffic": "200+",
-   "when": "12월 05일 16:20",
-   "news": [
-    {
-     "title": "'아모레' 서경배 지분 50% 아래로…차녀 부부에 홀딩스 주식 증여",
-     "url": "https://www.newspim.com/news/view/20261204000459",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "둘째딸·사위에 지주사 주식 300억원대 증여, 첫째는 \"장기 휴직 중\"…유력 후계자 누구?",
-     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026113015302781392",
-     "source": "아시아경제"
+     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
+     "url": "https://www.mt.co.kr/society/2026/12/05/2026120517442871096",
+     "source": "머니투데이"
     }
    ]
   }
