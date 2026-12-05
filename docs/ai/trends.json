@@ -1,20 +1,122 @@
 {
- "updated": "2026-12-06 06:22",
+ "updated": "2026-12-06 07:22",
  "items": [
   {
+   "kw": "적금",
+   "traffic": "100+",
+   "when": "12월 06일 06:10",
+   "news": [
+    {
+     "title": "청년미래적금 2차 모집 41만 명 가입‥내년 1분기 3차 모집",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6870744_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "청년미래적금 2차, 41.4만명 계좌 개설…\"내년 1분기에 3차 실시\"",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03949126645674912",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "예방 접종",
+   "traffic": "200+",
+   "when": "12월 06일 05:50",
+   "news": [
+    {
+     "title": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731027",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원",
+     "url": "https://www.yna.co.kr/view/AKR20261203147500530",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "맨시티",
+   "traffic": "200+",
+   "when": "12월 06일 05:50",
+   "news": [
+    {
+     "title": "흔들리는 EPL ‘빅6’ 구도…이제는 ‘빅3’ 시대?",
+     "url": "https://sports.khan.co.kr/article/202612031422003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "아스널 또 무승부…프리미어리그 순위는?",
+     "url": "https://www.etoday.co.kr/news/view/2656104",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "이적",
+   "traffic": "2000+",
+   "when": "12월 06일 05:40",
+   "news": [
+    {
+     "title": "'308억' 구자욱의 유탄? '셀프 방출→고향 컴백' 김재환에게 향하나…20인 보호명단 풀릴까",
+     "url": "https://www.mt.co.kr/sports/2026/12/06/202612051738772777O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[한마당] 팬에게는 FA가 없다",
+     "url": "https://www.kmib.co.kr/article/20261204500652",
+     "source": "국민일보"
+    }
+   ]
+  },
+  {
+   "kw": "지도",
+   "traffic": "100+",
+   "when": "12월 06일 05:40",
+   "news": [
+    {
+     "title": "정병용 하남시의장 \"신도시 교통 불편 반복 안 돼…교통 대책 먼저\"",
+     "url": "https://www.news1.kr/local/gyeonggi/6376335",
+     "source": "뉴스1"
+    },
+    {
+     "title": "이현재 발품 행정, 하남 철도 지도 바꿔",
+     "url": "http://www.hanamilbo.net/news/articleView.html?idxno=12861",
+     "source": "하남일보"
+    }
+   ]
+  },
+  {
    "kw": "barcelona vs celta",
+   "traffic": "500+",
+   "when": "12월 06일 05:10",
+   "news": [
+    {
+     "title": "Once del Barça con sonoras sorpresas ante el Celta",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259577/once-barca-sonoras-sorpresas-celta.html",
+     "source": "Mundo Deportivo"
+    },
+    {
+     "title": "Flick explica por qué deja fuera a Pedri y Raphinha y teme las armas de la segunda parte",
+     "url": "https://es-us.noticias.yahoo.com/deportes/flick-explica-deja-pedri-raphinha-202322783.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "kw": "xrp",
    "traffic": "200+",
    "when": "12월 06일 05:10",
    "news": [
     {
-     "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo",
-     "url": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-     "source": "EL PAÍS"
+     "title": "XRP Is Back Below 75 Cents: What Has Changed Since It Last Traded Here?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/xrp-is-back-below-75-cents-what-has-changed-since-it-last-traded-here/",
+     "source": "24/7 Wall St."
     },
     {
-     "title": "Flick explica las rotaciones de Pedri y Raphinha: \"Tenemos que tener cuidado\"",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259611/flick-explica-rotaciones-pedri-raphinha-cuidado.html",
-     "source": "Mundo Deportivo"
+     "title": "A Historical Range Edge Frames XRP's $0.71 Market Reading in CMC Data",
+     "url": "https://coinmarketcap.com/top-stories/6b143cbc8eb07325744e3297/",
+     "source": "CoinMarketCap"
     }
    ]
   },
@@ -37,41 +139,24 @@
   },
   {
    "kw": "브렌트퍼드 대 맨 시티",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 06일 04:30",
    "news": [
     {
-     "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
-     "source": "BBC"
+     "title": "Brentford vs Manchester City Confirmed Lineups",
+     "url": "https://www.whoscored.com/news/ATXHYEp8OEWKz_aQD33D2g/show/cng112-20261205-brentford-vs-manchester-city-confirmed-lineup-1796496988",
+     "source": "WhoScored.com"
     },
     {
-     "title": "Brentford vs. Man City LIVE: Premier League score, updates and commentary",
-     "url": "https://www.espn.com/football/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "ufc fight night",
-   "traffic": "100+",
-   "when": "12월 06일 03:30",
-   "news": [
-    {
-     "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
-     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
-     "source": "Sherdog"
-    },
-    {
-     "title": "Roman Kopylov Is Stepping In To Steal The Show",
-     "url": "https://jp.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
-     "source": "UFC.com"
+     "title": "Licensable picture: Premier League - Brentford v Manchester City",
+     "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzUxTFFIVDA",
+     "source": "Reuters Connect"
     }
    ]
   },
   {
    "kw": "세리에 a",
-   "traffic": "200+",
+   "traffic": "100+",
    "when": "12월 06일 03:30",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
      "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "비야레알 대 레알 소시에다드",
-   "traffic": "200+",
-   "when": "12월 06일 03:10",
-   "news": [
-    {
-     "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt",
-     "source": "BBC"
-    },
-    {
-     "title": "Villarreal vs. Real Sociedad - Game Highlights",
-     "url": "https://www.espn.com/video/clip/_/id/50694124/villarreal-vs-real-sociedad-game-highlights",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "김훈",
-   "traffic": "200+",
-   "when": "12월 06일 03:00",
-   "news": [
-    {
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "url": "https://www.yna.co.kr/view/AKR20261205051000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "히트곡 ‘오라리오’ 부른 가수 김훈 별세",
-     "url": "https://www.mk.co.kr/news/society/12226938",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "노팅엄 포레스트 대 브라이턴",
-   "traffic": "500+",
-   "when": "12월 06일 02:20",
-   "news": [
-    {
-     "title": "Nottingham Forest 0-0 Brighton: Seagulls held at City Ground and now four Premier League games without a win or a goal",
-     "url": "https://www.skysports.com/football/news/13619629/nottingham-forest-0-0-brighton-seagulls-held-at-city-ground-and-now-four-premier-league-games-without-a-win-or-a-goal",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Nottingham Forest 0-0 Brighton: What Glasner said",
-     "url": "https://www.bbc.com/sport/football/articles/cjy5x79eg9g4o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "kw": "축구중계",
-   "traffic": "200+",
-   "when": "12월 06일 02:00",
-   "news": [
-    {
-     "title": "축구도 AI는 피할 수 없다",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60412",
-     "source": "주간조선"
-    },
-    {
-     "title": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다",
-     "url": "https://www.imaeil.com/page/view/2026120114265858904",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "프로시노네 대 인테르",
-   "traffic": "500+",
-   "when": "12월 06일 01:50",
-   "news": [
-    {
-     "title": "Drake vs. Michigan State (Dec 5, 2026) Live Score",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925758",
-     "source": "ESPN"
-    },
-    {
-     "title": "Brescia Bearcats vs. Chattanooga Mocs: Game Highlights",
-     "url": "https://www.espn.com/video/clip/_/id/50695165/game-highlights",
-     "source": "ESPN"
     }
    ]
   }
