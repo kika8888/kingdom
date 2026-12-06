@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-06 21:23",
+ "updated": "2026-12-06 22:23",
  "items": [
+  {
+   "kw": "번리 대 프레스턴 노스 엔드",
+   "traffic": "100+",
+   "when": "12월 06일 21:10",
+   "news": [
+    {
+     "title": "Burnley v Preston LIVE: Text commentary & radio analysis from the Championship",
+     "url": "https://www.bbc.com/sport/football/live/cmy0xpwwn9klt",
+     "source": "BBC"
+    },
+    {
+     "title": "Burnley vs Preston North End LIVE! Championship match updates, score, stream and free highlights",
+     "url": "https://www.skysports.com/football/live-blog/13620697/burnley-vs-preston-north-end-live-championship-match-updates-score-stream-and-free-highlights",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "kw": "내일 날씨",
+   "traffic": "500000+",
+   "when": "12월 06일 20:50",
+   "news": [
+    {
+     "title": "[내일 날씨] 전국 겨울비…남부·제주 시간당 10~20㎜ 강한 비",
+     "url": "https://www.mt.co.kr/society/2026/12/06/2026120617273193859",
+     "source": "머니투데이"
+    },
+    {
+     "title": "내일 남부, 강풍 동반 강한 비",
+     "url": "https://www.ytn.co.kr/_ln/0108_202612062150591272",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "owcs",
+   "traffic": "100+",
+   "when": "12월 06일 20:50",
+   "news": [
+    {
+     "title": "ZETA Reach OWCS Lower Final After Sweeping Liquid, Fuel",
+     "url": "https://rg.org/news/esports/zeta-sweep-liquid-dallas-fuel-owcs-world-finals-lower-final",
+     "source": "RG.org"
+    },
+    {
+     "title": "T1 Sweeps Team Liquid to Reach Upper Semifinals",
+     "url": "https://wisevoter.com/world/2026/12/03/t1-weibo-gaming-sweep-overwatch-champions-series-semifinals",
+     "source": "Wisevoter"
+    }
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "500+",
+   "when": "12월 06일 20:40",
+   "news": [
+    {
+     "title": "“국가유공자 요건은 인정, 등급은 미달”… 325호정 중 혼자 탈락한 제1연평해전 통신병",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60423",
+     "source": "주간조선"
+    },
+    {
+     "title": "[단독]제1연평해전 참전 장병 1명, 국가유공자 최종 탈락…심사 4명 중 3명만 인정",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886529",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "cuaca besok",
+   "traffic": "500+",
+   "when": "12월 06일 20:40",
+   "news": [
+    {
+     "title": "BMKG Ungkap Sebaran Hujan dan Ancaman Cuaca Ekstrem di Indonesia",
+     "url": "https://demokratis.co.id/bmkg-sebaran-hujan-cuaca-ekstrem",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "BMKG Minta Warga Waspada Hujan Sedang dan Petir di Sejumlah Daerah pada Hari Minggu",
+     "url": "https://aktual.com/bmkg-minta-warga-waspada-hujan-sedang-dan-petir-di-sejumlah-daerah-pada-hari-minggu/",
+     "source": "Aktual.com"
+    }
+   ]
+  },
+  {
+   "kw": "엄지원",
+   "traffic": "200+",
+   "when": "12월 06일 20:40",
+   "news": [
+    {
+     "title": "'보검 매직컬2' 박보검, 만만찮은 손님들에 진땀",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120611007216964",
+     "source": "머니투데이"
+    },
+    {
+     "title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 활약 ('보검 매직컬2')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/ME2GKYRQG44TSZLEGIZTCMDFHA/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "sxmb",
+   "traffic": "200+",
+   "when": "12월 06일 20:40",
+   "news": []
+  },
+  {
+   "kw": "천하장사 씨름대회",
+   "traffic": "200+",
+   "when": "12월 06일 20:30",
+   "news": [
+    {
+     "title": "이만기 이후 42년 만에… 한라급 김무호, 천하장사 등극",
+     "url": "https://www.chosun.com/national/people/2026/12/06/MCHMV2TPHNECRIARNR2NPQKGXA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "최정만, 영암천하장사씨름대회서 통산 27번째 금강장사",
+     "url": "https://www.newsis.com/view/NISX20261205_0003897172",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "sk하이닉스 자회사 솔리다임의 미국 반도체 공장 건설 철회 이유와 최신 소식 알려줘",
    "traffic": "500+",
@@ -8,155 +133,19 @@
    "news": []
   },
   {
-   "kw": "홍진경",
+   "kw": "다랑어",
    "traffic": "100+",
-   "when": "12월 06일 20:00",
+   "when": "12월 06일 20:10",
    "news": [
     {
-     "title": "‘연매출 180억’ 홍진경, 주식투자 손실 -97% 떠안았다... “10년째 못 팔아” (‘옥문아들’)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GAYDEOBSGY4DSMTBGU3TCNBUGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897363",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "버치 스미스",
-   "traffic": "500+",
-   "when": "12월 06일 19:10",
-   "news": [
-    {
-     "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/06/GE4TAYJYHA3DSMBYGMYGGNDBMQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/06/202612061320775450O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "아시아 아티스트 어워즈",
-   "traffic": "200+",
-   "when": "12월 06일 18:50",
-   "news": [
-    {
-     "title": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계",
-     "url": "https://zdnet.co.kr/view/?no=20261206105116",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "화려함의 절정…드론으로 찍은 'AAA 2026'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120619463275529",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "복면가왕",
-   "traffic": "200+",
-   "when": "12월 06일 18:30",
-   "news": [
-    {
-     "title": "'복면가왕 시즌2' 첫 회부터 김범수 극찬 우승 후보·반전 정체 공개",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773715",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "첫 무대는 6연승 강승윤..美에 팔린 '복면가왕', 11개월만 돌아온다",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "관저",
-   "traffic": "200+",
-   "when": "12월 06일 18:20",
-   "news": [
-    {
-     "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
-     "url": "https://www.khan.co.kr/article/202612061634001",
-     "source": "경향신문"
-    },
-    {
-     "title": "이재명 대통령 부부, 청와대 관저 입주",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879980",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "sbs",
-   "traffic": "100+",
-   "when": "12월 06일 18:20",
-   "news": [
-    {
-     "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
-     "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "상담사",
-   "traffic": "100+",
-   "when": "12월 06일 18:20",
-   "news": [
-    {
-     "title": "인간상담사에게 한숨쉬며 전화 안끊는 'AI비서'…악성민원인 됐다",
-     "url": "https://www.yna.co.kr/view/AKR20261204160300004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'",
-     "url": "https://www.hankyung.com/article/2026120406361",
+     "title": "\"참치회 맘껏 먹을 수 있나\"…애호가들 좋아할 '희소식'",
+     "url": "https://www.hankyung.com/article/2026120623391",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "원희",
-   "traffic": "1000+",
-   "when": "12월 06일 18:10",
-   "news": [
-    {
-     "title": "런닝맨 : 원희, 한입만 찬스 사용해서 고기 탑 쌓고 여유롭게 성공↗ (ft. 하하)",
-     "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484573231",
-     "source": "programs.sbs.co.kr"
     },
     {
-     "title": "있지 채령, 재킷 벗고 칼각 댄스…파워풀한 춤사위에 '런닝맨' 폭소",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6377660",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "제너레이션 매치",
-   "traffic": "200+",
-   "when": "12월 06일 17:50",
-   "news": [
-    {
-     "title": "'푸른 피의 에이스' 원태인, 역대 투수 최고 대우 삼성 잔류",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871343_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[사진]김우빈, '고척돔 이벤트 매치 깜짝 방문'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/06/MNRTKOBWMQZDEOJXHAZWIOJXGE/",
-     "source": "Chosunbiz"
+     "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+     "url": "https://www.yna.co.kr/view/AKR20261204169900051",
+     "source": "연합뉴스"
     }
    ]
   }
