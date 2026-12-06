@@ -1,9 +1,66 @@
 {
- "updated": "2026-12-06 17:23",
+ "updated": "2026-12-06 18:23",
  "items": [
   {
-   "kw": "사관학교",
+   "kw": "조세",
+   "traffic": "5000+",
+   "when": "12월 06일 17:20",
+   "news": []
+  },
+  {
+   "kw": "대한민국 청와대",
+   "traffic": "200+",
+   "when": "12월 06일 17:20",
+   "news": [
+    {
+     "title": "특검이 넘긴 '내란 수사' 특수본으로...성과 낼까?",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612060511547403",
+     "source": "YTN"
+    },
+    {
+     "title": "12·3 내란의 진상규명, 결코 멈추지 않겠습니다.",
+     "url": "https://www.president.go.kr/social-media/jCRPWAqC",
+     "source": "대한민국 청와대"
+    }
+   ]
+  },
+  {
+   "kw": "수학",
+   "traffic": "100+",
+   "when": "12월 06일 17:20",
+   "news": [
+    {
+     "title": "리만가설 푼 AI…옥스퍼드 석학 \"수학자 더 필요해진다\"",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01689206645675896",
+     "source": "마켓인"
+    },
+    {
+     "title": "이제 난제는 AI의 몫…인간은 증명 파헤치는 '수학 고고학자' 된다",
+     "url": "https://www.hankyung.com/article/2026120623081",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "노화",
    "traffic": "1000+",
+   "when": "12월 06일 16:30",
+   "news": [
+    {
+     "title": "전도연 주름·김희애 노화 난리인데...배두나, \"난 맨얼굴 예뻐..피부과가 한탄\" ('요정재형')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/GY4DINBQGVTDIYRZHBSDGZRUMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "전도연 주름·김희애 노화 난리인데...배두나, \"난 맨얼굴 예뻐..피부과가 한탄\" ('요정재형')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GRQTEMZVG43TQMJRMEYDSNBZHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "사관학교",
+   "traffic": "2000+",
    "when": "12월 06일 16:10",
    "news": [
     {
@@ -24,14 +81,14 @@
    "when": "12월 06일 16:10",
    "news": [
     {
-     "title": "“구독해서 먹어요” 인도네시아 점심 도시락 시장",
-     "url": "https://www.realfoods.co.kr/article/10960316",
-     "source": "리얼푸드"
-    },
-    {
      "title": "[급변하는 외교시장: 인도네시아 음향기기 시장] 공연·호텔에 디지털 믹서 수요…중국산, 관련 품목 수입액 97.5%",
      "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90545",
      "source": "코리아포스트 한글판"
+    },
+    {
+     "title": "METI: 싱가포르, 인도네시아 전력 수입 거부 가능성…가격 지나치게 비싸",
+     "url": "https://www.idnfinancials.com/kr/news/72767/meti-%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4-%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84-%EC%A0%84%EB%A0%A5-%EC%88%98%EC%9E%85-%EA%B1%B0%EB%B6%80-%EA%B0%80%EB%8A%A5%EC%84%B1%EA%B0%80%EA%B2%A9-%EC%A7%80%EB%82%98%EC%B9%98%EA%B2%8C-%EB%B9%84%EC%8B%B8",
+     "source": "IDNFinancials"
     }
    ]
   },
@@ -63,26 +120,9 @@
      "source": "조선일보"
     },
     {
-     "title": "상용직 가처분소득 7년 만에 첫 감소…세금·이자 등 ‘비소비지출’ 10%↑",
-     "url": "https://www.hani.co.kr/arti/economy/economy_general/1290729.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "일본 엔",
-   "traffic": "200+",
-   "when": "12월 06일 15:30",
-   "news": [
-    {
-     "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
-     "url": "https://www.hankyung.com/article/202612037353i",
-     "source": "한국경제"
-    },
-    {
-     "title": "820원대에 거래되는 원·엔 환율",
-     "url": "https://www.newsis.com/view/NISI20261206_0021557817",
-     "source": "뉴시스"
+     "title": "지갑 얇아진 직장인…월급 12만원 늘때 나갈 돈 16만원 더 늘어",
+     "url": "https://www.donga.com/news/Economy/article/all/20261206/135149836/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -97,77 +137,26 @@
      "source": "YTN"
     },
     {
-     "title": "남부지방 알사탕 크기 우박‥시간당 50mm 폭우도",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871251_37012.html",
-     "source": "MBC 뉴스"
+     "title": "\"골프공만 한 우박이 와르르\"… 서귀포 감귤밭·차량 유리창 파손",
+     "url": "https://www.chosun.com/national/national_general/2026/12/06/5C3357OMBBGRXI4CVHOH2HHZMU/",
+     "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "정기예금",
-   "traffic": "1000+",
-   "when": "12월 06일 15:20",
+   "kw": "일본 엔",
+   "traffic": "500+",
+   "when": "12월 06일 15:30",
    "news": [
     {
-     "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
-     "url": "https://www.segye.com/newsView/20261206503910",
-     "source": "세계일보"
+     "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
+     "url": "https://www.hankyung.com/article/202612037353i",
+     "source": "한국경제"
     },
     {
-     "title": "은행권 수신금리 경쟁 치열…KB·우리 이어 하나도 인상",
-     "url": "https://www.mt.co.kr/finance/2026/12/06/2026120610275532872",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "hd한국조선해양",
-   "traffic": "100+",
-   "when": "12월 06일 15:20",
-   "news": [
-    {
-     "title": "국내 조선업 내년 수주 17% 감소 전망",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261206154723BRc",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
-     "url": "https://www.sedaily.com/article/20123245",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "이정현",
-   "traffic": "200+",
-   "when": "12월 06일 15:10",
-   "news": [
-    {
-     "title": "이정현, 27일 비연예인 연인과 결혼한다",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897294",
+     "title": "820원대에 거래되는 원·엔 환율",
+     "url": "https://www.newsis.com/view/NISI20261206_0021557817",
      "source": "뉴시스"
-    },
-    {
-     "title": "'미스터션샤인' 속 그 일본군…배우 이정현 27일 결혼한다",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120609042191586",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "광산",
-   "traffic": "200+",
-   "when": "12월 06일 14:40",
-   "news": [
-    {
-     "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731186",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261205041251084",
-     "source": "연합뉴스"
     }
    ]
   }
