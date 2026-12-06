@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-07 00:23",
+ "updated": "2026-12-07 01:23",
  "items": [
+  {
+   "kw": "newcastle vs sunderland",
+   "traffic": "100+",
+   "when": "12월 06일 23:30",
+   "news": [
+    {
+     "title": "Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton",
+     "url": "https://www.bbc.com/sport/football/live/ckge39g45exwt",
+     "source": "BBC"
+    },
+    {
+     "title": "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
+     "source": "The Guardian"
+    }
+   ]
+  },
   {
    "kw": "아틀레틱 대 레알 마드리드",
    "traffic": "5000+",
@@ -12,15 +29,15 @@
      "source": "Vietnam.vn"
     },
     {
-     "title": "아틀레틱 빌바오 vs 레알 마드리드: 하얀 독수리들은 바르셀로나를 추격하겠다는 각오를 다지고 있다.",
-     "url": "https://www.vietnam.vn/ko/athletic-bilbao-vs-real-madrid-ken-ken-trang-quyet-bam-duoi-barcelona",
+     "title": "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드",
+     "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-bilbao-vs-real-madrid-vong-15-la-liga",
      "source": "Vietnam.vn"
     }
    ]
   },
   {
    "kw": "athletic vs real madrid",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 06일 23:20",
    "news": [
     {
@@ -29,15 +46,15 @@
      "source": "MARCA"
     },
     {
-     "title": "Mourinho y el dilema frente al Athletic: ¿rotará con la mente puesta en el Arsenal?",
-     "url": "https://www.mundiario.com/deportes/mourinho-partido-athletic-rotara-antes-enfrentarse-arsenal/20261206094627456970.html",
-     "source": "MUNDIARIO"
+     "title": "¿Por qué no juega Mbappé contra el Athletic Club?",
+     "url": "https://www.beinsports.com/es-us/football/la-liga/articles/-por-qu%C3%A9-no-juega-mbapp%C3%A9-contra-el-athletic-club-2026-12-06",
+     "source": "beIN SPORTS"
     }
    ]
   },
   {
    "kw": "이다해",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 06일 23:20",
    "news": [
     {
@@ -88,7 +105,7 @@
   },
   {
    "kw": "토트넘 아스날",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 06일 22:40",
    "news": [
     {
@@ -105,7 +122,7 @@
   },
   {
    "kw": "박은영",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 06일 22:40",
    "news": [
     {
@@ -114,9 +131,9 @@
      "source": "머니투데이"
     },
     {
-     "title": "‘중식여신’ 박은영, 결혼 7개월 만 임신 발표…“내년 4월 아들 출산”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12227339",
-     "source": "매일경제"
+     "title": "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
+     "url": "https://www.newsis.com/view/NISX20261206_0003897749",
+     "source": "뉴시스"
     }
    ]
   },
@@ -143,26 +160,14 @@
    "when": "12월 06일 22:20",
    "news": [
     {
+     "title": "Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
+     "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+     "source": "Formula 1"
+    },
+    {
      "title": "F1 LIVE: Abu Dhabi Grand Prix 2026 times, results & radio from Yas Marina",
      "url": "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
      "source": "BBC"
-    },
-    {
-     "title": "2026 Abu Dhabi Grand Prix: Verstappen takes Russell at Turn 12 for P4",
-     "url": "https://www.formula1.com/en/video/2026-abu-dhabi-grand-prix-verstappen-takes-russell-at-turn-12-for-p4.1883837900342789888",
-     "source": "Formula 1"
-    }
-   ]
-  },
-  {
-   "kw": "뉴캐슬 대 선덜랜드",
-   "traffic": "2000+",
-   "when": "12월 06일 22:10",
-   "news": [
-    {
-     "title": "뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크.",
-     "url": "https://www.vietnam.vn/ko/newcastle-vs-sunderland-du-doan-ty-so-doi-hinh-va-link-xem-truc-tiep",
-     "source": "Vietnam.vn"
     }
    ]
   }
