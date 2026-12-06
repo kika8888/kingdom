@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-07 06:23",
+ "updated": "2026-12-07 07:23",
  "items": [
   {
-   "kw": "전투기",
+   "kw": "atlético vs betis",
    "traffic": "200+",
+   "when": "12월 07일 06:10",
+   "news": [
+    {
+     "title": "Atlético - Betis | Empieza otra 'Liga'",
+     "url": "https://www.marca.com/futbol/primera-division/2026/12/05/atletico-betis-empieza-liga.html",
+     "source": "MARCA"
+    },
+    {
+     "title": "Giuliano igualó su primera cifra anotadora con el Atlético",
+     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260013/giuliano-igualo-primera-cifra-anotadora-atletico.html",
+     "source": "Mundo Deportivo"
+    }
+   ]
+  },
+  {
+   "kw": "전북 현대 모터스 fc",
+   "traffic": "10000+",
+   "when": "12월 07일 06:00",
+   "news": [
+    {
+     "title": "인천유나이티드, 최종전서 전북에 1대 2 석패…3년 만의 아시아 무대 도전 접어",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338672",
+     "source": "인천일보"
+    },
+    {
+     "title": "\"내년에는 꼭 트로피를 다시 들 수 있도록\" 송범근이 돌아본 2026년...\"너무 죄송하고 감사한 시즌이었다\"[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/06/MQ3WKMBZMVRWMZJWGIZWEZDGGE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "엔비디아",
+   "traffic": "2000+",
+   "when": "12월 07일 05:40",
+   "news": [
+    {
+     "title": "美법무, '젠슨황 리스크' 또 방어막‥\"범죄혐의 조사 아냐\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6871361_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "美법무 \"엔비디아, 수사대상 아냐\"…의회는 맹공",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207064633dEH",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "nfl",
+   "traffic": "100+",
+   "when": "12월 07일 05:40",
+   "news": [
+    {
+     "title": "Bears beat Jaguars, 27-9",
+     "url": "https://www.audacy.com/thescorechicago/video/bears-beat-jaguars-27-9-xc307o6",
+     "source": "Audacy"
+    },
+    {
+     "title": "Chicago Bears Demolish Jacksonville. How Are My Preseason Predictions Looking?",
+     "url": "https://chicagosportsstuff.substack.com/p/chicago-bears-demolish-jacksonville",
+     "source": "Substack"
+    }
+   ]
+  },
+  {
+   "kw": "전투기",
+   "traffic": "1000+",
    "when": "12월 07일 05:20",
    "news": [
     {
@@ -12,32 +80,15 @@
      "source": "경향신문"
     },
     {
-     "title": "\"\"미 F16기 조종사, 아군기의 오인 사격 받은 뒤 자동탈출 \"-- CENTCOM",
-     "url": "https://www.newsis.com/view/NISX20261207_0003897788",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "겨울",
-   "traffic": "100+",
-   "when": "12월 07일 05:20",
-   "news": [
-    {
-     "title": "12월 물폭탄에 '잠기고, 고립되고'‥눈 녹은 스키장은 휴장",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871330_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "“결국 동남아 안 간다?”…겨울에도 한국 여행객들 ‘주춤’한 이유 [잇슈#태그]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731354",
-     "source": "KBS 뉴스"
+     "title": "아군 오인사격에 美 F-16 호르무즈서 추락…\"표적 오인 탓\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207005700071",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "댈러스 대 세인트루이스 시티 sc",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 07일 04:50",
    "news": [
     {
@@ -54,7 +105,7 @@
   },
   {
    "kw": "아틀레티코 대 레알 베티스",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 07일 04:10",
    "news": [
     {
@@ -63,8 +114,8 @@
      "source": "머니투데이"
     },
     {
-     "title": "이강인, 이번엔 5분 만에 어시스트 폭발! 코너킥 처리→푸빌 선제골...베티스전 1-0 리드",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/07/GEZTANJYGBRDMY3FG5TGKMZSGQ/",
+     "title": "'리그 2호 도움' 이강인, 베티스전은 56분까지...'선제골' ATM, 4골 내리 허용하며 2-4 끌려가",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/07/GJRTKYRQGJSDAZJXMJTGGYTGHA/",
      "source": "조선일보"
     }
    ]
@@ -80,8 +131,8 @@
      "source": "BBC"
     },
     {
-     "title": "The \"hidden cats\" are not dead: Lamine Yamal clip brings the ghost of Negreira back to Real Madrid!",
-     "url": "https://www.goal.com/en-za/news/the-hidden-cats-are-not-dead-lamine-yamal-clip-brings-the-ghost-of-negreira-back-to-real-madrid/blta7213ec7d4108650",
+     "title": "Where was VAR against Elche? Mourinho admits Tchouameni red was fair and erupts: 'They don't respect Real Madrid!'",
+     "url": "https://www.goal.com/en-in/news/where-was-var-against-elche-mourinho-admits-tchouameni-red-was-fair-and-erupts-they-don-t-respect-real-madrid/blta3bbe0a738b328a2",
      "source": "Goal.com"
     }
    ]
@@ -117,57 +168,6 @@
      "title": "축구 예측 적중률: 최근 30일 결과",
      "url": "https://m.dongqiudi.com/ko/predictions/results",
      "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "무료중계",
-   "traffic": "100+",
-   "when": "12월 07일 01:30",
-   "news": [
-    {
-     "title": "스포르팅 히혼 vs 그라나다 중계 – 라리가2 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4567398",
-     "source": "懂球帝"
-    },
-    {
-     "title": "CAF 챔피언스리그 2026/27 경기 결과·일정: 라운드별 전체 경기 | All Football",
-     "url": "https://m.dongqiudi.com/ko/season/27949",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "spurs vs arsenal",
-   "traffic": "500+",
-   "when": "12월 07일 01:00",
-   "news": [
-    {
-     "title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
-     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-     "source": "BBC"
-    },
-    {
-     "title": "Tottenham Draws 1-1 With Arsenal in North London Derby",
-     "url": "https://www.chosun.com/english/sports-en/2026/12/07/GUKRKSDE2BCSZI6UPCJY6GWNXI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "атлетик – реал мадрид",
-   "traffic": "100+",
-   "when": "12월 07일 01:00",
-   "news": [
-    {
-     "title": "«Атлетик» — «Реал»: где смотреть прямую трансляцию матча 15‑го тура Ла Лиги 6 декабря",
-     "url": "https://matchtv.ru/football/matchtvnews_NI2393831_Atletik__Real_gde_smotret_pramuju_translaciju_matcha_15go_tura_La_Ligi_6_dekabra",
-     "source": "Матч ТВ"
-    },
-    {
-     "title": "«Реал» постоянно страдает из-за одного футболиста: Тчуамени снова подставил команду в важном матче",
-     "url": "https://sport24.ru/football/article-903152-real-postoyanno-stradayet-iz-za-odnogo-futbolista-tchuameni-snova-podstavil-komandu-v-vazhnom-matche",
-     "source": "Sport24.ru"
     }
    ]
   }
