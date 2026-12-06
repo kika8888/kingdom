@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-06 10:22",
+ "updated": "2026-12-06 11:22",
  "items": [
   {
+   "kw": "조원태",
+   "traffic": "100+",
+   "when": "12월 06일 10:10",
+   "news": [
+    {
+     "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "[CEO A to Z] '한진칼 주주는 좋겠지만' 중대 기로에 선 조원태",
+     "url": "https://economist.co.kr/article/view/ecn202612020065",
+     "source": "이코노미스트"
+    }
+   ]
+  },
+  {
+   "kw": "성과급",
+   "traffic": "2000+",
+   "when": "12월 06일 09:40",
+   "news": [
+    {
+     "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+     "url": "https://www.yna.co.kr/view/AKR20261205039100003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "kf-21 보라매",
+   "traffic": "1000+",
+   "when": "12월 06일 09:40",
+   "news": [
+    {
+     "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "중국, 이번엔 ’유·무인 겸용’ 스텔스 전투기…내주 축소 모형 공개",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612041138522P5",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "뉴잉글랜드 대 콜럼버스 크루",
+   "traffic": "200+",
+   "when": "12월 06일 09:40",
+   "news": [
+    {
+     "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4675439",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국의 전시작전권 전환",
+   "traffic": "200+",
+   "when": "12월 06일 09:20",
+   "news": [
+    {
+     "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+     "url": "https://www.yna.co.kr/view/AKR20261205039600004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "전시작전권 환수 국민대회",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "연말정산",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 06일 09:10",
    "news": [
     {
@@ -63,111 +148,26 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "‘독립성 원칙·국제대회 출전권’의 힘…FIFA가 대한축구협회 선거 개편에 목소리 낼 수 있는 이유",
-     "url": "https://www.sedaily.com/article/20122983",
-     "source": "서울경제"
+     "title": "FIFA-AFC 실사단 \"축구협회장 선거, 내년 상반기 중\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871229_37004.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "kw": "드라마",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 06일 08:40",
    "news": [
     {
-     "title": "대몽 항쟁 속 안보현의 호송 작전…'신의 구슬' 3.1% 출발",
-     "url": "https://www.yna.co.kr/view/AKR20261206014900005",
-     "source": "연합뉴스"
+     "title": "“통찰력 무뎌진 유시민, 그만하실 때 됐다”···‘친명’ 김영진 작심 비판",
+     "url": "https://www.khan.co.kr/article/202612051807001",
+     "source": "경향신문"
     },
     {
-     "title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률 3.1% [종합]",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120608497285120",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "마진 콜",
-   "traffic": "200+",
-   "when": "12월 06일 08:30",
-   "news": [
-    {
-     "title": "메이플파이낸스(SYRUP), 추가 담보 요구 14건 해소…강제청산 0건",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=850154",
-     "source": "제민일보"
-    },
-    {
-     "title": "\"비트코인 급락에 업계 전반 마진콜\" 메이플파이낸스",
-     "url": "https://economybloc.com/news/130033/",
-     "source": "이코노미블록"
-    }
-   ]
-  },
-  {
-   "kw": "송해",
-   "traffic": "2000+",
-   "when": "12월 06일 08:00",
-   "news": [
-    {
-     "title": "송해나, 건물주 아버지 공개…\"아빠가 만든 것\"",
-     "url": "https://www.newsis.com/view/NISX20261205_0003897153",
+     "title": "원조 친명 김영진, '李대통령 비판' 유시민에 \"이월상품 수명 끝나\"",
+     "url": "https://www.newsis.com/view/NISX20261205_0003897176",
      "source": "뉴시스"
-    },
-    {
-     "title": "송해나, 백화점 임원 출신 父 공개..알고 보니 건물주+유튜버 (‘보통의해나’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GFRTOM3BGUZTIZDFME2TGYRVHE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "제주국제공항",
-   "traffic": "200+",
-   "when": "12월 06일 08:00",
-   "news": [
-    {
-     "title": "오후부터 강한 바람...밤 사이 남부 강풍 피해 속출",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612060951313835",
-     "source": "YTN"
-    },
-    {
-     "title": "제주 강풍 피해 42건·항공기 52편 결항",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897267",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "fc barcelona vs rc celta de vigo standings",
-   "traffic": "500+",
-   "when": "12월 06일 07:50",
-   "news": [
-    {
-     "title": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
-     "url": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
-     "source": "BBC"
-    },
-    {
-     "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
-     "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "콩",
-   "traffic": "200+",
-   "when": "12월 06일 07:50",
-   "news": [
-    {
-     "title": "“26만평 콩 농사 폭삭 망했수다”…이천 대월농협, 농가 어려움 해소책 ‘절실’",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363744360",
-     "source": "중부일보"
-    },
-    {
-     "title": "콩·시금치도 습해…수확 포기 속출",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730678",
-     "source": "KBS 뉴스"
     }
    ]
   }
