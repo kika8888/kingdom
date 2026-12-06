@@ -1,27 +1,44 @@
 {
- "updated": "2026-12-06 12:23",
+ "updated": "2026-12-06 13:23",
  "items": [
   {
-   "kw": "방탄소년단",
-   "traffic": "200+",
-   "when": "12월 06일 11:00",
+   "kw": "nepal vs uganda",
+   "traffic": "500+",
+   "when": "12월 06일 12:20",
    "news": [
     {
-     "title": "BTS 진, 고대안암병원 등 3억 기부",
-     "url": "https://www.donga.com/news/article/all/20261204/135147013/2",
-     "source": "동아일보"
+     "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 1 wrap",
+     "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-1-wrap",
+     "source": "ICC"
     },
     {
-     "title": "BTS 진, 생일 맞아 서울아산병원에 1억원 후원",
-     "url": "https://www.yna.co.kr/view/AKR20261204048000530",
-     "source": "연합뉴스"
+     "title": "Nepal need to defend 158 against Italy",
+     "url": "https://kathmandupost.com/cricket/2026/12/04/nepal-need-to-defend-158-against-italy",
+     "source": "The Kathmandu Post"
     }
    ]
   },
   {
-   "kw": "육아휴직",
-   "traffic": "2000+",
-   "when": "12월 06일 10:50",
+   "kw": "일본",
+   "traffic": "200+",
+   "when": "12월 06일 12:20",
+   "news": [
+    {
+     "title": "미 국방, 한국과 비교하며 일본 압박…\"방위에 더 많이 지출해야\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879714",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "美국방 \"韓 국방비 GDP 3.5%로 올리는데…日도 추가 지출해야\"",
+     "url": "https://www.news1.kr/world/usa-canada/6377463",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "휴직",
+   "traffic": "5000+",
+   "when": "12월 06일 11:50",
    "news": [
     {
      "title": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]",
@@ -29,15 +46,100 @@
      "source": "한국경제"
     },
     {
-     "title": "‘유령 취업’…출산휴가·육아휴직 급여 챙겨",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731049",
-     "source": "KBS 뉴스"
+     "title": "경북 여성 ‘결혼하는 게 좋다’…2년 전보다 4.8%포인트 높아",
+     "url": "https://www.munhwa.com/article/11636544",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "이석희",
+   "traffic": "100+",
+   "when": "12월 06일 11:50",
+   "news": [
+    {
+     "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+     "url": "https://zdnet.co.kr/view/?no=20261204143035",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "이석희 인텔 부사장 \"메모리 3사 HBM 탑재 검증 완료\"…TSMC에 도전장",
+     "url": "https://www.mt.co.kr/tech/2026/12/04/2026120413044230357",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "기말고사",
+   "traffic": "500+",
+   "when": "12월 06일 11:30",
+   "news": [
+    {
+     "title": "부정행위 인증 글 올린 ‘내신냥이’ 결국···경찰 수사 나섰다",
+     "url": "https://www.khan.co.kr/article/202612061025001",
+     "source": "경향신문"
+    },
+    {
+     "title": "\"나는 내신냥이, AI로 수학 빼고 1등급\"…부정행위 인증글에 학교 '발칵'",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60474",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "세종역",
+   "traffic": "1000+",
+   "when": "12월 06일 11:10",
+   "news": [
+    {
+     "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "여주시, 30분대 수도권 생활권 연다…GTX-D 제5차 국가철도망 반영",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338654",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "방탄소년단",
+   "traffic": "200+",
+   "when": "12월 06일 11:00",
+   "news": [
+    {
+     "title": "BTS 진, 34번째 생일 맞아 병원 3곳에 1억원씩 기부",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "the hunger games: sunrise on the reaping",
+   "traffic": "100+",
+   "when": "12월 06일 11:00",
+   "news": [
+    {
+     "title": "Box Office: 'Hunger Games' $22M Leads, 'Violent Night 2' Quiet $8M",
+     "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+     "source": "Deadline"
+    },
+    {
+     "title": "‘Sunrise on the Reaping’ Officially Sets 4K Steelbook Release",
+     "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-4k-steelbook-release/",
+     "source": "Collider"
     }
    ]
   },
   {
    "kw": "남대문시장",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 06일 10:50",
    "news": [
     {
@@ -54,7 +156,7 @@
   },
   {
    "kw": "은마아파트",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 06일 10:20",
    "news": [
     {
@@ -66,103 +168,6 @@
      "title": "은마아파트 재건축, 상가 현금청산 갈등에 사업성 악화 우려",
      "url": "https://www.newspim.com/news/view/20261202001152",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "조원태",
-   "traffic": "200+",
-   "when": "12월 06일 10:10",
-   "news": [
-    {
-     "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "[CEO A to Z] '한진칼 주주는 좋겠지만' 중대 기로에 선 조원태",
-     "url": "https://economist.co.kr/article/view/ecn202612020065",
-     "source": "이코노미스트"
-    }
-   ]
-  },
-  {
-   "kw": "디트로이트 대 보스턴",
-   "traffic": "500+",
-   "when": "12월 06일 09:50",
-   "news": [
-    {
-     "title": "보스턴 대 디트로이트…테이텀 26점과 로빈슨 16.2점 격돌 : NBA",
-     "url": "https://news.jkn.co.kr/post/1146866",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "성과급",
-   "traffic": "2000+",
-   "when": "12월 06일 09:40",
-   "news": [
-    {
-     "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-     "url": "https://www.yna.co.kr/view/AKR20261205039100003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "kf-21 보라매",
-   "traffic": "2000+",
-   "when": "12월 06일 09:40",
-   "news": [
-    {
-     "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
-     "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "중국, 이번엔 ’유·무인 겸용’ 스텔스 전투기…내주 축소 모형 공개",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612041138522P5",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "뉴잉글랜드 대 콜럼버스 크루",
-   "traffic": "500+",
-   "when": "12월 06일 09:40",
-   "news": [
-    {
-     "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4675439",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국의 전시작전권 전환",
-   "traffic": "200+",
-   "when": "12월 06일 09:20",
-   "news": [
-    {
-     "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
-     "url": "https://www.yna.co.kr/view/AKR20261205039600004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "전시작전권 환수 국민대회",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
-     "source": "뉴시스"
     }
    ]
   }
