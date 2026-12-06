@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-07 01:23",
+ "updated": "2026-12-07 02:00",
  "items": [
   {
-   "kw": "newcastle vs sunderland",
+   "kw": "토트넘 대 아스널",
+   "traffic": "10000+",
+   "when": "12월 07일 00:30",
+   "news": [
+    {
+     "title": "북런던 더비: 사카 없이 아스널은 토트넘 홈구장에서 46년 만의 무패 기록을 세우는 꿈을 꾼다.",
+     "url": "https://www.vietnam.vn/ko/derby-bac-london-vang-saka-arsenal-mo-ky-luc-46-nam-tren-san-tottenham",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
+     "url": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "아무르 표범",
+   "traffic": "200+",
+   "when": "12월 07일 00:10",
+   "news": [
+    {
+     "title": "청주동물원에 멸종위기 ‘아무르표범’ 온다…번식도 추진",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/06/2V46X6Y57JAFHOQMONNZSRPKQI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "청주동물원, 멸종위기종 ‘아무르표범’ 품는다…‘종 보전’ 차원 번식 추진",
+     "url": "https://www.khan.co.kr/article/202612061146011",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "정성호",
    "traffic": "100+",
+   "when": "12월 07일 00:00",
+   "news": [
+    {
+     "title": "‘조희대 탄핵 발의’ 앞두고 연쇄 판사회의…입법·사법 긴장 고조",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290737.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "‘탄핵 반대’ 오늘부터 전국 판사들 릴레이 회의",
+     "url": "https://www.chosun.com/national/court_law/2026/12/07/LSATCWAHGVBOVGPM3CTDMZUJ4M/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "newcastle vs sunderland",
+   "traffic": "200+",
    "when": "12월 06일 23:30",
    "news": [
     {
@@ -20,7 +71,7 @@
   },
   {
    "kw": "아틀레틱 대 레알 마드리드",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 06일 23:20",
    "news": [
     {
@@ -41,14 +92,14 @@
    "when": "12월 06일 23:20",
    "news": [
     {
-     "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
-     "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+     "title": "Athletic - Real Madrid en directo: ¡gol de Huijsen! | Última hora de LALIGA EA Sports en vivo hoy",
+     "url": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
      "source": "MARCA"
     },
     {
-     "title": "¿Por qué no juega Mbappé contra el Athletic Club?",
-     "url": "https://www.beinsports.com/es-us/football/la-liga/articles/-por-qu%C3%A9-no-juega-mbapp%C3%A9-contra-el-athletic-club-2026-12-06",
-     "source": "beIN SPORTS"
+     "title": "Mbappé, suplente en San Mamés por unas molestias musculares",
+     "url": "https://as.com/futbol/primera/mbappe-suplente-en-san-mames-por-unas-molestias-musculares-f202612-n/",
+     "source": "Diario AS"
     }
    ]
   },
@@ -70,53 +121,19 @@
    ]
   },
   {
-   "kw": "하츠투하츠 유하",
-   "traffic": "100+",
-   "when": "12월 06일 23:20",
-   "news": [
-    {
-     "title": "하츠투하츠 유하 ‘보라색 니트도 잘 어울려’[포토엔HD]",
-     "url": "https://m.newsen.com/news_view.php?uid=202612062248593510",
-     "source": "뉴스엔"
-    },
-    {
-     "title": "하츠투하츠, 주은 공주🥰미리 미리 생일🎂축하해용🎉(입국)[뉴스엔TV]",
-     "url": "https://m.newsen.com/news_view.php?uid=202611300700121310",
-     "source": "뉴스엔"
-    }
-   ]
-  },
-  {
    "kw": "샬케 대 도르트문트",
    "traffic": "1000+",
    "when": "12월 06일 22:40",
    "news": [
     {
-     "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
-     "url": "https://m.dongqiudi.com/ko/where-to-watch",
-     "source": "懂球帝"
-    },
-    {
-     "title": "샬케 vs 도르트문트 중계 – 분데스리가 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4566468",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "토트넘 아스날",
-   "traffic": "200+",
-   "when": "12월 06일 22:40",
-   "news": [
-    {
-     "title": "토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL",
-     "url": "https://news.jkn.co.kr/post/1147651",
+     "title": "보루시아 도르트문트, 샬케 04에 1-0 승리…황희찬 교체 출전 유효슈팅 2개 기록 : 해외축구",
+     "url": "https://news.jkn.co.kr/post/1148174",
      "source": "재경일보"
     },
     {
-     "title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
-     "url": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo",
-     "source": "Laodong.vn"
+     "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
+     "url": "https://m.dongqiudi.com/ko/where-to-watch",
+     "source": "懂球帝"
     }
    ]
   },
@@ -148,26 +165,9 @@
      "source": "경향신문"
     },
     {
-     "title": "로또 1253회 1등 각 16.8억…당첨번호 '6·12·16·20·32·41'",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02109046645675568&mediaCodeNo=257",
+     "title": "[속보]로또 1253회 당첨번호 '6·12·16·20·32·41'…보너스 '18'",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02105766645675568&mediaCodeNo=257",
      "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "f1",
-   "traffic": "1000+",
-   "when": "12월 06일 22:20",
-   "news": [
-    {
-     "title": "Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
-     "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
-     "source": "Formula 1"
-    },
-    {
-     "title": "F1 LIVE: Abu Dhabi Grand Prix 2026 times, results & radio from Yas Marina",
-     "url": "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
-     "source": "BBC"
     }
    ]
   }
