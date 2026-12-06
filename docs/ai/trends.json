@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-06 09:22",
+ "updated": "2026-12-06 10:22",
  "items": [
   {
-   "kw": "송해",
+   "kw": "연말정산",
+   "traffic": "500+",
+   "when": "12월 06일 09:10",
+   "news": [
+    {
+     "title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+     "url": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
+     "source": "머니투데이"
+    },
+    {
+     "title": "“이게 웬 돈이야? 1억 넘게 꽂혔다” 직장인들 깜짝…편하게 받으려면",
+     "url": "https://www.sedaily.com/article/20123133",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "봉평터널",
+   "traffic": "200+",
+   "when": "12월 06일 09:00",
+   "news": [
+    {
+     "title": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612052156164819_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "강원 횡성군 중앙고속도로 삼마치 터널 인근에서 차량 넘어져‥1명 부상",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871201_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "별자리",
+   "traffic": "200+",
+   "when": "12월 06일 09:00",
+   "news": [
+    {
+     "title": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
+     "url": "https://www.ytn.co.kr/_ln/0121_202612060000000001",
+     "source": "YTN"
+    },
+    {
+     "title": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "축구",
    "traffic": "1000+",
+   "when": "12월 06일 08:50",
+   "news": [
+    {
+     "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "‘독립성 원칙·국제대회 출전권’의 힘…FIFA가 대한축구협회 선거 개편에 목소리 낼 수 있는 이유",
+     "url": "https://www.sedaily.com/article/20122983",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "드라마",
+   "traffic": "10000+",
+   "when": "12월 06일 08:40",
+   "news": [
+    {
+     "title": "대몽 항쟁 속 안보현의 호송 작전…'신의 구슬' 3.1% 출발",
+     "url": "https://www.yna.co.kr/view/AKR20261206014900005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률 3.1% [종합]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120608497285120",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "마진 콜",
+   "traffic": "200+",
+   "when": "12월 06일 08:30",
+   "news": [
+    {
+     "title": "메이플파이낸스(SYRUP), 추가 담보 요구 14건 해소…강제청산 0건",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850154",
+     "source": "제민일보"
+    },
+    {
+     "title": "\"비트코인 급락에 업계 전반 마진콜\" 메이플파이낸스",
+     "url": "https://economybloc.com/news/130033/",
+     "source": "이코노미블록"
+    }
+   ]
+  },
+  {
+   "kw": "송해",
+   "traffic": "2000+",
    "when": "12월 06일 08:00",
    "news": [
     {
@@ -24,20 +126,20 @@
    "when": "12월 06일 08:00",
    "news": [
     {
-     "title": "오후부터 다시 강한 바람...강풍·우박 피해 잇따라",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612060846387468",
+     "title": "오후부터 강한 바람...밤 사이 남부 강풍 피해 속출",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612060951313835",
      "source": "YTN"
     },
     {
-     "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261206004451056",
-     "source": "연합뉴스"
+     "title": "제주 강풍 피해 42건·항공기 52편 결항",
+     "url": "https://www.newsis.com/view/NISX20261206_0003897267",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "fc barcelona vs rc celta de vigo standings",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 06일 07:50",
    "news": [
     {
@@ -46,8 +148,8 @@
      "source": "BBC"
     },
     {
-     "title": "'We are the best team in the world' | Adeyemi after Barca's dominant win vs. Celta Vigo | ESPN FC",
-     "url": "https://www.espn.com/video/clip/_/id/50696729/we-best-team-world-adeyemi-barca-dominant-win-vs-celta-vigo-espn-fc",
+     "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+     "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
      "source": "ESPN"
     }
    ]
@@ -66,108 +168,6 @@
      "title": "콩·시금치도 습해…수확 포기 속출",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8730678",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "배구",
-   "traffic": "1000+",
-   "when": "12월 06일 07:40",
-   "news": [
-    {
-     "title": "비예나 합류 후 다시 시작된 ‘박철우 매직’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731041",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261205042451007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "天气",
-   "traffic": "1000+",
-   "when": "12월 06일 07:30",
-   "news": [
-    {
-     "title": "“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻",
-     "url": "https://www.mk.co.kr/cn/society/12226775",
-     "source": "매일경제"
-    },
-    {
-     "title": "[天气]本周末全国将迎强风雨……降雨强弱交替持续至下周中期 - 阿视亚经济",
-     "url": "https://www.asiae.co.kr/cn/article/2026120513512556914",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "날씨",
-   "traffic": "100000+",
-   "when": "12월 06일 07:20",
-   "news": [
-    {
-     "title": "[오늘 날씨] 일요일 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
-     "url": "https://www.mt.co.kr/society/2026/12/06/2026120515412636923",
-     "source": "머니투데이"
-    },
-    {
-     "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
-     "url": "https://www.ytn.co.kr/_ln/0115_202612060821374022",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "강남구",
-   "traffic": "1000+",
-   "when": "12월 06일 07:20",
-   "news": [
-    {
-     "title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
-     "url": "https://www.munhwa.com/article/11636518",
-     "source": "문화일보"
-    },
-    {
-     "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
-     "url": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "버크셔 해서웨이",
-   "traffic": "500+",
-   "when": "12월 06일 07:20",
-   "news": [
-    {
-     "title": "209조원 남긴 버핏, 마지막 길도 조촐했다…고향 오마하서 가족장",
-     "url": "https://www.chosun.com/international/international_general/2026/12/06/ISAIMXGWRRBYZKRTUAPFB7SDTA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729889",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "수도권 광역급행철도 c노선",
-   "traffic": "500+",
-   "when": "12월 06일 07:20",
-   "news": [
-    {
-     "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-     "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각'",
-     "url": "https://www.news1.kr/realestate/general/6376695",
-     "source": "뉴스1"
     }
    ]
   }
