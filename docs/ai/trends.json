@@ -1,22 +1,10 @@
 {
- "updated": "2026-12-07 03:23",
+ "updated": "2026-12-07 04:23",
  "items": [
   {
-   "kw": "해외축구",
+   "kw": "유벤투스 대 우디네세",
    "traffic": "100+",
-   "when": "12월 07일 02:10",
-   "news": [
-    {
-     "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
-     "url": "https://m.dongqiudi.com/ko/where-to-watch",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "무료중계",
-   "traffic": "100+",
-   "when": "12월 07일 01:30",
+   "when": "12월 07일 03:10",
    "news": [
     {
      "title": "유벤투스 vs 우디네세 중계 – 세리에A 실시간 무료 생중계 | All Football",
@@ -31,14 +19,43 @@
    ]
   },
   {
+   "kw": "해외축구",
+   "traffic": "100+",
+   "when": "12월 07일 02:10",
+   "news": [
+    {
+     "title": "축구 예측 적중률: 최근 30일 결과",
+     "url": "https://m.dongqiudi.com/ko/predictions/results",
+     "source": "懂球帝"
+    },
+    {
+     "title": "주말 해외축구 일정 – FA컵·유럽 5대 리그 빅매치 및 실시간 중계 가이드 | All Football",
+     "url": "https://m.dongqiudi.com/ko/weekend-football",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "무료중계",
+   "traffic": "100+",
+   "when": "12월 07일 01:30",
+   "news": [
+    {
+     "title": "Grosseto vs 아탈란타 U-23 중계 – 세리에C 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4604836",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
    "kw": "spurs vs arsenal",
    "traffic": "500+",
    "when": "12월 07일 01:00",
    "news": [
     {
-     "title": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-     "source": "BBC"
+     "title": "Tottenham v Arsenal: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+     "source": "The Guardian"
     },
     {
      "title": "Team news: Rice, Havertz and Eze start the derby",
@@ -53,14 +70,14 @@
    "when": "12월 07일 00:30",
    "news": [
     {
-     "title": "북런던 더비: 사카 없이 아스널은 토트넘 홈구장에서 46년 만의 무패 기록을 세우는 꿈을 꾼다.",
-     "url": "https://www.vietnam.vn/ko/derby-bac-london-vang-saka-arsenal-mo-ky-luc-46-nam-tren-san-tottenham",
-     "source": "Vietnam.vn"
+     "title": "'환상적인 선제골→골대 두 차례 강타' 토트넘 아스날 잡을 기회 놓쳤다! 북런던 더비 1-1 무승부...리그 4경기 무패+10위 유지",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1726419",
+     "source": "MHN스포츠"
     },
     {
-     "title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
-     "url": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo",
-     "source": "Laodong.vn"
+     "title": "손흥민 빈자리가 이렇게 크다…북런던 더비 4년 넘게 무승인 토트넘, 데 제르비도 마지막 승리 회상 “그날을 재현하고 싶다”",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699985",
+     "source": "인터풋볼"
     }
    ]
   },
@@ -70,14 +87,14 @@
    "when": "12월 07일 00:00",
    "news": [
     {
-     "title": "법원장 46명 반발에 與 “법복 벗어라”…법원행정처 폐지 등 거론",
-     "url": "https://www.donga.com/news/Society/article/all/20261206/135150290/1",
-     "source": "동아일보"
+     "title": "‘법원장들 탄핵반대 성명’에 민주당 “집단적 정치행위”…국민의힘 “집단행동 민주당의 자기혐오”",
+     "url": "https://www.khan.co.kr/article/202612061700001",
+     "source": "경향신문"
     },
     {
-     "title": "‘조희대 탄핵 발의’ 앞두고 연쇄 판사회의…입법·사법 긴장 고조",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290737.html",
-     "source": "한겨레"
+     "title": "오늘 서울중앙지법 회의...'탄핵' 반발 확산 분수령",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612070004480057",
+     "source": "YTN"
     }
    ]
   },
@@ -121,13 +138,13 @@
    "when": "12월 06일 23:20",
    "news": [
     {
-     "title": "Empate ante un Real Madrid en inferioridad, en un partido bronco (1-1)",
-     "url": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/06/empate-ante-real-madrid-inferioridad-partido-bronco/",
-     "source": "kirolakeitb.eus"
+     "title": "Athletic - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy",
+     "url": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
+     "source": "MARCA"
     },
     {
-     "title": "Última hora: una lesión impide a Mbappé ser titular ante el Athletic",
-     "url": "https://es-us.noticias.yahoo.com/deportes/hora-lesi%C3%B3n-impide-mbapp%C3%A9-ser-142826239.html",
+     "title": "Bellingham vuelve al once y Mbappé es suplente en San Mamés",
+     "url": "https://es-us.noticias.yahoo.com/deportes/bellingham-vuelve-once-mbapp%C3%A9-suplente-151317497.html",
      "source": "Yahoo"
     }
    ]
@@ -146,23 +163,6 @@
      "title": "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
      "url": "https://www.mk.co.kr/news/hot-issues/12225069",
      "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "샬케 대 도르트문트",
-   "traffic": "1000+",
-   "when": "12월 06일 22:40",
-   "news": [
-    {
-     "title": "보루시아 도르트문트, 샬케 04에 1-0 승리…황희찬 교체 출전 유효슈팅 2개 기록 : 해외축구",
-     "url": "https://news.jkn.co.kr/post/1148174",
-     "source": "재경일보"
-    },
-    {
-     "title": "'황희찬 소속팀' 감독, 1-8 대패 좌절 또 좌절...결국 선수단 겨냥 \"팀을 이끌 선수가 없다\"",
-     "url": "https://www.koreadaily.com/article/20261128171802191",
-     "source": "미주중앙일보"
     }
    ]
   }
