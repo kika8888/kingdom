@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-06 16:18",
+ "updated": "2026-12-06 17:23",
  "items": [
   {
-   "kw": "이정현",
+   "kw": "사관학교",
+   "traffic": "1000+",
+   "when": "12월 06일 16:10",
+   "news": [
+    {
+     "title": "\"강신철은 진짜 나쁜 사람\"... 분노하는 軍 원로들",
+     "url": "https://www.chosun.com/national/2026/12/06/YWPCXL4CS5BXLDN6OGNEZCBZUE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "사관학교 통폐합, 150여 개 단체는 왜 직접 국민 여론을 물었나",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650044.html",
+     "source": "뉴데일리"
+    }
+   ]
+  },
+  {
+   "kw": "인도네시아",
    "traffic": "100+",
+   "when": "12월 06일 16:10",
+   "news": [
+    {
+     "title": "“구독해서 먹어요” 인도네시아 점심 도시락 시장",
+     "url": "https://www.realfoods.co.kr/article/10960316",
+     "source": "리얼푸드"
+    },
+    {
+     "title": "[급변하는 외교시장: 인도네시아 음향기기 시장] 공연·호텔에 디지털 믹서 수요…중국산, 관련 품목 수입액 97.5%",
+     "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90545",
+     "source": "코리아포스트 한글판"
+    }
+   ]
+  },
+  {
+   "kw": "류효영",
+   "traffic": "100+",
+   "when": "12월 06일 15:40",
+   "news": [
+    {
+     "title": "이태성·류효영, 사석에서도 단둘이 만났다…\"흔들리다 못해 지진 나는 중\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6377176",
+     "source": "뉴스1"
+    },
+    {
+     "title": "'신랑수업2' 이태성, 류효영 초밀착 핑크빛...\"지진 나는 중\" [종합]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507597237543",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "돈",
+   "traffic": "20000+",
+   "when": "12월 06일 15:30",
+   "news": [
+    {
+     "title": "100만원 벌면 24만원 이자·세금으로 빠져나가...직장인 처분가능소득 첫 감소",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/06/NAKYBWM5TNGGHHYZTS4PATCMYY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "상용직 가처분소득 7년 만에 첫 감소…세금·이자 등 ‘비소비지출’ 10%↑",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1290729.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "일본 엔",
+   "traffic": "200+",
+   "when": "12월 06일 15:30",
+   "news": [
+    {
+     "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
+     "url": "https://www.hankyung.com/article/202612037353i",
+     "source": "한국경제"
+    },
+    {
+     "title": "820원대에 거래되는 원·엔 환율",
+     "url": "https://www.newsis.com/view/NISI20261206_0021557817",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "우박",
+   "traffic": "200+",
+   "when": "12월 06일 15:30",
+   "news": [
+    {
+     "title": "\"우박에 차 앞유리 수십군데 파손\"...남부 강풍 피해 속출",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612061548385287",
+     "source": "YTN"
+    },
+    {
+     "title": "남부지방 알사탕 크기 우박‥시간당 50mm 폭우도",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871251_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "정기예금",
+   "traffic": "1000+",
+   "when": "12월 06일 15:20",
+   "news": [
+    {
+     "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+     "url": "https://www.segye.com/newsView/20261206503910",
+     "source": "세계일보"
+    },
+    {
+     "title": "은행권 수신금리 경쟁 치열…KB·우리 이어 하나도 인상",
+     "url": "https://www.mt.co.kr/finance/2026/12/06/2026120610275532872",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "hd한국조선해양",
+   "traffic": "100+",
+   "when": "12월 06일 15:20",
+   "news": [
+    {
+     "title": "국내 조선업 내년 수주 17% 감소 전망",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261206154723BRc",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
+     "url": "https://www.sedaily.com/article/20123245",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "이정현",
+   "traffic": "200+",
    "when": "12월 06일 15:10",
    "news": [
     {
@@ -19,23 +155,6 @@
    ]
   },
   {
-   "kw": "비건뉴스",
-   "traffic": "500+",
-   "when": "12월 06일 14:40",
-   "news": [
-    {
-     "title": "포르투갈 치즈 응고제는 식물성…양젖 쓰면 비건 아냐",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=417408",
-     "source": "비건뉴스"
-    },
-    {
-     "title": "등기우편 배송조회는 우체국에서 13자리 번호로",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=417411",
-     "source": "비건뉴스"
-    }
-   ]
-  },
-  {
    "kw": "광산",
    "traffic": "200+",
    "when": "12월 06일 14:40",
@@ -46,117 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "파키스탄 무장단체, 광산 공격으로 호주인 등 8명 사망",
-     "url": "https://www.kmib.co.kr/article/20261206500762",
-     "source": "국민일보"
-    }
-   ]
-  },
-  {
-   "kw": "앤 트로픽",
-   "traffic": "1000+",
-   "when": "12월 06일 14:20",
-   "news": [
-    {
-     "title": "AI로 인터넷 암호 약점 찾아내고 ‘깜짝’···오픈AI·앤트로픽 “내년 초까지 암호체계 전환”",
-     "url": "https://www.khan.co.kr/article/202612061122001",
-     "source": "경향신문"
-    },
-    {
-     "title": "비트코인, 4만달러 붕괴서 회복…앤트로픽·오픈AI “차세대 암호 전환 내년 상반기로 앞당겨”",
-     "url": "https://www.sedaily.com/article/20123255",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "골프",
-   "traffic": "2000+",
-   "when": "12월 06일 14:00",
-   "news": [
-    {
-     "title": "안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환",
-     "url": "https://www.kmib.co.kr/article/20261206500768",
-     "source": "국민일보"
-    },
-    {
-     "title": "‘LIV 갔던’ 안병훈, 유럽 투어서 시즌 첫 ‘톱5’…이정환은 공동 29위",
-     "url": "https://sports.khan.co.kr/article/202612061520003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "대구 한국가스공사 대 썬더스",
-   "traffic": "500+",
-   "when": "12월 06일 14:00",
-   "news": []
-  },
-  {
-   "kw": "수원 kt 대 부산 kcc",
-   "traffic": "1000+",
-   "when": "12월 06일 13:40",
-   "news": [
-    {
-     "title": "'1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승",
-     "url": "https://www.yna.co.kr/view/AKR20261204172600007",
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205041251084",
      "source": "연합뉴스"
-    },
-    {
-     "title": "[AI상보] '배스 30점' KT, 현대모비스 85-69 완파…전체 1순위 신인 이동근 데뷔",
-     "url": "https://www.newspim.com/news/view/20261204001164",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "경제",
-   "traffic": "1000+",
-   "when": "12월 06일 13:40",
-   "news": [
-    {
-     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-     "url": "https://www.yna.co.kr/view/AKR20261205040600002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "베스티",
-   "traffic": "200+",
-   "when": "12월 06일 13:20",
-   "news": [
-    {
-     "title": "연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다",
-     "url": "https://www.newsis.com/view/NISX20261205_0003896932",
-     "source": "뉴시스"
-    },
-    {
-     "title": "13년 만의 '역주행'…베스티, 美 빌보드도 '주목'",
-     "url": "https://www.etnews.com/20261205000061",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "전북 대 인천",
-   "traffic": "5000+",
-   "when": "12월 06일 13:10",
-   "news": [
-    {
-     "title": "\"프로라면 프로페셔널해야\" 정정용 감독의 각오 \"내일 어떻게 될지 몰라도 오늘 최선을 다하는 게 맞다\"[현장 인터뷰]",
-     "url": "https://www.mt.co.kr/sports/2026/12/06/202612061306772252O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'모따 95분 극장골' 전북, ACL 희망 살렸다! 인천 2-1 꺾고 최종전 유종의 미...K리그1 5위로 시즌 마감[오!쎈 전주]",
-     "url": "https://www.chosun.com/sports/football/2026/12/06/MMYGMM3EGMZGCZRSMQ3GKOJYMI/",
-     "source": "조선일보"
     }
    ]
   }
