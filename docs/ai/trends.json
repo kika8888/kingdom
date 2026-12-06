@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-06 19:23",
+ "updated": "2026-12-06 20:22",
  "items": [
   {
-   "kw": "관저",
+   "kw": "버치 스미스",
+   "traffic": "200+",
+   "when": "12월 06일 19:10",
+   "news": [
+    {
+     "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
+     "url": "https://www.chosun.com/sports/world-baseball/2026/12/06/GE4TAYJYHA3DSMBYGMYGGNDBMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/06/202612061320775450O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "아시아 아티스트 어워즈",
    "traffic": "100+",
+   "when": "12월 06일 18:50",
+   "news": [
+    {
+     "title": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계",
+     "url": "https://zdnet.co.kr/view/?no=20261206105116",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "'AAA' ITZY, 데뷔 7년만 '대상 가수' 타이틀…\"믿지가 큰 힘\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120618392030210",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "복면가왕",
+   "traffic": "200+",
+   "when": "12월 06일 18:30",
+   "news": [
+    {
+     "title": "첫 무대는 6연승 강승윤..美에 팔린 '복면가왕', 11개월만 돌아온다",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'복면가왕 시즌2' 첫 회부터 김범수 극찬 우승 후보·반전 정체 공개",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773715",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "관저",
+   "traffic": "200+",
    "when": "12월 06일 18:20",
    "news": [
     {
-     "title": "이 대통령 부부, 오늘 청와대 관저 복귀‥\"국정 컨트롤타워 완성\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6871308_36911.html",
-     "source": "MBC 뉴스"
+     "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
+     "url": "https://www.khan.co.kr/article/202612061634001",
+     "source": "경향신문"
     },
     {
-     "title": "李대통령 부부 청와대 관저 입주",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.22006001853",
-     "source": "국제신문"
+     "title": "이 대통령 \"청와대 관저 입주 늦어져 송구‥일할 시간 확보해 기뻐\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6871322_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "sbs",
+   "traffic": "200+",
+   "when": "12월 06일 18:20",
+   "news": [
+    {
+     "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
+     "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942",
+     "source": "news.sbs.co.kr"
     }
    ]
   },
@@ -36,30 +104,13 @@
    ]
   },
   {
-   "kw": "sbs",
-   "traffic": "100+",
-   "when": "12월 06일 18:20",
-   "news": [
-    {
-     "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
-     "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
    "kw": "원희",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 06일 18:10",
    "news": [
     {
-     "title": "런닝맨 : [선공개] 나연, 유재석×지석진×하하에게서 악착같이 지켜낸 튜브♨ (ft. 원희)",
-     "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484564528",
+     "title": "런닝맨 : 원희, 한입만 찬스 사용해서 고기 탑 쌓고 여유롭게 성공↗ (ft. 하하)",
+     "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484573231",
      "source": "programs.sbs.co.kr"
     },
     {
@@ -71,7 +122,7 @@
   },
   {
    "kw": "persebaya vs persib bandung",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 06일 17:30",
    "news": [
     {
@@ -80,9 +131,9 @@
      "source": "شبكة تواصل الإخبارية"
     },
     {
-     "title": "Link Live Streaming Persebaya vs Persib: Tanpa Peralta, Tolic Pasang Beckham di Winger, Klok Hadapi Kreativitas Rivera! Tayang di TV",
-     "url": "https://afu.id/olahraga/link-live-streaming-persebaya-vs-persib-tanpa-peralta-tolic-pasang-beckham-di-winger-klok-hadapi-kreativitas-rivera-tayang-di-tv",
-     "source": "AFU.id"
+     "title": "Persib Rotasi Pemain dan Siapkan Beckham Hadapi Persebaya",
+     "url": "https://www.limapagi.id/persib-rotasi-pemain-beckham-persebaya",
+     "source": "Limapagi"
     }
    ]
   },
@@ -92,9 +143,9 @@
    "when": "12월 06일 17:30",
    "news": [
     {
-     "title": "中, 인공위성서 무기 쏴 미사일 요격 시도…‘스타워즈’ 현실로?",
-     "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/",
-     "source": "조선일보"
+     "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
+     "url": "https://www.yna.co.kr/view/AKR20261206030700009",
+     "source": "연합뉴스"
     },
     {
      "title": "중국, 세계 유일 신개념 우주 무기 첫 시험",
@@ -105,60 +156,9 @@
   },
   {
    "kw": "조세",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 06일 17:20",
    "news": []
-  },
-  {
-   "kw": "더 제너레이션 매치",
-   "traffic": "200+",
-   "when": "12월 06일 17:20",
-   "news": [
-    {
-     "title": "밝은 표정의 원태인",
-     "url": "https://mobile.newsis.com/photo/NISI20261206_0021557993",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[포토] 곽빈-원태인 '우리가 한 팀에서 뛴다면'",
-     "url": "https://www.mt.co.kr/sports/2026/12/06/2026120618155917668",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "수학",
-   "traffic": "500+",
-   "when": "12월 06일 17:20",
-   "news": [
-    {
-     "title": "리만가설 푼 AI…옥스퍼드 석학 \"수학자 더 필요해진다\"",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01689206645675896",
-     "source": "마켓인"
-    },
-    {
-     "title": "이제 난제는 AI의 몫…인간은 증명 파헤치는 '수학 고고학자' 된다",
-     "url": "https://www.hankyung.com/article/2026120623081",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 청와대",
-   "traffic": "200+",
-   "when": "12월 06일 17:20",
-   "news": [
-    {
-     "title": "특검이 넘긴 '내란 수사' 특수본으로...성과 낼까?",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612060511547403",
-     "source": "YTN"
-    },
-    {
-     "title": "12·3 내란의 진상규명, 결코 멈추지 않겠습니다.",
-     "url": "https://www.president.go.kr/social-media/jCRPWAqC",
-     "source": "대한민국 청와대"
-    }
-   ]
   }
  ]
 }
