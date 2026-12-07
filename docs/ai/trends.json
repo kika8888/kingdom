@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-07 22:23",
+ "updated": "2026-12-07 23:23",
  "items": [
   {
-   "kw": "일본 u-17 대 프랑스 u-17",
+   "kw": "대학수학능력시험",
    "traffic": "1000+",
+   "when": "12월 07일 22:10",
+   "news": [
+    {
+     "title": "AI커닝 비상인데 국내 시험규정엔 ‘AI금지’ 없어…“대응체계 정비해야”",
+     "url": "https://www.khan.co.kr/article/202612070725001",
+     "source": "경향신문"
+    },
+    {
+     "title": "“이빨 이어폰·요도 카메라… 부정행위, 전파로 무조건 잡는다”",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60422",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "맥도날드 치이 카와",
+   "traffic": "500+",
+   "when": "12월 07일 22:00",
+   "news": [
+    {
+     "title": "'323만 관객' 치이카와 맥도날드에 온다…10일부터 해피밀 출시",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898683",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[단독] 동심 아닌 팬심 저격…맥도날드, 10일부터 치이카와 해피밀 8종 나온다",
+     "url": "https://www.kukinews.com/article/view/kuk202612070097",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "간호사",
+   "traffic": "500+",
+   "when": "12월 07일 21:50",
+   "news": [
+    {
+     "title": "병원계 vs 간호계 ‘PA 자격시험’ 정면 충돌",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943416",
+     "source": "데일리메디"
+    },
+    {
+     "title": "\"진료지원 인력이 간호사뿐인가\"… 간호법 개정안에 병원계 반발",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/07/UQSRIXUZU5FIRNHEXRSVX4YOSE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "연구개발",
+   "traffic": "200+",
+   "when": "12월 07일 21:50",
+   "news": [
+    {
+     "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=850176",
+     "source": "제민일보"
+    },
+    {
+     "title": "농식품부 내년 예산 22조8536억원 확정 '역대 최대'",
+     "url": "http://m.joongdo.co.kr/view.php?key=20261207010002246",
+     "source": "중도일보"
+    }
+   ]
+  },
+  {
+   "kw": "ban vs sa",
+   "traffic": "200+",
+   "when": "12월 07일 21:50",
+   "news": [
+    {
+     "title": "RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/148001/ban-vs-rsa-3rd-odi-bangladesh-tour-of-south-africa-2026",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
+     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
+     "source": "Cricinfo"
+    }
+   ]
+  },
+  {
+   "kw": "일본 u-17 대 프랑스 u-17",
+   "traffic": "2000+",
    "when": "12월 07일 21:20",
    "news": [
     {
@@ -20,18 +105,18 @@
   },
   {
    "kw": "시그널2",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 07일 21:20",
    "news": [
     {
-     "title": "조진웅, 오늘 TV 복귀… 정의로운 형사로 ‘두번째 시그널’ 시청자 만난다",
-     "url": "https://www.twig24.com/news/entertainments/2026/12/07/20261207500102",
-     "source": "TWIG"
+     "title": "안재홍, '두번째 시그널'의 새 얼굴…새로운 무전 파트너 된다",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612071004201129",
+     "source": "YTN"
     },
     {
-     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-     "url": "https://www.yna.co.kr/view/AKR20261207019300005",
-     "source": "연합뉴스"
+     "title": "은퇴 1년 만에 안방극장 돌아오는 조진웅…이번에도 '정의로운 형사'",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60514",
+     "source": "주간조선"
     }
    ]
   },
@@ -41,9 +126,9 @@
    "when": "12월 07일 21:20",
    "news": [
     {
-     "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
-     "url": "https://www.yna.co.kr/view/AKR20261207138200002",
-     "source": "연합뉴스"
+     "title": "산업은행 해킹에 216명 정보 유출‥주민번호·계좌번호 포함",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871569_36932.html",
+     "source": "MBC 뉴스"
     },
     {
      "title": "연쇄 해킹, 국책은행까지 뚫었다…산은 보안인력 시중은행 5분의 1 '정원 족쇄'",
@@ -54,13 +139,13 @@
   },
   {
    "kw": "테슬라 주가",
-   "traffic": "10000+",
+   "traffic": "200+",
    "when": "12월 07일 21:20",
    "news": [
     {
-     "title": "테슬라-스페이스X ‘세기의 합병’ 무산…테슬라 주가 8% 급락",
-     "url": "https://www.donga.com/news/Inter/article/all/20261207/135158909/1",
-     "source": "동아일보"
+     "title": "테슬라-스페이스X 합병 논의 중단…테슬라 \"기업가치 평가 합의 안 돼\"",
+     "url": "https://www.mt.co.kr/world/2026/12/07/2026120721012195638",
+     "source": "머니투데이"
     },
     {
      "title": "[속보] 테슬라·스페이스X '3.6조달러 합병' 무산",
@@ -71,7 +156,7 @@
   },
   {
    "kw": "김세의",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 07일 21:10",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속되나",
      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871609_37004.html",
      "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "tesla",
-   "traffic": "100+",
-   "when": "12월 07일 21:10",
-   "news": [
-    {
-     "title": "Tesla and SpaceX call off merger talks",
-     "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026",
-     "source": "WSJ"
-    }
-   ]
-  },
-  {
-   "kw": "bangladesh vs south africa",
-   "traffic": "200+",
-   "when": "12월 07일 20:50",
-   "news": [
-    {
-     "title": "South Africa vs Bangladesh, 3rd ODI LIVE score: Latest updates, ball-by-ball commentary",
-     "url": "https://sportstar.thehindu.com/cricket/south-africa-vs-bangladesh-3rd-odi-live-score-updates/article71786815.ece",
-     "source": "Sportstar"
-    },
-    {
-     "title": "South Africa vs Bangladesh 3rd ODI Live Score: Keshav Maharaj Gets Another Breakthrough | BAN 88/3 (21)",
-     "url": "https://www.outlookindia.com/sports/cricket/south-africa-vs-bangladesh-3rd-odi-live-score-cricket-proteas-scorecard-wickets-updates-commentary",
-     "source": "Outlook India"
-    }
-   ]
-  },
-  {
-   "kw": "눈",
-   "traffic": "200000+",
-   "when": "12월 07일 20:40",
-   "news": [
-    {
-     "title": "여름 장마전선이 왜 지금…‘이런 거구나’ 슈퍼 엘니뇨 실감",
-     "url": "https://news.jtbc.co.kr/article/NB12331750",
-     "source": "JTBC"
-    },
-    {
-     "title": "'이례적 겨울비' 이번 주도 계속...수요일 강원 산간 폭설",
-     "url": "https://www.ytn.co.kr/_ln/0108_202612072145071440",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "백상아리",
-   "traffic": "100+",
-   "when": "12월 07일 20:40",
-   "news": [
-    {
-     "title": "호주서 또 상어 공격에 20대 서퍼 숨져…올해 6명째 사망",
-     "url": "https://www.yna.co.kr/view/AKR20261206037400084",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "파손된 보드만 남긴 몸길이 3m 백상아리의 습격…호주 휴양지 덮친 ‘죽음의 그림자’",
-     "url": "https://www.kyeonggi.com/article/20261206580279",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "최동석",
-   "traffic": "200+",
-   "when": "12월 07일 20:30",
-   "news": [
-    {
-     "title": "박지윤, 최동석과 법적 분쟁 속 근황…\"밥 한 끼 차리기도 버거웠지만\"",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897748",
-     "source": "뉴시스"
-    },
-    {
-     "title": "박지윤·최동석, 이혼소송 속 각자의 행복 찾았다..되찾은 일상 [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/MFRDSOBRMIZTSNLCMQYDAOJSHE/",
-     "source": "Chosunbiz"
     }
    ]
   }
