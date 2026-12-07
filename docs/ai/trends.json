@@ -1,37 +1,71 @@
 {
- "updated": "2026-12-07 16:22",
+ "updated": "2026-12-07 16:52",
  "items": [
   {
-   "kw": "모두 의 ai",
+   "kw": "베스트셀러",
    "traffic": "100+",
+   "when": "12월 07일 15:40",
+   "news": [
+    {
+     "title": "올해 소설이 대세…베스트셀러 10위권 중 최초 8권",
+     "url": "https://www.hani.co.kr/arti/culture/book/1290820.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "'프로젝트 헤일메리', 올해 교보 베스트셀러 '1위'",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898250",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "박건우",
+   "traffic": "200+",
+   "when": "12월 07일 15:20",
+   "news": [
+    {
+     "title": "4년 195억… 21년전 ‘삼성 시구’ 꼬마, 역대 최고액 기록 던지다",
+     "url": "https://www.donga.com/news/Sports/article/all/20261207/135152003/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "투수 역대 최고 계약‥\"나는 푸른 피의 에이스\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871412_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "모두 의 ai",
+   "traffic": "200+",
    "when": "12월 07일 15:10",
    "news": [
+    {
+     "title": "모두의 AI - 영상 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977384&pWise=sub&pWiseSub=R4",
+     "source": "대한민국 정책브리핑"
+    },
     {
      "title": "KTX 예매를 무기로 이용자 확보하나...‘모두의 AI’ 특혜 논란",
      "url": "https://www.chosun.com/economy/tech_it/2026/12/07/RUYFN4Z7TRCALPLJPC33FHKYNY/",
      "source": "조선일보"
-    },
-    {
-     "title": "8일 후 나오는 '모두의 AI'…챗GPT·피클에 도전장",
-     "url": "https://www.news1.kr/it-science/internet-platform/6376925",
-     "source": "뉴스1"
     }
    ]
   },
   {
    "kw": "코디 폰세",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 07일 15:10",
    "news": [
-    {
-     "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789",
-     "source": "SPOTV NEWS"
-    },
     {
      "title": "\"실망스러웠다, 폰세가 일찍 다치면서…\" 충격의 꼴찌 추락, 자신만만했던 토론토 투수코치 '괴로움 토로'",
      "url": "https://www.mt.co.kr/sports/2026/12/06/202612051619771691O",
      "source": "머니투데이"
+    },
+    {
+     "title": "토론토 워커 코치 “폰세 부상 실망스러웠다”…선발진 악재 토로 : 스포츠",
+     "url": "https://news.jkn.co.kr/post/1149561",
+     "source": "재경일보"
     }
    ]
   },
@@ -41,20 +75,20 @@
    "when": "12월 07일 15:00",
    "news": [
     {
-     "title": "서울 고급 실버타운의 처참한 현실…137가구 중 120가구 경매[르포]",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402492.html",
+     "title": "신사동 텅텅 빈 빌딩 바로 옆에 '100억 꼬마 빌딩' 지은 국민배우",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/05/2026120500543.html",
      "source": "땅집고"
     },
     {
-     "title": "딴살림 차린 남편, \"집은 안 건드릴게\" 하더니...12억 되자 '나가라'",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612070058278142",
-     "source": "YTN"
+     "title": "74억 주고 샀는데 1년 만에 허물었다…차태현이 벌인 일 [집코노미-핫!부동산]",
+     "url": "https://www.hankyung.com/article/202611307819H",
+     "source": "한국경제"
     }
    ]
   },
   {
    "kw": "군사작전",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 07일 14:50",
    "news": [
     {
@@ -88,7 +122,7 @@
   },
   {
    "kw": "지승현",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 07일 14:30",
    "news": [
     {
@@ -131,43 +165,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "23년차 김보민, '2026 한국아나운서대상' 영예의 대상",
-     "url": "https://www.joynews24.com/view/2034697",
-     "source": "조이뉴스24"
-    }
-   ]
-  },
-  {
-   "kw": "lg cns",
-   "traffic": "200+",
-   "when": "12월 07일 14:20",
-   "news": [
-    {
-     "title": "LG Energy Solution Stock Plummets as Cyber Attack Halts Global Production",
-     "url": "https://www.chosun.com/english/industry-en/2026/12/07/VJGYL7W2MNDC7D55OYR4RBYNTM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "(3rd LD) LG Energy Solution suspends global production after cyberattack",
-     "url": "https://en.yna.co.kr/view/AEN20261207004053320",
-     "source": "Yonhap News Agency"
-    }
-   ]
-  },
-  {
-   "kw": "레드 데드 리뎀션 2",
-   "traffic": "200+",
-   "when": "12월 07일 14:10",
-   "news": [
-    {
-     "title": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut",
-     "url": "https://sg.news.yahoo.com/look-terrifying-third-gta-6-142011150.html",
-     "source": "Yahoo News Singapore"
-    },
-    {
-     "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
-     "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-     "source": "IGN"
+     "title": "김보민, ♥김남일과 결혼 20주년 ‘겹경사’‥2026 한국아나운서대상 수상",
+     "url": "https://m.newsen.com/news_view.php?uid=202612071529166710",
+     "source": "뉴스엔"
     }
    ]
   }
