@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-07 16:52",
+ "updated": "2026-12-07 17:23",
  "items": [
+  {
+   "kw": "철도",
+   "traffic": "500+",
+   "when": "12월 07일 16:10",
+   "news": [
+    {
+     "title": "종로구 “GTX-E·고양신사선 3개 역 신설 기대”[서울25]",
+     "url": "https://www.khan.co.kr/article/202612071039001",
+     "source": "경향신문"
+    },
+    {
+     "title": "신규 2곳·추가검토 2곳…광명시 철도 4개 노선, 제5차 국가철도망안 올라",
+     "url": "https://www.kyeonggi.com/article/20261207580428",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "동두천 옛 성병관리소",
+   "traffic": "100+",
+   "when": "12월 07일 16:10",
+   "news": []
+  },
+  {
+   "kw": "다키가와 크리스텔",
+   "traffic": "100+",
+   "when": "12월 07일 16:10",
+   "news": [
+    {
+     "title": "고이즈미 일본 방위상 배우자, 주차장서 아들·경비원 차로 들이받아",
+     "url": "https://www.khan.co.kr/article/202612071448001",
+     "source": "경향신문"
+    },
+    {
+     "title": "고이즈미 日방위상 아내, 마트 주차장서 아들·경비원 들이받아",
+     "url": "https://www.kyeonggi.com/article/20261207580438",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "한다감",
+   "traffic": "2000+",
+   "when": "12월 07일 16:00",
+   "news": [
+    {
+     "title": "‘46세 출산’ 한다감, 생후 2개월 아들과 유료 광고… 품에 안고 제품 소개",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/07/MI3DSMBSMNSTAMBRMFRDKZLCMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'47세' 한다감, 출산 50일 만에 둘째 생각…\"준비해야\"",
+     "url": "https://www.fnnews.com/news/202612022052388443",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "배두나",
+   "traffic": "200+",
+   "when": "12월 07일 16:00",
+   "news": [
+    {
+     "title": "배두나 \"흉기 든 강도, 배달인 척 침입…무서웠다\" 과거 고백",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120715282044441",
+     "source": "머니투데이"
+    },
+    {
+     "title": "배두나, 20대 때 자택에 무장강도 침입…“신고하면 배두나에 안 좋을 것” 협박",
+     "url": "https://www.donga.com/news/Culture/article/all/20261207/135155921/2",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "베스트셀러",
    "traffic": "100+",
@@ -29,8 +103,8 @@
      "source": "동아일보"
     },
     {
-     "title": "투수 역대 최고 계약‥\"나는 푸른 피의 에이스\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871412_37012.html",
+     "title": "[엠빅뉴스] \"2주 동안 눈물을..\" 의리 택한 원태인, 구자욱 질문엔 이렇게 답했다",
+     "url": "https://imnews.imbc.com/original/mbig/6871543_29041.html",
      "source": "MBC 뉴스"
     }
    ]
@@ -71,7 +145,7 @@
   },
   {
    "kw": "땅집고",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 07일 15:00",
    "news": [
     {
@@ -83,91 +157,6 @@
      "title": "74억 주고 샀는데 1년 만에 허물었다…차태현이 벌인 일 [집코노미-핫!부동산]",
      "url": "https://www.hankyung.com/article/202611307819H",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "군사작전",
-   "traffic": "500+",
-   "when": "12월 07일 14:50",
-   "news": [
-    {
-     "title": "백악관 새 대변인 \"트럼프, 北과 팔씨름처럼 '對언론투사' 원해\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/6871364_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘시그널 게이트’ 경질됐던 왈츠, 백악관 대변인에[지금, 이 사람]",
-     "url": "https://www.donga.com/news/Inter/article/all/20261206/135152129/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "오러클린",
-   "traffic": "1000+",
-   "when": "12월 07일 14:30",
-   "news": [
-    {
-     "title": "[오피셜]오러클린, 다시 삼성으로…아시아쿼터 20만 달러 계약",
-     "url": "https://sports.khan.co.kr/article/202612071438003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "프로야구 삼성, 좌완 오러클린과 아시아 쿼터로 재영입",
-     "url": "https://www.yna.co.kr/view/AKR20261207107500007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "지승현",
-   "traffic": "500+",
-   "when": "12월 07일 14:30",
-   "news": [
-    {
-     "title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률 경신",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12226969",
-     "source": "매일경제"
-    },
-    {
-     "title": "‘국민 불륜남’ 지승현, 또 고개 숙였다…“오늘부터 모든 활동 중단”",
-     "url": "https://sports.donga.com/ent/article/all/20261207/135154793/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "디 에이치 반포 124",
-   "traffic": "200+",
-   "when": "12월 07일 14:30",
-   "news": [
-    {
-     "title": "서울 집값 꺾였는데…'30억 로또' 반포124 청약 열기 이어질까",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02650246645676224",
-     "source": "마켓인"
-    },
-    {
-     "title": "분상제 아파트 평당 1억 육박…서민 울고 자산가만 웃는다",
-     "url": "https://www.newspim.com/news/view/20261207000932",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "김보민",
-   "traffic": "5000+",
-   "when": "12월 07일 14:20",
-   "news": [
-    {
-     "title": "'2026 한국아나운서대상'에 김보민 KBS 아나운서",
-     "url": "https://www.yna.co.kr/view/AKR20261207053500005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김보민, ♥김남일과 결혼 20주년 ‘겹경사’‥2026 한국아나운서대상 수상",
-     "url": "https://m.newsen.com/news_view.php?uid=202612071529166710",
-     "source": "뉴스엔"
     }
    ]
   }
