@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-08 06:22",
+ "updated": "2026-12-08 06:45",
  "items": [
+  {
+   "kw": "김성주",
+   "traffic": "200+",
+   "when": "12월 08일 05:30",
+   "news": [
+    {
+     "title": "TV CHOSUN [금타는 금요일] 김성주, 결국 MC석 박차고 나왔다! 8년간 쌓은 ′트롯 내공′ 대방출",
+     "url": "https://www.pressna.com/news/newsview.php?ncode=1065597382756029",
+     "source": "프레스뉴스"
+    },
+    {
+     "title": "김용빈, 태진아 극찬에 마지막 무대서 눈물…'금타는 금요일' 종영",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=787346",
+     "source": "싱글리스트"
+    }
+   ]
+  },
+  {
+   "kw": "포스코",
+   "traffic": "200+",
+   "when": "12월 08일 05:20",
+   "news": [
+    {
+     "title": "포스코 포항제철소 맞춤 운동 3개월…수료자 89% 체력등급 향상",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03778566645676224",
+     "source": "마켓인"
+    },
+    {
+     "title": "포스코 포항제철소, ‘포항소 체력 100 프로그램’ 성료… 수료자 89% 체력등급 향상",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317099",
+     "source": "스트레이트뉴스"
+    }
+   ]
+  },
   {
    "kw": "예금",
    "traffic": "200+",
@@ -20,7 +54,7 @@
   },
   {
    "kw": "31기 상철",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 08일 02:10",
    "news": []
   },
@@ -77,7 +111,7 @@
   },
   {
    "kw": "황희찬",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 07일 23:30",
    "news": [
     {
@@ -98,20 +132,20 @@
    "when": "12월 07일 23:00",
    "news": [
     {
+     "title": "이혼 클라라, 中 출연료 7000억설 해명…\"큰 수익 올렸는데\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120723332460084",
+     "source": "머니투데이"
+    },
+    {
      "title": "마라롱샤 먹방 후 찾아온 고요함…외로움을 성취로 바꾼 진짜 클라라의 눈물 | #솔로라서2 EP.01 SBS Plus 매주 (월) 밤 8시 40분",
      "url": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000640896",
      "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "'이혼' 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"",
-     "url": "https://www.newsis.com/view/NISX20261207_0003899414",
-     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "배당",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 07일 22:50",
    "news": [
     {
@@ -123,40 +157,6 @@
      "title": "4대 금융지주, 내년 비과세 배당 6조 원대…개인 투자자 유치 총력",
      "url": "https://www.datatooza.com/article/2026120714491422535e62b76150_80",
      "source": "데이터투자"
-    }
-   ]
-  },
-  {
-   "kw": "손예진",
-   "traffic": "200+",
-   "when": "12월 07일 22:50",
-   "news": [
-    {
-     "title": "현빈♥손예진, 日여행 목격담 또 떴다..민낯에 얼굴도 안가리고 밤거리 활보[Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/07/GE2DGM3EGY3DAYJVMQ2WMY3DGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "부동산 가치 '수백억대'인데.. 현빈♥︎손예진 '100엔숍' 포착 반전 일상 [핫피플]",
-     "url": "http://www.osen.co.kr/article/G1112920445",
-     "source": "OSEN"
-    }
-   ]
-  },
-  {
-   "kw": "토마호크",
-   "traffic": "200+",
-   "when": "12월 07일 22:30",
-   "news": [
-    {
-     "title": "이란 공습 때 포착된 ‘검은 미사일’…美 해군, 1만 번째 토마호크 전격 공개 [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261206601011",
-     "source": "나우뉴스"
-    },
-    {
-     "title": "미 해군이 1만 번째 토마호크 순항 미사일을 인도받으며 역사적인 이정표를 세웠습니다.",
-     "url": "https://www.vietnam.vn/ko/cot-moc-lich-su-khi-hai-quan-my-nhan-ten-lua-hanh-trinh-tomahawk-thu-10-000",
-     "source": "Vietnam.vn"
     }
    ]
   }
