@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-08 06:45",
+ "updated": "2026-12-08 07:23",
  "items": [
+  {
+   "kw": "파운드리",
+   "traffic": "100+",
+   "when": "12월 08일 06:20",
+   "news": [
+    {
+     "title": "삼성 파운드리, 현대차 차량 칩 2나노 생산 논의",
+     "url": "https://zdnet.co.kr/view/?no=20261207110331",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "큐에스아이, 글로벌 양자컴퓨터 핵심 반도체 공급망 진입…양자용 반도체 파운드리 역량 확보·사업 확대 추진",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305352",
+     "source": "파이낸셜포스트"
+    }
+   ]
+  },
+  {
+   "kw": "이스코",
+   "traffic": "1000+",
+   "when": "12월 08일 06:10",
+   "news": [
+    {
+     "title": "이강인, 리그 2호 도움‥아틀레티코, 난타전 끝에 5-6 패배",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6871487_36946.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "'이강인이 스페인을 홀렸다' 예술 작품 같은 바이시클킥→야속했던 오프사이드...패배에도 극찬 \"점점 중요한 선수 되고 있다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/07/MVSDSNZYGU4DQYZZHBSGINZYHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "홈플러스",
+   "traffic": "100+",
+   "when": "12월 08일 06:10",
+   "news": [
+    {
+     "title": "더와이즈그룹, 이르면 모레 홈플러스 실사...TF 구성",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612072323555340",
+     "source": "YTN"
+    },
+    {
+     "title": "홈플러스 납품업체들의 경제적 기능 살려야",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01269366645676552",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "신인감독 김연경 2",
+   "traffic": "200+",
+   "when": "12월 08일 06:00",
+   "news": [
+    {
+     "title": "‘신인감독 김연경2’ 원더독스, 현대건설과 정면충돌…5연승 도전 최대 고비",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850287",
+     "source": "제민일보"
+    },
+    {
+     "title": "'필승 원더독스' vs '현대건설 힐스테이트' 직관 빅매치",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773712",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "조국",
+   "traffic": "100+",
+   "when": "12월 08일 06:00",
+   "news": [
+    {
+     "title": "연일 ‘합당론’ 띄우는 정청래…속 복잡한 민주당",
+     "url": "https://www.khan.co.kr/article/202612072052005",
+     "source": "경향신문"
+    },
+    {
+     "title": "조국혁신당 \"또 협의 없이 합당 언급...갈등 소재로 소비\"",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612071143521181",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "기사",
+   "traffic": "5000+",
+   "when": "12월 08일 05:50",
+   "news": [
+    {
+     "title": "(설명) 서울경제(온라인),\"주 6일, 12시간 근무에 월급 200만 원인데... \"각오하고 지원하라\" 구인글 논란\" 기사 관련",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977407",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "“주 6일, 12시간 근무에 월급 200만 원인데...“각오하고 지원하라” 구인글 논란",
+     "url": "https://www.sedaily.com/article/20123390",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "주차",
+   "traffic": "500+",
+   "when": "12월 08일 05:50",
+   "news": [
+    {
+     "title": "365일 주차선 무시하더니…‘주차 빌런’ 참교육 화제",
+     "url": "https://www.donga.com/news/Society/article/all/20261207/135158694/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "“환경미화원이 그랜저 타?” 경찰신고한 시민",
+     "url": "https://www.munhwa.com/article/11636651",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "조선소",
+   "traffic": "100+",
+   "when": "12월 08일 05:40",
+   "news": [
+    {
+     "title": "[현장]‘영도 한계’ 깬 HJ중공업, 10년만의 승부수…2000억 쏴서 군산조선소 품는다 By 알파경제 alphabiz",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2200875",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "[단독] HJ중공업, 10년 만에 CB 발행 추진…군산조선소 인수에 2000억 투입",
+     "url": "https://biz.heraldcorp.com/article/10961372",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
   {
    "kw": "김성주",
    "traffic": "200+",
@@ -24,139 +160,14 @@
    "when": "12월 08일 05:20",
    "news": [
     {
-     "title": "포스코 포항제철소 맞춤 운동 3개월…수료자 89% 체력등급 향상",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03778566645676224",
-     "source": "마켓인"
+     "title": "포스코 첫 부분파업 때 노동당국, 노사 따로 만나 교섭 지원",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093377",
+     "source": "경북일보"
     },
     {
-     "title": "포스코 포항제철소, ‘포항소 체력 100 프로그램’ 성료… 수료자 89% 체력등급 향상",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317099",
-     "source": "스트레이트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "예금",
-   "traffic": "200+",
-   "when": "12월 08일 05:00",
-   "news": [
-    {
-     "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01922086645675896&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "은행들 예금금리 인상 러시… 최고 年4%대 정기예금 증가",
-     "url": "https://www.donga.com/news/Economy/article/all/20261206/135151467/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "31기 상철",
-   "traffic": "200+",
-   "when": "12월 08일 02:10",
-   "news": []
-  },
-  {
-   "kw": "tga",
-   "traffic": "100+",
-   "when": "12월 08일 02:10",
-   "news": [
-    {
-     "title": "Asia Pacific Roundup: TGA seeks feedback on regulating patient-matched medical devices",
-     "url": "https://www.raps.org/resource/asia-pacific-roundup-tga-seeks-feedback-on-regulating-patient-matched-medical-devices.html",
-     "source": "RAPS"
-    },
-    {
-     "title": "TGA Exempt Medical Devices: 7 Bold Proposals That Could Shake Up Sponsors",
-     "url": "https://newscop.com.au/2026/12/06/tga-exempt-medical-devices-second/",
-     "source": "NewsCop"
-    }
-   ]
-  },
-  {
-   "kw": "항공 승무원",
-   "traffic": "100+",
-   "when": "12월 08일 00:00",
-   "news": [
-    {
-     "title": "승무원 비행시간 단축 반대… ‘공공의 적’ 자처하는 대한항공 노사",
-     "url": "https://h21.hani.co.kr/arti/society/society_general/60272.html",
-     "source": "한겨레21"
-    },
-    {
-     "title": "기체 넘어 사람으로…항공업계, '휴먼 리스크' 관리 총력",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2025633",
-     "source": "매일일보"
-    }
-   ]
-  },
-  {
-   "kw": "코로나 바이러스",
-   "traffic": "100+",
-   "when": "12월 08일 00:00",
-   "news": [
-    {
-     "title": "“다시 마스크 써야 하나”…‘강한 전염성’ 코로나 새 변이, 두 달 새 검출 비중 10배 육박",
-     "url": "https://www.sedaily.com/article/20123282",
-     "source": "서울경제"
-    },
-    {
-     "title": "‘백신 불신’이 부른 재앙(?)… 美 덮친 페리조브·홍역 ‘트윈데믹’[클릭, 글로벌 제약·바이오]",
-     "url": "https://pharm.edaily.co.kr/News/Read?newsId=01941766645675896",
-     "source": "팜이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "황희찬",
-   "traffic": "500+",
-   "when": "12월 07일 23:30",
-   "news": [
-    {
-     "title": "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731564",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207094928SmC",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "조윤희",
-   "traffic": "2000+",
-   "when": "12월 07일 23:00",
-   "news": [
-    {
-     "title": "이혼 클라라, 中 출연료 7000억설 해명…\"큰 수익 올렸는데\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120723332460084",
-     "source": "머니투데이"
-    },
-    {
-     "title": "마라롱샤 먹방 후 찾아온 고요함…외로움을 성취로 바꾼 진짜 클라라의 눈물 | #솔로라서2 EP.01 SBS Plus 매주 (월) 밤 8시 40분",
-     "url": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000640896",
-     "source": "programs.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "배당",
-   "traffic": "10000+",
-   "when": "12월 07일 22:50",
-   "news": [
-    {
-     "title": "내년부터 4대 금융지주 모두 비과세 배당",
-     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120719513690845",
-     "source": "머니투데이"
-    },
-    {
-     "title": "4대 금융지주, 내년 비과세 배당 6조 원대…개인 투자자 유치 총력",
-     "url": "https://www.datatooza.com/article/2026120714491422535e62b76150_80",
-     "source": "데이터투자"
+     "title": "포스코 임금교섭 타결의 또 다른 결실…조합원 35만원 거출 부담 덜어",
+     "url": "https://www.kbmaeil.com/article/20261207500043",
+     "source": "경북매일"
     }
    ]
   }
