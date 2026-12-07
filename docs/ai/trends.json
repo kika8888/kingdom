@@ -1,20 +1,43 @@
 {
- "updated": "2026-12-08 05:23",
+ "updated": "2026-12-08 06:22",
  "items": [
+  {
+   "kw": "예금",
+   "traffic": "200+",
+   "when": "12월 08일 05:00",
+   "news": [
+    {
+     "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01922086645675896&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "은행들 예금금리 인상 러시… 최고 年4%대 정기예금 증가",
+     "url": "https://www.donga.com/news/Economy/article/all/20261206/135151467/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "31기 상철",
+   "traffic": "100+",
+   "when": "12월 08일 02:10",
+   "news": []
+  },
   {
    "kw": "tga",
    "traffic": "100+",
    "when": "12월 08일 02:10",
    "news": [
     {
-     "title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More",
-     "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-     "source": "IGN"
+     "title": "Asia Pacific Roundup: TGA seeks feedback on regulating patient-matched medical devices",
+     "url": "https://www.raps.org/resource/asia-pacific-roundup-tga-seeks-feedback-on-regulating-patient-matched-medical-devices.html",
+     "source": "RAPS"
     },
     {
-     "title": "Final 5 Players' Voice Nominees for The Game Awards Announced",
-     "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/",
-     "source": "Insider Gaming"
+     "title": "TGA Exempt Medical Devices: 7 Bold Proposals That Could Shake Up Sponsors",
+     "url": "https://newscop.com.au/2026/12/06/tga-exempt-medical-devices-second/",
+     "source": "NewsCop"
     }
    ]
   },
@@ -134,40 +157,6 @@
      "title": "미 해군이 1만 번째 토마호크 순항 미사일을 인도받으며 역사적인 이정표를 세웠습니다.",
      "url": "https://www.vietnam.vn/ko/cot-moc-lich-su-khi-hai-quan-my-nhan-ten-lua-hanh-trinh-tomahawk-thu-10-000",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "tvn",
-   "traffic": "100+",
-   "when": "12월 07일 22:30",
-   "news": [
-    {
-     "title": "Tajemnicza śmierć dwójki rodzeństwa w Tczewie",
-     "url": "https://uwaga.tvn.pl/wkrotce-w-uwadze/tajemnicza-smierc-dwojki-rodzenstwa-w-tczewie-st9376857",
-     "source": "UWAGA! TVN"
-    },
-    {
-     "title": "\"Na Wspólnej\", odc. 4324. Roman dostanie zawału?! Dramat podczas otwarcia baru Zięby [ZAPOWIEDŹ ODCINKA]",
-     "url": "https://tvn.pl/seriale/na-wspolnej/na-wspolnej-4324-roman-hoffer-dostanie-zawalu-wszystko-wydarzy-sie-podczas-otwarcia-baru-wlodka-zieby-st9370860",
-     "source": "TVN.pl"
-    }
-   ]
-  },
-  {
-   "kw": "대학수학능력시험",
-   "traffic": "20000+",
-   "when": "12월 07일 22:10",
-   "news": [
-    {
-     "title": "“AI로 리트 만점? 이 능력은 못속여” 수능 만점 5인의 단언[수능 만점, 그 후①]",
-     "url": "https://www.joongang.co.kr/article/25484971",
-     "source": "중앙일보"
-    },
-    {
-     "title": "수능 성적표 11일 나온다…AI 커닝 후폭풍·숨어버린 만점자 촉각",
-     "url": "https://www.news1.kr/society/education/6376220",
-     "source": "뉴스1"
     }
    ]
   }
