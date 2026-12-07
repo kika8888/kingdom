@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-08 00:23",
+ "updated": "2026-12-08 01:23",
  "items": [
+  {
+   "kw": "항공 승무원",
+   "traffic": "100+",
+   "when": "12월 08일 00:00",
+   "news": [
+    {
+     "title": "동료는 1071시간 날고 유방암인데…대한항공노조 “시간 단축 안 돼”",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290809.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "기체 넘어 사람으로…항공업계, '휴먼 리스크' 관리 총력",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2025633",
+     "source": "매일일보"
+    }
+   ]
+  },
+  {
+   "kw": "코로나 바이러스",
+   "traffic": "100+",
+   "when": "12월 08일 00:00",
+   "news": [
+    {
+     "title": "“다시 마스크 써야 하나”…‘강한 전염성’ 코로나 새 변이, 두 달 새 검출 비중 10배 육박",
+     "url": "https://www.sedaily.com/article/20123282",
+     "source": "서울경제"
+    },
+    {
+     "title": "‘백신 불신’이 부른 재앙(?)… 美 덮친 페리조브·홍역 ‘트윈데믹’[클릭, 글로벌 제약·바이오]",
+     "url": "https://pharm.edaily.co.kr/News/Read?newsId=01941766645675896",
+     "source": "팜이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "황희찬",
+   "traffic": "500+",
+   "when": "12월 07일 23:30",
+   "news": [
+    {
+     "title": "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731564",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207094928SmC",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
   {
    "kw": "조윤희",
    "traffic": "1000+",
@@ -12,9 +63,9 @@
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "'이동건과 이혼' 조윤희, \"감정적인 남자 별로\" 의미심장 발언",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120722144191946",
-     "source": "머니투데이"
+     "title": "'이혼' 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"",
+     "url": "https://www.newsis.com/view/NISX20261207_0003899414",
+     "source": "뉴시스"
     }
    ]
   },
@@ -24,20 +75,20 @@
    "when": "12월 07일 22:50",
    "news": [
     {
-     "title": "델, 주당 0.63달러 분기 배당 발표",
-     "url": "https://kr.investing.com/news/company-news/article-93CH-2201590",
-     "source": "Investing.com 한국어"
+     "title": "현대해상 승계 나선 정경선…개인 투자회사, 가족 차입에 발목",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224506273432&redirect=Dlog",
+     "source": "Naver Blog"
     },
     {
-     "title": "에스에이티, 주당 50원 결산배당 결정",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02637126645676224&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "[현대해상 이석현號] 장기보험서 8248억 벌었지만…배당 재원은 마이너스",
+     "url": "https://thetracker.co.kr/View.aspx?No=4346631",
+     "source": "더트래커"
     }
    ]
   },
   {
    "kw": "손예진",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 07일 22:50",
    "news": [
     {
@@ -75,14 +126,14 @@
    "when": "12월 07일 22:30",
    "news": [
     {
-     "title": "Wracają do Rossmanna tylko raz w roku. Klienci płacą 65 zł",
-     "url": "https://www.fakt.pl/pieniadze/rossmann-znow-sprzedaje-misie-cos-wiecej-niz-prezent-pod-choinke/nh3lppp",
-     "source": "Fakt"
+     "title": "2 tys. zł i 14 punktów karnych za zaufanie do map Google? To grozi na nowym OPP z Warszawy do Łodzi",
+     "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/odcinkowy-pomiar-predkosci-na-a2-nawigacja-google-wprowadza-w-blad/9v8nsf7",
+     "source": "Auto Świat"
     },
     {
-     "title": "Kultowy produkt znów w Rossmannie. Ujawniono tegoroczną cenę. Każdy zakup ma szczególne znaczenie",
-     "url": "https://newmedia24.pl/wydarzenia/kultowy-produkt-znow-w-rossmannie-ujawniono-tegoroczna-cene-kazdy-zakup-ma-szczegolne-znaczenie-86389/",
-     "source": "NewMedia24"
+     "title": "Policyjne drony nad przejściami dla pieszych",
+     "url": "https://tvn.pl/aktualnosci/policyjne-drony-nad-przejsciami-dla-pieszych-vd9376595",
+     "source": "TVN.pl"
     }
    ]
   },
@@ -92,14 +143,14 @@
    "when": "12월 07일 22:10",
    "news": [
     {
-     "title": "“‘수능냥이’보다 '내신냥이' 더 불안”… 수험생들 “정시가 더 공정”",
-     "url": "https://www.segye.com/newsView/20261207509845",
-     "source": "세계일보"
-    },
-    {
      "title": "[포토뉴스]‘부정행위 막아라’…고교 기말고사 앞두고 금속탐지기 점검",
      "url": "https://www.khan.co.kr/article/20261207203200A/?cp",
      "source": "경향신문"
+    },
+    {
+     "title": "수능 치른 수험생 83% \"정시가 더 공정\"…수시보다 정시 원하는 이유",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60507",
+     "source": "주간조선"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "[단독] 동심 아닌 팬심 저격…맥도날드, 10일부터 치이카와 해피밀 8종 나온다",
      "url": "https://www.kukinews.com/article/view/kuk202612070097",
      "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "연구개발",
-   "traffic": "200+",
-   "when": "12월 07일 21:50",
-   "news": [
-    {
-     "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=850176",
-     "source": "제민일보"
-    },
-    {
-     "title": "농식품부 내년 예산 22조8536억원 확정 '역대 최대'",
-     "url": "http://m.joongdo.co.kr/view.php?key=20261207010002246",
-     "source": "중도일보"
-    }
-   ]
-  },
-  {
-   "kw": "ban vs sa",
-   "traffic": "200+",
-   "when": "12월 07일 21:50",
-   "news": [
-    {
-     "title": "Deflated Bangladesh desperate to get on the board",
-     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "England A Women Tour of India Unofficial ODIs: India A Women vs England A Women",
-     "url": "https://decrypt.co/predict/england-a-women-tour-of-india-unofficial-odis-india-a-women-vs-england-a-women--pw9e8",
-     "source": "Decrypt"
-    }
-   ]
-  },
-  {
-   "kw": "간호사",
-   "traffic": "500+",
-   "when": "12월 07일 21:50",
-   "news": [
-    {
-     "title": "'전담간호사 제도화' 갈등…간호계 \"즉각 의결해야\"",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898070",
-     "source": "뉴시스"
-    },
-    {
-     "title": "\"진료지원 인력이 간호사뿐인가\"… 간호법 개정안에 병원계 반발",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/07/UQSRIXUZU5FIRNHEXRSVX4YOSE/",
-     "source": "조선일보"
     }
    ]
   }
