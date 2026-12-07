@@ -1,15 +1,32 @@
 {
- "updated": "2026-12-08 03:23",
+ "updated": "2026-12-08 05:23",
  "items": [
+  {
+   "kw": "tga",
+   "traffic": "100+",
+   "when": "12월 08일 02:10",
+   "news": [
+    {
+     "title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More",
+     "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
+     "source": "IGN"
+    },
+    {
+     "title": "Final 5 Players' Voice Nominees for The Game Awards Announced",
+     "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/",
+     "source": "Insider Gaming"
+    }
+   ]
+  },
   {
    "kw": "항공 승무원",
    "traffic": "100+",
    "when": "12월 08일 00:00",
    "news": [
     {
-     "title": "동료는 1071시간 날고 유방암인데…대한항공노조 “시간 단축 안 돼”",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1290809.html",
-     "source": "한겨레"
+     "title": "승무원 비행시간 단축 반대… ‘공공의 적’ 자처하는 대한항공 노사",
+     "url": "https://h21.hani.co.kr/arti/society/society_general/60272.html",
+     "source": "한겨레21"
     },
     {
      "title": "기체 넘어 사람으로…항공업계, '휴먼 리스크' 관리 총력",
@@ -37,12 +54,12 @@
   },
   {
    "kw": "황희찬",
-   "traffic": "500+",
+   "traffic": "200+",
    "when": "12월 07일 23:30",
    "news": [
     {
      "title": "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731564",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731564",
      "source": "KBS 뉴스"
     },
     {
@@ -75,14 +92,14 @@
    "when": "12월 07일 22:50",
    "news": [
     {
-     "title": "현대해상 승계 나선 정경선…개인 투자회사, 가족 차입에 발목",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224506273432&redirect=Dlog",
-     "source": "Naver Blog"
+     "title": "내년부터 4대 금융지주 모두 비과세 배당",
+     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120719513690845",
+     "source": "머니투데이"
     },
     {
-     "title": "[현대해상 이석현號] 장기보험서 8248억 벌었지만…배당 재원은 마이너스",
-     "url": "https://thetracker.co.kr/View.aspx?No=4346631",
-     "source": "더트래커"
+     "title": "4대 금융지주, 내년 비과세 배당 6조 원대…개인 투자자 유치 총력",
+     "url": "https://www.datatooza.com/article/2026120714491422535e62b76150_80",
+     "source": "데이터투자"
     }
    ]
   },
@@ -126,48 +143,31 @@
    "when": "12월 07일 22:30",
    "news": [
     {
-     "title": "2 tys. zł i 14 punktów karnych za zaufanie do map Google? To grozi na nowym OPP z Warszawy do Łodzi",
-     "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/odcinkowy-pomiar-predkosci-na-a2-nawigacja-google-wprowadza-w-blad/9v8nsf7",
-     "source": "Auto Świat"
+     "title": "Tajemnicza śmierć dwójki rodzeństwa w Tczewie",
+     "url": "https://uwaga.tvn.pl/wkrotce-w-uwadze/tajemnicza-smierc-dwojki-rodzenstwa-w-tczewie-st9376857",
+     "source": "UWAGA! TVN"
     },
     {
-     "title": "Policyjne drony nad przejściami dla pieszych",
-     "url": "https://tvn.pl/aktualnosci/policyjne-drony-nad-przejsciami-dla-pieszych-vd9376595",
+     "title": "\"Na Wspólnej\", odc. 4324. Roman dostanie zawału?! Dramat podczas otwarcia baru Zięby [ZAPOWIEDŹ ODCINKA]",
+     "url": "https://tvn.pl/seriale/na-wspolnej/na-wspolnej-4324-roman-hoffer-dostanie-zawalu-wszystko-wydarzy-sie-podczas-otwarcia-baru-wlodka-zieby-st9370860",
      "source": "TVN.pl"
     }
    ]
   },
   {
    "kw": "대학수학능력시험",
-   "traffic": "2000+",
+   "traffic": "20000+",
    "when": "12월 07일 22:10",
    "news": [
     {
-     "title": "“‘수능냥이’보다 '내신냥이' 더 불안”… 수험생들 “정시가 더 공정”",
-     "url": "https://www.segye.com/newsView/20261207509845",
-     "source": "세계일보"
+     "title": "“AI로 리트 만점? 이 능력은 못속여” 수능 만점 5인의 단언[수능 만점, 그 후①]",
+     "url": "https://www.joongang.co.kr/article/25484971",
+     "source": "중앙일보"
     },
     {
-     "title": "[포토뉴스]‘부정행위 막아라’…고교 기말고사 앞두고 금속탐지기 점검",
-     "url": "https://www.khan.co.kr/article/20261207203200A/?cp",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "맥도날드 치이 카와",
-   "traffic": "1000+",
-   "when": "12월 07일 22:00",
-   "news": [
-    {
-     "title": "'323만 관객' 치이카와 맥도날드에 온다…10일부터 해피밀 출시",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898683",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[단독] 동심 아닌 팬심 저격…맥도날드, 10일부터 치이카와 해피밀 8종 나온다",
-     "url": "https://www.kukinews.com/article/view/kuk202612070097",
-     "source": "쿠키뉴스"
+     "title": "수능 성적표 11일 나온다…AI 커닝 후폭풍·숨어버린 만점자 촉각",
+     "url": "https://www.news1.kr/society/education/6376220",
+     "source": "뉴스1"
     }
    ]
   }
