@@ -1,36 +1,155 @@
 {
- "updated": "2026-12-07 15:23",
+ "updated": "2026-12-07 16:22",
  "items": [
   {
+   "kw": "모두 의 ai",
+   "traffic": "100+",
+   "when": "12월 07일 15:10",
+   "news": [
+    {
+     "title": "KTX 예매를 무기로 이용자 확보하나...‘모두의 AI’ 특혜 논란",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/07/RUYFN4Z7TRCALPLJPC33FHKYNY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "8일 후 나오는 '모두의 AI'…챗GPT·피클에 도전장",
+     "url": "https://www.news1.kr/it-science/internet-platform/6376925",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "코디 폰세",
+   "traffic": "100+",
+   "when": "12월 07일 15:10",
+   "news": [
+    {
+     "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "\"실망스러웠다, 폰세가 일찍 다치면서…\" 충격의 꼴찌 추락, 자신만만했던 토론토 투수코치 '괴로움 토로'",
+     "url": "https://www.mt.co.kr/sports/2026/12/06/202612051619771691O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "땅집고",
+   "traffic": "5000+",
+   "when": "12월 07일 15:00",
+   "news": [
+    {
+     "title": "서울 고급 실버타운의 처참한 현실…137가구 중 120가구 경매[르포]",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402492.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "딴살림 차린 남편, \"집은 안 건드릴게\" 하더니...12억 되자 '나가라'",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612070058278142",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "군사작전",
+   "traffic": "200+",
+   "when": "12월 07일 14:50",
+   "news": [
+    {
+     "title": "백악관 새 대변인 \"트럼프, 北과 팔씨름처럼 '對언론투사' 원해\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6871364_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘시그널 게이트’ 경질됐던 왈츠, 백악관 대변인에[지금, 이 사람]",
+     "url": "https://www.donga.com/news/Inter/article/all/20261206/135152129/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "오러클린",
+   "traffic": "1000+",
+   "when": "12월 07일 14:30",
+   "news": [
+    {
+     "title": "[오피셜]오러클린, 다시 삼성으로…아시아쿼터 20만 달러 계약",
+     "url": "https://sports.khan.co.kr/article/202612071438003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "프로야구 삼성, 좌완 오러클린과 아시아 쿼터로 재영입",
+     "url": "https://www.yna.co.kr/view/AKR20261207107500007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "지승현",
+   "traffic": "200+",
+   "when": "12월 07일 14:30",
+   "news": [
+    {
+     "title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률 경신",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12226969",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘국민 불륜남’ 지승현, 또 고개 숙였다…“오늘부터 모든 활동 중단”",
+     "url": "https://sports.donga.com/ent/article/all/20261207/135154793/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "디 에이치 반포 124",
+   "traffic": "200+",
+   "when": "12월 07일 14:30",
+   "news": [
+    {
+     "title": "서울 집값 꺾였는데…'30억 로또' 반포124 청약 열기 이어질까",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02650246645676224",
+     "source": "마켓인"
+    },
+    {
+     "title": "분상제 아파트 평당 1억 육박…서민 울고 자산가만 웃는다",
+     "url": "https://www.newspim.com/news/view/20261207000932",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
    "kw": "김보민",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 07일 14:20",
    "news": [
     {
-     "title": "김남일·김보민, 아침부터 '19금 스킨십'…191㎝ 아들 \"에휴 더러워\"",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897256",
-     "source": "뉴시스"
+     "title": "'2026 한국아나운서대상'에 김보민 KBS 아나운서",
+     "url": "https://www.yna.co.kr/view/AKR20261207053500005",
+     "source": "연합뉴스"
     },
     {
-     "title": "‘월드컵 영웅’ 김남일, ‘선수 시절 청산’ 선언에 시청률 치솟았다…최고 6.1%",
-     "url": "https://sports.khan.co.kr/article/202612060937003",
-     "source": "스포츠경향"
+     "title": "23년차 김보민, '2026 한국아나운서대상' 영예의 대상",
+     "url": "https://www.joynews24.com/view/2034697",
+     "source": "조이뉴스24"
     }
    ]
   },
   {
    "kw": "lg cns",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 07일 14:20",
    "news": [
     {
-     "title": "LG Energy Solution shares fall after cyberattack halts global production",
-     "url": "https://biz.chosun.com/en/en-finance/2026/12/07/PGU2OUENYVFJNOH4DOK5N5RYCY/",
-     "source": "Chosunbiz"
+     "title": "LG Energy Solution Stock Plummets as Cyber Attack Halts Global Production",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/07/VJGYL7W2MNDC7D55OYR4RBYNTM/",
+     "source": "조선일보"
     },
     {
-     "title": "Yonhap News Summary",
-     "url": "https://en.yna.co.kr/view/AEN20261207005000315",
+     "title": "(3rd LD) LG Energy Solution suspends global production after cyberattack",
+     "url": "https://en.yna.co.kr/view/AEN20261207004053320",
      "source": "Yonhap News Agency"
     }
    ]
@@ -49,125 +168,6 @@
      "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
      "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
      "source": "IGN"
-    }
-   ]
-  },
-  {
-   "kw": "서장훈",
-   "traffic": "2000+",
-   "when": "12월 07일 13:40",
-   "news": [
-    {
-     "title": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894466",
-     "source": "뉴시스"
-    },
-    {
-     "title": "서장훈, IMF 때 28억에 낙찰받은 빌딩 450억에 내놨다…26년 만에 매각",
-     "url": "https://www.news1.kr/society/general-society/6378143",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "박용택",
-   "traffic": "2000+",
-   "when": "12월 07일 13:40",
-   "news": [
-    {
-     "title": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/GA4TQYZWGVSDQMLDMJTDANTCHE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "박용택·이대호, 결국 적으로 만났다…현역 선수까지 합류 (불꽃야구)",
-     "url": "https://sports.donga.com/ent/article/all/20261207/135155631/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "유방암",
-   "traffic": "200+",
-   "when": "12월 07일 13:40",
-   "news": [
-    {
-     "title": "셀트리온 '허쥬마 피하주사 제형' 임상 1상서 동등성 입증",
-     "url": "https://www.yna.co.kr/view/AKR20261207037000017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "셀트리온, 유방암 치료제 ‘허쥬마’ 피하주사 임상 결과 첫 공개",
-     "url": "https://biz.chosun.com/science-chosun/science/2026/12/07/MJQTIMBVHE2WMMBQHFSTGMJVGM/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "이더리움",
-   "traffic": "200+",
-   "when": "12월 07일 13:20",
-   "news": [
-    {
-     "title": "이더리움 가격이 11% 상승",
-     "url": "https://kr.investing.com/news/cryptocurrency-news/article-2200660",
-     "source": "Investing.com 한국어"
-    },
-    {
-     "title": "미국 이더리움 현물 ETF 7,000만 달러 순유출…닷새간 3억 6,470만 달러",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=850159",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "윤석열",
-   "traffic": "2000+",
-   "when": "12월 07일 12:50",
-   "news": [
-    {
-     "title": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "尹 ‘일반이적’ 항소심 감형 이유는⋯'죄수관계' 판단변화 영향",
-     "url": "https://www.kmib.co.kr/article/20261206500743",
-     "source": "국민일보"
-    }
-   ]
-  },
-  {
-   "kw": "엔솔",
-   "traffic": "2000+",
-   "when": "12월 07일 12:40",
-   "news": [
-    {
-     "title": "LG엔솔, 사이버 공격에 전세계 생산 중단…“생산 순차 재개”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731611",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[종합] 해킹에 흔들린 LG…재계, 스마트팩토리 보안 비상",
-     "url": "https://www.newspim.com/news/view/20261207000815",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "주식피해지원금",
-   "traffic": "500+",
-   "when": "12월 07일 12:30",
-   "news": [
-    {
-     "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
-     "url": "https://www.mk.co.kr/news/economy/12227673",
-     "source": "매일경제"
-    },
-    {
-     "title": "증권사 사칭 가짜 주식거래 앱 기승…3명 중 1명, 1억 이상 피해",
-     "url": "https://www.mt.co.kr/stock/2026/12/07/2026120714370710270",
-     "source": "머니투데이"
     }
    ]
   }
