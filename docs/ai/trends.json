@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-07 13:23",
+ "updated": "2026-12-07 14:23",
  "items": [
   {
-   "kw": "추미애",
-   "traffic": "500+",
-   "when": "12월 07일 12:20",
+   "kw": "이더리움",
+   "traffic": "200+",
+   "when": "12월 07일 13:20",
    "news": [
     {
-     "title": "추미애 경기지사 아들, 서울 강남서 결혼식…정청래·조국 등 범여권 인사 참석",
-     "url": "https://www.kyeonggi.com/article/20261206580277",
-     "source": "경기일보"
+     "title": "미국 이더리움 현물 ETF 7,000만 달러 순유출…닷새간 3억 6,470만 달러",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850159",
+     "source": "제민일보"
     },
     {
-     "title": "추미애 아들 결혼…정청래·조국 참석, 이재명·김민석은 화한",
-     "url": "https://biz.heraldcorp.com/article/10960597",
-     "source": "헤럴드경제"
+     "title": "[시세] 이더리움(ETH) 1,363달러 지킬까…ETF 유출 부담",
+     "url": "https://www.coinreaders.com/276378",
+     "source": "코인리더스"
+    }
+   ]
+  },
+  {
+   "kw": "윤석열",
+   "traffic": "2000+",
+   "when": "12월 07일 12:50",
+   "news": [
+    {
+     "title": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "尹 ‘일반이적’ 항소심 감형 이유는⋯'죄수관계' 판단변화 영향",
+     "url": "https://www.kmib.co.kr/article/20261206500743",
+     "source": "국민일보"
+    }
+   ]
+  },
+  {
+   "kw": "엔솔",
+   "traffic": "2000+",
+   "when": "12월 07일 12:40",
+   "news": [
+    {
+     "title": "LG CNS도 사이버 공격 의심‥LG전자 등 관련 계열사들 클라우드 중단",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871493_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "LG엔솔, 글로벌 생산 중단…해킹 피해 확산 방지",
+     "url": "https://zdnet.co.kr/view/?no=20261207101851",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "주식피해지원금",
+   "traffic": "200+",
+   "when": "12월 07일 12:30",
+   "news": [
+    {
+     "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+     "url": "https://www.mk.co.kr/news/economy/12227673",
+     "source": "매일경제"
+    },
+    {
+     "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 가짜 주식거래 앱 사기 주의보",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/07/S3NE3UU7YVFGFPFDJ2FBCJJNGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "박진영",
+   "traffic": "2000+",
+   "when": "12월 07일 12:30",
+   "news": [
+    {
+     "title": "박진영, 취약계층 환아에 10억원 쾌척…누적 기부금 50억원",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612071346467026",
+     "source": "YTN"
+    },
+    {
+     "title": "JYP 박진영, 올해도 사재 10억 기부…5년간 총 50억 원",
+     "url": "https://www.newsis.com/view/NISX20261207_0003897874",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "무치지치",
+   "traffic": "200+",
+   "when": "12월 07일 12:30",
+   "news": [
+    {
+     "title": "\"염치 잃은 한국 사회\"…교수들이 꼽은 올해의 사자성어 ‘무치지치’",
+     "url": "https://news.jtbc.co.kr/article/NB12331668",
+     "source": "JTBC"
+    },
+    {
+     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "source": "조선일보"
     }
    ]
   },
@@ -36,8 +121,25 @@
    ]
   },
   {
+   "kw": "추미애",
+   "traffic": "1000+",
+   "when": "12월 07일 12:20",
+   "news": [
+    {
+     "title": "추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881048&plink=ORI&cooper=ATOM",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "추미애 아들, 지난 주말 결혼식 \"화환은 정중히 사양…최대한 조용하게\"",
+     "url": "https://www.imaeil.com/page/view/2026120706230136990",
+     "source": "매일신문"
+    }
+   ]
+  },
+  {
    "kw": "폐기물",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 07일 12:10",
    "news": [
     {
@@ -53,25 +155,8 @@
    ]
   },
   {
-   "kw": "외국인",
-   "traffic": "100+",
-   "when": "12월 07일 12:10",
-   "news": [
-    {
-     "title": "'평택 공원 패싸움' 외국인 10명 송치…두 달여 수사 막바지",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880993&plink=ORI&cooper=ATOM",
-     "source": "news.sbs.co.kr"
-    },
-    {
-     "title": "평택 외국인 집단난투극, 10명 송치…4명 구속·6명 추적",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898537",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
    "kw": "보증금",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 07일 12:10",
    "news": [
     {
@@ -80,94 +165,9 @@
      "source": "법률신문"
     },
     {
-     "title": "집주인이 선순위보증금 함구…대법 \"중개사가 조사 설명할 의무\"",
-     "url": "https://www.yna.co.kr/view/AKR20261206052000004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "치이카와 맥도날드",
-   "traffic": "200+",
-   "when": "12월 07일 12:00",
-   "news": [
-    {
-     "title": "[단독]“역경 속에도 치이카와는 꿋꿋… 그래서 공감하나 봐요”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261206/135152222/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "치이카와 파워,맥도날드에서도 입증될까...해피밀 출시설에 '들썩'",
-     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321643",
-     "source": "월요신문"
-    }
-   ]
-  },
-  {
-   "kw": "별자리",
-   "traffic": "200+",
-   "when": "12월 07일 12:00",
-   "news": [
-    {
-     "title": "[오늘의 운세] 2026년 12월 7일 (월) 띠별운세 '대설 추위에 건강부터 챙기자'",
-     "url": "https://www.dailypop.kr/news/articleView.html?idxno=105048",
-     "source": "데일리팝"
-    },
-    {
-     "title": "[오늘의 운세] 12월 7일 월요일 (음력 10월 29일) 띠별 운세",
-     "url": "https://www.kyeonggi.com/article/20261130580070",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "듄: 파트 3",
-   "traffic": "200+",
-   "when": "12월 07일 11:50",
-   "news": [
-    {
-     "title": "Florence Pugh, Anya Taylor-Joy & Zendaya Style It Out at the Dune: Part Three Premiere in Berlin, Plus Dwayne Johnson & Kevin Hart and More",
-     "url": "https://people.com/star-tracks-sunday-december-6-2026-new-celebrity-photos-updated-daily-12344267",
-     "source": "People.com"
-    },
-    {
-     "title": "Zendaya’s ‘Dune 3’ Press Tour Looks Have Been a Fantastical Intergalactic Dream. See the Pics.",
-     "url": "https://www.today.com/style/zendaya-dune-3-press-tour-looks-rcna613010",
-     "source": "TODAY.com"
-    }
-   ]
-  },
-  {
-   "kw": "집",
-   "traffic": "1000+",
-   "when": "12월 07일 11:40",
-   "news": [
-    {
-     "title": "대통령은 집 팔고, 무주택자는 집 사고…서울 매수 ‘생애최초’ 비중 역대 최대",
-     "url": "https://www.mk.co.kr/news/realestate/12227540",
-     "source": "매일경제"
-    },
-    {
-     "title": "올해 노원구 집 산 사람 3분의 2는 ‘생애 첫 집’",
-     "url": "https://www.chosun.com/economy/real_estate/2026/12/07/HOVJVTD4LRBM5LVUX635BGC6F4/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "액화석유가스",
-   "traffic": "500+",
-   "when": "12월 07일 11:40",
-   "news": [
-    {
-     "title": "난방 수요 느는데…심상찮은 LPG가격",
-     "url": "https://www.khan.co.kr/article/202612062029015",
+     "title": "집주인이 감춘 선순위보증금…대법 “중개사가 조사·설명할 의무 있어”",
+     "url": "https://www.khan.co.kr/article/202612071346001",
      "source": "경향신문"
-    },
-    {
-     "title": "12월 LPG가격 '동결'···석유‧LNG‧전기 대비 경쟁력 고려",
-     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230176",
-     "source": "에너지신문"
     }
    ]
   }
