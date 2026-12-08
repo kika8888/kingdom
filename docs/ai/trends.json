@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-08 18:23",
+ "updated": "2026-12-08 19:23",
  "items": [
   {
+   "kw": "박성한",
+   "traffic": "200+",
+   "when": "12월 08일 18:10",
+   "news": [
+    {
+     "title": "유격수 부문 골든글러브 수상한 박성한",
+     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560840",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'국가대표 유격수 김주원 꺾었다' 박성한, 데뷔 10년 만에 첫 GG 수상 \"내 가치 인정해주신 분들께 감사해\" [GG]",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/08/GMYTKNJWG43DEZTFMFQWMYRSG4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "솔비",
+   "traffic": "200+",
+   "when": "12월 08일 17:40",
+   "news": [
+    {
+     "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'4월의 신부' 솔비, 웨딩드레스 첫 공개",
+     "url": "https://www.newsis.com/view/NISX20261208_0003899970",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "미스터 트롯 4",
+   "traffic": "2000+",
+   "when": "12월 08일 17:30",
+   "news": [
+    {
+     "title": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
+     "url": "https://www.yna.co.kr/view/AKR20261207065800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘미스터트롯4’, 6년 만에 돌아온 조영수…제2의 임영웅 발굴할까",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159778/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
    "kw": "ott 서비스",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 08일 17:20",
    "news": [
     {
@@ -12,9 +63,26 @@
      "source": "한국경제"
     },
     {
-     "title": "하버드, AI에 돈 쓰는 미국인 2.9%에 그쳐",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448363",
-     "source": "연합인포맥스"
+     "title": "[샷!] \"지피티야, 이거 맞아?\"…자신보다 AI를 더 믿는 사람들",
+     "url": "https://www.yna.co.kr/view/AKR20261201120800505",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "분양가 상한제",
+   "traffic": "100+",
+   "when": "12월 08일 17:20",
+   "news": [
+    {
+     "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
+     "url": "https://www.mk.co.kr/news/realestate/12228793",
+     "source": "매일경제"
+    },
+    {
+     "title": "“서초 새 아파트가 마포보다 싸다” 분양가상한제가 뒤집은 서울 분양가 지도 [부동산360]",
+     "url": "https://biz.heraldcorp.com/article/10962061",
+     "source": "헤럴드경제"
     }
    ]
   },
@@ -29,15 +97,15 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "[속보] ’세무냥이’ 세무사 합격 취소 결정",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208165233vrG",
-     "source": "연합뉴스TV"
+     "title": "‘수석 합격’ 세무냥이, 결국 합격 취소…5년간 시험 못 본다",
+     "url": "https://news.jtbc.co.kr/article/NB12331941",
+     "source": "JTBC"
     }
    ]
   },
   {
    "kw": "이기혁",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 08일 16:40",
    "news": [
     {
@@ -47,8 +115,8 @@
     },
     {
      "title": "[단독] '군 면제' 외친 이기혁, 병역특례 서류 제출",
-     "url": "https://news.tf.co.kr/read/ptoday/2398189.htm",
-     "source": "더팩트"
+     "url": "https://m.news.nate.com/view/20261208n14273",
+     "source": "네이트"
     }
    ]
   },
@@ -63,9 +131,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "한국예탁결제원도 해킹 피해…일부 주주 주소 유출 정황",
-     "url": "https://www.viva100.com/article/20261208501233",
-     "source": "브릿지경제"
+     "title": "증권사 이어 한국예탁결제원도... 배당금·상속 조회 창구 타깃",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147860",
+     "source": "보안뉴스"
     }
    ]
   },
@@ -80,9 +148,9 @@
      "source": "CNBC"
     },
     {
-     "title": "Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/08/hold-the-festive-cheer-on-the-rbas-interest-rates-decision-theres-more-work-to-be-done-to-tackle-inflation",
-     "source": "The Guardian"
+     "title": "VIDEO: How will the housing market respond to interest rates staying at an 18-year high?",
+     "url": "https://www.abc.net.au/news/2026-12-08/how-will-housing-market-respond-to-interest-rates-staying-hold/107477276",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     }
    ]
   },
@@ -92,82 +160,14 @@
    "when": "12월 08일 16:40",
    "news": [
     {
-     "title": "‘조희대 탄핵 반대’ 장외 나선 국힘…친한계 “당권유지용 땔감이냐”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261208/135161945/1",
-     "source": "동아일보"
+     "title": "\"탄핵? 정신 차리세요\" 이기인 벌컥‥\"당신이나 차려 이 사람아!\" [현장영상]",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6871863_36911.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "전은수 민주당의원과 인사하는 이기인 비대위원장",
-     "url": "https://www.newsis.com/view/NISI20261208_0021560464",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "북런던 더비",
-   "traffic": "500+",
-   "when": "12월 08일 16:30",
-   "news": [
-    {
-     "title": "손흥민 \"내 자리 그냥 물려줄 생각 없어\" 경고 끝내 현실로...양민혁 어떡하나, 'SON 후계자' 북런던 더비 맹활약→EPL 레전드 \"특별한 재능, 우리가 지켜야\"",
-     "url": "https://www.sportschosun.com/football/2026-12-08/202612080100047290003511",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "'와!' 양민혁과는 180도 다른 상황…토트넘 18세 재능 미쳤다! 구단 역대 '북런던 더비' 두 번째 최연소 선발 출전 \"뛰어난 재능을 갖췄기 때문에 기회를 줬다\"",
-     "url": "https://mydaily.co.kr/page/view/2026120714485792618",
-     "source": "마이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "마이클 조던",
-   "traffic": "200+",
-   "when": "12월 08일 16:00",
-   "news": [
-    {
-     "title": "‘농구 황제’ 조던, NBA 은퇴 선수 지원 기금에 263억원 기부",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732850",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "‘농구 황제’ 조던의 285억원짜리 어시스트",
-     "url": "https://www.khan.co.kr/article/202612081134001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "김유정 타투",
-   "traffic": "100+",
-   "when": "12월 08일 16:00",
-   "news": [
-    {
-     "title": "등 훤히 드러낸 김유정, '꽃 문신' 포착…왼쪽 손목에도 \"왜 굳이\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120815053655619",
-     "source": "머니투데이"
-    },
-    {
-     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900417",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "골든글러브",
-   "traffic": "1000+",
-   "when": "12월 08일 15:50",
-   "news": [
-    {
-     "title": "올해 골든포토상은 삼성 강민호",
-     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560753",
-     "source": "뉴시스"
-    },
-    {
-     "title": "\"감사합니다\" 아닌 \"죄송합니다\"... 308억 사나이 구자욱은 '왜' 인터뷰 끝 고개를 숙였나 [2026 GG 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120817000137241",
-     "source": "머니투데이"
+     "title": "'단식 8일째' 이기인 \"보수 야권, 사법부 독립 연대 빅텐트 만들자\"",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612072304421304",
+     "source": "YTN"
     }
    ]
   }
