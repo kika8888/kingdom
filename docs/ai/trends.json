@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-09 01:23",
+ "updated": "2026-12-09 02:23",
  "items": [
+  {
+   "kw": "닥터둠",
+   "traffic": "100+",
+   "when": "12월 09일 01:00",
+   "news": [
+    {
+     "title": "한국 팬들 앞에 선 토르와 캡틴...'어벤져스 둠스데이' 예매부터 터졌다 [자막뉴스]",
+     "url": "https://m.ytn.co.kr/news_view.php?key=202612081737395636&s_mcd=0134",
+     "source": "YTN"
+    },
+    {
+     "title": "[ET포토] 크리스 에반스, '분위기를 즐기며'",
+     "url": "https://www.etnews.com/20261208000485",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "알가라파 대 알나스르",
+   "traffic": "500+",
+   "when": "12월 09일 00:40",
+   "news": [
+    {
+     "title": "How to Watch Al Gharafa vs. Al Nassr Online for Free? Start Time, Live Streaming & TV Channels in USA and Other Countries",
+     "url": "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
+     "source": "Athlon Sports"
+    },
+    {
+     "title": "Video: Ronaldo misses bizarre chance with the goal empty in Al-Nassr's clash with Al-Gharafa",
+     "url": "https://www.goal.com/en-in/news/video-ronaldo-misses-bizarre-chance-with-the-goal-empty-in-al-nassr-s-clash-with-al-gharafa/bltf34f78379baec10d",
+     "source": "Goal.com"
+    }
+   ]
+  },
   {
    "kw": "교통",
    "traffic": "200+",
@@ -24,14 +58,14 @@
    "when": "12월 08일 23:10",
    "news": [
     {
+     "title": "'송중기 닮은꼴' 장현성 두 아들, 명문대 재학·폭풍성장 근황 공개 \"사위 삼고파\"",
+     "url": "https://www.koreadaily.com/article/20261207155458195",
+     "source": "미주중앙일보"
+    },
+    {
      "title": "[선공개] “왜 나한테는 안 보여줘” 장현성, ‘아내’ 양희정×‘아들’ 장준우끼리 꽁냥대는 모습에 느끼는 소외감↘",
      "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC484577342?div=live_end",
      "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "장현성 아들 준우·준서, 명문대생 된 근황…\"인성 최고\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6380259",
-     "source": "뉴스1"
     }
    ]
   },
@@ -70,19 +104,53 @@
    ]
   },
   {
+   "kw": "김용빈",
+   "traffic": "5000+",
+   "when": "12월 08일 22:30",
+   "news": [
+    {
+     "title": "\"AI엔 없는 무대 위 절실함… 올♥의 감동 돌려드릴게요\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/08/DM4AW4DQAVASVOGBJPAIUG7QM4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
+     "url": "https://www.yna.co.kr/view/AKR20261207065800005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "핫픽스",
+   "traffic": "200+",
+   "when": "12월 08일 22:30",
+   "news": [
+    {
+     "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+     "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
+     "source": "Polygon.com"
+    },
+    {
+     "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+     "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+     "source": "PC Gamer"
+    }
+   ]
+  },
+  {
    "kw": "로키",
    "traffic": "200+",
    "when": "12월 08일 22:10",
    "news": [
     {
+     "title": "5 Versions of Loki That Prove He Is Even a Bigger Master of Reinvention Than He Was in the MCU",
+     "url": "https://comicbook.com/comics/list/5-versions-of-loki-that-prove-he-is-even-a-bigger-master-of-reinvention-than-he-was-in-the-mcu/",
+     "source": "ComicBook.com"
+    },
+    {
      "title": "Steve Rogers at the TVA? New Avengers: Doomsday Still Shows Chris Evans in a Green-Lit Room",
      "url": "https://aroundprague.cz/en/news/curious/steve-rogers-at-the-tva-new-avengers-doomsday-still-shows-chris-evans-in-a",
      "source": "Around Prague"
-    },
-    {
-     "title": "Chris Evans' Steve Rogers Arrives At Loki's Time Variance Authority In New 'Avengers: Doomsday' Photograph",
-     "url": "https://thedirect.com/article/chris-evans-steve-rogers-loki-time-variance-authority-avengers-doomsday",
-     "source": "The Direct"
     }
    ]
   },
@@ -97,77 +165,9 @@
      "source": "SPOTV NEWS"
     },
     {
-     "title": "'대반전' 방출 후보였던 김민재, 이제는 본격 재계약 논의…獨 대서특필 \"크리스마스 지나 새해에 다시 논의\" 뮌헨 잔류 청신호",
-     "url": "https://www.sportschosun.com/football/2026-12-07/202612070100040520002925",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "조창조",
-   "traffic": "200+",
-   "when": "12월 08일 21:50",
-   "news": [
-    {
-     "title": "‘주먹계 큰형님’ 조창조씨 대구서 사망···경찰, 빈소에 형사 3~4개팀 투입",
-     "url": "https://www.khan.co.kr/article/202612081942001",
-     "source": "경향신문"
-    },
-    {
-     "title": "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로",
-     "url": "https://www.donga.com/news/Society/article/all/20261208/135165149/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "커피빈",
-   "traffic": "200+",
-   "when": "12월 08일 21:30",
-   "news": [
-    {
-     "title": "커피빈, ‘커피서울’로 상호 바꾼다…멤버십·쿠폰 그대로",
-     "url": "https://www.donga.com/news/Economy/article/all/20261208/135165302/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "‘콩다방’ 이젠 안녕…커피빈 이름 ‘커피서울’로 바꿔, 계약 종료에 로고도 변경",
-     "url": "https://www.munhwa.com/article/11637253",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "수수료",
-   "traffic": "100+",
-   "when": "12월 08일 21:30",
-   "news": [
-    {
-     "title": "‘클릭 한 번으로’ 주문 간편해지고 플랫폼은 커졌지만…끝없는 자영업자의 비용 부담",
-     "url": "https://www.sedaily.com/article/20123208",
-     "source": "서울경제"
-    },
-    {
-     "title": "\"일회성 지원금 원치 않는다\" 불어나는 빚에 자영업자들 국회서 기자회견(동영상)",
-     "url": "http://www.4ihjnews.com/default/index_view_page.php?idx=44310",
-     "source": "www.4ihjnews.com"
-    }
-   ]
-  },
-  {
-   "kw": "종합병원",
-   "traffic": "500+",
-   "when": "12월 08일 21:10",
-   "news": [
-    {
-     "title": "[단독] 제6기 상급종합병원 지정평가 결과 병원별 통보…의료계 촉각",
-     "url": "https://www.whosaeng.com/175997",
-     "source": "후생신보"
-    },
-    {
-     "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943468",
-     "source": "데일리메디"
+     "title": "'대반전' 김민재 드디어 희소식...'방출 후보→주전 경쟁' 바이에른 뮌헨과 재계약 청신호! '1티어 기자+獨 매체' 컨펌, \"새해에 미래 논의\"",
+     "url": "https://mydaily.co.kr/page/view/2026120510460942818",
+     "source": "마이데일리"
     }
    ]
   }
