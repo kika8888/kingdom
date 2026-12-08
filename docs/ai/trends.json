@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-08 23:23",
+ "updated": "2026-12-09 00:23",
  "items": [
   {
-   "kw": "로키",
+   "kw": "장현성",
+   "traffic": "200+",
+   "when": "12월 08일 23:10",
+   "news": [
+    {
+     "title": "[선공개] “왜 나한테는 안 보여줘” 장현성, ‘아내’ 양희정×‘아들’ 장준우끼리 꽁냥대는 모습에 느끼는 소외감↘",
+     "url": "http://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC484577342?div=live_end",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "양희정 \"♥장현성, 남의 집 아저씨\"…소파에서 자는 이유",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6380256",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "공무원시험",
    "traffic": "100+",
+   "when": "12월 08일 23:00",
+   "news": [
+    {
+     "title": "서울시 7급 시험 고득점자 16배 증가…“AI 부정행위 전수점검 필요”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732835",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "공공기관 채용시험 때 응시자 전원 금속탐지기 검사",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977471&pWise=sub&pWiseSub=R5",
+     "source": "정책브리핑"
+    }
+   ]
+  },
+  {
+   "kw": "기내식",
+   "traffic": "200+",
+   "when": "12월 08일 23:00",
+   "news": [
+    {
+     "title": "[단독] 통합 앞둔 대한항공·아시아나 ‘기내식 대란’…주말 지연율 60% 육박",
+     "url": "https://www.hani.co.kr/arti/economy/marketing/1291117.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "“기내식 안먹은 승객 몰래 적어라”…착륙하자 150명이 덮쳤다",
+     "url": "https://www.mk.co.kr/news/society/12228892",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "로키",
+   "traffic": "200+",
    "when": "12월 08일 22:10",
    "news": [
     {
@@ -36,36 +87,19 @@
    ]
   },
   {
-   "kw": "기아 타스만",
-   "traffic": "2000+",
-   "when": "12월 08일 21:50",
-   "news": [
-    {
-     "title": "어, 자주포는 어디 갔지?... 드론·우주 무기가 뜬다",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/08/RRSMQQONEZDSZPQTWALGW5WN7I/",
-     "source": "조선일보"
-    },
-    {
-     "title": "군용 타스만에 레이저 장갑차⋯ 사람 없는 전쟁터 연 ‘K 방산’",
-     "url": "https://www.viva100.com/article/20261208501299",
-     "source": "브릿지경제"
-    }
-   ]
-  },
-  {
    "kw": "조창조",
    "traffic": "200+",
    "when": "12월 08일 21:50",
    "news": [
     {
-     "title": "조직폭력계 인사 조창조씨 대구서 사망···경찰, 빈소에 형사 투입",
+     "title": "‘주먹계 큰형님’ 조창조씨 대구서 사망···경찰, 빈소에 형사 3~4개팀 투입",
      "url": "https://www.khan.co.kr/article/202612081942001",
      "source": "경향신문"
     },
     {
-     "title": "'맨손 싸움꾼' 조창조 사망…전국 조폭 집결 우려에 경찰 투입",
-     "url": "https://www.mt.co.kr/society/2026/12/08/2026120822163746446",
-     "source": "머니투데이"
+     "title": "조폭계 '큰형님' 조창조 88세로 사망…경찰, 빈소에 형사 투입",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60554",
+     "source": "주간조선"
     }
    ]
   },
@@ -75,14 +109,14 @@
    "when": "12월 08일 21:30",
    "news": [
     {
-     "title": "커피빈, ‘커피서울’로 상호 바꾼다…멤버십·쿠폰 그대로",
-     "url": "https://www.donga.com/news/Economy/article/all/20261208/135165302/1",
-     "source": "동아일보"
+     "title": "‘콩다방’ 이젠 안녕…커피빈 이름 ‘커피서울’로 바꿔, 계약 종료에 로고도 변경",
+     "url": "https://www.munhwa.com/article/11637253",
+     "source": "문화일보"
     },
     {
-     "title": "‘콩다방’ 역사속으로…커피빈 ‘커피서울’로 바뀐다",
-     "url": "https://weekly.khan.co.kr/article/202612082248001",
-     "source": "주간경향"
+     "title": "커피빈, '커피서울'로 매장 상호 변경…로고 사용 계약 종료",
+     "url": "https://www.yna.co.kr/view/AKR20261208185500030",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -92,31 +126,31 @@
    "when": "12월 08일 21:30",
    "news": [
     {
-     "title": "배달비 아끼려 포장했는데…'이중 가격'에 또 눈속임?",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881892&plink=RSSLINK&cooper=RSSREADER",
-     "source": "SBS 뉴스"
+     "title": "토지대장·지적도 한 장으로 통합…지적통합증명부 내년 3월 발급",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375808",
+     "source": "전기신문"
     },
     {
-     "title": "‘클릭 한 번으로’ 주문 간편해지고 플랫폼은 커졌지만…끝없는 자영업자의 비용 부담",
-     "url": "https://www.sedaily.com/article/20123208",
-     "source": "서울경제"
+     "title": "지적도·토지대장 한 장으로 통합…수수료 500원으로 인하",
+     "url": "https://www.yna.co.kr/view/AKR20261208064400003",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "종합병원",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 08일 21:10",
    "news": [
     {
-     "title": "힘찬병원, ‘2026 마코 써밋’서 로봇 인공관절수술 경험 공유",
-     "url": "https://www.etoday.co.kr/news/view/2658199",
-     "source": "이투데이"
+     "title": "[단독] 제6기 상급종합병원 지정평가 결과 병원별 통보…의료계 촉각",
+     "url": "https://www.whosaeng.com/175997",
+     "source": "후생신보"
     },
     {
-     "title": "인천힘찬종합병원, 마코 써밋서 로봇 무릎 재수술 임상 공유",
-     "url": "https://www.newsis.com/view/NISX20261208_0003899636",
-     "source": "뉴시스"
+     "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943468",
+     "source": "데일리메디"
     }
    ]
   },
@@ -131,43 +165,9 @@
      "source": "氣象應用推廣基金會"
     },
     {
-     "title": "天氣》變天了！明起降溫連雨4天 下周冷空氣探1字頭",
-     "url": "https://tw.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E8%AE%8A%E5%A4%A9%E4%BA%86-%E6%98%8E%E8%B5%B7%E9%99%8D%E6%BA%AB%E9%80%A3%E9%9B%A84%E5%A4%A9-%E4%B8%8B%E5%91%A8%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%8E%A21%E5%AD%97%E9%A0%AD-130017209.html",
-     "source": "Yahoo新聞"
-    }
-   ]
-  },
-  {
-   "kw": "영덕군",
-   "traffic": "200+",
-   "when": "12월 08일 20:50",
-   "news": [
-    {
-     "title": "\"평생 없던 일\" 겨울 폭우가 ‘물 먹은 눈’으로…최대 30cm 비상",
-     "url": "https://news.jtbc.co.kr/article/NB12331951",
-     "source": "JTBC"
-    },
-    {
-     "title": "때 아닌 겨울 폭우에 붕괴 우려·범람…주민들 불안",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733411",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김용대",
-   "traffic": "100+",
-   "when": "12월 08일 20:50",
-   "news": [
-    {
-     "title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900132",
-     "source": "뉴시스"
+     "title": "寒流要來了嗎？今天天氣12/8午後變天，北台灣雨下到週六、下週低溫探16度",
+     "url": "https://www.elle.com/tw/life/hot-news/g74636095/taiwan-weather-1208/",
+     "source": "ELLE"
     }
    ]
   }
