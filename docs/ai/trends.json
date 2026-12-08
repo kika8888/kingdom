@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-08 16:23",
+ "updated": "2026-12-08 16:36",
  "items": [
-  {
-   "kw": "정년",
-   "traffic": "5000+",
-   "when": "12월 08일 15:00",
-   "news": [
-    {
-     "title": "[태평로] 정년 연장, ’13년 전 실수' 되풀이하나",
-     "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/07/3HMCVYQ6NJHMBK5NT62LOHQ4BE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "정년 65세 추진, 용인 50대 후반 일자리 방향은",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292391",
-     "source": "OhmyNews"
-    }
-   ]
-  },
   {
    "kw": "개인택시",
    "traffic": "2000+",
@@ -36,6 +19,23 @@
    ]
   },
   {
+   "kw": "정년",
+   "traffic": "5000+",
+   "when": "12월 08일 15:00",
+   "news": [
+    {
+     "title": "[태평로] 정년 연장, ’13년 전 실수' 되풀이하나",
+     "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/07/3HMCVYQ6NJHMBK5NT62LOHQ4BE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "정년 65세 추진, 용인 50대 후반 일자리 방향은",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292391",
+     "source": "OhmyNews"
+    }
+   ]
+  },
+  {
    "kw": "파산",
    "traffic": "500+",
    "when": "12월 08일 14:50",
@@ -46,9 +46,9 @@
      "source": "동아일보"
     },
     {
-     "title": "이 대통령 \"일가족 죽음 선택할 정도 빚이면 면책·파산 정리하는 게 맞아\"",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900197",
-     "source": "뉴시스"
+     "title": "李대통령 \"감당 못 할 빚은 파산 정리\"…전국 금융복지 조직 검토 지시",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448528",
+     "source": "연합인포맥스"
     }
    ]
   },
@@ -109,13 +109,13 @@
    "when": "12월 08일 14:30",
    "news": [
     {
-     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
-     "url": "https://zdnet.co.kr/view/?no=20261207223542",
-     "source": "지디넷코리아"
+     "title": "보험사 경영공시 대폭 강화…금리위험, 주가민감도 공시해야",
+     "url": "https://www.yna.co.kr/view/AKR20261208066700002",
+     "source": "연합뉴스"
     },
     {
-     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
-     "url": "https://www.mt.co.kr/world/2026/12/08/2026120810504024889",
+     "title": "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다",
+     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120810452139525",
      "source": "머니투데이"
     }
    ]
@@ -126,14 +126,14 @@
    "when": "12월 08일 14:30",
    "news": [
     {
-     "title": "전차·자주포에 대드론 방패 씌운다…신흥테크 ‘쉴드론’",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/08/JYZBQPHVFRFEFCXKFQB4QENTSE/",
-     "source": "조선일보"
+     "title": "‘아시아 최대’ 지상방산 전시회 K-DEX 개막…45개국·581개사 참가",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732976",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
-     "url": "https://www.mt.co.kr/industry/2026/12/08/2026120814275292189",
-     "source": "머니투데이"
+     "title": "[포토] 자폭드론에 로봇개까지…국제지상군방위산업전 개막",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1291048.html",
+     "source": "한겨레"
     }
    ]
   },
@@ -145,7 +145,7 @@
   },
   {
    "kw": "소유진",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 08일 14:20",
    "news": [
     {
