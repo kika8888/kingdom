@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-08 15:23",
+ "updated": "2026-12-08 16:23",
  "items": [
+  {
+   "kw": "정년",
+   "traffic": "5000+",
+   "when": "12월 08일 15:00",
+   "news": [
+    {
+     "title": "[태평로] 정년 연장, ’13년 전 실수' 되풀이하나",
+     "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/07/3HMCVYQ6NJHMBK5NT62LOHQ4BE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "정년 65세 추진, 용인 50대 후반 일자리 방향은",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292391",
+     "source": "OhmyNews"
+    }
+   ]
+  },
+  {
+   "kw": "개인택시",
+   "traffic": "2000+",
+   "when": "12월 08일 15:00",
+   "news": [
+    {
+     "title": "법인택시 6개월 이상이면 ‘개인택시 면허’ 양수교육 없이 받는다",
+     "url": "https://www.hani.co.kr/arti/politics/assembly/1290999.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "개인택시면허 양수 교육장 추가…온라인·주말 교육도 신설",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900001",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "파산",
+   "traffic": "500+",
+   "when": "12월 08일 14:50",
+   "news": [
+    {
+     "title": "“빚 때문에 괴로워했다고”…李, 제주 일가족 사망에 울컥",
+     "url": "https://www.donga.com/news/Politics/article/all/20261208/135161164/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "이 대통령 \"일가족 죽음 선택할 정도 빚이면 면책·파산 정리하는 게 맞아\"",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900197",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "수익률",
+   "traffic": "200+",
+   "when": "12월 08일 14:50",
+   "news": [
+    {
+     "title": "서동주“-50% 넘어” 존리“50%세일 뭐가 문제?”",
+     "url": "https://www.munhwa.com/article/11637004",
+     "source": "문화일보"
+    },
+    {
+     "title": "\"하이닉스 -50% 물렸어요\" 한탄에…개미 스승 \"뭐가 문제냐, 50% 세일인데\"",
+     "url": "https://view.asiae.co.kr/article/2026120808105602168",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "수갑",
+   "traffic": "100+",
+   "when": "12월 08일 14:50",
+   "news": [
+    {
+     "title": "\"범죄자 취급도 모자라 이젠 수갑까지\"…사장님들 '분노 폭발'",
+     "url": "https://www.hankyung.com/article/202612085869i",
+     "source": "한국경제"
+    },
+    {
+     "title": "‘경기도 노동감독 첫발’…추미애 지사, 산업현장 실태 점검",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733082",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "판결",
+   "traffic": "1000+",
+   "when": "12월 08일 14:30",
+   "news": [
+    {
+     "title": "대법원 한덕수 판결 따라 하급심도 내란 무죄 판결",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292388",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "'내란' 특검, '헌법재판관 미임명' 한덕수 1심 징역 3년에 항소",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871453_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "주가",
+   "traffic": "20000+",
+   "when": "12월 08일 14:30",
+   "news": [
+    {
+     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
+     "url": "https://zdnet.co.kr/view/?no=20261207223542",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
+     "url": "https://www.mt.co.kr/world/2026/12/08/2026120810504024889",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "천무 다연장로켓",
+   "traffic": "200+",
+   "when": "12월 08일 14:30",
+   "news": [
+    {
+     "title": "전차·자주포에 대드론 방패 씌운다…신흥테크 ‘쉴드론’",
+     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/08/JYZBQPHVFRFEFCXKFQB4QENTSE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
+     "url": "https://www.mt.co.kr/industry/2026/12/08/2026120814275292189",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "kbs",
+   "traffic": "200+",
+   "when": "12월 08일 14:30",
+   "news": []
+  },
   {
    "kw": "소유진",
    "traffic": "200+",
@@ -15,159 +157,6 @@
      "title": "'백종원♥' 소유진, 레미콘에 깔린 교통사고 고백..\"창문 깨고 나와\"[핫피플]",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/ME2GCNZQG42TQMLCHA3TAZRVGU/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 경찰청",
-   "traffic": "200+",
-   "when": "12월 08일 14:10",
-   "news": [
-    {
-     "title": "美 인디애나주서도 '한국 운전면허' 인정…기능시험 면제",
-     "url": "https://www.mt.co.kr/society/2026/12/08/2026120808004677427",
-     "source": "머니투데이"
-    },
-    {
-     "title": "한국 운전면허 있으면 美 인디애나주서 실기시험 없이 면허 발급",
-     "url": "https://www.news1.kr/society/incident-accident/6379170",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "뉴진스",
-   "traffic": "2000+",
-   "when": "12월 08일 14:00",
-   "news": [
-    {
-     "title": "뉴진스, ‘해린·혜인’만 남아…민지는 연기·하니는 솔로",
-     "url": "https://www.donga.com/news/Society/article/all/20261208/135161926/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "뉴진스, 멤버들 활동 재개 시동…어도어와 음악·연기 등 새 도전(종합)",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900311",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "나는 solo 16 기",
-   "traffic": "2000+",
-   "when": "12월 08일 14:00",
-   "news": [
-    {
-     "title": "“사망 원인 추측 삼가달라”…‘나는 솔로’ 16기 영자, 전남편 부고 전해",
-     "url": "https://www.mk.co.kr/news/hot-issues/12227725",
-     "source": "매일경제"
-    },
-    {
-     "title": "'나솔' 16기 영자, 전남편 부고 전해…\"사망 원인 추측 삼가길\"",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898744",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "nhn",
-   "traffic": "200+",
-   "when": "12월 08일 14:00",
-   "news": [
-    {
-     "title": "(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
-     "url": "https://en.yna.co.kr/view/AEN20261208005352320",
-     "source": "Yonhap News Agency"
-    },
-    {
-     "title": "NHN PAYCO Suffers Data Leak Affecting 5.7 Million Individual Members, Including Account Numbers and Resident Registration Numbers",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882862",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "한국과학영재학교",
-   "traffic": "100+",
-   "when": "12월 08일 14:00",
-   "news": [
-    {
-     "title": "기말고사 앞두고 학교 서버 해킹한 영재학교 학생…시험 문항 바꿔 예정대로",
-     "url": "https://news.jtbc.co.kr/article/NB12331840",
-     "source": "JTBC"
-    },
-    {
-     "title": "기말고사 앞두고 영재학교 학생 교내서버 해킹…시험은 예정대로",
-     "url": "https://www.yna.co.kr/view/AKR20261207152500017",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "페이코",
-   "traffic": "1000+",
-   "when": "12월 08일 13:50",
-   "news": [
-    {
-     "title": "[속보] NHN페이코서 고객 570만 명 정보 유출‥\"생년월일, 암호화된 계좌번호 등 포함\"",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6871800_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612081357213KZ",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "임찬규",
-   "traffic": "500+",
-   "when": "12월 08일 13:50",
-   "news": [
-    {
-     "title": "'내가 베테랑 특급 박찬호'",
-     "url": "https://www.yna.co.kr/view/PYH20261206067300013",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘타자 곽빈·투수 강백호’ 색다른 볼거리 선사한 더 제너레이션 매치",
-     "url": "https://www.donga.com/news/Sports/article/all/20261206/135152560/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "서울 경전철 위례신사선",
-   "traffic": "2000+",
-   "when": "12월 08일 13:50",
-   "news": [
-    {
-     "title": "GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네'",
-     "url": "https://www.hankyung.com/article/2026120747881",
-     "source": "한국경제"
-    },
-    {
-     "title": "금천구, GTX-D 국가철도계획 반영에 \"광역교통 개선 기대\"",
-     "url": "https://www.yna.co.kr/view/AKR20261208108100004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "블리즈컨",
-   "traffic": "200+",
-   "when": "12월 08일 13:30",
-   "news": [
-    {
-     "title": "2026년 돌아보기: 멋진 한 해를 만들어 주셔서 감사합니다 — 블리자드 인사이드 — 블리자드 소식",
-     "url": "https://news.blizzard.com/ko-kr/article/24315747/2026",
-     "source": "Blizzard News"
-    },
-    {
-     "title": "블리자드, 2028년 11월 '블리즈컨'…내년 상반기엔 쇼케이스",
-     "url": "https://www.yna.co.kr/view/AKR20261208059600017",
-     "source": "연합뉴스"
     }
    ]
   }
