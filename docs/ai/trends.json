@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-08 19:23",
+ "updated": "2026-12-08 20:23",
  "items": [
+  {
+   "kw": "현대위아",
+   "traffic": "1000+",
+   "when": "12월 08일 19:20",
+   "news": [
+    {
+     "title": "현대위아, 글로벌 기후변화 대응평가 3년 연속 최고 등급",
+     "url": "https://www.mt.co.kr/industry/2026/12/08/2026120817225460676",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[바이오스냅] GC녹십자, 글로벌 ESG 평가서 성과",
+     "url": "https://www.yna.co.kr/view/AKR20261208081700017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "회사",
+   "traffic": "200+",
+   "when": "12월 08일 19:20",
+   "news": [
+    {
+     "title": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
+     "url": "https://www.yna.co.kr/view/AKR20261208177000004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대법 전합, 사기업 징계 때도 변호사 동석 인정할까…공개변론서 공방",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900929",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "김용림",
+   "traffic": "100+",
+   "when": "12월 08일 19:10",
+   "news": [
+    {
+     "title": "김용림, 남편 故 남일우 빈자리에 '눈물'…\"너무 이상하더라\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120811084537238",
+     "source": "머니투데이"
+    },
+    {
+     "title": "김용림, 故남일우 앉았던 벤치 보고 눈물 \"다시는 한강 못 나가\"",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900392",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "안양 정관장 대 울산 현대모비스",
+   "traffic": "500+",
+   "when": "12월 08일 19:00",
+   "news": [
+    {
+     "title": "[AI프리뷰] 8일 KBL 안양 정관장-현대모비스전, 대체 외국인 스펠맨 계약 연장 변수",
+     "url": "https://www.newspim.com/news/view/20261207001166",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "이우석 '3G 연속' 한 자릿수 득점, 양동근 감독 \"본인이 더 여유 찾아야\"...현대모비스 선수단에 던진 강력한 메시지! \"코트에서 착하면 안 돼\" [MD안양]",
+     "url": "https://www.mydaily.co.kr/page/view/2026120818425492543",
+     "source": "마이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "루이바오",
+   "traffic": "200+",
+   "when": "12월 08일 18:50",
+   "news": [
+    {
+     "title": "\"루이·후이바오와 뜨거운 안녕\" 에버랜드, 15일 쌍둥이 판다 환송식",
+     "url": "https://www.newsis.com/view/NISX20261208_0003899801",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘푸바오 동생’ 쌍둥이 판다 중국으로 떠난다...15일 에버랜드서 환송식",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/08/CXGHO6HGPRBGJCWC3LCUAVESTI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "현대카드",
+   "traffic": "200+",
+   "when": "12월 08일 18:50",
+   "news": [
+    {
+     "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871872_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "현대카드 해킹 사고 발생…가맹점주 80만명 개인정보 노출 의심",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=850857",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "계약 결혼",
+   "traffic": "2000+",
+   "when": "12월 08일 18:40",
+   "news": [
+    {
+     "title": "'계약결혼' 국화, 영수와 현커 불발…\"추가 촬영도 거절\" 왜",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810280233359",
+     "source": "머니투데이"
+    },
+    {
+     "title": "최정현♥정민현, 실제 결혼하나…내년 4월 언급 (계약결혼)",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135160116/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "한강버스",
+   "traffic": "200+",
+   "when": "12월 08일 18:40",
+   "news": [
+    {
+     "title": "권익위, '한강버스 의혹' 수사기관 송부‥\"송금내역 등 확인\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6871758_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한강버스 뇌물수수 혐의·오세훈 시장 수사의뢰 중단 의혹, 수사 받는다···권익위, 공수처·경찰 송부",
+     "url": "https://www.khan.co.kr/article/202612081511001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "박성한",
    "traffic": "200+",
@@ -8,13 +144,13 @@
    "news": [
     {
      "title": "유격수 부문 골든글러브 수상한 박성한",
-     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560840",
+     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560841",
      "source": "뉴시스"
     },
     {
-     "title": "'국가대표 유격수 김주원 꺾었다' 박성한, 데뷔 10년 만에 첫 GG 수상 \"내 가치 인정해주신 분들께 감사해\" [GG]",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/08/GMYTKNJWG43DEZTFMFQWMYRSG4/",
-     "source": "조선일보"
+     "title": "KT 힐리어드·SSG 구자욱 ‘황금장갑’…박성한은 구단 첫 유격수 골든글러브",
+     "url": "https://www.kyeonggi.com/article/20261208580605",
+     "source": "경기일보"
     }
    ]
   },
@@ -32,142 +168,6 @@
      "title": "'4월의 신부' 솔비, 웨딩드레스 첫 공개",
      "url": "https://www.newsis.com/view/NISX20261208_0003899970",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "미스터 트롯 4",
-   "traffic": "2000+",
-   "when": "12월 08일 17:30",
-   "news": [
-    {
-     "title": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
-     "url": "https://www.yna.co.kr/view/AKR20261207065800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘미스터트롯4’, 6년 만에 돌아온 조영수…제2의 임영웅 발굴할까",
-     "url": "https://sports.donga.com/ent/article/all/20261208/135159778/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "ott 서비스",
-   "traffic": "2000+",
-   "when": "12월 08일 17:20",
-   "news": [
-    {
-     "title": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
-     "url": "https://www.hankyung.com/article/202612086208g",
-     "source": "한국경제"
-    },
-    {
-     "title": "[샷!] \"지피티야, 이거 맞아?\"…자신보다 AI를 더 믿는 사람들",
-     "url": "https://www.yna.co.kr/view/AKR20261201120800505",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "분양가 상한제",
-   "traffic": "100+",
-   "when": "12월 08일 17:20",
-   "news": [
-    {
-     "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
-     "url": "https://www.mk.co.kr/news/realestate/12228793",
-     "source": "매일경제"
-    },
-    {
-     "title": "“서초 새 아파트가 마포보다 싸다” 분양가상한제가 뒤집은 서울 분양가 지도 [부동산360]",
-     "url": "https://biz.heraldcorp.com/article/10962061",
-     "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "세무냥이",
-   "traffic": "200+",
-   "when": "12월 08일 17:00",
-   "news": [
-    {
-     "title": "[속보] 국세청, 부정행위 자수한 세무사 수석 합격 취소‥추가 합격자는 없어",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6871843_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘수석 합격’ 세무냥이, 결국 합격 취소…5년간 시험 못 본다",
-     "url": "https://news.jtbc.co.kr/article/NB12331941",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "이기혁",
-   "traffic": "2000+",
-   "when": "12월 08일 16:40",
-   "news": [
-    {
-     "title": "\"군대 안 간다\" 이기혁 또 사과했는데...이미 불붙은 병역특례 폐지론",
-     "url": "https://www.mt.co.kr/society/2026/12/08/2026120810362741346",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[단독] '군 면제' 외친 이기혁, 병역특례 서류 제출",
-     "url": "https://m.news.nate.com/view/20261208n14273",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "삼성증권",
-   "traffic": "1000+",
-   "when": "12월 08일 16:40",
-   "news": [
-    {
-     "title": "한국예탁결제원 증권대행 홈페이지 해킹‥\"개인 주주 주소 유출 정황\"",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6871855_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "증권사 이어 한국예탁결제원도... 배당금·상속 조회 창구 타깃",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147860",
-     "source": "보안뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "bank",
-   "traffic": "200+",
-   "when": "12월 08일 16:40",
-   "news": [
-    {
-     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-     "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "VIDEO: How will the housing market respond to interest rates staying at an 18-year high?",
-     "url": "https://www.abc.net.au/news/2026-12-08/how-will-housing-market-respond-to-interest-rates-staying-hold/107477276",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    }
-   ]
-  },
-  {
-   "kw": "이재강",
-   "traffic": "200+",
-   "when": "12월 08일 16:40",
-   "news": [
-    {
-     "title": "\"탄핵? 정신 차리세요\" 이기인 벌컥‥\"당신이나 차려 이 사람아!\" [현장영상]",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6871863_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "'단식 8일째' 이기인 \"보수 야권, 사법부 독립 연대 빅텐트 만들자\"",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612072304421304",
-     "source": "YTN"
     }
    ]
   }
