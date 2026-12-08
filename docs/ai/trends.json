@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-08 10:23",
+ "updated": "2026-12-08 11:23",
  "items": [
   {
-   "kw": "비(rain)",
+   "kw": "용리단길",
+   "traffic": "100+",
+   "when": "12월 08일 10:20",
+   "news": [
+    {
+     "title": "신민아, 2018년 55억에 산 용리단길 땅…2~3배 올라",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898838",
+     "source": "뉴시스"
+    },
+    {
+     "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
+     "url": "https://www.etnews.com/20261207000204",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "흑백요리사3",
+   "traffic": "200+",
+   "when": "12월 08일 10:00",
+   "news": [
+    {
+     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261208070900005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’흑백요리사3’ 내년 1월 5일 공개…식당 간 대결",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208105006WRg",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "대장-홍대선",
+   "traffic": "200+",
+   "when": "12월 08일 10:00",
+   "news": [
+    {
+     "title": "꼬이는 대장홍대선 계양 연장 노선 결정",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338795",
+     "source": "인천일보"
+    },
+    {
+     "title": "인천 계양구, 대장홍대선 계양·청라 연장 국가철도망 반영 재촉구",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724761",
+     "source": "뉴스타운"
+    }
+   ]
+  },
+  {
+   "kw": "초과근무",
+   "traffic": "200+",
+   "when": "12월 08일 09:40",
+   "news": [
+    {
+     "title": "초과근무 허위 작성해 수당 최대 600만원 ‘꿀꺽’…중·고교 교직원 10명 송치",
+     "url": "https://www.donga.com/news/Society/article/all/20261208/135159546/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "초과근무수당 부정 수령한 중학교 교직원 10명 송치",
+     "url": "https://www.yna.co.kr/view/AKR20261207150600054",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "뉴올리언스 대 골든 스테이트",
+   "traffic": "2000+",
+   "when": "12월 08일 09:30",
+   "news": [
+    {
+     "title": "Seattle Kraken hold off Stars for 4-3 win",
+     "url": "https://komonews.com/sports/sports-content/kraken-score-4-goals-early-and-hold-off-stars-4-3-national-hockey-league-nhl-climate-pledge-arena-joey-daccord-jagger-firkus-casey-desmith-nikke-kokko",
+     "source": "KOMO"
+    },
+    {
+     "title": "Eberle, Montour each has goal to help Kraken hold off Stars",
+     "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-3-2026",
+     "source": "NHL.com"
+    }
+   ]
+  },
+  {
+   "kw": "지성오",
    "traffic": "500+",
+   "when": "12월 08일 09:30",
+   "news": [
+    {
+     "title": "‘대전 여성 강도 살해범’은 32세 지성오…얼굴·이름 등 신상공개",
+     "url": "https://news.jtbc.co.kr/article/NB12331838",
+     "source": "JTBC"
+    },
+    {
+     "title": "대전도심서 30대 여성에 61만원 빼앗고 살해한 지성오, 신상 공개",
+     "url": "https://www.newsis.com/view/NISX20261208_0003899683",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "비(rain)",
+   "traffic": "1000+",
    "when": "12월 08일 09:20",
    "news": [
     {
@@ -24,31 +126,31 @@
    "when": "12월 08일 09:20",
    "news": [
     {
-     "title": "\"우린 백발의 인플루언서\" 인터넷 방송 뛰어든 5060",
-     "url": "https://www.chosun.com/national/national_general/2026/12/08/GPNKVHE2WRBPHABJ3HZC2HGWSU/",
-     "source": "조선일보"
+     "title": "[이 시각 세계] 아무리 먹어도 식스팩?‥들통난 먹방의 실체",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871695_37012.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "5000원 빌리려다 살해협박까지⋯‘범죄놀이터’ 디스코드",
-     "url": "https://www.kmib.co.kr/article/20261207501820",
-     "source": "국민일보"
+     "title": "'팔로워 270만' 먹방 인플루언서, 촬영 중 '먹뱉' 의혹…행인에 딱 걸렸다",
+     "url": "https://www.news1.kr/world/general-world/6378069",
+     "source": "뉴스1"
     }
    ]
   },
   {
    "kw": "기후변화",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 08일 09:20",
    "news": [
-    {
-     "title": "현대위아, CDP 기후변화 대응평가 3년 연속 A등급",
-     "url": "https://www.yna.co.kr/view/AKR20261208025300003",
-     "source": "연합뉴스"
-    },
     {
      "title": "GC녹십자, CDP 기후변화 'A등급'·에코바디스 '실버' 획득",
      "url": "https://www.etnews.com/20261208000063",
      "source": "전자신문"
+    },
+    {
+     "title": "현대위아, 탄소 감축 성과 인정받아…글로벌 기후변화 평가 3년 연속 최고 등급",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002910",
+     "source": "아시아투데이"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
      "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789",
      "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "손지해",
-   "traffic": "1000+",
-   "when": "12월 08일 09:10",
-   "news": [
-    {
-     "title": "프로농구 LG, SK 완파하고 단독 5위…'생일' 양준석 3점포 3방",
-     "url": "https://www.yna.co.kr/view/AKR20261207164000007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881886&plink=RSSLINK&cooper=GSTAND",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "노무라 증권",
-   "traffic": "1000+",
-   "when": "12월 08일 08:50",
-   "news": [
-    {
-     "title": "“67만전자·470만닉스 간다더니”…6개월 만에 말 바꾼 노무라",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04352566645676224&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "‘67만전자·470만닉스’ 목표 철회한 노무라…“59만전자·380만닉스 간다”",
-     "url": "https://stock.mk.co.kr/news/view/1212486",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "인공지능",
-   "traffic": "2000+",
-   "when": "12월 08일 08:50",
-   "news": [
-    {
-     "title": "금융업무 한곳서 관리…우리銀, 통합AI 거버넌스 가동",
-     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120809373295934",
-     "source": "머니투데이"
-    },
-    {
-     "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화",
-     "url": "https://www.yna.co.kr/view/AKR20261208055800002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "마이클세일러",
-   "traffic": "100+",
-   "when": "12월 08일 08:50",
-   "news": [
-    {
-     "title": "스트래티지, 비트코인 반등에도 보통주 희석 부담에 하락 전환",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01177526645676552",
-     "source": "마켓인"
-    },
-    {
-     "title": "Strategy Inc, MSTR 주식 3억1970만 달러 매각…비트코인·현금 보유 현황 공개",
-     "url": "https://kr.investing.com/news/sec-filings/article-93CH-2201457",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
-   "kw": "장례",
-   "traffic": "2000+",
-   "when": "12월 08일 08:30",
-   "news": [
-    {
-     "title": "아버지 무빈소 한다고? “日 무연고자 장례 방식 왜 따르나”",
-     "url": "https://www.joongang.co.kr/article/25485298",
-     "source": "중앙일보"
-    },
-    {
-     "title": "“어머니, 저승에 가둔 느낌” 영정사진 검은 띠 후회한 사연",
-     "url": "https://www.koreadaily.com/article/20261207001034014",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "나는 solo",
-   "traffic": "5000+",
-   "when": "12월 08일 08:10",
-   "news": [
-    {
-     "title": "‘나솔’ 34기 영철, 영자·옥순 사이 흔들리는 마음… 9일 최종 선택",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3455571",
-     "source": "천지일보"
-    },
-    {
-     "title": "34기 영철, 영자 애태우더니 옥순에 흔들렸다 (나는 솔로)",
-     "url": "https://sports.donga.com/ent/article/all/20261208/135160283/1",
-     "source": "스포츠동아"
     }
    ]
   }
