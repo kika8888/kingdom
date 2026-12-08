@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-09 00:23",
+ "updated": "2026-12-09 01:23",
  "items": [
+  {
+   "kw": "교통",
+   "traffic": "200+",
+   "when": "12월 08일 23:40",
+   "news": [
+    {
+     "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
+     "url": "https://www.hankyung.com/article/2026120874901",
+     "source": "한국경제"
+    },
+    {
+     "title": "2040년 광역철도 3000km로…대광위, 권역별 ‘60분 생활권’ 추진",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375819",
+     "source": "전기신문"
+    }
+   ]
+  },
   {
    "kw": "장현성",
    "traffic": "200+",
@@ -8,13 +25,30 @@
    "news": [
     {
      "title": "[선공개] “왜 나한테는 안 보여줘” 장현성, ‘아내’ 양희정×‘아들’ 장준우끼리 꽁냥대는 모습에 느끼는 소외감↘",
-     "url": "http://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC484577342?div=live_end",
+     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC484577342?div=live_end",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "양희정 \"♥장현성, 남의 집 아저씨\"…소파에서 자는 이유",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6380256",
+     "title": "장현성 아들 준우·준서, 명문대생 된 근황…\"인성 최고\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6380259",
      "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "기내식",
+   "traffic": "200+",
+   "when": "12월 08일 23:00",
+   "news": [
+    {
+     "title": "“기내식 안먹은 승객 몰래 적어라”…착륙하자 150명이 덮쳤다",
+     "url": "https://www.mk.co.kr/news/society/12228892",
+     "source": "매일경제"
+    },
+    {
+     "title": "“기내식 안 먹는 승객 명단 작성하라”…에어프랑스의 수상한 지시, 왜?",
+     "url": "https://lady.khan.co.kr/issue/article/202612081425001",
+     "source": "레이디경향"
     }
    ]
   },
@@ -32,23 +66,6 @@
      "title": "공공기관 채용시험 때 응시자 전원 금속탐지기 검사",
      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977471&pWise=sub&pWiseSub=R5",
      "source": "정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "기내식",
-   "traffic": "200+",
-   "when": "12월 08일 23:00",
-   "news": [
-    {
-     "title": "[단독] 통합 앞둔 대한항공·아시아나 ‘기내식 대란’…주말 지연율 60% 육박",
-     "url": "https://www.hani.co.kr/arti/economy/marketing/1291117.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "“기내식 안먹은 승객 몰래 적어라”…착륙하자 150명이 덮쳤다",
-     "url": "https://www.mk.co.kr/news/society/12228892",
-     "source": "매일경제"
     }
    ]
   },
@@ -97,9 +114,9 @@
      "source": "경향신문"
     },
     {
-     "title": "조폭계 '큰형님' 조창조 88세로 사망…경찰, 빈소에 형사 투입",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60554",
-     "source": "주간조선"
+     "title": "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로",
+     "url": "https://www.donga.com/news/Society/article/all/20261208/135165149/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -109,14 +126,14 @@
    "when": "12월 08일 21:30",
    "news": [
     {
+     "title": "커피빈, ‘커피서울’로 상호 바꾼다…멤버십·쿠폰 그대로",
+     "url": "https://www.donga.com/news/Economy/article/all/20261208/135165302/1",
+     "source": "동아일보"
+    },
+    {
      "title": "‘콩다방’ 이젠 안녕…커피빈 이름 ‘커피서울’로 바꿔, 계약 종료에 로고도 변경",
      "url": "https://www.munhwa.com/article/11637253",
      "source": "문화일보"
-    },
-    {
-     "title": "커피빈, '커피서울'로 매장 상호 변경…로고 사용 계약 종료",
-     "url": "https://www.yna.co.kr/view/AKR20261208185500030",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -126,14 +143,14 @@
    "when": "12월 08일 21:30",
    "news": [
     {
-     "title": "토지대장·지적도 한 장으로 통합…지적통합증명부 내년 3월 발급",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375808",
-     "source": "전기신문"
+     "title": "‘클릭 한 번으로’ 주문 간편해지고 플랫폼은 커졌지만…끝없는 자영업자의 비용 부담",
+     "url": "https://www.sedaily.com/article/20123208",
+     "source": "서울경제"
     },
     {
-     "title": "지적도·토지대장 한 장으로 통합…수수료 500원으로 인하",
-     "url": "https://www.yna.co.kr/view/AKR20261208064400003",
-     "source": "연합뉴스"
+     "title": "\"일회성 지원금 원치 않는다\" 불어나는 빚에 자영업자들 국회서 기자회견(동영상)",
+     "url": "http://www.4ihjnews.com/default/index_view_page.php?idx=44310",
+     "source": "www.4ihjnews.com"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
      "url": "https://dailymedi.com/news/news_view.php?wr_id=943468",
      "source": "데일리메디"
-    }
-   ]
-  },
-  {
-   "kw": "明天的天氣",
-   "traffic": "100+",
-   "when": "12월 08일 21:00",
-   "news": [
-    {
-     "title": "今北臺略轉變明至週六北轉濕涼",
-     "url": "http://www.metapp.org.tw/pages/post-916ec2eb501488c7b2d8.html",
-     "source": "氣象應用推廣基金會"
-    },
-    {
-     "title": "寒流要來了嗎？今天天氣12/8午後變天，北台灣雨下到週六、下週低溫探16度",
-     "url": "https://www.elle.com/tw/life/hot-news/g74636095/taiwan-weather-1208/",
-     "source": "ELLE"
     }
    ]
   }
