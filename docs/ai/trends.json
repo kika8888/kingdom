@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-09 02:23",
+ "updated": "2026-12-09 03:23",
  "items": [
+  {
+   "kw": "fomc",
+   "traffic": "100+",
+   "when": "12월 09일 01:40",
+   "news": [
+    {
+     "title": "今週のFOMCは新たな強気材料に、年末にかけ相場上昇へ－モルガンS",
+     "url": "https://www.bloomberg.com/jp/news/articles/2026-12-07/TPO5DCT9NJLS00",
+     "source": "Bloomberg"
+    },
+    {
+     "title": "FRB利上げ観測で揺れる米国株、節税売りなど4つの視点で12月の「割安株20銘柄」を探る",
+     "url": "https://forbesjapan.com/articles/detail/107046",
+     "source": "Forbes JAPAN"
+    }
+   ]
+  },
   {
    "kw": "닥터둠",
    "traffic": "100+",
@@ -24,13 +41,13 @@
    "when": "12월 09일 00:40",
    "news": [
     {
-     "title": "How to Watch Al Gharafa vs. Al Nassr Online for Free? Start Time, Live Streaming & TV Channels in USA and Other Countries",
-     "url": "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
-     "source": "Athlon Sports"
+     "title": "MD6: Al Gharafa SC (QAT) 1-3 Al Nassr Club (KSA)",
+     "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa",
+     "source": "The AFC"
     },
     {
      "title": "Video: Ronaldo misses bizarre chance with the goal empty in Al-Nassr's clash with Al-Gharafa",
-     "url": "https://www.goal.com/en-in/news/video-ronaldo-misses-bizarre-chance-with-the-goal-empty-in-al-nassr-s-clash-with-al-gharafa/bltf34f78379baec10d",
+     "url": "https://www.goal.com/en-za/news/video-ronaldo-misses-bizarre-chance-with-the-goal-empty-in-al-nassr-s-clash-with-al-gharafa/bltf34f78379baec10d",
      "source": "Goal.com"
     }
    ]
@@ -41,14 +58,14 @@
    "when": "12월 08일 23:40",
    "news": [
     {
-     "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
-     "url": "https://www.hankyung.com/article/2026120874901",
-     "source": "한국경제"
-    },
-    {
      "title": "2040년 광역철도 3000km로…대광위, 권역별 ‘60분 생활권’ 추진",
      "url": "https://www.electimes.com/news/articleView.html?idxno=375819",
      "source": "전기신문"
+    },
+    {
+     "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
+     "url": "https://www.hankyung.com/article/2026120874901",
+     "source": "한국경제"
     }
    ]
   },
@@ -104,23 +121,6 @@
    ]
   },
   {
-   "kw": "김용빈",
-   "traffic": "5000+",
-   "when": "12월 08일 22:30",
-   "news": [
-    {
-     "title": "\"AI엔 없는 무대 위 절실함… 올♥의 감동 돌려드릴게요\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/08/DM4AW4DQAVASVOGBJPAIUG7QM4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
-     "url": "https://www.yna.co.kr/view/AKR20261207065800005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
    "kw": "핫픽스",
    "traffic": "200+",
    "when": "12월 08일 22:30",
@@ -131,9 +131,9 @@
      "source": "Polygon.com"
     },
     {
-     "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-     "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-     "source": "PC Gamer"
+     "title": "December 4 and 7 Class Tuning Brings Changes to Six Classes for World of Warcraft: Forever",
+     "url": "https://maxroll.gg/wow-forever/news/december-4-and-7-class-tuning-brings-changes-to-six-classes",
+     "source": "Maxroll"
     }
    ]
   },
@@ -143,14 +143,14 @@
    "when": "12월 08일 22:10",
    "news": [
     {
-     "title": "5 Versions of Loki That Prove He Is Even a Bigger Master of Reinvention Than He Was in the MCU",
-     "url": "https://comicbook.com/comics/list/5-versions-of-loki-that-prove-he-is-even-a-bigger-master-of-reinvention-than-he-was-in-the-mcu/",
-     "source": "ComicBook.com"
+     "title": "Esquire Exclusive: Michael Waldron Will Launch Marvel Back into Space as the Director of Nova",
+     "url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
+     "source": "Esquire"
     },
     {
-     "title": "Steve Rogers at the TVA? New Avengers: Doomsday Still Shows Chris Evans in a Green-Lit Room",
-     "url": "https://aroundprague.cz/en/news/curious/steve-rogers-at-the-tva-new-avengers-doomsday-still-shows-chris-evans-in-a",
-     "source": "Around Prague"
+     "title": "Marvel’s Next Sci-fi Epic Lands the Perfect Director",
+     "url": "https://www.polygon.com/marvel-nova-movie-update-director-loki-creator/",
+     "source": "Polygon.com"
     }
    ]
   },
