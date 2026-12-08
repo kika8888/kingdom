@@ -1,61 +1,78 @@
 {
- "updated": "2026-12-08 11:23",
+ "updated": "2026-12-08 12:23",
  "items": [
   {
-   "kw": "용리단길",
+   "kw": "이혜영",
+   "traffic": "10000+",
+   "when": "12월 08일 10:50",
+   "news": [
+    {
+     "title": "이혜영, 전남편 이상민에 눈물의 영상편지…\"미안하다 한마디면 돼\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120808063214735",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이혜영, '누드화보 고소' 이상민에 의미심장..\"미안하다' 한마디면 친구되는데\" 눈물 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GA4TEYLDGE3TEZLEGY4GCZRRMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "복권",
+   "traffic": "10000+",
+   "when": "12월 08일 10:50",
+   "news": [
+    {
+     "title": "승객에게 로또 건넨 택시 기사, 1등 당첨 시 부탁한 '한마디' 뭉클",
+     "url": "https://www.news1.kr/society/general-society/6378961",
+     "source": "뉴스1"
+    },
+    {
+     "title": "\"로또 1등 되면…\" 승객에게 복권 건넨 택시 기사 한마디",
+     "url": "https://www.mt.co.kr/society/2026/12/08/2026120808401595320",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "사관학교",
+   "traffic": "500+",
+   "when": "12월 08일 10:50",
+   "news": [
+    {
+     "title": "\"강신철은 진짜 나쁜 사람\"... 분노하는 軍 원로들",
+     "url": "https://www.chosun.com/national/2026/12/06/YWPCXL4CS5BXLDN6OGNEZCBZUE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[기고]지도자의 무책임한 말, 젊은이들은 무엇을 배우는가?",
+     "url": "https://www.munhwa.com/article/11636907",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "최준희",
    "traffic": "100+",
-   "when": "12월 08일 10:20",
+   "when": "12월 08일 10:50",
    "news": [
     {
-     "title": "신민아, 2018년 55억에 산 용리단길 땅…2~3배 올라",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898838",
+     "title": "'故최진실 딸' 최준희 \"왼쪽 다리 50% 이상 사용 못해\"...걱정 산 근황",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120720183138396",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'故최진실 딸' 최준희, 고관절 괴사 수술 \"왼쪽 다리 50% 사용 못해\"",
+     "url": "https://www.newsis.com/view/NISX20261207_0003899360",
      "source": "뉴시스"
-    },
-    {
-     "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
-     "url": "https://www.etnews.com/20261207000204",
-     "source": "전자신문"
     }
    ]
   },
   {
-   "kw": "흑백요리사3",
-   "traffic": "200+",
-   "when": "12월 08일 10:00",
-   "news": [
-    {
-     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261208070900005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "’흑백요리사3’ 내년 1월 5일 공개…식당 간 대결",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208105006WRg",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "대장-홍대선",
-   "traffic": "200+",
-   "when": "12월 08일 10:00",
-   "news": [
-    {
-     "title": "꼬이는 대장홍대선 계양 연장 노선 결정",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338795",
-     "source": "인천일보"
-    },
-    {
-     "title": "인천 계양구, 대장홍대선 계양·청라 연장 국가철도망 반영 재촉구",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724761",
-     "source": "뉴스타운"
-    }
-   ]
-  },
-  {
-   "kw": "초과근무",
-   "traffic": "200+",
-   "when": "12월 08일 09:40",
+   "kw": "초과 근무",
+   "traffic": "1000+",
+   "when": "12월 08일 10:30",
    "news": [
     {
      "title": "초과근무 허위 작성해 수당 최대 600만원 ‘꿀꺽’…중·고교 교직원 10명 송치",
@@ -70,104 +87,87 @@
    ]
   },
   {
-   "kw": "뉴올리언스 대 골든 스테이트",
-   "traffic": "2000+",
-   "when": "12월 08일 09:30",
-   "news": [
-    {
-     "title": "Seattle Kraken hold off Stars for 4-3 win",
-     "url": "https://komonews.com/sports/sports-content/kraken-score-4-goals-early-and-hold-off-stars-4-3-national-hockey-league-nhl-climate-pledge-arena-joey-daccord-jagger-firkus-casey-desmith-nikke-kokko",
-     "source": "KOMO"
-    },
-    {
-     "title": "Eberle, Montour each has goal to help Kraken hold off Stars",
-     "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-3-2026",
-     "source": "NHL.com"
-    }
-   ]
-  },
-  {
-   "kw": "지성오",
+   "kw": "전병우",
    "traffic": "500+",
-   "when": "12월 08일 09:30",
+   "when": "12월 08일 10:30",
    "news": [
     {
-     "title": "‘대전 여성 강도 살해범’은 32세 지성오…얼굴·이름 등 신상공개",
-     "url": "https://news.jtbc.co.kr/article/NB12331838",
-     "source": "JTBC"
-    },
-    {
-     "title": "대전도심서 30대 여성에 61만원 빼앗고 살해한 지성오, 신상 공개",
-     "url": "https://www.newsis.com/view/NISX20261208_0003899683",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "비(rain)",
-   "traffic": "1000+",
-   "when": "12월 08일 09:20",
-   "news": [
-    {
-     "title": "결혼 10년 차에도 달달하네…김태희, 비 콘서트 1열서 떼창 포착",
-     "url": "https://www.mk.co.kr/news/hot-issues/12227597",
-     "source": "매일경제"
-    },
-    {
-     "title": "[단독] '볼캡 푹' 김태희, 10살 큰딸 손잡고 ♥︎비 콘서트 직관 떼창..\"끼 보통 아냐\" (종합)",
-     "url": "https://www.chosun.com/entertainments/music/2026/12/07/MI2DSOLGMEZTIYZSMI3WEN3BMQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "인플루언서",
-   "traffic": "200+",
-   "when": "12월 08일 09:20",
-   "news": [
-    {
-     "title": "[이 시각 세계] 아무리 먹어도 식스팩?‥들통난 먹방의 실체",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871695_37012.html",
+     "title": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6871750_36946.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "'팔로워 270만' 먹방 인플루언서, 촬영 중 '먹뱉' 의혹…행인에 딱 걸렸다",
-     "url": "https://www.news1.kr/world/general-world/6378069",
-     "source": "뉴스1"
+     "title": "구자욱이 원태인에게 \"좋아하는 동생, 계약 잘 돼 너무 기쁘다\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120810074478656",
+     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "기후변화",
+   "kw": "대한민국 국세청",
    "traffic": "200+",
-   "when": "12월 08일 09:20",
+   "when": "12월 08일 10:30",
    "news": [
     {
-     "title": "GC녹십자, CDP 기후변화 'A등급'·에코바디스 '실버' 획득",
-     "url": "https://www.etnews.com/20261208000063",
+     "title": "국세청 직원 절반이 여성인데…고위직 40명 중 단 1명",
+     "url": "https://www.yna.co.kr/view/AKR20261206018100002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "OECD \"국세청 고위직 40명 중 여성 단 1명\"…전세계 최하위권",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.99099001888",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "수학",
+   "traffic": "500+",
+   "when": "12월 08일 10:20",
+   "news": [
+    {
+     "title": "[단독] '원광보건대 학력 누락' 한준호 고발사건 서울중수청 반부패국 배당",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871763_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘거짓말쟁이 장관?’… 점입가경 한준호 허위발언에 野 “엽기적 행각”",
+     "url": "https://www.munhwa.com/article/11637157",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "용리단길",
+   "traffic": "200+",
+   "when": "12월 08일 10:20",
+   "news": [
+    {
+     "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
+     "url": "https://www.etnews.com/20261207000204",
      "source": "전자신문"
     },
     {
-     "title": "현대위아, 탄소 감축 성과 인정받아…글로벌 기후변화 평가 3년 연속 최고 등급",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002910",
-     "source": "아시아투데이"
+     "title": "주류업계, 브랜드 체험·사회공헌·수출 확대…연말 행보 다각화",
+     "url": "https://m.segye.com/view/20261207504394",
+     "source": "세계일보"
     }
    ]
   },
   {
-   "kw": "코디 폰세",
-   "traffic": "200+",
-   "when": "12월 08일 09:20",
+   "kw": "대장-홍대선",
+   "traffic": "500+",
+   "when": "12월 08일 10:00",
    "news": [
     {
-     "title": "'폰세 신화' 또 나올 수 있나? 美 매체 \"한화로 간 숄튼스, 가치 보여준다면 ML 재도전도 가능해\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/07/202612071721773422O",
-     "source": "머니투데이"
+     "title": "서울2호선 신정지선 김포 연장 계획 반영··· 대장홍대선 청라 연장 밀렸나",
+     "url": "https://www.incheontoday.com/news/articleView.html?idxno=327427",
+     "source": "인천투데이"
     },
     {
-     "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789",
-     "source": "SPOTV NEWS"
+     "title": "[패트롤] 인천시 영종구-제물포구-강화군-검단구-계양구",
+     "url": "https://m.ekn.kr/view.php?key=20261208020140025",
+     "source": "에너지경제신문"
     }
    ]
   }
