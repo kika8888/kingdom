@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-08 16:36",
+ "updated": "2026-12-08 17:23",
  "items": [
   {
+   "kw": "마이클 조던",
+   "traffic": "200+",
+   "when": "12월 08일 16:00",
+   "news": [
+    {
+     "title": "‘농구 황제’ 조던, NBA 은퇴 선수 지원 기금에 263억원 기부",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732850",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "‘농구 황제’ 조던의 285억원짜리 어시스트",
+     "url": "https://www.khan.co.kr/article/202612081134001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "보증금",
+   "traffic": "500+",
+   "when": "12월 08일 15:50",
+   "news": [
+    {
+     "title": "[판결] “집주인이 임대차 자료 안 줘도 공인중개사는 보증금 조사해야”",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230523",
+     "source": "법률신문"
+    },
+    {
+     "title": "임차인 선순위 보증금 규모, 중개사가 따져 알려야",
+     "url": "https://www.khan.co.kr/article/202612072036015",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "골든글러브",
+   "traffic": "200+",
+   "when": "12월 08일 15:50",
+   "news": [
+    {
+     "title": "[사진]강민호, 삼성 우승 이끌고 골든글러브 참석",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/08/MMYDOZRVMIZTSYRZGJTDQMLGME/",
+     "source": "조선일보"
+    },
+    {
+     "title": "왜 'FA 계약' 감감무소식일까 \"생각보다 안 되고 있어 이야기가 길어지고 있다, 마음은 항상 가 있어...\" 모범적 레전드 정수빈의 인사 [2026 GG 현장]",
+     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120816360754885",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "스텔스기",
+   "traffic": "100+",
+   "when": "12월 08일 15:50",
+   "news": [
+    {
+     "title": "키 173㎝에 무게 70㎏, 중국이 공개한 ‘로봇 병사’ 모습",
+     "url": "https://www.kmib.co.kr/article/20261207501603",
+     "source": "국민일보"
+    },
+    {
+     "title": "터미네이터·스타워즈 현실판...'주하이 에어쇼' 개막",
+     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612081104120082",
+     "source": "YTN 사이언스"
+    }
+   ]
+  },
+  {
+   "kw": "미스터트롯4",
+   "traffic": "1000+",
+   "when": "12월 08일 15:40",
+   "news": [
+    {
+     "title": "TV CHOSUN [불타는 금요일] 眞 김용빈 vs 眞 이소나, 오디션 왕좌 넘어 팀의 명예 걸었다! TOP7 이끌고 출격",
+     "url": "https://www.pressna.com/news/newsview.php?ncode=1065597381840780",
+     "source": "프레스뉴스"
+    },
+    {
+     "title": "‘미스터트롯4’, 6년 만에 돌아온 조영수…제2의 임영웅 발굴할까",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159778/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
    "kw": "개인택시",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 08일 15:00",
    "news": [
     {
@@ -20,7 +105,7 @@
   },
   {
    "kw": "정년",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 08일 15:00",
    "news": [
     {
@@ -32,23 +117,6 @@
      "title": "정년 65세 추진, 용인 50대 후반 일자리 방향은",
      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292391",
      "source": "OhmyNews"
-    }
-   ]
-  },
-  {
-   "kw": "파산",
-   "traffic": "500+",
-   "when": "12월 08일 14:50",
-   "news": [
-    {
-     "title": "“빚 때문에 괴로워했다고”…李, 제주 일가족 사망에 울컥",
-     "url": "https://www.donga.com/news/Politics/article/all/20261208/135161164/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "李대통령 \"감당 못 할 빚은 파산 정리\"…전국 금융복지 조직 검토 지시",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448528",
-     "source": "연합인포맥스"
     }
    ]
   },
@@ -70,93 +138,36 @@
    ]
   },
   {
+   "kw": "파산",
+   "traffic": "500+",
+   "when": "12월 08일 14:50",
+   "news": [
+    {
+     "title": "“빚 때문에 죽는 사람 너무 많아요” 잠시 말 잇지 못한 대통령 [지금뉴스]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733080",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/08/5K64N5SDERBENABL7N2T2BUGEM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "수갑",
    "traffic": "100+",
    "when": "12월 08일 14:50",
    "news": [
     {
-     "title": "\"범죄자 취급도 모자라 이젠 수갑까지\"…사장님들 '분노 폭발'",
-     "url": "https://www.hankyung.com/article/202612085869i",
-     "source": "한국경제"
+     "title": "근로감독관, 73년 만에 '노동감독관'으로…지자체도 사업장 감독",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977383",
+     "source": "정책브리핑"
     },
     {
-     "title": "‘경기도 노동감독 첫발’…추미애 지사, 산업현장 실태 점검",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733082",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "판결",
-   "traffic": "1000+",
-   "when": "12월 08일 14:30",
-   "news": [
-    {
-     "title": "대법원 한덕수 판결 따라 하급심도 내란 무죄 판결",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292388",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "'내란' 특검, '헌법재판관 미임명' 한덕수 1심 징역 3년에 항소",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6871453_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "주가",
-   "traffic": "20000+",
-   "when": "12월 08일 14:30",
-   "news": [
-    {
-     "title": "보험사 경영공시 대폭 강화…금리위험, 주가민감도 공시해야",
-     "url": "https://www.yna.co.kr/view/AKR20261208066700002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다",
-     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120810452139525",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "천무 다연장로켓",
-   "traffic": "200+",
-   "when": "12월 08일 14:30",
-   "news": [
-    {
-     "title": "‘아시아 최대’ 지상방산 전시회 K-DEX 개막…45개국·581개사 참가",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732976",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[포토] 자폭드론에 로봇개까지…국제지상군방위산업전 개막",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1291048.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "kbs",
-   "traffic": "200+",
-   "when": "12월 08일 14:30",
-   "news": []
-  },
-  {
-   "kw": "소유진",
-   "traffic": "500+",
-   "when": "12월 08일 14:20",
-   "news": [
-    {
-     "title": "소유진 “레미콘이 우리 차 깔아…창문 깨고 나왔다”…대형차 우회전 사고, 덤프트럭 치사율 승용차 27배",
-     "url": "https://biz.heraldcorp.com/article/10962364",
-     "source": "헤럴드경제"
-    },
-    {
-     "title": "'백종원♥' 소유진, 레미콘에 깔린 교통사고 고백..\"창문 깨고 나와\"[핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/ME2GCNZQG42TQMLCHA3TAZRVGU/",
-     "source": "Chosunbiz"
+     "title": "노동자 권리를 지킨 현장의 영웅들 「`26년 올해의 노동감독관 및 산업안전감독관」 선정",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=461232",
+     "source": "서울Pn"
     }
    ]
   }
