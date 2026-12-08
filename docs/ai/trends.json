@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-08 17:23",
+ "updated": "2026-12-08 18:23",
  "items": [
+  {
+   "kw": "ott 서비스",
+   "traffic": "500+",
+   "when": "12월 08일 17:20",
+   "news": [
+    {
+     "title": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
+     "url": "https://www.hankyung.com/article/202612086208g",
+     "source": "한국경제"
+    },
+    {
+     "title": "하버드, AI에 돈 쓰는 미국인 2.9%에 그쳐",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448363",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "세무냥이",
+   "traffic": "200+",
+   "when": "12월 08일 17:00",
+   "news": [
+    {
+     "title": "[속보] 국세청, 부정행위 자수한 세무사 수석 합격 취소‥추가 합격자는 없어",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871843_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] ’세무냥이’ 세무사 합격 취소 결정",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208165233vrG",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "이기혁",
+   "traffic": "1000+",
+   "when": "12월 08일 16:40",
+   "news": [
+    {
+     "title": "\"군대 안 간다\" 이기혁 또 사과했는데...이미 불붙은 병역특례 폐지론",
+     "url": "https://www.mt.co.kr/society/2026/12/08/2026120810362741346",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[단독] '군 면제' 외친 이기혁, 병역특례 서류 제출",
+     "url": "https://news.tf.co.kr/read/ptoday/2398189.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  {
+   "kw": "삼성증권",
+   "traffic": "1000+",
+   "when": "12월 08일 16:40",
+   "news": [
+    {
+     "title": "한국예탁결제원 증권대행 홈페이지 해킹‥\"개인 주주 주소 유출 정황\"",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871855_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한국예탁결제원도 해킹 피해…일부 주주 주소 유출 정황",
+     "url": "https://www.viva100.com/article/20261208501233",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "bank",
+   "traffic": "200+",
+   "when": "12월 08일 16:40",
+   "news": [
+    {
+     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+     "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/hold-the-festive-cheer-on-the-rbas-interest-rates-decision-theres-more-work-to-be-done-to-tackle-inflation",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "이재강",
+   "traffic": "200+",
+   "when": "12월 08일 16:40",
+   "news": [
+    {
+     "title": "‘조희대 탄핵 반대’ 장외 나선 국힘…친한계 “당권유지용 땔감이냐”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261208/135161945/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "전은수 민주당의원과 인사하는 이기인 비대위원장",
+     "url": "https://www.newsis.com/view/NISI20261208_0021560464",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "북런던 더비",
+   "traffic": "500+",
+   "when": "12월 08일 16:30",
+   "news": [
+    {
+     "title": "손흥민 \"내 자리 그냥 물려줄 생각 없어\" 경고 끝내 현실로...양민혁 어떡하나, 'SON 후계자' 북런던 더비 맹활약→EPL 레전드 \"특별한 재능, 우리가 지켜야\"",
+     "url": "https://www.sportschosun.com/football/2026-12-08/202612080100047290003511",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "'와!' 양민혁과는 180도 다른 상황…토트넘 18세 재능 미쳤다! 구단 역대 '북런던 더비' 두 번째 최연소 선발 출전 \"뛰어난 재능을 갖췄기 때문에 기회를 줬다\"",
+     "url": "https://mydaily.co.kr/page/view/2026120714485792618",
+     "source": "마이데일리"
+    }
+   ]
+  },
   {
    "kw": "마이클 조던",
    "traffic": "200+",
@@ -19,155 +138,36 @@
    ]
   },
   {
-   "kw": "보증금",
-   "traffic": "500+",
-   "when": "12월 08일 15:50",
-   "news": [
-    {
-     "title": "[판결] “집주인이 임대차 자료 안 줘도 공인중개사는 보증금 조사해야”",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230523",
-     "source": "법률신문"
-    },
-    {
-     "title": "임차인 선순위 보증금 규모, 중개사가 따져 알려야",
-     "url": "https://www.khan.co.kr/article/202612072036015",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "골든글러브",
-   "traffic": "200+",
-   "when": "12월 08일 15:50",
-   "news": [
-    {
-     "title": "[사진]강민호, 삼성 우승 이끌고 골든글러브 참석",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/08/MMYDOZRVMIZTSYRZGJTDQMLGME/",
-     "source": "조선일보"
-    },
-    {
-     "title": "왜 'FA 계약' 감감무소식일까 \"생각보다 안 되고 있어 이야기가 길어지고 있다, 마음은 항상 가 있어...\" 모범적 레전드 정수빈의 인사 [2026 GG 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120816360754885",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "스텔스기",
+   "kw": "김유정 타투",
    "traffic": "100+",
-   "when": "12월 08일 15:50",
+   "when": "12월 08일 16:00",
    "news": [
     {
-     "title": "키 173㎝에 무게 70㎏, 중국이 공개한 ‘로봇 병사’ 모습",
-     "url": "https://www.kmib.co.kr/article/20261207501603",
-     "source": "국민일보"
+     "title": "등 훤히 드러낸 김유정, '꽃 문신' 포착…왼쪽 손목에도 \"왜 굳이\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120815053655619",
+     "source": "머니투데이"
     },
     {
-     "title": "터미네이터·스타워즈 현실판...'주하이 에어쇼' 개막",
-     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612081104120082",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "미스터트롯4",
-   "traffic": "1000+",
-   "when": "12월 08일 15:40",
-   "news": [
-    {
-     "title": "TV CHOSUN [불타는 금요일] 眞 김용빈 vs 眞 이소나, 오디션 왕좌 넘어 팀의 명예 걸었다! TOP7 이끌고 출격",
-     "url": "https://www.pressna.com/news/newsview.php?ncode=1065597381840780",
-     "source": "프레스뉴스"
-    },
-    {
-     "title": "‘미스터트롯4’, 6년 만에 돌아온 조영수…제2의 임영웅 발굴할까",
-     "url": "https://sports.donga.com/ent/article/all/20261208/135159778/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "개인택시",
-   "traffic": "5000+",
-   "when": "12월 08일 15:00",
-   "news": [
-    {
-     "title": "법인택시 6개월 이상이면 ‘개인택시 면허’ 양수교육 없이 받는다",
-     "url": "https://www.hani.co.kr/arti/politics/assembly/1290999.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "개인택시면허 양수 교육장 추가…온라인·주말 교육도 신설",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900001",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900417",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "정년",
-   "traffic": "10000+",
-   "when": "12월 08일 15:00",
+   "kw": "골든글러브",
+   "traffic": "1000+",
+   "when": "12월 08일 15:50",
    "news": [
     {
-     "title": "[태평로] 정년 연장, ’13년 전 실수' 되풀이하나",
-     "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/07/3HMCVYQ6NJHMBK5NT62LOHQ4BE/",
-     "source": "조선일보"
+     "title": "올해 골든포토상은 삼성 강민호",
+     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560753",
+     "source": "뉴시스"
     },
     {
-     "title": "정년 65세 추진, 용인 50대 후반 일자리 방향은",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292391",
-     "source": "OhmyNews"
-    }
-   ]
-  },
-  {
-   "kw": "수익률",
-   "traffic": "200+",
-   "when": "12월 08일 14:50",
-   "news": [
-    {
-     "title": "서동주“-50% 넘어” 존리“50%세일 뭐가 문제?”",
-     "url": "https://www.munhwa.com/article/11637004",
-     "source": "문화일보"
-    },
-    {
-     "title": "\"하이닉스 -50% 물렸어요\" 한탄에…개미 스승 \"뭐가 문제냐, 50% 세일인데\"",
-     "url": "https://view.asiae.co.kr/article/2026120808105602168",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "파산",
-   "traffic": "500+",
-   "when": "12월 08일 14:50",
-   "news": [
-    {
-     "title": "“빚 때문에 죽는 사람 너무 많아요” 잠시 말 잇지 못한 대통령 [지금뉴스]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733080",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/08/5K64N5SDERBENABL7N2T2BUGEM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "수갑",
-   "traffic": "100+",
-   "when": "12월 08일 14:50",
-   "news": [
-    {
-     "title": "근로감독관, 73년 만에 '노동감독관'으로…지자체도 사업장 감독",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977383",
-     "source": "정책브리핑"
-    },
-    {
-     "title": "노동자 권리를 지킨 현장의 영웅들 「`26년 올해의 노동감독관 및 산업안전감독관」 선정",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=461232",
-     "source": "서울Pn"
+     "title": "\"감사합니다\" 아닌 \"죄송합니다\"... 308억 사나이 구자욱은 '왜' 인터뷰 끝 고개를 숙였나 [2026 GG 현장]",
+     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120817000137241",
+     "source": "머니투데이"
     }
    ]
   }
