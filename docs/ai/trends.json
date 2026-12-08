@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-08 12:23",
+ "updated": "2026-12-08 13:23",
  "items": [
   {
+   "kw": "백지연",
+   "traffic": "200+",
+   "when": "12월 08일 12:20",
+   "news": [
+    {
+     "title": "리트 만점자 인터뷰한 백지연의 거짓말 감별법…\"본인이 한 말도 잊어\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612081000041fD",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "“들키기 전까지 모두가 부러워한 인생···부정 숨긴 채 잘 사는 사람 있어”",
+     "url": "https://weekly.khan.co.kr/article/202612080831011",
+     "source": "주간경향"
+    }
+   ]
+  },
+  {
+   "kw": "여자 농구",
+   "traffic": "200+",
+   "when": "12월 08일 12:10",
+   "news": [
+    {
+     "title": "이해란 26점…삼성생명, 신한은행 꺾고 공동 선두",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207055254m0F",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "에이스 업그레이드 삼성생명 이해란의 스텝 업. 커리어 첫 MVP 정조준. 현 시점 MVP 레이스 당당 1위다.",
+     "url": "https://www.chosun.com/sports/basketball/2026/12/07/MU2DMMJZMU3WCMJYMU4TMZJRMU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "이정효",
+   "traffic": "200+",
+   "when": "12월 08일 12:00",
+   "news": [
+    {
+     "title": "'1부 승격' 삼성 이정효 감독, K리그2 감독상",
+     "url": "https://www.ytn.co.kr/_ln/0107_202612072327198637",
+     "source": "YTN"
+    },
+    {
+     "title": "수원삼성블루윙즈 고종현, K리그2 영플레이어상 수상",
+     "url": "https://mobile.newsis.com/photo/NISI20261207_0021559644",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "피겨스케이팅",
+   "traffic": "100+",
+   "when": "12월 08일 12:00",
+   "news": [
+    {
+     "title": "피겨스케이팅 회장배 랭킹대회 2026: 서민규, 김유성 남녀 싱글 우승 – 4대륙선수권 출전 선수는?",
+     "url": "https://www.olympics.com/ko/news/results-figure-skating-president-cup-ranking-competition-2026",
+     "source": "Olympic Channel"
+    },
+    {
+     "title": "[엠빅뉴스] '6분 차이' 쌍둥이 김유성·김유재, 첫 4대륙 동반 진출! [프리 풀영상]",
+     "url": "https://imnews.imbc.com/original/mbig/6871532_29041.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "한경",
+   "traffic": "500+",
+   "when": "12월 08일 11:50",
+   "news": [
+    {
+     "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+     "url": "https://www.yna.co.kr/view/AKR20261207157100008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 7일)",
+     "url": "https://www.hankyung.com/article/202612074468i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "김성근",
+   "traffic": "200+",
+   "when": "12월 08일 11:50",
+   "news": [
+    {
+     "title": "리더십상 받은 박근찬 사무총장",
+     "url": "https://www.yna.co.kr/view/PYH20261207089900013",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[포토] 류지현-이범호 감독, 대선배에게 깍듯하게",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/07/HA4GIZJUMI3DOZJUGVQTQNBSG4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "고고카레",
+   "traffic": "100+",
+   "when": "12월 08일 11:50",
+   "news": [
+    {
+     "title": "야스쿠니 참배 고고카레, 명동 상륙 첫날부터 뭇매…“전 대표의 개인적 행동” 사실일까?",
+     "url": "https://www.khan.co.kr/article/202612081252001",
+     "source": "경향신문"
+    },
+    {
+     "title": "야스쿠니 신사 참배하면서 한국서 장사를? 고고카레 국내 진출 둘러싼 논란",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518402",
+     "source": "뉴스워커"
+    }
+   ]
+  },
+  {
+   "kw": "박인비",
+   "traffic": "500+",
+   "when": "12월 08일 11:30",
+   "news": [
+    {
+     "title": "박인비, 세계 골프 명예의 전당 헌액… 박세리 이어 한국 선수 두 번째",
+     "url": "https://www.chosun.com/national/people/2026/12/08/QLXTBLPSIJCI3BNMYJJ4QWSESY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘골프 여제’ 박인비, 세계 골프 명예의 전당 헌액 영예",
+     "url": "https://www.kyeonggi.com/article/20261208580151",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
    "kw": "이혜영",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 08일 10:50",
    "news": [
     {
@@ -13,8 +149,8 @@
     },
     {
      "title": "이혜영, '누드화보 고소' 이상민에 의미심장..\"미안하다' 한마디면 친구되는데\" 눈물 [Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GA4TEYLDGE3TEZLEGY4GCZRRMM/",
-     "source": "조선일보"
+     "url": "https://www.koreadaily.com/article/20261207154357449",
+     "source": "미주중앙일보"
     }
    ]
   },
@@ -24,150 +160,14 @@
    "when": "12월 08일 10:50",
    "news": [
     {
-     "title": "승객에게 로또 건넨 택시 기사, 1등 당첨 시 부탁한 '한마디' 뭉클",
-     "url": "https://www.news1.kr/society/general-society/6378961",
-     "source": "뉴스1"
+     "title": "\"돌아가신 아버지가 큰돈을..\", 어머니 꿈 듣고 복권 5억원 당첨",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01285766645676224&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "\"로또 1등 되면…\" 승객에게 복권 건넨 택시 기사 한마디",
-     "url": "https://www.mt.co.kr/society/2026/12/08/2026120808401595320",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "사관학교",
-   "traffic": "500+",
-   "when": "12월 08일 10:50",
-   "news": [
-    {
-     "title": "\"강신철은 진짜 나쁜 사람\"... 분노하는 軍 원로들",
-     "url": "https://www.chosun.com/national/2026/12/06/YWPCXL4CS5BXLDN6OGNEZCBZUE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[기고]지도자의 무책임한 말, 젊은이들은 무엇을 배우는가?",
-     "url": "https://www.munhwa.com/article/11636907",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "최준희",
-   "traffic": "100+",
-   "when": "12월 08일 10:50",
-   "news": [
-    {
-     "title": "'故최진실 딸' 최준희 \"왼쪽 다리 50% 이상 사용 못해\"...걱정 산 근황",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120720183138396",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'故최진실 딸' 최준희, 고관절 괴사 수술 \"왼쪽 다리 50% 사용 못해\"",
-     "url": "https://www.newsis.com/view/NISX20261207_0003899360",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "초과 근무",
-   "traffic": "1000+",
-   "when": "12월 08일 10:30",
-   "news": [
-    {
-     "title": "초과근무 허위 작성해 수당 최대 600만원 ‘꿀꺽’…중·고교 교직원 10명 송치",
-     "url": "https://www.donga.com/news/Society/article/all/20261208/135159546/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "초과근무수당 부정 수령한 중학교 교직원 10명 송치",
-     "url": "https://www.yna.co.kr/view/AKR20261207150600054",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전병우",
-   "traffic": "500+",
-   "when": "12월 08일 10:30",
-   "news": [
-    {
-     "title": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/6871750_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "구자욱이 원태인에게 \"좋아하는 동생, 계약 잘 돼 너무 기쁘다\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120810074478656",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 국세청",
-   "traffic": "200+",
-   "when": "12월 08일 10:30",
-   "news": [
-    {
-     "title": "국세청 직원 절반이 여성인데…고위직 40명 중 단 1명",
-     "url": "https://www.yna.co.kr/view/AKR20261206018100002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "OECD \"국세청 고위직 40명 중 여성 단 1명\"…전세계 최하위권",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.99099001888",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "수학",
-   "traffic": "500+",
-   "when": "12월 08일 10:20",
-   "news": [
-    {
-     "title": "[단독] '원광보건대 학력 누락' 한준호 고발사건 서울중수청 반부패국 배당",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6871763_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘거짓말쟁이 장관?’… 점입가경 한준호 허위발언에 野 “엽기적 행각”",
-     "url": "https://www.munhwa.com/article/11637157",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "용리단길",
-   "traffic": "200+",
-   "when": "12월 08일 10:20",
-   "news": [
-    {
-     "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
-     "url": "https://www.etnews.com/20261207000204",
-     "source": "전자신문"
-    },
-    {
-     "title": "주류업계, 브랜드 체험·사회공헌·수출 확대…연말 행보 다각화",
-     "url": "https://m.segye.com/view/20261207504394",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "대장-홍대선",
-   "traffic": "500+",
-   "when": "12월 08일 10:00",
-   "news": [
-    {
-     "title": "서울2호선 신정지선 김포 연장 계획 반영··· 대장홍대선 청라 연장 밀렸나",
-     "url": "https://www.incheontoday.com/news/articleView.html?idxno=327427",
-     "source": "인천투데이"
-    },
-    {
-     "title": "[패트롤] 인천시 영종구-제물포구-강화군-검단구-계양구",
-     "url": "https://m.ekn.kr/view.php?key=20261208020140025",
-     "source": "에너지경제신문"
+     "title": "“돌아가신 아버지가 꿈에서 큰 돈 줘”…하남·인천서 나란히 복권 5억원 당첨",
+     "url": "https://www.kyeonggi.com/article/20261207580071",
+     "source": "경기일보"
     }
    ]
   }
