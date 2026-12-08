@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-08 20:23",
+ "updated": "2026-12-08 21:23",
  "items": [
   {
+   "kw": "임대차",
+   "traffic": "200+",
+   "when": "12월 08일 20:00",
+   "news": [
+    {
+     "title": "화성시의회 조정옥 의원, 도시공사 결산 불일치 추적",
+     "url": "https://sports.donga.com/region/article/all/20261208/135163220/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "화성특례시의회, 공공재정 관리 허점부터 시민안전까지 집중 점검",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3455678",
+     "source": "천지일보"
+    }
+   ]
+  },
+  {
+   "kw": "뼈",
+   "traffic": "200+",
+   "when": "12월 08일 19:40",
+   "news": [
+    {
+     "title": "태안 바다서 엎드린 채 발견된 옛사람은…\"키 166∼168㎝ 남성\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208112700005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "물살 거센 태안 마도해역 아래 엎드려 1000년…그는 뱃사람이었을까",
+     "url": "https://www.khan.co.kr/article/202612082035015",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
    "kw": "현대위아",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 08일 19:20",
    "news": [
     {
@@ -20,7 +54,7 @@
   },
   {
    "kw": "회사",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 08일 19:20",
    "news": [
     {
@@ -29,8 +63,8 @@
      "source": "연합뉴스"
     },
     {
-     "title": "대법 전합, 사기업 징계 때도 변호사 동석 인정할까…공개변론서 공방",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900929",
+     "title": "조희대 대법원장, 부당해고 사건 전원합의체 공개변론",
+     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560419",
      "source": "뉴시스"
     }
    ]
@@ -53,42 +87,59 @@
    ]
   },
   {
+   "kw": "대동",
+   "traffic": "100+",
+   "when": "12월 08일 19:10",
+   "news": [
+    {
+     "title": "대동, 재무 부담 해소 위해 희망퇴직·주 4일제 도입",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04008166645676552&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "국내 1위 농기계 전문기업 대동, 경영권 매각 추진",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/08/KVUAGTPYXBHZXANYOTN7JV6YWU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "김유정",
+   "traffic": "10000+",
+   "when": "12월 08일 19:00",
+   "news": [
+    {
+     "title": "등 훤히 드러낸 김유정, '꽃 문신' 포착…왼쪽 손목에도 \"왜 굳이\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120815053655619",
+     "source": "머니투데이"
+    },
+    {
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900417",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "안양 정관장 대 울산 현대모비스",
    "traffic": "500+",
    "when": "12월 08일 19:00",
    "news": [
     {
-     "title": "[AI프리뷰] 8일 KBL 안양 정관장-현대모비스전, 대체 외국인 스펠맨 계약 연장 변수",
-     "url": "https://www.newspim.com/news/view/20261207001166",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "이우석 '3G 연속' 한 자릿수 득점, 양동근 감독 \"본인이 더 여유 찾아야\"...현대모비스 선수단에 던진 강력한 메시지! \"코트에서 착하면 안 돼\" [MD안양]",
-     "url": "https://www.mydaily.co.kr/page/view/2026120818425492543",
-     "source": "마이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "루이바오",
-   "traffic": "200+",
-   "when": "12월 08일 18:50",
-   "news": [
-    {
-     "title": "\"루이·후이바오와 뜨거운 안녕\" 에버랜드, 15일 쌍둥이 판다 환송식",
-     "url": "https://www.newsis.com/view/NISX20261208_0003899801",
-     "source": "뉴시스"
-    },
-    {
-     "title": "‘푸바오 동생’ 쌍둥이 판다 중국으로 떠난다...15일 에버랜드서 환송식",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/08/CXGHO6HGPRBGJCWC3LCUAVESTI/",
+     "title": "[현장인터뷰]유도훈 감독 \"외인 싸움에선 우위가 돼야 한다\" vs 양동근 감독 \"억울하면 죽을 만큼 노력해야 한다\"",
+     "url": "https://www.chosun.com/sports/basketball/2026/12/08/GQZTANLCMVQWINZWMJRTGZLDGM/",
      "source": "조선일보"
+    },
+    {
+     "title": "‘1위가 보인다’ 계약 연장 스펠맨 결장한 현대모비스 완파한 정관장, 선두 삼성과 승차 삭제…승률서 뒤진 2위 유지",
+     "url": "https://sports.donga.com/sports/article/all/20261208/135165186/1",
+     "source": "스포츠동아"
     }
    ]
   },
   {
    "kw": "현대카드",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 08일 18:50",
    "news": [
     {
@@ -97,77 +148,26 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "현대카드 해킹 사고 발생…가맹점주 80만명 개인정보 노출 의심",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=850857",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "계약 결혼",
-   "traffic": "2000+",
-   "when": "12월 08일 18:40",
-   "news": [
-    {
-     "title": "'계약결혼' 국화, 영수와 현커 불발…\"추가 촬영도 거절\" 왜",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810280233359",
-     "source": "머니투데이"
-    },
-    {
-     "title": "최정현♥정민현, 실제 결혼하나…내년 4월 언급 (계약결혼)",
-     "url": "https://sports.donga.com/ent/article/all/20261208/135160116/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "한강버스",
-   "traffic": "200+",
-   "when": "12월 08일 18:40",
-   "news": [
-    {
-     "title": "권익위, '한강버스 의혹' 수사기관 송부‥\"송금내역 등 확인\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6871758_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "한강버스 뇌물수수 혐의·오세훈 시장 수사의뢰 중단 의혹, 수사 받는다···권익위, 공수처·경찰 송부",
-     "url": "https://www.khan.co.kr/article/202612081511001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "박성한",
-   "traffic": "200+",
-   "when": "12월 08일 18:10",
-   "news": [
-    {
-     "title": "유격수 부문 골든글러브 수상한 박성한",
-     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560841",
+     "title": "현대카드 개인정보 유출…금융권 보안 비상",
+     "url": "https://mobile.newsis.com/photo/NISI20261208_0021560908",
      "source": "뉴시스"
-    },
-    {
-     "title": "KT 힐리어드·SSG 구자욱 ‘황금장갑’…박성한은 구단 첫 유격수 골든글러브",
-     "url": "https://www.kyeonggi.com/article/20261208580605",
-     "source": "경기일보"
     }
    ]
   },
   {
-   "kw": "솔비",
-   "traffic": "200+",
-   "when": "12월 08일 17:40",
+   "kw": "루이바오",
+   "traffic": "500+",
+   "when": "12월 08일 18:50",
    "news": [
     {
-     "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
-     "source": "머니투데이"
+     "title": "“잘 가, 루이·후이바오” 쌍둥이 판다 15일 환송식",
+     "url": "https://www.donga.com/news/Economy/article/all/20261208/135160993/3",
+     "source": "동아일보"
     },
     {
-     "title": "'4월의 신부' 솔비, 웨딩드레스 첫 공개",
-     "url": "https://www.newsis.com/view/NISX20261208_0003899970",
-     "source": "뉴시스"
+     "title": "‘푸바오 동생’ 쌍둥이 판다 중국으로 떠난다...15일 에버랜드서 환송식",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/08/CXGHO6HGPRBGJCWC3LCUAVESTI/",
+     "source": "조선일보"
     }
    ]
   }
