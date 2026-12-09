@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-09 14:35",
+ "updated": "2026-12-09 15:23",
  "items": [
+  {
+   "kw": "부총리",
+   "traffic": "200+",
+   "when": "12월 09일 14:00",
+   "news": [
+    {
+     "title": "박찬대, 6G 협력·실증 거점 활용 제안…인천에 AI 커넥티드카 생태 구축 목표",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338973",
+     "source": "인천일보"
+    },
+    {
+     "title": "[6G 비전페스트 2026] 삼성전자, AI 안경부터 6G 기지국까지…미래 연결 청사진",
+     "url": "https://www.etnews.com/20261209000306",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "김광규",
+   "traffic": "2000+",
+   "when": "12월 09일 13:40",
+   "news": [
+    {
+     "title": "김광규, 30년 된 연희동 집 싹 고쳤다...\"모델하우스 같아\" 만족",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120905390216605",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"심고 싶어도 못 심는다\"…김광규, '모발이식 포기' 이유 밝혔다",
+     "url": "https://www.newsis.com/view/NISX20261208_0003901049",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "삼성sds",
    "traffic": "1000+",
@@ -12,26 +46,26 @@
      "source": "연합뉴스"
     },
     {
-     "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-     "url": "https://view.asiae.co.kr/article/2026120815351425702",
-     "source": "아시아경제"
+     "title": "AI發 해킹 위협 급증에… 삼성SDS·LG CNS 양자 사업 주목",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448491",
+     "source": "연합인포맥스"
     }
    ]
   },
   {
    "kw": "상속",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 09일 13:20",
    "news": [
     {
-     "title": "아파트·오피스텔 물려받은 10명 중 7명은 50대 이상 고령층",
-     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/08/WZ7QSH3AVVET5JNJMJA4V7EVWE/",
-     "source": "Chosunbiz"
+     "title": "“부모님 집 물려받아 좋겠다” 했더니…3명 중 1명은 50대, 경기도 증가폭 최대",
+     "url": "https://www.mk.co.kr/news/realestate/12229653",
+     "source": "매일경제"
     },
     {
-     "title": "\"아빠 집 물려받으니 어느덧 60대\"…부동산 상속도 늙어간다",
-     "url": "https://www.mt.co.kr/estate/2026/12/08/2026120814141243038",
-     "source": "머니투데이"
+     "title": "대구 부동산 상속인 넷 중 셋 50세 이상…달서구 '최다'",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381284",
+     "source": "뉴스1"
     }
    ]
   },
@@ -41,31 +75,48 @@
    "when": "12월 09일 13:20",
    "news": [
     {
+     "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+     "url": "https://www.hankyung.com/article/202612098035i",
+     "source": "한국경제"
+    },
+    {
      "title": "PQC 전환 제대로 하려면…KAIT \"시스템별 암호 종류 파악부터\"",
      "url": "https://www.yna.co.kr/view/AKR20261209094500017",
      "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "미프지미소",
+   "traffic": "100+",
+   "when": "12월 09일 13:20",
+   "news": [
+    {
+     "title": "'먹는 임신중지약' 국내 첫 허가‥낙태죄 헌법불합치 결정 7년 8개월만",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872053_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "인터넷뱅킹 암호 깨는 연구도 이제 클로드로는 못 한다",
-     "url": "https://www.newsis.com/view/NISX20261209_0003901962",
-     "source": "뉴시스"
+     "title": "임신중지약 품목 허가...\"임신 9주까지 사용 가능\"",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612091250313170_005.html",
+     "source": "YTN"
     }
    ]
   },
   {
    "kw": "부산일보",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 09일 13:10",
    "news": [
     {
-     "title": "올해의 사자성어 '무치지치'…\"부끄러움 없음을 부끄러워해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261207034400530",
-     "source": "연합뉴스"
+     "title": "부산 강서구서 지게차 하차 작업하던 40대 운전자, 지게차에 깔려 숨져",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026120910535055704",
+     "source": "부산일보"
     },
     {
-     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
-     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
-     "source": "조선일보"
+     "title": "화물차서 3t 지게차 몰고 내려오다 ‘쾅’…40대 탁송기사 깔려 숨져",
+     "url": "https://www.munhwa.com/article/11637343",
+     "source": "문화일보"
     }
    ]
   },
@@ -75,14 +126,31 @@
    "when": "12월 09일 13:10",
    "news": [
     {
+     "title": "‘음주운전 사고’ 이용규 전 코치 징역 1년 6개월 구형",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8734191",
+     "source": "KBS 뉴스"
+    },
+    {
      "title": "소주 2병에 무너진 2140안타 전 국가대표 리드오프…만취 상태로 시속 131km 질주한 이용규, 징역 1년 6개월 구형…이용규 측 \"마지막 한 번의 기회를 달라\"",
      "url": "https://www.chosun.com/sports/baseball/2026/12/09/GA3DOYTFMY2DCMJQGZRWCMZVHE/",
      "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "이삭엔지니어링",
+   "traffic": "100+",
+   "when": "12월 09일 13:10",
+   "news": [
+    {
+     "title": "“그거 나예요“…배달 기사도 몰라본 ’1700만 뷰’ 이삭 알바생",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208102339d8N",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "'만취 음주운전 사고' 전 야구선수 이용규 '징역 1년 6월' 구형",
-     "url": "https://www.news1.kr/local/gyeonggi/6381078",
-     "source": "뉴스1"
+     "title": "“500만원 포상, 그거 나예요”…이삭 알바생 또 대박났다, 무슨 일",
+     "url": "https://www.joongang.co.kr/article/25485882",
+     "source": "중앙일보"
     }
    ]
   },
@@ -100,74 +168,6 @@
      "title": "스페인 U-17, 0-2 열세 뒤집고 승부차기 끝에 아르헨티나 꺾고 4강 진출",
      "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436453",
      "source": "데일리스포츠한국"
-    }
-   ]
-  },
-  {
-   "kw": "성빈",
-   "traffic": "1000+",
-   "when": "12월 09일 13:00",
-   "news": [
-    {
-     "title": "성동일 딸 성빈, 현대무용으로 성균관대 합격",
-     "url": "https://www.donga.com/news/Society/article/all/20261209/135167754/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "성동일 딸 성빈, 성균관대 합격…아들 한양대 이어 자식농사 대박",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6381044",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "자율주행 택시",
-   "traffic": "1000+",
-   "when": "12월 09일 13:00",
-   "news": [
-    {
-     "title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
-     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
-     "source": "매일노동뉴스"
-    },
-    {
-     "title": "정부·업계·전문가, 무인 자율주행 상용화 타운홀 미팅",
-     "url": "https://www.yna.co.kr/view/AKR20261208115600003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "화성시",
-   "traffic": "500+",
-   "when": "12월 09일 13:00",
-   "news": [
-    {
-     "title": "군포시 박상현 의원 한국ESG대상 수상…조례 제정 주도",
-     "url": "https://www.newsis.com/view/NISX20261208_0003901043",
-     "source": "뉴시스"
-    },
-    {
-     "title": "이홍석 헤럴드경제 기자, 한국ESG대상 개인 부문 최우수상 수상",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043590",
-     "source": "기호일보"
-    }
-   ]
-  },
-  {
-   "kw": "지게차",
-   "traffic": "200+",
-   "when": "12월 09일 13:00",
-   "news": [
-    {
-     "title": "부산 강서구서 지게차에 깔려 40대 숨져",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733856",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "화물차서 3t 지게차 몰고 내려오다 ‘쾅’…40대 탁송기사 깔려 숨져",
-     "url": "https://www.munhwa.com/article/11637343",
-     "source": "문화일보"
     }
    ]
   }
