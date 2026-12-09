@@ -192,13 +192,6 @@
   "post": "17919566019509784"
  },
  {
-  "id": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%84%BC%EB%8A%90%EB%B9%B5",
-  "at": 1796166416,
-  "tone": "짧게",
-  "hook": "편의점에서 못 구한 리센느빵, 쿠팡엔 있다고?",
-  "post": "18135339650512029"
- },
- {
   "id": "yt:lrOlD2WusvU",
   "at": 1796248846,
   "yt": true,
@@ -369,5 +362,12 @@
   "tone": "짧게",
   "hook": "'신기한 아이디어 상품' TOP 3",
   "post": "18124743745990824"
+ },
+ {
+  "id": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%84%BC%EB%8A%90%EB%B9%B5",
+  "at": 1796782084,
+  "tone": "친구",
+  "hook": "편의점에서 못 구한 리센느빵, 쿠팡엔 있다고?",
+  "post": "17960018922299013"
  }
 ]
