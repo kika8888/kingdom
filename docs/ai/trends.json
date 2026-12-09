@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-10 03:23",
+ "updated": "2026-12-10 04:23",
  "items": [
-  {
-   "kw": "미국 금리",
-   "traffic": "200+",
-   "when": "12월 10일 01:20",
-   "news": [
-    {
-     "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-     "url": "https://www.hankyung.com/article/202612090394i",
-     "source": "한국경제"
-    },
-    {
-     "title": "\"트럼프 연준에 금리인하 압박 이메일은 무력함의 표시\"",
-     "url": "https://www.yna.co.kr/view/AKR20261210004600072",
-     "source": "연합뉴스"
-    }
-   ]
-  },
   {
    "kw": "강정안",
    "traffic": "2000+",
@@ -75,14 +58,14 @@
    "when": "12월 09일 22:50",
    "news": [
     {
-     "title": "'기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612091109031058",
-     "source": "YTN 사이언스"
+     "title": "옥타코리아, AI 에이전트 보안 앞세워 금융권 본격 공략",
+     "url": "https://www.etnews.com/20261209000346",
+     "source": "전자신문"
     },
     {
-     "title": "'정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대' '2026 정보보호 산업인의 밤' 기념행사 개최",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=461472",
-     "source": "서울Pn"
+     "title": "테이텀, 'AI 에이전트 시대, 기업 보안의 새로운 기준' 웨비나 개최",
+     "url": "https://zdnet.co.kr/view/?no=20261208102704",
+     "source": "지디넷코리아"
     }
    ]
   },
@@ -165,9 +148,26 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "[속보] 이임성 조작기소 특검, 서울역 인근에 사무실 마련",
-     "url": "https://www.yna.co.kr/view/AKR20261209125000004",
-     "source": "연합뉴스"
+     "title": "조작기소 특검, 서울역 인근에 사무실 마련‥21일 현판식",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872128_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "수원시",
+   "traffic": "200+",
+   "when": "12월 09일 21:50",
+   "news": [
+    {
+     "title": "이재준 수원특례시장 “기부자가 존중받고 자긍심 느끼는 수원 만들겠다”",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725110",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901945",
+     "source": "뉴시스"
     }
    ]
   }
