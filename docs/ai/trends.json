@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-09 22:23",
+ "updated": "2026-12-09 23:23",
  "items": [
+  {
+   "kw": "조승우",
+   "traffic": "100+",
+   "when": "12월 09일 22:10",
+   "news": [
+    {
+     "title": "조승우, 목감기로 뮤지컬 '스위니토드' 일부 회차 불참",
+     "url": "https://www.yna.co.kr/view/AKR20261208167200005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“따뜻한 감동, 화려한 볼거리” 12월 문화소식",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20564",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "기소",
+   "traffic": "200+",
+   "when": "12월 09일 22:00",
+   "news": [
+    {
+     "title": "[속보] 이 대통령, 김근식 등 조작 기소 진상규명 특검보 7명 임명",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733164",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "조작기소특검, 서울역 인근 사무실…파견 절차 착수",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261209200603Qr4",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "수원시",
+   "traffic": "200+",
+   "when": "12월 09일 21:50",
+   "news": [
+    {
+     "title": "이재준 수원시장, '기부자 예우' 강조… 첫 기념행사서 감사 뜻 전해",
+     "url": "https://www.etnews.com/20261209000117",
+     "source": "전자신문"
+    },
+    {
+     "title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901945",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "에릭센",
+   "traffic": "500+",
+   "when": "12월 09일 21:40",
+   "news": [
+    {
+     "title": "[오피셜]\"인간승리 아이콘\" '손흥민 절친' 크리스티안 에릭센, 결국 그라운드 떠난다 \"정말 어려운 결정…모든 순간을 사랑했다\"",
+     "url": "https://www.sportschosun.com/football/2026-12-09/202612090100060470004634",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "손흥민의 EPL 첫 골 도운 에릭센, 34세에 은퇴...\"모든 순간이 좋았다\"",
+     "url": "https://www.edaily.co.kr/news/read?newsid=04913446645676880&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "공공기관",
+   "traffic": "200+",
+   "when": "12월 09일 21:40",
+   "news": [
+    {
+     "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+     "url": "https://www.mk.co.kr/news/economy/12230264",
+     "source": "매일경제"
+    },
+    {
+     "title": "“우리 지역이 최적지”…2차 공공기관 유치 경쟁 ‘총력전’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733217",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김주형",
+   "traffic": "1000+",
+   "when": "12월 09일 21:30",
+   "news": [
+    {
+     "title": "김주형·유해란, PGA·LPGA 혼성 이벤트서 팀 이뤄 우승 도전",
+     "url": "https://www.yna.co.kr/view/AKR20261208111600007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김주형·유해란, PGA 투어·LPGA 투어 혼성 이벤트 대회서 우승 도전",
+     "url": "https://www.viva100.com/article/20261209500033",
+     "source": "브릿지경제"
+    }
+   ]
+  },
   {
    "kw": "아파트",
    "traffic": "2000+",
@@ -15,6 +117,23 @@
      "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
      "url": "https://www.mk.co.kr/news/realestate/12229228",
      "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "이규한",
+   "traffic": "500+",
+   "when": "12월 09일 21:20",
+   "news": [
+    {
+     "title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
+     "url": "https://www.mk.co.kr/news/hot-issues/12228809",
+     "source": "매일경제"
+    },
+    {
+     "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
+     "source": "머니투데이"
     }
    ]
   },
@@ -36,23 +155,6 @@
    ]
   },
   {
-   "kw": "이규한",
-   "traffic": "200+",
-   "when": "12월 09일 21:20",
-   "news": [
-    {
-     "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
-     "source": "머니투데이"
-    },
-    {
-     "title": "솔비♥이규한, 처음 공개되는 바닷가 키스 웨딩화보..이보다 로맨틱 할 순 없다",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GE2TSZBRG5SDMNRXMEYTONTBMQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
    "kw": "남승민",
    "traffic": "500+",
    "when": "12월 09일 21:10",
@@ -66,97 +168,6 @@
      "title": "'미스터트롯 톱7' 남승민, 25세에 부모에 집 선물…\"알바해서 번 돈\"",
      "url": "https://www.news1.kr/entertain/celebrity-topic/6381085",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "홍준표",
-   "traffic": "100+",
-   "when": "12월 09일 21:10",
-   "news": [
-    {
-     "title": "홍준표 “검사 했다는 게 부끄러운 세상···경찰 지게꾼으로 전락”",
-     "url": "https://weekly.khan.co.kr/article/202612091743001",
-     "source": "주간경향"
-    },
-    {
-     "title": "홍준표 “탄핵으로 흥한 자, 탄핵으로 망하리라”…검찰에도 쓴소리",
-     "url": "https://www.segye.com/newsView/20261209515576",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "내일 날씨",
-   "traffic": "500000+",
-   "when": "12월 09일 20:50",
-   "news": [
-    {
-     "title": "설국으로 변한 강원…모레까지 50cm 더 내려",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261209170625Ttu",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "강원 산간 '눈 폭탄' 최고 70cm 더 온다...추위도 비상",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0108_202612091212446708_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "明天的天氣",
-   "traffic": "100+",
-   "when": "12월 09일 20:50",
-   "news": [
-    {
-     "title": "揮別「熱如夏」北台高溫降！ 華南雲雨區東移、週四各地雨增",
-     "url": "https://www.mnews.tw/story/20261209sot1952001",
-     "source": "鏡新聞"
-    },
-    {
-     "title": "天氣/趕走夏日感明濕涼｢22度｣ 兩波冷空氣下週探1字頭｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "url": "https://news.tvbs.com.tw/videos/eGve0whjPas",
-     "source": "TVBS新聞"
-    }
-   ]
-  },
-  {
-   "kw": "진에어",
-   "traffic": "5000+",
-   "when": "12월 09일 20:40",
-   "news": [
-    {
-     "title": "진에어, 에어버스 A321네오 첫 운항…내년까지 10대 도입",
-     "url": "https://www.yna.co.kr/view/AKR20261209143000003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "진에어, 차세대 여객기 'A321neo' 1호기 도입…\"내년부터 스타링크 무료 와이파이도 적용\"",
-     "url": "https://www.newsis.com/view/NISX20261209_0003902272",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "погода завтра",
-   "traffic": "2000+",
-   "when": "12월 09일 20:40",
-   "news": []
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "500+",
-   "when": "12월 09일 20:40",
-   "news": [
-    {
-     "title": "BMKG Peringatkan Hujan Lebat di Tanjungpinang dan Kota Besar",
-     "url": "https://twaslnews1.twaslnews.com/9085264/",
-     "source": "شبكة تواصل الإخبارية"
-    },
-    {
-     "title": "BMKG Prakirakan Mayoritas Wilayah Indonesia Diguyur Hujan, Waspadai Gelombang Tinggi dan Banjir Rob",
-     "url": "https://aktual.com/bmkg-prakirakan-mayoritas-wilayah-indonesia-diguyur-hujan-waspadai-gelombang-tinggi-dan-banjir-rob/",
-     "source": "Aktual.com"
     }
    ]
   }
