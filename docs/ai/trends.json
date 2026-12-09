@@ -1,15 +1,134 @@
 {
- "updated": "2026-12-09 23:23",
+ "updated": "2026-12-10 01:23",
  "items": [
   {
-   "kw": "조승우",
+   "kw": "강정안",
+   "traffic": "1000+",
+   "when": "12월 10일 00:20",
+   "news": [
+    {
+     "title": "강경준 성 안 따랐다...장신영 아들, 중앙대·동국대 합격증 '화제'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120920573255792",
+     "source": "머니투데이"
+    },
+    {
+     "title": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합격",
+     "url": "https://www.newsis.com/view/NISX20261209_0003902738",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "김사경",
    "traffic": "100+",
+   "when": "12월 10일 00:20",
+   "news": [
+    {
+     "title": "42세 늦은 나이에 드라마 작가 데뷔 후 정상에 등극",
+     "url": "https://www.jejunews.com/news/articleView.html?idxno=2229325",
+     "source": "제주일보"
+    },
+    {
+     "title": "20년 이상 안방극장 사로잡은 드라마 작가",
+     "url": "https://www.jejunews.com/news/articleView.html?idxno=2229324",
+     "source": "제주일보"
+    }
+   ]
+  },
+  {
+   "kw": "한국어린이집총연합회",
+   "traffic": "100+",
+   "when": "12월 09일 23:50",
+   "news": [
+    {
+     "title": "2027 유치원 만3세 무상교육, 사립유치원 연 132만 원 아낀다",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776530",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "2027년 유아 무상교육 3세반까지 지원 확대",
+     "url": "https://www.jejutwn.com/news/article.html?no=465360",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "보안",
+   "traffic": "1000+",
+   "when": "12월 09일 22:50",
+   "news": [
+    {
+     "title": "AI 해킹 공포에 美보안주 급반등…세일포인트 11%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261209010800009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "SailPoint 주가, 오늘 하락하는 이유는?",
+     "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2204828",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  {
+   "kw": "논문",
+   "traffic": "5000+",
+   "when": "12월 09일 22:40",
+   "news": [
+    {
+     "title": "[단독]중2 학생의 ‘35쪽 수학철학 논문’ 등재 학술지에 실려 ‘술렁’···학회 “심사 절차 확인 중”",
+     "url": "https://www.khan.co.kr/article/202612091658021",
+     "source": "경향신문"
+    },
+    {
+     "title": "[단독] 중2 논문 실은 학회 “투고부터 게재까지 다시 확인”…AI 의혹에 ‘경위 파악’",
+     "url": "https://www.chosun.com/national/education/2026/12/09/LYTLBT6MSZFVFAMXVAD2BFJXZE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "암호학",
+   "traffic": "200+",
+   "when": "12월 09일 22:40",
+   "news": [
+    {
+     "title": "\"비트코인 급락, 과도한 패닉셀 때문…문제는 사토시 시대 물량\"",
+     "url": "https://zdnet.co.kr/view/?no=20261209110732",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "Coinbase, 제55회 Nasdaq 런던 투자자 콘퍼런스서 비트코인 넘어선 사업 확장 강조",
+     "url": "https://kr.investing.com/news/transcripts/article-93CH-2204651",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  {
+   "kw": "오윤아",
+   "traffic": "2000+",
+   "when": "12월 09일 22:30",
+   "news": [
+    {
+     "title": "오윤아, 이름까지 바꾸고 재벌가 며느리 됐다 (금지된 여자)",
+     "url": "https://sports.donga.com/ent/article/all/20261209/135171515/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "‘금지된 여자’ 안솔빈, 일일극 첫 주연 도전···오윤아, 입체적인 연기로 압도적 몰입감 선사",
+     "url": "https://sports.khan.co.kr/article/202612082204013",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "조승우",
+   "traffic": "200+",
    "when": "12월 09일 22:10",
    "news": [
     {
-     "title": "조승우, 목감기로 뮤지컬 '스위니토드' 일부 회차 불참",
-     "url": "https://www.yna.co.kr/view/AKR20261208167200005",
-     "source": "연합뉴스"
+     "title": "46세 조승우, 안타까운 건강 상태… 뮤지컬 일부 무대 못 선다",
+     "url": "https://www.twig24.com/news/entertainments/2026/12/08/20261208500007",
+     "source": "TWIG"
     },
     {
      "title": "“따뜻한 감동, 화려한 볼거리” 12월 문화소식",
@@ -19,8 +138,25 @@
    ]
   },
   {
+   "kw": "인수 합병",
+   "traffic": "10000+",
+   "when": "12월 09일 22:10",
+   "news": [
+    {
+     "title": "모덱서스 인수로 DX 체질 바뀔까...삼성전자 ‘19조원 빅딜’ 승부수",
+     "url": "https://news.jtbc.co.kr/article/NB12332087",
+     "source": "JTBC"
+    },
+    {
+     "title": "삼성전자 ’19조 베팅‘… AI 데이터센터 냉각 시장 공략",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/10/APM5D5L7EFGWJAY6EC7DYZJ3QY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "기소",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 09일 22:00",
    "news": [
     {
@@ -29,145 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "조작기소특검, 서울역 인근 사무실…파견 절차 착수",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261209200603Qr4",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "수원시",
-   "traffic": "200+",
-   "when": "12월 09일 21:50",
-   "news": [
-    {
-     "title": "이재준 수원시장, '기부자 예우' 강조… 첫 기념행사서 감사 뜻 전해",
-     "url": "https://www.etnews.com/20261209000117",
-     "source": "전자신문"
-    },
-    {
-     "title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
-     "url": "https://www.newsis.com/view/NISX20261209_0003901945",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "에릭센",
-   "traffic": "500+",
-   "when": "12월 09일 21:40",
-   "news": [
-    {
-     "title": "[오피셜]\"인간승리 아이콘\" '손흥민 절친' 크리스티안 에릭센, 결국 그라운드 떠난다 \"정말 어려운 결정…모든 순간을 사랑했다\"",
-     "url": "https://www.sportschosun.com/football/2026-12-09/202612090100060470004634",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "손흥민의 EPL 첫 골 도운 에릭센, 34세에 은퇴...\"모든 순간이 좋았다\"",
-     "url": "https://www.edaily.co.kr/news/read?newsid=04913446645676880&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "200+",
-   "when": "12월 09일 21:40",
-   "news": [
-    {
-     "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
-     "url": "https://www.mk.co.kr/news/economy/12230264",
-     "source": "매일경제"
-    },
-    {
-     "title": "“우리 지역이 최적지”…2차 공공기관 유치 경쟁 ‘총력전’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733217",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김주형",
-   "traffic": "1000+",
-   "when": "12월 09일 21:30",
-   "news": [
-    {
-     "title": "김주형·유해란, PGA·LPGA 혼성 이벤트서 팀 이뤄 우승 도전",
-     "url": "https://www.yna.co.kr/view/AKR20261208111600007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김주형·유해란, PGA 투어·LPGA 투어 혼성 이벤트 대회서 우승 도전",
-     "url": "https://www.viva100.com/article/20261209500033",
-     "source": "브릿지경제"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "2000+",
-   "when": "12월 09일 21:20",
-   "news": [
-    {
-     "title": "[부동산 현장탐방] 학군 성수기도 안 통했다…대치동 9억 낮춘 급매도 '유찰'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448690",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
-     "url": "https://www.mk.co.kr/news/realestate/12229228",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "이규한",
-   "traffic": "500+",
-   "when": "12월 09일 21:20",
-   "news": [
-    {
-     "title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
-     "url": "https://www.mk.co.kr/news/hot-issues/12228809",
-     "source": "매일경제"
-    },
-    {
-     "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "해킹",
-   "traffic": "200+",
-   "when": "12월 09일 21:20",
-   "news": [
-    {
-     "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147887",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261209109051017",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "남승민",
-   "traffic": "500+",
-   "when": "12월 09일 21:10",
-   "news": [
-    {
-     "title": "’미스터트롯’ 남승민, 25살에 부모님께 집 선물…“낮엔 알바, 저녁엔 노래“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209173502kpc",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "'미스터트롯 톱7' 남승민, 25세에 부모에 집 선물…\"알바해서 번 돈\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6381085",
-     "source": "뉴스1"
+     "title": "조작기소 특검, 서울역 인근에 사무실 마련‥21일 현판식",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872128_36918.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
