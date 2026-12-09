@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10 05:23",
+ "updated": "2026-12-10 05:40",
  "items": [
   {
    "kw": "아스널 대 레알 마드리드",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 10일 04:10",
    "news": [
     {
@@ -20,7 +20,7 @@
   },
   {
    "kw": "에인트호번 대 아틀레티코",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 10일 04:10",
    "news": [
     {
@@ -75,9 +75,9 @@
    "when": "12월 10일 03:50",
    "news": [
     {
-     "title": "[속보] 미국 연방준비제도, 기준금리 4∼4.25%로 인상 단행",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0104_202612100403497966_005.html",
-     "source": "YTN"
+     "title": "[속보] 美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/10/BLMCKOFURNHXRO7BVSUK6WEH5E/",
+     "source": "조선일보"
     },
     {
      "title": "워시 \"금융 여건 빡빡하다 보기 어려워\"…추가 긴축 정당성 강조",
@@ -92,14 +92,14 @@
    "when": "12월 10일 03:50",
    "news": [
     {
-     "title": "¡EN VIVO! Betis y Como se miden en un partido que promete en la Champions",
-     "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619333/betis-vs-como-en-vivo-champions",
+     "title": "¡EN VIVO! Atlético de Madrid y PSV con objetivos distintos en la Champions League",
+     "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619495/psv-vs-atletico-de-madrid-en-vivo-champions",
      "source": "ESPN Deportes"
     },
     {
-     "title": "¡EN VIVO! Arsenal y Real Madrid juegan un partidazo de alto vuelo en la Champions",
-     "url": "https://www.espn.com.mx/futbol/champions-league/nota/_/id/17619406/arsenal-vs-real-madrid-en-vivo-champions",
-     "source": "ESPN México"
+     "title": "Como resiste en Sevilla y sigue entre los ocho",
+     "url": "https://www.ecuagol.com/noticias/champions-league/como-resiste-en-sevilla-y-sigue-entre-los-ocho/227691/",
+     "source": "Ecuagol"
     }
    ]
   },
@@ -138,23 +138,6 @@
    ]
   },
   {
-   "kw": "대법원장 탄핵",
-   "traffic": "500+",
-   "when": "12월 09일 23:50",
-   "news": [
-    {
-     "title": "곽상언, 與 단체방에 \"曺 탄핵 찬성 의원, 정치적 책임져야\"",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/09/FUZ5WAPZ7BHZFKZZONRI2663FU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "與 “李 파기환송, 한덕수 대선출마 명분 활용… 曺 선거 개입” 주장",
-     "url": "https://www.donga.com/news/Society/article/all/20261210/135173298/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
    "kw": "한국어린이집총연합회",
    "traffic": "100+",
    "when": "12월 09일 23:50",
@@ -168,6 +151,23 @@
      "title": "2027년 유아 무상교육 3세반까지 지원 확대",
      "url": "https://www.jejutwn.com/news/article.html?no=465360",
      "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "보안",
+   "traffic": "1000+",
+   "when": "12월 09일 22:50",
+   "news": [
+    {
+     "title": "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+     "url": "https://www.etnews.com/20261208000468",
+     "source": "전자신문"
+    },
+    {
+     "title": "[경제밥도둑]AI에 뚫린 금융보안, AI 비서는 괜찮을까",
+     "url": "https://www.khan.co.kr/article/202612090600181",
+     "source": "경향신문"
     }
    ]
   }
