@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-09 20:22",
+ "updated": "2026-12-09 21:23",
  "items": [
+  {
+   "kw": "래미안 원베일리",
+   "traffic": "2000+",
+   "when": "12월 09일 20:20",
+   "news": [
+    {
+     "title": "‘평당 2억’ 원베일리 재건축의 신 “이 동네 2억 빌라 사둬라”",
+     "url": "https://www.joongang.co.kr/article/25486024",
+     "source": "중앙일보"
+    },
+    {
+     "title": "‘평당 2억’ 원베일리 재건축의 신 “이 동네 2억 빌라 사둬라”",
+     "url": "https://www.koreadaily.com/article/20261209004223412",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "코레일 파업",
+   "traffic": "1000+",
+   "when": "12월 09일 20:20",
+   "news": [
+    {
+     "title": "국토부·코레일, 철도 파업 대비 비상수송체제 돌입",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375886",
+     "source": "전기신문"
+    },
+    {
+     "title": "철도노조 총파업 D-1‥밤 9시 교섭 시한 앞두고 평행선",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872194_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "태안군",
+   "traffic": "100+",
+   "when": "12월 09일 20:10",
+   "news": [
+    {
+     "title": "\"재해 걱정 없이 영농\"…태안군, 농촌 개발에 1천232억원 투입",
+     "url": "https://www.yna.co.kr/view/AKR20261209059000063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "만성 가뭄, 집중호우... 태안, 자연재해 대응에 1232억 투입",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292757",
+     "source": "OhmyNews"
+    }
+   ]
+  },
+  {
+   "kw": "일본 엔",
+   "traffic": "200+",
+   "when": "12월 09일 20:00",
+   "news": [
+    {
+     "title": "222조 쏟아붓고도 결국 터졌다…엔화 붕괴 '충격 시나리오'",
+     "url": "https://www.hankyung.com/article/2026120901351",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"원화 강세·엔저 현상에 일본인 한국행도 '그림의 떡' 될라\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208083200073",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "광주fc",
+   "traffic": "200+",
+   "when": "12월 09일 19:50",
+   "news": [
+    {
+     "title": "[스포츠 영상] 치열한 K리그 승강 PO‥'승자는 누구?'",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872202_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "'에울레르 벤치+가브리엘 선발' 서울E-'아이데일+바루아 투톱' 광주, 벼랑 끝 승강 PO...선발 라인업 공개",
+     "url": "https://www.chosun.com/sports/football/2026/12/09/HAZDAZJVGZSGEYLFHAZDAM3EGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "기상",
+   "traffic": "200+",
+   "when": "12월 09일 19:50",
+   "news": [
+    {
+     "title": "전주기상지청 기상기후정책자문회의",
+     "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1059681",
+     "source": "전북중앙"
+    },
+    {
+     "title": "전주기상지청, 전북 기상기후정책자문단 첫 구성",
+     "url": "https://www.jbjnews.com/news/articleView.html?idxno=333692",
+     "source": "전북제일신문"
+    }
+   ]
+  },
+  {
+   "kw": "민희진",
+   "traffic": "100+",
+   "when": "12월 09일 19:50",
+   "news": [
+    {
+     "title": "하이브, 민희진과 ‘255억 풋옵션’ 2심서 반격…“뉴진스 빼가기 새 증거 확보”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12229960",
+     "source": "매일경제"
+    },
+    {
+     "title": "민희진 vs 하이브 '225억 풋옵션' 소송 항소심 오늘 시작",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900823",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "반도체 슈퍼사이클",
+   "traffic": "200+",
+   "when": "12월 09일 19:30",
+   "news": [
+    {
+     "title": "'삼전닉스 주가 어쩌나'…개미들 떨게 한 '이상신호' 포착 [분석+]",
+     "url": "https://www.hankyung.com/article/2026120990896",
+     "source": "한국경제"
+    },
+    {
+     "title": "온탕 냉탕 메모리 전망…투자자 혼란 커진다",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/09/NZF3LQ4EQZCKDLJ35EJWQGB4T4/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "icc cwc qualifiers playoff",
    "traffic": "100+",
@@ -20,7 +156,7 @@
   },
   {
    "kw": "왕 즈이",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 09일 19:10",
    "news": [
     {
@@ -32,142 +168,6 @@
      "title": "‘안세영 11전 11패’ 하니 닮은 日 20세 미녀 스타, 갈라파티 블랙 원피스 파격 “아이돌, 패션모델 같다”",
      "url": "https://www.mt.co.kr/sports/2026/12/09/202612082017775641O",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "래미안원베일리",
-   "traffic": "500+",
-   "when": "12월 09일 19:10",
-   "news": [
-    {
-     "title": "‘평당 2억’ 원베일리 재건축의 신 “이 동네 2억 빌라 사둬라”",
-     "url": "https://www.joongang.co.kr/article/25486024",
-     "source": "중앙일보"
-    },
-    {
-     "title": "‘평당 2억’ 원베일리 재건축의 신 “이 동네 2억 빌라 사둬라”",
-     "url": "https://www.koreadaily.com/article/20261209004223412",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "조희대 대법원장 탄핵소추안 발의 배경과 국회 표결 일정은 어떻게 돼?",
-   "traffic": "200+",
-   "when": "12월 09일 19:10",
-   "news": [
-    {
-     "title": "서울고법, 일주일 앞당겨 전체판사회의…‘조희대 탄핵’ 관련 논의",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1291271.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "오후 3시 6분 '조희대 탄핵안' 보고‥이르면 내일 표결",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872170_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "정동영",
-   "traffic": "200+",
-   "when": "12월 09일 19:00",
-   "news": [
-    {
-     "title": "정동영 “북한에 트럼프는 기회의 창…이 대통령 믿고 남북관계 열길”",
-     "url": "https://www.hani.co.kr/arti/politics/defense/1291227.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "정동영, 북한 향해 “이재명 정부 믿고 남북관계 열길…그것이 함께 이기는 길”",
-     "url": "https://www.khan.co.kr/article/202612091547021",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "아리엘 후라도",
-   "traffic": "200+",
-   "when": "12월 09일 19:00",
-   "news": [
-    {
-     "title": "KS 우승 찍고 떠난 페덱, KBO·NPB는 발판일 뿐?…美 매체 \"제구력 여전, 빅리그 유턴할 수도\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/08/MZTDQYJXG4ZDCZJZGBSWEMBTGY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "`같이 가곤 싶은데` 삼성 라이온즈, 후라도와 디아즈의 재계약 문제 푸는 중",
-     "url": "https://www.imaeil.com/page/view/2026120910134749421",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "치이카와 맥도날드",
-   "traffic": "100+",
-   "when": "12월 09일 19:00",
-   "news": [
-    {
-     "title": "'323만 관객' 치이카와 맥도날드에 온다…10일부터 해피밀 출시",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898683",
-     "source": "뉴시스"
-    },
-    {
-     "title": "일본서 품절 대란 ’치이카와 해피밀’…10일 한국 상륙",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208152537rgb",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "할인",
-   "traffic": "2000+",
-   "when": "12월 09일 18:50",
-   "news": [
-    {
-     "title": "디지털 온누리상품권 10% 특별 할인…이달 10~31일까지",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977582",
-     "source": "정책브리핑"
-    },
-    {
-     "title": "3차 석유 최고가격, 11일 오후 6시 발표…12일 0시부터 적용",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02020486645676880",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "김정근",
-   "traffic": "200+",
-   "when": "12월 09일 18:40",
-   "news": [
-    {
-     "title": "아나운서 출신 김정근, '문무'로 신인 배우 변신…이지애 \"눈물 날 만큼 기뻐\"",
-     "url": "https://www.newspim.com/news/view/20261209000083",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "\"밤새 오디션 공고 찾아\" 이지애, '문무'로 사극 데뷔한 남편 김정근 응원",
-     "url": "https://www.hankookilbo.com/news/article/A2026120817340001265",
-     "source": "한국일보"
-    }
-   ]
-  },
-  {
-   "kw": "박현빈",
-   "traffic": "200+",
-   "when": "12월 09일 18:30",
-   "news": [
-    {
-     "title": "박현빈, 남다른 효심…母 \"한달에 행사 100개씩하며 수억원대 빚 다 갚아줬다\" (퍼펙트라이프)",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/09/GMZTAYTDHA4DQOLDHBSDMNRZGQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "“월 100개 행사 뛰었다”…박현빈, ‘곤드레만드레’로 수억 빚 청산",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12229664",
-     "source": "매일경제"
     }
    ]
   }
