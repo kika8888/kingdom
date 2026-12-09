@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-09 14:23",
+ "updated": "2026-12-09 14:35",
  "items": [
   {
+   "kw": "삼성sds",
+   "traffic": "1000+",
+   "when": "12월 09일 13:30",
+   "news": [
+    {
+     "title": "메리츠증권, 삼성SDS 목표가↑…\"AI발 보안 위협이 AX 촉진\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208033500008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+     "url": "https://view.asiae.co.kr/article/2026120815351425702",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
    "kw": "상속",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 09일 13:20",
    "news": [
     {
@@ -29,26 +46,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행",
-     "url": "https://zdnet.co.kr/view/?no=20261209141619",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "삼성sds(주)",
-   "traffic": "100+",
-   "when": "12월 09일 13:20",
-   "news": [
-    {
-     "title": "메리츠증권, 삼성SDS 목표가↑…\"AI발 보안 위협이 AX 촉진\"",
-     "url": "https://www.yna.co.kr/view/AKR20261208033500008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "삼성에스디에스 '보안 테마의 찐 수혜주' 증권사 발표에 강세…3.63%",
-     "url": "https://stock.mk.co.kr/news/view/1213270",
-     "source": "매일경제 마켓"
+     "title": "인터넷뱅킹 암호 깨는 연구도 이제 클로드로는 못 한다",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901962",
+     "source": "뉴시스"
     }
    ]
   },
@@ -58,14 +58,14 @@
    "when": "12월 09일 13:10",
    "news": [
     {
-     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
-     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
-     "source": "조선일보"
-    },
-    {
      "title": "올해의 사자성어 '무치지치'…\"부끄러움 없음을 부끄러워해야\"",
      "url": "https://www.yna.co.kr/view/AKR20261207034400530",
      "source": "연합뉴스"
+    },
+    {
+     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "source": "조선일보"
     }
    ]
   },
@@ -75,14 +75,14 @@
    "when": "12월 09일 13:10",
    "news": [
     {
-     "title": "\"은퇴식 취소에 지도자 길도 막혀\"..'만취운전 사고' 이용규 선처 호소",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03050406645676880&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "소주 2병에 무너진 2140안타 전 국가대표 리드오프…만취 상태로 시속 131km 질주한 이용규, 징역 1년 6개월 구형…이용규 측 \"마지막 한 번의 기회를 달라\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/09/GA3DOYTFMY2DCMJQGZRWCMZVHE/",
+     "source": "조선일보"
     },
     {
-     "title": "'만취 운전 사고' 이용규 전 코치 징역 1년 6개월 구형",
-     "url": "https://www.yna.co.kr/view/AKR20261209096700060",
-     "source": "연합뉴스"
+     "title": "'만취 음주운전 사고' 전 야구선수 이용규 '징역 1년 6월' 구형",
+     "url": "https://www.news1.kr/local/gyeonggi/6381078",
+     "source": "뉴스1"
     }
    ]
   },
@@ -131,9 +131,9 @@
      "source": "매일노동뉴스"
     },
     {
-     "title": "무인자율주행 상용화 앞당긴다…국토부, 실증도시 확대 논의",
-     "url": "https://www.mt.co.kr/estate/2026/12/08/2026120815022124660",
-     "source": "머니투데이"
+     "title": "정부·업계·전문가, 무인 자율주행 상용화 타운홀 미팅",
+     "url": "https://www.yna.co.kr/view/AKR20261208115600003",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -143,14 +143,14 @@
    "when": "12월 09일 13:00",
    "news": [
     {
-     "title": "부산 금정구의회, 지방의회법 조속 제정 촉구 결의안 채택",
-     "url": "https://www.yna.co.kr/view/AKR20261208079900051",
-     "source": "연합뉴스"
+     "title": "군포시 박상현 의원 한국ESG대상 수상…조례 제정 주도",
+     "url": "https://www.newsis.com/view/NISX20261208_0003901043",
+     "source": "뉴시스"
     },
     {
-     "title": "화성시 공무원 148명 증원… 미래전략국 신설 등 조직개편",
-     "url": "https://www.kyeongin.com/article/1776216",
-     "source": "경인일보"
+     "title": "이홍석 헤럴드경제 기자, 한국ESG대상 개인 부문 최우수상 수상",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043590",
+     "source": "기호일보"
     }
    ]
   },
