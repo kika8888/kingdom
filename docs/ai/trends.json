@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-09 09:23",
+ "updated": "2026-12-09 10:23",
  "items": [
+  {
+   "kw": "싼타페",
+   "traffic": "100+",
+   "when": "12월 09일 09:20",
+   "news": [
+    {
+     "title": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹",
+     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal",
+     "source": "Hyundai Motor Group"
+    },
+    {
+     "title": "사진 보자마자 \"와!\" 감탄…확 달라진 싼타페에 주가도 들썩",
+     "url": "https://www.hankyung.com/article/2026120983536",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "국시원",
+   "traffic": "500+",
+   "when": "12월 09일 08:50",
+   "news": [
+    {
+     "title": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
+     "url": "https://www.yna.co.kr/view/AKR20261208134900530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'부정행위 꼼짝마'…국시원, 국가시험 현장 점검 실시",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900553",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "교수",
+   "traffic": "200+",
+   "when": "12월 09일 08:50",
+   "news": [
+    {
+     "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+     "url": "https://www.khan.co.kr/article/202612071106001",
+     "source": "경향신문"
+    },
+    {
+     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "위원장",
+   "traffic": "100+",
+   "when": "12월 09일 08:50",
+   "news": [
+    {
+     "title": "K-자본시장특별위원회",
+     "url": "https://www.newsis.com/view/NISI20261208_0021559903",
+     "source": "뉴시스"
+    },
+    {
+     "title": "민주당, 일반주주 권익 강화…주총 제도 손질",
+     "url": "https://www.kyeonggi.com/article/20261208580522",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "렛츠런파크 영천",
+   "traffic": "100+",
+   "when": "12월 09일 08:40",
+   "news": [
+    {
+     "title": "‘말 산업 1번지’ 고삐 당기는 지자체들",
+     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261209019004",
+     "source": "서울Pn"
+    },
+    {
+     "title": "경마공원 넘어 말산업 중심지로…영천, 마사회 유치 총력",
+     "url": "https://www.koreadaily.com/article/20261207070657642",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "메이저 리그 사커",
+   "traffic": "100+",
+   "when": "12월 09일 08:40",
+   "news": [
+    {
+     "title": "'이제야 제대로 된 감독 만나나 했더니' 美언론 \"압박+활동량 부족한 손흥민, 새로 부임한 낭시 감독과 안맞을 수 있어\" 충격 분석→새로운 스타 영입 제기+재계약 협상도 지지 부진",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/09/MZRTONZTMJRGKZBZHEYGIOJYGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
+     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "청송군",
+   "traffic": "200+",
+   "when": "12월 09일 08:20",
+   "news": []
+  },
   {
    "kw": "아성다이소",
    "traffic": "500+",
@@ -17,12 +125,6 @@
      "source": "동아일보"
     }
    ]
-  },
-  {
-   "kw": "청송군",
-   "traffic": "100+",
-   "when": "12월 09일 08:20",
-   "news": []
   },
   {
    "kw": "5세대 이동 통신",
@@ -43,7 +145,7 @@
   },
   {
    "kw": "러블리즈",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 09일 08:10",
    "news": [
     {
@@ -55,97 +157,6 @@
      "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
      "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "thứ hạng của barcelona gặp man city",
-   "traffic": "200+",
-   "when": "12월 09일 08:10",
-   "news": [
-    {
-     "title": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
-     "url": "https://twaslnews1.twaslnews.com/9150881/",
-     "source": "شبكة تواصل الإخبارية"
-    },
-    {
-     "title": "Lối chơi áp đặt giúp Barca trừng phạt sai lầm của Man City",
-     "url": "https://yeuthethao.net.vn/loi-choi-ap-dat-giup-barca-trung-phat-sai-lam-cua-man-city-d905569.html",
-     "source": "yeuthethao.net.vn"
-    }
-   ]
-  },
-  {
-   "kw": "모덱서스",
-   "traffic": "500+",
-   "when": "12월 09일 08:00",
-   "news": [
-    {
-     "title": "삼성전자, 미국 모덱서스 19조원에 인수…\"AI 데이터센터 냉각 사업 강화\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209081658poy",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "삼성전자, 19조 쏟아부었다…사상 최대 M&A 승부수",
-     "url": "https://www.hankyung.com/article/202612098114g",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "이현경",
-   "traffic": "500+",
-   "when": "12월 09일 07:50",
-   "news": []
-  },
-  {
-   "kw": "남대문시장",
-   "traffic": "200+",
-   "when": "12월 09일 07:50",
-   "news": [
-    {
-     "title": "남대문 스카프 아저씨, 구청장에 “스트레스 받았다” 발언…왜?",
-     "url": "https://www.munhwa.com/article/11636739",
-     "source": "문화일보"
-    },
-    {
-     "title": "김길성 구청장 \"남대문서 신당까지 '전통시장 관광벨트' 조성\"",
-     "url": "https://stock.mk.co.kr/news/view/1212646",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "노화",
-   "traffic": "500+",
-   "when": "12월 09일 07:40",
-   "news": [
-    {
-     "title": "‘저속노화’위한 단백질 섭취법…“아침 식사가 중요해” [닥터한방]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731181",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "김재환",
-   "traffic": "2000+",
-   "when": "12월 09일 07:30",
-   "news": [
-    {
-     "title": "'제발 남아달라' 30억 마다하고 두산 떠났는데...구자욱 유탄, 김재환 자리가 없다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/09/G43WMMBVGEYDKNRWMEZTKY3BGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘동물농장’ 감옥에 갇힌 이재명 정부와 민주당",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/07/UFK2UPKPRJE7HNUJZDTMRPRO5I/",
-     "source": "조선일보"
     }
    ]
   }
