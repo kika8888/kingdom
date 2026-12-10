@@ -1,37 +1,54 @@
 {
- "updated": "2026-12-10 18:23",
+ "updated": "2026-12-10 18:26",
  "items": [
+  {
+   "kw": "거제경찰서",
+   "traffic": "100+",
+   "when": "12월 10일 17:10",
+   "news": [
+    {
+     "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
+     "url": "https://www.yna.co.kr/view/AKR20261209182900063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘부하 성추행·인사 개입’ 의혹 경찰 간부···경찰, 근무지 압수수색",
+     "url": "https://www.khan.co.kr/article/202612092239001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "스타 벅스 노동조합",
    "traffic": "200+",
    "when": "12월 10일 16:50",
    "news": [
     {
-     "title": "‘308억’ 구자욱이 쏘아올린 공…역대 가장 뜨거운 스토브리그",
-     "url": "https://www.donga.com/news/Society/article/all/20261210/135178811/1",
-     "source": "동아일보"
-    },
-    {
      "title": "SSG 구자욱 공식 입단식 \"유니폼만 바뀌었을 뿐, 나의 야구는 계속\"",
      "url": "https://imnews.imbc.com/news/2026/sports/article/6872446_36946.html",
      "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘308억 사나이’는 꿈도 크다···“8년 내내 우승하고 싶은 마음” 구자욱, SSG 입단식서 ‘화끈한 포부’",
+     "url": "https://www.khan.co.kr/article/202612101723001",
+     "source": "경향신문"
     }
    ]
   },
   {
    "kw": "김민석",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 10일 16:40",
    "news": [
     {
-     "title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6872447_36911.html",
+     "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 무기명 투표 시작",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6872465_36911.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "與, 국민의힘에 \"국민보다 조희대냐…사죄하고 해산하라\"",
-     "url": "https://www.mt.co.kr/society/2026/12/10/2026121015395482510",
-     "source": "머니투데이"
+     "title": "조희대 대법원장 탄핵안, 찬성169표로 국회 통과…헌재 탄핵 심판으로",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449032",
+     "source": "연합인포맥스"
     }
    ]
   },
@@ -88,7 +105,7 @@
   },
   {
    "kw": "롯데온",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 10일 15:30",
    "news": [
     {
@@ -109,20 +126,20 @@
    "when": "12월 10일 15:30",
    "news": [
     {
-     "title": "햇빛연금에서 바람소득까지, 재생에너지 이익 나누기 실험",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293181",
+     "title": "이태원 유족 '알권리 우선' 명시 요구에 한준호 \"공감\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293288",
      "source": "OhmyNews"
     },
     {
-     "title": "용혜인 의원, 재생에너지 이익공유제 제도 개선·입법 추진",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=809581",
-     "source": "일간투데이"
+     "title": "용혜인, 청문회서 한준호에 “고생 많다” 질의 시작 [현장영상]",
+     "url": "https://ichannela.com/news/detail/000000563888.do",
+     "source": "채널A"
     }
    ]
   },
   {
    "kw": "방사선사",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 10일 15:10",
    "news": [
     {
@@ -139,7 +156,7 @@
   },
   {
    "kw": "이경원",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 15:10",
    "news": [
     {
@@ -151,23 +168,6 @@
      "title": "배드민턴 이경원 코치, 왕중왕전 끝으로 11년 대표팀 지도자 생활 마무리",
      "url": "https://www.newspim.com/news/view/20261210000570",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "수성못",
-   "traffic": "100+",
-   "when": "12월 10일 15:10",
-   "news": [
-    {
-     "title": "대구 수성구의회, 수성못 경관 보전 나선다…특별위 출범",
-     "url": "https://www.yna.co.kr/view/AKR20261210158100053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'수성못 100주년' 앞두고 대구 수성구의회 특위 구성",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903943",
-     "source": "뉴시스"
     }
    ]
   }
