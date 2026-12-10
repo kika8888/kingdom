@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-11 04:22",
+ "updated": "2026-12-11 05:23",
  "items": [
+  {
+   "kw": "밀란 대 선덜랜드",
+   "traffic": "200+",
+   "when": "12월 11일 04:20",
+   "news": [
+    {
+     "title": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "유로파리그",
+   "traffic": "100+",
+   "when": "12월 11일 03:30",
+   "news": [
+    {
+     "title": "경기 프리뷰: 야기엘로니안 vs 크리스탈 팰리스, 12월 11일 00:45: 기쁨을 되찾을 기회.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-jagiellonia-vs-crystal-palace-0h45-ngay-11-12-co-hoi-tim-lai-niem-vui",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "야기엘로니아, 크리스털 팰리스와 2-2 무승부…은케티아 동점골",
+     "url": "https://news.jkn.co.kr/post/1157119",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "오모니아 대 셀틱",
+   "traffic": "200+",
+   "when": "12월 11일 03:20",
+   "news": [
+    {
+     "title": "마르세유 vs 셀타 비고 예측: 원정팀이 부진을 끝내기 위해 필사적으로 노력할 것이다.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-marseille-vs-celta-vigo-khach-quyet-chan-da-sa-sut",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "오모니아 니코시아 vs 셀틱 예측: 홈 이점",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-omonia-nicosia-vs-celtic-diem-tua-san-nha",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "링컨 레드임프스 대 미트윌란",
+   "traffic": "200+",
+   "when": "12월 11일 03:20",
+   "news": [
+    {
+     "title": "Lincoln Red Imps vs Midtjylland: UEFA Conference League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c9zr502m3vlpt",
+     "source": "BBC"
+    },
+    {
+     "title": "Licensable picture: UEFA Conference League - Lincoln Red Imps v FC Midtjylland",
+     "url": "https://www.reutersconnect.com/item/uefa-conference-league-lincoln-red-imps-v-fc-midtjylland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSTdHRTE",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
   {
    "kw": "하포엘 베르셰바 대 유벤투스",
    "traffic": "200+",
@@ -46,9 +114,26 @@
      "source": "BBC"
     },
     {
-     "title": "'I want to make my good spells longer and more consistent'",
-     "url": "https://www.aol.com/articles/want-good-spells-longer-more-112052000.html",
-     "source": "AOL.com"
+     "title": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401915496",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "여객기",
+   "traffic": "100+",
+   "when": "12월 11일 02:10",
+   "news": [
+    {
+     "title": "187명 태운 진에어 여객기서 부장·부기장 물리적 충돌…조사 착수",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8735210",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "공항 착륙 앞둔 진에어 여객기서 기장·부기장 다툼...“비행 배제 조치”",
+     "url": "https://www.kyeonggi.com/article/20261210580216",
+     "source": "경기일보"
     }
    ]
   },
@@ -58,14 +143,14 @@
    "when": "12월 11일 02:00",
    "news": [
     {
+     "title": "RSA vs BAN, 1st T20I, Bangladesh tour of South Africa, 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/148006/ban-vs-rsa-1st-t20i-bangladesh-tour-of-south-africa-2026",
+     "source": "Cricbuzz"
+    },
+    {
      "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
      "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/match-preview",
      "source": "Cricinfo"
-    },
-    {
-     "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
-     "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
-     "source": "The Citizen"
     }
    ]
   },
@@ -83,91 +168,6 @@
      "title": "엘리멘타, ‘실버 팰리스’ 14일 정식 출시 앞두고 출시·협업 계획 공개",
      "url": "https://www.metroseoul.co.kr/article/20261209500716",
      "source": "메트로신문"
-    }
-   ]
-  },
-  {
-   "kw": "avgo",
-   "traffic": "100+",
-   "when": "12월 10일 23:50",
-   "news": [
-    {
-     "title": "Broadcom's AI chip growth fuels competition between Samsung and SK hynix",
-     "url": "https://biz.chosun.com/en/en-it/2026/12/10/3D7ELJ3KNZBPDIT42HVXCGIPHM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-     "source": "CNBC"
-    }
-   ]
-  },
-  {
-   "kw": "남영호",
-   "traffic": "100+",
-   "when": "12월 10일 23:30",
-   "news": [
-    {
-     "title": "'꼬꼬무' 남영호 침몰 56년의 비밀 추적…해저에서 발견된 세 척의 침선",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=851073",
-     "source": "제민일보"
-    },
-    {
-     "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
-     "url": "https://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end",
-     "source": "programs.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "대한광통신",
-   "traffic": "200+",
-   "when": "12월 10일 23:10",
-   "news": [
-    {
-     "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
-     "url": "https://www.newspim.com/news/view/20261210000206",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
-     "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731",
-     "source": "마켓잉크"
-    }
-   ]
-  },
-  {
-   "kw": "보그",
-   "traffic": "500+",
-   "when": "12월 10일 22:30",
-   "news": [
-    {
-     "title": "An Exclusive First Look at Lisa Kudrow and Mira Sorvino in ‘Romy and Michele 2’",
-     "url": "https://www.vogue.com/article/exclusive-first-look-romy-and-michele-2",
-     "source": "Vogue"
-    },
-    {
-     "title": "Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’",
-     "url": "https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383/",
-     "source": "Variety"
-    }
-   ]
-  },
-  {
-   "kw": "우마무스메",
-   "traffic": "200+",
-   "when": "12월 10일 22:20",
-   "news": [
-    {
-     "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612091106361422",
-     "source": "YTN 사이언스"
     }
    ]
   }
