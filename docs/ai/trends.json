@@ -1,26 +1,111 @@
 {
- "updated": "2026-12-10 15:23",
+ "updated": "2026-12-10 16:23",
  "items": [
   {
+   "kw": "방사선사",
+   "traffic": "500+",
+   "when": "12월 10일 15:10",
+   "news": [
+    {
+     "title": "주사액에 락스 섞고 환자 지켜본 30대 방사선사, 범행 질문에 침묵",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612101111326123_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "환자에 투여할 주사액에 락스·주방세제 섞은 30대 방사선사 구속심사",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872349_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이경원",
+   "traffic": "100+",
+   "when": "12월 10일 15:10",
+   "news": [
+    {
+     "title": "배드민턴 여자복식 이경원 코치, 10여년 대표팀 동행에 마침표",
+     "url": "https://www.yna.co.kr/view/AKR20261210079900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "배드민턴 이경원 코치, 왕중왕전 끝으로 11년 대표팀 지도자 생활 마무리",
+     "url": "https://www.newspim.com/news/view/20261210000570",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "사모펀드",
+   "traffic": "100+",
+   "when": "12월 10일 15:00",
+   "news": [
+    {
+     "title": "사모펀드 운용 증권사 내부통제 허점…금감원, 개선 주문",
+     "url": "https://www.yna.co.kr/view/AKR20261209066900002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "사모펀드·랩·신탁 한 지붕 아래…금감원 \"업무 칸막이 확실히\"",
+     "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910470683315",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "듄: 파트 3",
+   "traffic": "200+",
+   "when": "12월 10일 14:30",
+   "news": [
+    {
+     "title": "'듄3', 시리즈 역대 최고 사전 예매량...'듄친차' 출격 준비 완료",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121014217265044",
+     "source": "머니투데이"
+    },
+    {
+     "title": "아부다비 자연사박물관, 아부다비 속 아라키스를 조명하는 신규 기획전 듄: 하나의 사막, 두 개의 세계 개최",
+     "url": "https://www.news1.kr/partners/globalmarket/6405885",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "더 시즌즈",
+   "traffic": "200+",
+   "when": "12월 10일 14:30",
+   "news": [
+    {
+     "title": "“영웅아, 형이야” 외치더니…임영웅, 성시경 러브콜에 응답했다",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135163929/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "차량 화재",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 10일 14:20",
    "news": [
     {
-     "title": "[속보] 국회 앞서 차량 분신‥조희대 탄핵 반대 주장",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872403_36918.html",
-     "source": "MBC 뉴스"
+     "title": "민주당원 출신 尹지지자 국회 앞 분신…조희대 탄핵 반대 주장(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261210111652004",
+     "source": "연합뉴스"
     },
     {
-     "title": "국회 앞 차량 폭발…차 안엔 ‘민주당 언급’ 메모와 태극기",
-     "url": "https://news.jtbc.co.kr/article/NB12332335",
-     "source": "JTBC"
+     "title": "국회 정문 앞에서 폭발음과 함께 차량 화재…운전자 병원 이송",
+     "url": "https://www.khan.co.kr/article/202612101356001",
+     "source": "경향신문"
     }
    ]
   },
   {
    "kw": "한국장기조직기증원",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 14:00",
    "news": [
     {
@@ -63,9 +148,9 @@
      "source": "매일경제"
     },
     {
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
-     "url": "https://sports.khan.co.kr/article/202612101142003",
-     "source": "스포츠경향"
+     "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135173947/1",
+     "source": "스포츠동아"
     }
    ]
   },
@@ -75,99 +160,14 @@
    "when": "12월 10일 13:20",
    "news": [
     {
+     "title": "UK Touts £550 Million in Indian Investment Amid Whisky Dispute",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-touts-550-million-in-indian-investment-amid-whisky-dispute",
+     "source": "Bloomberg"
+    },
+    {
      "title": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
      "url": "https://www.reuters.com/world/india/why-scotch-tariff-dispute-will-dominate-uk-finance-ministers-india-visit-2026-12-09/",
      "source": "Reuters"
-    },
-    {
-     "title": "India to release bulk whisky held in trade tariff row",
-     "url": "https://www.bbc.com/news/articles/c6rrgp5nd1xpo",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "kw": "장학금",
-   "traffic": "100+",
-   "when": "12월 10일 13:00",
-   "news": [
-    {
-     "title": "인천시 연수동행산악회 연수큰재장학재단에 장학금 1000만 원 기탁",
-     "url": "https://www.kgnews.co.kr/news/article.html?no=923238",
-     "source": "경기신문"
-    },
-    {
-     "title": "연수동행산악회, 연수큰재장학재단에 장학기금 1000만원 기탁",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2029480",
-     "source": "매일일보"
-    }
-   ]
-  },
-  {
-   "kw": "과징금",
-   "traffic": "200+",
-   "when": "12월 10일 12:50",
-   "news": [
-    {
-     "title": "대리점 등급에 따라 불이익‥공정위, 아디다스코리아 제재",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "대리점 상품 선택권 제한한 아디다스코리아…공정위 과징금 2.5억원",
-     "url": "https://www.etnews.com/20261210000226",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "컵라면",
-   "traffic": "5000+",
-   "when": "12월 10일 12:40",
-   "news": [
-    {
-     "title": "드레스 입고 바닥서 컵라면 먹은 송혜교…17㎏ 뺀 비결은 '이 음식' [셀럽웰빙]",
-     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121008370554008",
-     "source": "머니투데이"
-    },
-    {
-     "title": "송혜교, 드레스 입고 컵라면 먹방…감량엔 저녁 두부",
-     "url": "https://www.newsis.com/view/NISX20261207_0003898943",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "록히드 마틴",
-   "traffic": "200+",
-   "when": "12월 10일 12:30",
-   "news": [
-    {
-     "title": "‘방산 메가기업’ 경쟁… “우주 아우르는 한국형 록히드마틴 필요”",
-     "url": "https://www.donga.com/news/Economy/article/all/20261210/135173037/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "세계 100대 방산업체 무기 매출 사상 최대... 한화 국내 최고 KAI만 뒷걸음질",
-     "url": "https://www.segye.com/newsView/20261207512898",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "수능 등급컷",
-   "traffic": "2000+",
-   "when": "12월 10일 12:20",
-   "news": [
-    {
-     "title": "올해 수능 만점자는 4명... AI 커닝 논란에 모습 안 드러내",
-     "url": "https://www.chosun.com/national/education/2026/12/10/3THWV3AKQFC25KFWSMQNYIQVNQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "수능 국어·영어 쉬워졌다…‘불영어’ 1년 만에 1등급 비율 3배로",
-     "url": "https://www.hani.co.kr/arti/society/schooling/1291384.html",
-     "source": "한겨레"
     }
    ]
   }
