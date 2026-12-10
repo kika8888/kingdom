@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-10 16:23",
+ "updated": "2026-12-10 17:23",
  "items": [
   {
-   "kw": "방사선사",
+   "kw": "잠수함",
    "traffic": "500+",
+   "when": "12월 10일 16:20",
+   "news": [
+    {
+     "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
+     "url": "https://www.hankyung.com/article/202612101856i",
+     "source": "한국경제"
+    },
+    {
+     "title": "세계 누비는 K함정… 무인함정도 공략",
+     "url": "https://www.donga.com/news/Economy/article/all/20261207/135145746/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "서울윈터페스티벌",
+   "traffic": "200+",
+   "when": "12월 10일 15:50",
+   "news": [
+    {
+     "title": "연말 서울 도심 축제도 카카오맵에서…카카오맵, ‘2026 광화문 마켓·서울빛초롱축제’ 축제 전용 지도 제공",
+     "url": "https://www.kakaocorp.com/page/detail/12222",
+     "source": "카카오"
+    },
+    {
+     "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
+     "url": "https://mediahub.seoul.go.kr/archives/2020319",
+     "source": "서울특별시"
+    }
+   ]
+  },
+  {
+   "kw": "롯데온",
+   "traffic": "500+",
+   "when": "12월 10일 15:30",
+   "news": [
+    {
+     "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
+     "url": "https://www.yna.co.kr/view/AKR20261210140000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취",
+     "url": "https://www.etnews.com/20261210000423",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "용혜인",
+   "traffic": "100+",
+   "when": "12월 10일 15:30",
+   "news": [
+    {
+     "title": "햇빛연금에서 바람소득까지, 재생에너지 이익 나누기 실험",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293181",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "용혜인 의원, 재생에너지 이익공유제 제도 개선·입법 추진",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=809581",
+     "source": "일간투데이"
+    }
+   ]
+  },
+  {
+   "kw": "방사선사",
+   "traffic": "1000+",
    "when": "12월 10일 15:10",
    "news": [
     {
@@ -20,7 +88,7 @@
   },
   {
    "kw": "이경원",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 10일 15:10",
    "news": [
     {
@@ -32,6 +100,23 @@
      "title": "배드민턴 이경원 코치, 왕중왕전 끝으로 11년 대표팀 지도자 생활 마무리",
      "url": "https://www.newspim.com/news/view/20261210000570",
      "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "수성못",
+   "traffic": "100+",
+   "when": "12월 10일 15:10",
+   "news": [
+    {
+     "title": "대구 수성구의회, 수성못 경관 보전 나선다…특별위 출범",
+     "url": "https://www.yna.co.kr/view/AKR20261210158100053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'수성못 100주년' 앞두고 대구 수성구의회 특위 구성",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903943",
+     "source": "뉴시스"
     }
    ]
   },
@@ -53,6 +138,23 @@
    ]
   },
   {
+   "kw": "더 시즌즈",
+   "traffic": "200+",
+   "when": "12월 10일 14:30",
+   "news": [
+    {
+     "title": "[잇슈 컬처] KBS2 ‘더 시즌즈’, 임영웅·성시경 한 무대",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734853",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "듄: 파트 3",
    "traffic": "200+",
    "when": "12월 10일 14:30",
@@ -66,108 +168,6 @@
      "title": "아부다비 자연사박물관, 아부다비 속 아라키스를 조명하는 신규 기획전 듄: 하나의 사막, 두 개의 세계 개최",
      "url": "https://www.news1.kr/partners/globalmarket/6405885",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "더 시즌즈",
-   "traffic": "200+",
-   "when": "12월 10일 14:30",
-   "news": [
-    {
-     "title": "“영웅아, 형이야” 외치더니…임영웅, 성시경 러브콜에 응답했다",
-     "url": "https://sports.donga.com/ent/article/all/20261208/135163929/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "차량 화재",
-   "traffic": "10000+",
-   "when": "12월 10일 14:20",
-   "news": [
-    {
-     "title": "민주당원 출신 尹지지자 국회 앞 분신…조희대 탄핵 반대 주장(종합2보)",
-     "url": "https://www.yna.co.kr/view/AKR20261210111652004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "국회 정문 앞에서 폭발음과 함께 차량 화재…운전자 병원 이송",
-     "url": "https://www.khan.co.kr/article/202612101356001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "한국장기조직기증원",
-   "traffic": "500+",
-   "when": "12월 10일 14:00",
-   "news": [
-    {
-     "title": "마트에 모금함-헌혈하던 50대 가장, 마지막엔 5명에 새 삶 선물",
-     "url": "https://www.donga.com/news/Society/article/all/20261210/135175276/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "“아빠가 살아가는 또 다른 방법”…53세 가장의 마지막 나눔과 유가족의 작별",
-     "url": "https://www.kyeonggi.com/article/20261210580137",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "기아",
-   "traffic": "5000+",
-   "when": "12월 10일 13:40",
-   "news": [
-    {
-     "title": "한국맥도날드, '2026년 지역·기업 상생협업 유공' 대통령 표창 수상",
-     "url": "https://www.mt.co.kr/living/2026/12/10/2026121014085260211",
-     "source": "머니투데이"
-    },
-    {
-     "title": "기아 송호성 사장, 지역-기업 상생 협업 대통령 표창 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261210038100003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "kbs 연예대상",
-   "traffic": "200+",
-   "when": "12월 10일 13:40",
-   "news": [
-    {
-     "title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12230770",
-     "source": "매일경제"
-    },
-    {
-     "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
-     "url": "https://sports.donga.com/ent/article/all/20261210/135173947/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "위스키",
-   "traffic": "200+",
-   "when": "12월 10일 13:20",
-   "news": [
-    {
-     "title": "UK Touts £550 Million in Indian Investment Amid Whisky Dispute",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-touts-550-million-in-indian-investment-amid-whisky-dispute",
-     "source": "Bloomberg"
-    },
-    {
-     "title": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
-     "url": "https://www.reuters.com/world/india/why-scotch-tariff-dispute-will-dominate-uk-finance-ministers-india-visit-2026-12-09/",
-     "source": "Reuters"
     }
    ]
   }
