@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-10 23:23",
+ "updated": "2026-12-11 00:23",
  "items": [
   {
-   "kw": "우마무스메",
+   "kw": "대한광통신",
    "traffic": "100+",
+   "when": "12월 10일 23:10",
+   "news": [
+    {
+     "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
+     "url": "https://www.newspim.com/news/view/20261210000206",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
+     "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731",
+     "source": "마켓잉크"
+    }
+   ]
+  },
+  {
+   "kw": "보그",
+   "traffic": "200+",
+   "when": "12월 10일 22:30",
+   "news": [
+    {
+     "title": "My 2026 Wardrobe Is Getting a Facelift in 2027 With These 20 Upgraded Essentials",
+     "url": "https://www.whowhatwear.com/fashion/luxury/luxury-wardrobe-essentials-2027",
+     "source": "Who What Wear"
+    },
+    {
+     "title": "Here’s What Vogue Staffers Hope Will Trend in 2027",
+     "url": "https://www.vogue.com/article/heres-what-vogue-staffers-hope-will-trend-in-2027",
+     "source": "Vogue"
+    }
+   ]
+  },
+  {
+   "kw": "우마무스메",
+   "traffic": "200+",
    "when": "12월 10일 22:20",
    "news": [
     {
@@ -83,7 +117,7 @@
   },
   {
    "kw": "슈화",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 20:40",
    "news": [
     {
@@ -121,37 +155,14 @@
    "when": "12월 10일 20:30",
    "news": [
     {
-     "title": "[횡설수설/장원재]‘AI 비서 공해’",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261209/135172973/2",
-     "source": "동아일보"
+     "title": "부산 사상구, '인공지능(AI) 대리전화 민원응대 기준' 마련 시행",
+     "url": "https://www.yna.co.kr/view/RPR20261210005900353",
+     "source": "연합뉴스"
     },
     {
      "title": "메타 韓 상륙한 날…100만명 몰린 '피클'도 PC로 영토 확장",
      "url": "https://www.hankyung.com/article/202612102119i",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "케이시 델라 로사",
-   "traffic": "100+",
-   "when": "12월 10일 20:30",
-   "news": []
-  },
-  {
-   "kw": "신동",
-   "traffic": "500+",
-   "when": "12월 10일 20:20",
-   "news": [
-    {
-     "title": "슈주 신동, 테슬라 불법개조 소개 논란…\"법적 기준 몰라\" 사과",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210102936kK7",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[단독]슈퍼주니어 신동, ‘테슬라 후진음 끄기’ 장치 소개 논란…신동 “진심으로 사과”",
-     "url": "https://ichannela.com/news/detail/000000563789.do",
-     "source": "채널A"
     }
    ]
   }
