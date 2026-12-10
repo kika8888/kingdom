@@ -1,37 +1,94 @@
 {
- "updated": "2026-12-10 19:23",
+ "updated": "2026-12-10 20:23",
  "items": [
   {
-   "kw": "chatgpt",
-   "traffic": "1000+",
-   "when": "12월 10일 18:20",
+   "kw": "트로트",
+   "traffic": "200+",
+   "when": "12월 10일 19:20",
    "news": [
     {
-     "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-     "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-     "source": "WIRED"
+     "title": "'제2대 트로트 4대천왕' 톱 8 확정…오늘 오후 3시 결정전 시작",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903355",
+     "source": "뉴시스"
     },
     {
-     "title": "OpenAI Says 30 Million Queries Equal a Shower’s Worth of Water",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-says-30-million-queries-equal-a-shower-s-worth-of-water",
-     "source": "Bloomberg.com"
+     "title": "김용빈·박서진·성리·손태진·영탁·이찬원·장민호·장한별 격돌…제2대 트로트 4대천왕 최종 결정전 개막",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=851107",
+     "source": "제민일보"
     }
    ]
   },
   {
-   "kw": "가결",
-   "traffic": "5000+",
-   "when": "12월 10일 18:00",
+   "kw": "군대",
+   "traffic": "100+",
+   "when": "12월 10일 19:20",
    "news": [
     {
-     "title": "[속보] 조희대 대법원장 \"탄핵 사유 부당\" 반박",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872478_36918.html",
+     "title": "아겜서 “군대 안갑니다” 웃던 이기혁, 반려된 병역특례 서류 재제출",
+     "url": "https://www.munhwa.com/article/11637585",
+     "source": "문화일보"
+    },
+    {
+     "title": "금메달 들고 “군대 안 간다”던 이기혁…병역 특례 절차 돌입?",
+     "url": "https://www.mk.co.kr/news/society/12230385",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "대구 한국가스공사 대 원주 db",
+   "traffic": "1000+",
+   "when": "12월 10일 18:40",
+   "news": []
+  },
+  {
+   "kw": "조희대",
+   "traffic": "10000+",
+   "when": "12월 10일 18:30",
+   "news": [
+    {
+     "title": "[속보] 조희대 대법원장, 탄핵 소추의결서 송달로 직무 정지‥천대엽 권한 대행",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872494_36918.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "[속보] 사상 초유의 ‘대법원장 탄핵소추안’ 국회 통과…조희대 대법원장 직무정지",
-     "url": "https://www.khan.co.kr/article/202612101804011",
+     "title": "민주 \"사명감으로 결단\"…청와대, \"헌법 절차 존중\" 입장",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887555",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "박진영 배우",
+   "traffic": "200+",
+   "when": "12월 10일 18:30",
+   "news": [
+    {
+     "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
+     "url": "https://www.khan.co.kr/article/202612101010001",
      "source": "경향신문"
+    },
+    {
+     "title": "독립유공자 후손 위해…배우 박진영의 뭉클한 기부 [지금이뉴스]",
+     "url": "https://m.ytn.co.kr/news_view.php?key=202612101150014508&s_mcd=0545",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "chatgpt",
+   "traffic": "2000+",
+   "when": "12월 10일 18:20",
+   "news": [
+    {
+     "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
+     "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues",
+     "source": "Mashable"
+    },
+    {
+     "title": "Is OpenAI Down? Users Report Problems, According to Downdetector",
+     "url": "https://news.jkn.co.kr/editions/english/post/1156660",
+     "source": "재경일보"
     }
    ]
   },
@@ -43,18 +100,18 @@
   },
   {
    "kw": "지수",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 17:30",
    "news": [
     {
-     "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
-     "url": "https://www.hankyung.com/article/202612090255i",
-     "source": "한국경제"
+     "title": "미래에셋운용, 'TIGER 미국3개지수액티브 ETF' 상장 기념 이벤트",
+     "url": "https://www.etnews.com/20261210000118",
+     "source": "전자신문"
     },
     {
-     "title": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호",
-     "url": "https://www.newspim.com/news/view/20261209000122",
-     "source": "뉴스핌"
+     "title": "미래에셋자산운용, ‘TIGER 미국3개지수액티브 ETF’ 상장 기념 이벤트",
+     "url": "https://biz.heraldcorp.com/article/10965061",
+     "source": "헤럴드경제"
     }
    ]
   },
@@ -77,7 +134,7 @@
   },
   {
    "kw": "거제경찰서",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 10일 17:10",
    "news": [
     {
@@ -89,74 +146,6 @@
      "title": "‘부하 성추행·인사 개입’ 의혹 경찰 간부···경찰, 근무지 압수수색",
      "url": "https://www.khan.co.kr/article/202612092239001",
      "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "스타 벅스 노동조합",
-   "traffic": "500+",
-   "when": "12월 10일 16:50",
-   "news": [
-    {
-     "title": "‘308억 사나이’는 꿈도 크다···“8년 내내 우승하고 싶은 마음” 구자욱, SSG 입단식서 ‘화끈한 포부’",
-     "url": "https://www.khan.co.kr/article/202612101723001",
-     "source": "경향신문"
-    },
-    {
-     "title": "‘삼성→SSG 충격 이적’ 구자욱, 308억이 전부는 아니었다 “야구선수 구자욱 인정, 인간 구자욱으로 대해줬다” [오!쎈 인천]",
-     "url": "https://www.mt.co.kr/sports/2026/12/10/202612101448778161O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "10억",
-   "traffic": "1000+",
-   "when": "12월 10일 16:40",
-   "news": [
-    {
-     "title": "현금 10억 있으면 이자로 먹고산다?…퇴직 앞둔 5060에 냉혹한 조언",
-     "url": "https://www.mt.co.kr/society/2026/12/10/2026121006554082921",
-     "source": "머니투데이"
-    },
-    {
-     "title": "평생 일했는데 노후가 불안하다면…5060이 당장 점검해야 할 두 가지",
-     "url": "https://www.newsis.com/view/NISX20261209_0003901726",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "잠수함",
-   "traffic": "1000+",
-   "when": "12월 10일 16:20",
-   "news": [
-    {
-     "title": "[속보]이 대통령, 13~19일 미주 순방…미 G20 정상회의 참석, 페루·캐나다 방문",
-     "url": "https://www.khan.co.kr/article/202612101533001",
-     "source": "경향신문"
-    },
-    {
-     "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977696",
-     "source": "정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "서울윈터페스티벌",
-   "traffic": "200+",
-   "when": "12월 10일 15:50",
-   "news": [
-    {
-     "title": "연말 서울 도심 축제도 카카오맵에서…카카오맵, ‘2026 광화문 마켓·서울빛초롱축제’ 축제 전용 지도 제공",
-     "url": "https://www.kakaocorp.com/page/detail/12222",
-     "source": "카카오"
-    },
-    {
-     "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
-     "url": "https://mediahub.seoul.go.kr/archives/2020319",
-     "source": "서울특별시"
     }
    ]
   }
