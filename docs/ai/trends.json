@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-10 10:23",
+ "updated": "2026-12-10 11:23",
  "items": [
   {
-   "kw": "장종훈",
+   "kw": "경제",
+   "traffic": "2000+",
+   "when": "12월 10일 10:20",
+   "news": [
+    {
+     "title": "연준 금리 인상에 출렁인 뉴욕증시, 국제유가는 하락",
+     "url": "https://story.pay.naver.com/content/4176_2_C1",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "서울환시 \"FOMC서 매파적 점도표에도 워시 발언에 안도…CPI 대기\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448931",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "주호영",
+   "traffic": "1000+",
+   "when": "12월 10일 10:20",
+   "news": [
+    {
+     "title": "'탄핵안 표결 초읽기' 조희대 묵묵부답...대법원 촉각",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100934426818_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "정점식 \"한준호 장관되면 경찰·중수청서 대통령 범죄 암장\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210102319X5W",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "광나루 역",
+   "traffic": "5000+",
+   "when": "12월 10일 09:50",
+   "news": [
+    {
+     "title": "[속보]5호선 지하철 군자∼강동역 양방향 운행 중단···선로 연기",
+     "url": "https://www.khan.co.kr/article/202612100850001",
+     "source": "경향신문"
+    },
+    {
+     "title": "출근길 5호선 선로에 연기…군자~강동 1시간 만에 운행 재개",
+     "url": "https://news.jtbc.co.kr/article/NB12332253",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "법안",
    "traffic": "100+",
+   "when": "12월 10일 09:50",
+   "news": [
+    {
+     "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733709",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'中자동차 상륙금지법' 美하원 초당적 통과…\"최소 2042년까지\"",
+     "url": "https://www.yna.co.kr/view/AKR20261210054800009",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "크래프톤",
+   "traffic": "100+",
+   "when": "12월 10일 09:30",
+   "news": [
+    {
+     "title": "[체험기] 챗GPT에 하던 질문, 크래프톤 '라온-1 미니'에 해봤다",
+     "url": "https://www.dailian.co.kr/news/view/1724667/%EC%B2%B4%ED%97%98%EA%B8%B0-%EC%B1%97GPT-%ED%95%98%EB%8D%98-%EC%A7%88%EB%AC%B8-%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4-2026",
+     "source": "데일리안"
+    },
+    {
+     "title": "게임 경계 허무는 크래프톤…AI부터 영상 콘텐츠까지 '파격 확장'",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=219776",
+     "source": "SR타임스"
+    }
+   ]
+  },
+  {
+   "kw": "장종훈",
+   "traffic": "200+",
    "when": "12월 10일 09:20",
    "news": [
     {
@@ -19,25 +104,8 @@
    ]
   },
   {
-   "kw": "서울지하철",
-   "traffic": "5000+",
-   "when": "12월 10일 09:10",
-   "news": [
-    {
-     "title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "출근길 5호선 선로서 연기…군자~강동 양방향 운행 중단",
-     "url": "https://news.jtbc.co.kr/article/NB12332253",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
    "kw": "도지코인",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 09:10",
    "news": [
     {
@@ -46,15 +114,15 @@
      "source": "코인리더스"
     },
     {
-     "title": "CMC 데이터에서 DOGE, 어림수 가격대를 넘어서며 +1.77% 상승 | 주요 뉴스 | 코인마켓캡",
-     "url": "https://coinmarketcap.com/ko/top-stories/6b153d9c3c07e08d7a420f5d/",
-     "source": "CoinMarketCap"
+     "title": "도지코인 가격 전망: 고래 매도세, 5년 만의 최저점에서 반등하는 DOGE에 위협",
+     "url": "https://www.tmgm.com/ko/analysis/market-news/article/dogecoin-price-forecast-whale-distribution-threatens-doges-rebound-from-five-year-low-202612080550",
+     "source": "www.tmgm.com"
     }
    ]
   },
   {
    "kw": "성희롱",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 10일 09:00",
    "news": [
     {
@@ -71,24 +139,24 @@
   },
   {
    "kw": "전시 작전통제권",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 08:40",
    "news": [
     {
-     "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261209152151009",
+     "title": "전작권 전환후 '병렬형 절충안'?…한미 軍당국 본격 논의 수순",
+     "url": "https://www.yna.co.kr/view/AKR20261209154200504",
      "source": "연합뉴스"
     },
     {
-     "title": "미, 군함 해외 건조 가능성 유지…한국 군함 건조 허용카드",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886072&plink=RSSLINK&cooper=GSTAND",
-     "source": "news.sbs.co.kr"
+     "title": "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도",
+     "url": "https://www.donga.com/news/Inter/article/all/20261210/135173111/2",
+     "source": "동아일보"
     }
    ]
   },
   {
    "kw": "세계 경제",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 10일 08:40",
    "news": [
     {
@@ -100,74 +168,6 @@
      "title": "한때 2위가 어쩌다…엔저·저성장에 발목잡힌 日, 내년 GDP 세계 6위로 하락 전망[나우, 어스]",
      "url": "https://biz.heraldcorp.com/article/10964311",
      "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "훈련기",
-   "traffic": "200+",
-   "when": "12월 10일 08:40",
-   "news": [
-    {
-     "title": "영국 공군 노후 훈련기 최대 50대 교체 추진에 KAI T-50·TF-50 수주전 합류",
-     "url": "https://www.g-enews.com/article/World/2026/12/202612070555374183fbbec65dfb_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "베트남에서 제작된 최신 훈련기를 자세히 살펴보겠습니다.",
-     "url": "https://www.vietnam.vn/ko/can-canh-nhung-chiec-may-bay-huan-luyen-hien-dai-san-xuat-tai-viet-nam",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "노동자",
-   "traffic": "100+",
-   "when": "12월 10일 08:20",
-   "news": [
-    {
-     "title": "일 늘었는데 사람은 안 늘리고 과도 연장근무…노동부 50곳 적발",
-     "url": "https://www.yna.co.kr/view/AKR20261209158700530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "주 52시간 넘기고 수당 체불까지…위반 사업장 50곳 적발",
-     "url": "https://www.mt.co.kr/economy/2026/12/10/2026121008564290010",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김세의",
-   "traffic": "1000+",
-   "when": "12월 10일 08:10",
-   "news": [
-    {
-     "title": "보석 석방되자 후원금부터 챙긴 김세의…은현장이 준비해둔 ‘한 수’",
-     "url": "https://weekly.khan.co.kr/article/202612082122001",
-     "source": "주간경향"
-    },
-    {
-     "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속?",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871702_37012.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "마라톤",
-   "traffic": "100+",
-   "when": "12월 10일 08:10",
-   "news": [
-    {
-     "title": "’하프마라톤 1시간대’라더니…완주 전 시계 멈춘 인플루언서",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209162501JjK",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "\"2시간 안에 완주했다\"…하프마라톤 기록 부풀린 싱가포르 인플루언서 결국 사과",
-     "url": "https://www.newsis.com/view/NISX20261209_0003901865",
-     "source": "뉴시스"
     }
    ]
   }
