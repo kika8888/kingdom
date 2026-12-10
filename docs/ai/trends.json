@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-10 18:26",
+ "updated": "2026-12-10 19:23",
  "items": [
+  {
+   "kw": "chatgpt",
+   "traffic": "1000+",
+   "when": "12월 10일 18:20",
+   "news": [
+    {
+     "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+     "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+     "source": "WIRED"
+    },
+    {
+     "title": "OpenAI Says 30 Million Queries Equal a Shower’s Worth of Water",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-says-30-million-queries-equal-a-shower-s-worth-of-water",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "kw": "가결",
+   "traffic": "5000+",
+   "when": "12월 10일 18:00",
+   "news": [
+    {
+     "title": "[속보] 조희대 대법원장 \"탄핵 사유 부당\" 반박",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872478_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] 사상 초유의 ‘대법원장 탄핵소추안’ 국회 통과…조희대 대법원장 직무정지",
+     "url": "https://www.khan.co.kr/article/202612101804011",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "새마을금고",
+   "traffic": "100+",
+   "when": "12월 10일 17:40",
+   "news": []
+  },
+  {
+   "kw": "지수",
+   "traffic": "200+",
+   "when": "12월 10일 17:30",
+   "news": [
+    {
+     "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
+     "url": "https://www.hankyung.com/article/202612090255i",
+     "source": "한국경제"
+    },
+    {
+     "title": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호",
+     "url": "https://www.newspim.com/news/view/20261209000122",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "개인정보",
+   "traffic": "2000+",
+   "when": "12월 10일 17:10",
+   "news": [
+    {
+     "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
+     "source": "보안뉴스"
+    },
+    {
+     "title": "롯데온, 회원 714만명 개인정보 침해 사고…통관부호·공동현관 비밀번호 노출 우려",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851131",
+     "source": "제민일보"
+    }
+   ]
+  },
   {
    "kw": "거제경찰서",
    "traffic": "100+",
@@ -20,35 +94,18 @@
   },
   {
    "kw": "스타 벅스 노동조합",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 16:50",
    "news": [
-    {
-     "title": "SSG 구자욱 공식 입단식 \"유니폼만 바뀌었을 뿐, 나의 야구는 계속\"",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/6872446_36946.html",
-     "source": "MBC 뉴스"
-    },
     {
      "title": "‘308억 사나이’는 꿈도 크다···“8년 내내 우승하고 싶은 마음” 구자욱, SSG 입단식서 ‘화끈한 포부’",
      "url": "https://www.khan.co.kr/article/202612101723001",
      "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "김민석",
-   "traffic": "2000+",
-   "when": "12월 10일 16:40",
-   "news": [
-    {
-     "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 무기명 투표 시작",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6872465_36911.html",
-     "source": "MBC 뉴스"
     },
     {
-     "title": "조희대 대법원장 탄핵안, 찬성169표로 국회 통과…헌재 탄핵 심판으로",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449032",
-     "source": "연합인포맥스"
+     "title": "‘삼성→SSG 충격 이적’ 구자욱, 308억이 전부는 아니었다 “야구선수 구자욱 인정, 인간 구자욱으로 대해줬다” [오!쎈 인천]",
+     "url": "https://www.mt.co.kr/sports/2026/12/10/202612101448778161O",
+     "source": "머니투데이"
     }
    ]
   },
@@ -75,14 +132,14 @@
    "when": "12월 10일 16:20",
    "news": [
     {
-     "title": "한화오션 \"칠레 해양방산 진출 분위기 긍정적\"",
-     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=600606",
-     "source": "경남매일"
+     "title": "[속보]이 대통령, 13~19일 미주 순방…미 G20 정상회의 참석, 페루·캐나다 방문",
+     "url": "https://www.khan.co.kr/article/202612101533001",
+     "source": "경향신문"
     },
     {
-     "title": "필리핀 해군 첫 잠수함 도입 3파전…한화오션·네이벌 그룹·나반티아 경쟁",
-     "url": "https://www.g-enews.com/article/World/2026/12/20261208025855173720990b2dc5_1",
-     "source": "글로벌이코노믹"
+     "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977696",
+     "source": "정책브리핑"
     }
    ]
   },
@@ -100,74 +157,6 @@
      "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
      "url": "https://mediahub.seoul.go.kr/archives/2020319",
      "source": "서울특별시"
-    }
-   ]
-  },
-  {
-   "kw": "롯데온",
-   "traffic": "2000+",
-   "when": "12월 10일 15:30",
-   "news": [
-    {
-     "title": "롯데온 \"외부 비인가 접속으로 회원 714만 명 개인정보 유출\"",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6872412_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
-     "url": "https://www.yna.co.kr/view/AKR20261210140000030",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "용혜인",
-   "traffic": "100+",
-   "when": "12월 10일 15:30",
-   "news": [
-    {
-     "title": "이태원 유족 '알권리 우선' 명시 요구에 한준호 \"공감\"",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293288",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "용혜인, 청문회서 한준호에 “고생 많다” 질의 시작 [현장영상]",
-     "url": "https://ichannela.com/news/detail/000000563888.do",
-     "source": "채널A"
-    }
-   ]
-  },
-  {
-   "kw": "방사선사",
-   "traffic": "2000+",
-   "when": "12월 10일 15:10",
-   "news": [
-    {
-     "title": "주사액에 락스 섞고 환자 지켜본 30대 방사선사, 범행 질문에 침묵",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612101111326123_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "주사액에 락스·주방세제 섞어…30대 방사선사, 구속 갈림길",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735275",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이경원",
-   "traffic": "500+",
-   "when": "12월 10일 15:10",
-   "news": [
-    {
-     "title": "배드민턴 여자복식 이경원 코치, 10여년 대표팀 동행에 마침표",
-     "url": "https://www.yna.co.kr/view/AKR20261210079900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "배드민턴 이경원 코치, 왕중왕전 끝으로 11년 대표팀 지도자 생활 마무리",
-     "url": "https://www.newspim.com/news/view/20261210000570",
-     "source": "뉴스핌"
     }
    ]
   }
