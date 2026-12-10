@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-11 06:23",
+ "updated": "2026-12-11 07:23",
  "items": [
+  {
+   "kw": "하계 올림픽 배드민턴 여자 복식",
+   "traffic": "200+",
+   "when": "12월 11일 06:20",
+   "news": []
+  },
+  {
+   "kw": "수원시",
+   "traffic": "100+",
+   "when": "12월 11일 06:20",
+   "news": [
+    {
+     "title": "수원특례시 사랑의 온도탑 제막식…내년 1월31일까지 10억원 모금 목표",
+     "url": "https://www.kyeonggi.com/article/20261210580491",
+     "source": "경기일보"
+    },
+    {
+     "title": "10억 모이면 100℃ '팔팔'…수원시, 올겨울도 이웃 온기 채운다",
+     "url": "https://www.mt.co.kr/policy/2026/12/10/2026121016300059818",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "띠별 운세",
+   "traffic": "500+",
+   "when": "12월 11일 06:00",
+   "news": [
+    {
+     "title": "[오늘의 운세] 2026년 12월 11일 띠별 운세",
+     "url": "https://www.ytn.co.kr/_ln/0121_202612110000000001",
+     "source": "YTN"
+    },
+    {
+     "title": "[오늘의 운세] 12월 11일 금요일 (음력 11월 3일) 띠별 운세",
+     "url": "https://www.kyeonggi.com/article/20261130580126",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "법안",
+   "traffic": "200+",
+   "when": "12월 11일 06:00",
+   "news": [
+    {
+     "title": "'AI 커닝시 수능 10년 응시 제한' 법안 국회 본회의 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261210132900001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "AI 부정행위 저지르면 대학 입학 10년 막힌다…반수생도 대학서 징계",
+     "url": "https://www.mt.co.kr/policy/2026/12/10/2026121013423666558",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "수입",
+   "traffic": "100+",
+   "when": "12월 11일 06:00",
+   "news": [
+    {
+     "title": "[횡설수설/김재영]‘중국차 상륙 금지’ 못 박은 美",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261210/135180898/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261211008800071",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "은퇴요원+관리팀",
+   "traffic": "200+",
+   "when": "12월 11일 05:30",
+   "news": [
+    {
+     "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개",
+     "url": "https://www.newspim.com/news/view/20261210000256",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "차승원은 은퇴, 김도훈은 좌천…극과 극 동행 (은퇴요원+관리팀)",
+     "url": "https://sports.donga.com/ent/article/all/20261209/135167355/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "네타냐후",
+   "traffic": "100+",
+   "when": "12월 11일 05:20",
+   "news": [
+    {
+     "title": "이스라엘 신임 총리에 아이젠코트... 네타냐후 실각",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/VVDOGF2FOZB6NOUH6FYYQWIQDY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "트럼프, 신임 이스라엘 총리 후보에 \"탁월한 총리 될 것\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6872563_36925.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
   {
    "kw": "전원주",
    "traffic": "200+",
@@ -19,8 +127,25 @@
    ]
   },
   {
+   "kw": "임차인",
+   "traffic": "100+",
+   "when": "12월 11일 04:30",
+   "news": [
+    {
+     "title": "[시론] 임차권등기 된 주택 ‘대항력’ 확인해야",
+     "url": "https://www.etoday.co.kr/news/view/2659544",
+     "source": "이투데이"
+    },
+    {
+     "title": "보증금 반환 판결 받고 집을 안 비운 채 경매 넣을 수 있나요",
+     "url": "https://www.lawtalk.co.kr/posts/225148",
+     "source": "로톡"
+    }
+   ]
+  },
+  {
    "kw": "밀란 대 선덜랜드",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 11일 04:20",
    "news": [
     {
@@ -32,142 +157,6 @@
      "title": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
      "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "유로파리그",
-   "traffic": "200+",
-   "when": "12월 11일 03:30",
-   "news": [
-    {
-     "title": "[오피셜] '맨유 화들짝' 깜짝 공식발표, '韓 에이스' 이강인 노렸던 유로파 최다 우승 명장, 빌라와 2031년까지 파격 재계약",
-     "url": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "링컨 레드임프스 대 미트윌란",
-   "traffic": "200+",
-   "when": "12월 11일 03:20",
-   "news": [
-    {
-     "title": "Lincoln Red Imps vs Midtjylland: UEFA Conference League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c9zr502m3vlpt",
-     "source": "BBC"
-    },
-    {
-     "title": "Licensable picture: UEFA Conference League - Lincoln Red Imps v FC Midtjylland",
-     "url": "https://www.reutersconnect.com/item/uefa-conference-league-lincoln-red-imps-v-fc-midtjylland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSVNBRjM",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "오모니아 대 셀틱",
-   "traffic": "200+",
-   "when": "12월 11일 03:20",
-   "news": [
-    {
-     "title": "마르세유 vs 셀타 비고 예측: 원정팀이 부진을 끝내기 위해 필사적으로 노력할 것이다.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-marseille-vs-celta-vigo-khach-quyet-chan-da-sa-sut",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "오모니아 니코시아 vs 셀틱 예측: 홈 이점",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-omonia-nicosia-vs-celtic-diem-tua-san-nha",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "하포엘 베르셰바 대 유벤투스",
-   "traffic": "200+",
-   "when": "12월 11일 03:00",
-   "news": [
-    {
-     "title": "하포엘 베르셰바 vs 유벤투스 예측: 선두 자리를 노릴 기회",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-hapoel-beer-sheva-vs-juventus-co-hoi-bam-duoi-ngoi-dau",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "유벤투스, 하포엘 베에르셰바 원정 명단 발표… 닉 볼테마데 포함",
-     "url": "https://m.dongqiudi.com/ko/article/100082922",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "oath",
-   "traffic": "200+",
-   "when": "12월 11일 02:40",
-   "news": [
-    {
-     "title": "Church Takes Oath Of Office As New Alexander County Attorney",
-     "url": "https://860wacb.com/church-takes-oath-of-office-as-new-alexander-county-attorney/",
-     "source": "WACB 860AM – Apple City Broadcasting"
-    },
-    {
-     "title": "County Commissioners take oaths, choose new chair and vice chair Dec. 7",
-     "url": "https://www.taylorsvilletimes.com/2026/12/09/county-commissioners-take-oaths-choose-new-chair-and-vice-chair-dec-7/",
-     "source": "The Taylorsville Times"
-    }
-   ]
-  },
-  {
-   "kw": "야기엘로니아 비아위스토크 대 크리스털 팰리스",
-   "traffic": "500+",
-   "when": "12월 11일 02:30",
-   "news": [
-    {
-     "title": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
-     "source": "BBC"
-    },
-    {
-     "title": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401915496",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "여객기",
-   "traffic": "200+",
-   "when": "12월 11일 02:10",
-   "news": [
-    {
-     "title": "187명 태운 진에어 여객기서 부장·부기장 물리적 충돌…조사 착수",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8735210",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "공항 착륙 앞둔 진에어 여객기서 기장·부기장 다툼...“비행 배제 조치”",
-     "url": "https://www.kyeonggi.com/article/20261210580216",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "bangladesh vs south africa",
-   "traffic": "200+",
-   "when": "12월 11일 02:00",
-   "news": [
-    {
-     "title": "RSA vs BAN, 1st T20I, Bangladesh tour of South Africa, 2026 - Commentary",
-     "url": "https://m.cricbuzz.com/live-cricket-scores/148006/ban-vs-rsa-1st-t20i-bangladesh-tour-of-south-africa-2026",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
-     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/match-preview",
-     "source": "Cricinfo"
     }
    ]
   }
