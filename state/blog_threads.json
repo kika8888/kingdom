@@ -1832,7 +1832,8 @@
    "https://blog.naver.com/dkdk521/223754846125",
    "https://blog.naver.com/dkdk521/223754846105",
    "https://blog.naver.com/dkdk521/223754846083",
-   "https://blog.naver.com/dkdk521/223754846068"
+   "https://blog.naver.com/dkdk521/223754846068",
+   "https://blog.naver.com/dkdk521/223405415929"
   ],
   "known": [
    "https://blog.naver.com/dkdk521/224437715076",
@@ -2610,7 +2611,6 @@
    "https://blog.naver.com/dkdk521/224507497231"
   ],
   "backlog": [
-   "https://blog.naver.com/dkdk521/223405415929",
    "https://blog.naver.com/dkdk521/223754846052",
    "https://blog.naver.com/dkdk521/223754846039",
    "https://blog.naver.com/dkdk521/223754846021",
@@ -2745,8 +2745,8 @@
    "https://blog.naver.com/dkdk521/223183698757",
    "https://blog.naver.com/dkdk521/223021978335"
   ],
-  "last_old": 1796904175.9286094,
-  "tone": "감탄",
+  "last_old": 1796914977.123728,
+  "tone": "질문",
   "hooks": [
    "화제가 된 이유를 정리했어요",
    "다들 이거 아셨어요?",
