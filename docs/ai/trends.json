@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-10 09:23",
+ "updated": "2026-12-10 10:23",
  "items": [
   {
+   "kw": "장종훈",
+   "traffic": "100+",
+   "when": "12월 10일 09:20",
+   "news": [
+    {
+     "title": "프로야구 한화, 2027년 코치진 구성 완료...강인권 1군 수석코치",
+     "url": "https://www.ytn.co.kr/_ln/0107_202612091359389697",
+     "source": "YTN"
+    },
+    {
+     "title": "'류지현 감독 체제' 한화, 2027시즌 코치진 보직 확정",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901594",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "서울지하철",
+   "traffic": "5000+",
+   "when": "12월 10일 09:10",
+   "news": [
+    {
+     "title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "출근길 5호선 선로서 연기…군자~강동 양방향 운행 중단",
+     "url": "https://news.jtbc.co.kr/article/NB12332253",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "도지코인",
+   "traffic": "200+",
+   "when": "12월 10일 09:10",
+   "news": [
+    {
+     "title": "[시세] 도지코인(DOGE) 반등장 탔다…0.0493달러 지킬까",
+     "url": "https://www.coinreaders.com/277568",
+     "source": "코인리더스"
+    },
+    {
+     "title": "CMC 데이터에서 DOGE, 어림수 가격대를 넘어서며 +1.77% 상승 | 주요 뉴스 | 코인마켓캡",
+     "url": "https://coinmarketcap.com/ko/top-stories/6b153d9c3c07e08d7a420f5d/",
+     "source": "CoinMarketCap"
+    }
+   ]
+  },
+  {
+   "kw": "성희롱",
+   "traffic": "1000+",
+   "when": "12월 10일 09:00",
+   "news": [
+    {
+     "title": "\"야동 배우 같다\"...일본 여성 성희롱한 한국 택시기사 [앵커리포트]",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612090717199638",
+     "source": "YTN"
+    },
+    {
+     "title": "일본 여성 성희롱한 택시 기사 \"그녀가 먼저 호감 표시…'애인하자' 했다\"",
+     "url": "https://www.news1.kr/society/general-society/6381867",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "전시 작전통제권",
+   "traffic": "200+",
+   "when": "12월 10일 08:40",
+   "news": [
+    {
+     "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261209152151009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "미, 군함 해외 건조 가능성 유지…한국 군함 건조 허용카드",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886072&plink=RSSLINK&cooper=GSTAND",
+     "source": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "세계 경제",
+   "traffic": "100+",
+   "when": "12월 10일 08:40",
+   "news": [
+    {
+     "title": "日 명목 GDP 700조 엔 첫 돌파 예상",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6872039_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한때 2위가 어쩌다…엔저·저성장에 발목잡힌 日, 내년 GDP 세계 6위로 하락 전망[나우, 어스]",
+     "url": "https://biz.heraldcorp.com/article/10964311",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
+  {
+   "kw": "훈련기",
+   "traffic": "200+",
+   "when": "12월 10일 08:40",
+   "news": [
+    {
+     "title": "영국 공군 노후 훈련기 최대 50대 교체 추진에 KAI T-50·TF-50 수주전 합류",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612070555374183fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "베트남에서 제작된 최신 훈련기를 자세히 살펴보겠습니다.",
+     "url": "https://www.vietnam.vn/ko/can-canh-nhung-chiec-may-bay-huan-luyen-hien-dai-san-xuat-tai-viet-nam",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "노동자",
+   "traffic": "100+",
+   "when": "12월 10일 08:20",
+   "news": [
+    {
+     "title": "일 늘었는데 사람은 안 늘리고 과도 연장근무…노동부 50곳 적발",
+     "url": "https://www.yna.co.kr/view/AKR20261209158700530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "주 52시간 넘기고 수당 체불까지…위반 사업장 50곳 적발",
+     "url": "https://www.mt.co.kr/economy/2026/12/10/2026121008564290010",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "김세의",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 10일 08:10",
    "news": [
     {
@@ -15,23 +151,6 @@
      "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속?",
      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871702_37012.html",
      "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "온누리상품권",
-   "traffic": "2000+",
-   "when": "12월 10일 08:10",
-   "news": [
-    {
-     "title": "디지털 온누리상품권 10% 특별 할인…이달 10~31일까지",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977582&pWise=sub&pWiseSub=C3",
-     "source": "정책브리핑"
-    },
-    {
-     "title": "“최대 17만원 절약”…오늘부터 온누리상품권 ‘꿀혜택’, 한도·종료 확인해야",
-     "url": "https://www.donga.com/news/Economy/article/all/20261210/135173870/1",
-     "source": "동아일보"
     }
    ]
   },
@@ -49,125 +168,6 @@
      "title": "\"2시간 안에 완주했다\"…하프마라톤 기록 부풀린 싱가포르 인플루언서 결국 사과",
      "url": "https://www.newsis.com/view/NISX20261209_0003901865",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "에릭 센",
-   "traffic": "2000+",
-   "when": "12월 10일 08:00",
-   "news": [
-    {
-     "title": "손흥민의 EPL 첫 골 도운 에릭센, 34세에 은퇴...\"모든 순간이 좋았다\"",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04913446645676880&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "심장이 두 번 멈춰도 달렸던 '기적의 아이콘' 에릭센, 축구화 벗는다",
-     "url": "https://www.news1.kr/sports/overseas-soccer/6382022",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "traffic": "500+",
-   "when": "12월 10일 08:00",
-   "news": [
-    {
-     "title": "\"인생의 사랑을 만났다\"...바람나 집 나간 남편, 8년 만에 이혼소장",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612100014380595",
-     "source": "YTN"
-    },
-    {
-     "title": "코인 투자로 몰래 8억 빚진 남편…이혼하자니 \"같이 갚자\" 황당 요구",
-     "url": "https://www.newsis.com/view/NISX20261209_0003901756",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "동복댐",
-   "traffic": "100+",
-   "when": "12월 10일 08:00",
-   "news": [
-    {
-     "title": "경남도, 섬진강 물 호남 반도체 산단 공급 추진에 대책 건의",
-     "url": "https://www.yna.co.kr/view/AKR20261209123300052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "화순 동복댐 증축 주변지역 인구 증가에 위장전입 논란",
-     "url": "https://stock.mk.co.kr/news/view/1214439",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "브로드컴 주가",
-   "traffic": "100+",
-   "when": "12월 10일 08:00",
-   "news": [
-    {
-     "title": "브로드컴, 최근 분기 매출 354억달러로 예상 상회…AI 수요 견조(상보)",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448848",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "엔비디아, 브로드컴, 마이크론",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01728566645677208",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "일기예보",
-   "traffic": "100+",
-   "when": "12월 10일 08:00",
-   "news": [
-    {
-     "title": "찬 공기 전선이 도착하면서 도내 전역에 비와 산발적인 소나기가 내리고 있으며, 일부 지역에서는 천둥번개가 칠 것으로 예상됩니다.",
-     "url": "https://www.vietnam.vn/ko/khong-khi-lanh-tran-ve-tren-dia-ban-tinh-co-mua-mua-rao-rai-rac-mot-so-noi-co-dong",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "찬 공기 영향으로 곧 비가 오고 기온이 급격히 떨어질 지역 예보",
-     "url": "https://ko.laodong.vn/video-xa-hoi/du-bao-khu-vuc-sap-chuyen-mua-giam-nhiet-manh-do-tac-dong-khong-khi-lanh-1814464.ldo",
-     "source": "Laodong.vn"
-    }
-   ]
-  },
-  {
-   "kw": "kia 타이거즈",
-   "traffic": "10000+",
-   "when": "12월 10일 07:50",
-   "news": [
-    {
-     "title": "13일 동안 트로피만 13개…김도영의 화려한 12월",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733488",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식",
-     "url": "https://www.yna.co.kr/view/IPT20261209000004365",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "정명훈",
-   "traffic": "100+",
-   "when": "12월 10일 07:50",
-   "news": [
-    {
-     "title": "\"힘들어도 악보 다 외워 지휘… 고생이야말로 완벽한 기쁨\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/10/TBZBOOJEPRFR5ETVMFJZGABE3Y/",
-     "source": "조선일보"
-    },
-    {
-     "title": "취재진으로 가득한 라스칼라 극장 입구",
-     "url": "https://www.yna.co.kr/view/PYH20261208189300109",
-     "source": "연합뉴스"
     }
    ]
   }
