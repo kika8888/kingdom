@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-11 00:23",
+ "updated": "2026-12-11 01:23",
  "items": [
   {
-   "kw": "대한광통신",
+   "kw": "avgo",
    "traffic": "100+",
+   "when": "12월 10일 23:50",
+   "news": [
+    {
+     "title": "Broadcom Raises AI Chip Sales Forecast to $125 Billion",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
+   "kw": "남영호",
+   "traffic": "100+",
+   "when": "12월 10일 23:30",
+   "news": [
+    {
+     "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
+     "url": "http://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "'꼬꼬무' 남영호 침몰 56년의 비밀 추적…해저에서 발견된 세 척의 침선",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851073",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "대한광통신",
+   "traffic": "200+",
    "when": "12월 10일 23:10",
    "news": [
     {
@@ -20,17 +54,17 @@
   },
   {
    "kw": "보그",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 10일 22:30",
    "news": [
     {
-     "title": "My 2026 Wardrobe Is Getting a Facelift in 2027 With These 20 Upgraded Essentials",
-     "url": "https://www.whowhatwear.com/fashion/luxury/luxury-wardrobe-essentials-2027",
-     "source": "Who What Wear"
+     "title": "2027 Met Gala names Margot Robbie, Audra McDonald, Jacob Elordi and Magic Johnson as co-chairs, reveals dress code",
+     "url": "https://www.yahoo.com/entertainment/celebrity/article/2027-met-gala-names-margot-robbie-audra-mcdonald-jacob-elordi-and-magic-johnson-as-co-chairs-reveals-dress-code-141303828.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Here’s What Vogue Staffers Hope Will Trend in 2027",
-     "url": "https://www.vogue.com/article/heres-what-vogue-staffers-hope-will-trend-in-2027",
+     "title": "The 2027 Met Gala Co-Chairs—and the Dress Code—Have Been Announced",
+     "url": "https://www.vogue.com/article/2027-met-gala-co-chairs-announcement",
      "source": "Vogue"
     }
    ]
@@ -46,9 +80,9 @@
      "source": "YTN 사이언스"
     },
     {
-     "title": "606만명 정보 털린 페이코, 신분증 사본까지 새나갔다고?",
-     "url": "https://story.pay.naver.com/content/4166",
-     "source": "네이버페이 머니스토리"
+     "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
+     "source": "보안뉴스"
     }
    ]
   },
@@ -121,48 +155,14 @@
    "when": "12월 10일 20:40",
    "news": [
     {
+     "title": "아이들 슈화, 겨드랑이 체모 합성에 \"거지 같은 인생 재밌어졌냐\"",
+     "url": "https://www.newsis.com/view/NISX20261210_0003904526",
+     "source": "뉴시스"
+    },
+    {
      "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐\"",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GZQTEMBZMFRDCYZQMYYDINRQMM/",
      "source": "Chosunbiz"
-    },
-    {
-     "title": "겨드랑이 체모 합성 사진에…걸그룹 멤버 \"네 인생 재밌어졌냐\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121022163249893",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "xsmb",
-   "traffic": "500+",
-   "when": "12월 10일 20:40",
-   "news": [
-    {
-     "title": "trực tiếp kết quả xổ số 30 ngày",
-     "url": "https://huengaynay.vn/diemdanh-20261210/truc-tiep-ket-qua-xo-so-30-ngay/",
-     "source": "HueNgayNay"
-    },
-    {
-     "title": "XSMB 10/12 - Xổ số miền Bắc hôm nay 10/12/2026 - Xổ số miền Bắc ngày 10 tháng 12",
-     "url": "https://cafef.vn/xsmb-10-12-xo-so-mien-bac-hom-nay-10-12-2026-xo-so-mien-bac-ngay-10-thang-12-188261210174413496.chn",
-     "source": "CafeF"
-    }
-   ]
-  },
-  {
-   "kw": "피클 pc 버전",
-   "traffic": "100+",
-   "when": "12월 10일 20:30",
-   "news": [
-    {
-     "title": "부산 사상구, '인공지능(AI) 대리전화 민원응대 기준' 마련 시행",
-     "url": "https://www.yna.co.kr/view/RPR20261210005900353",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "메타 韓 상륙한 날…100만명 몰린 '피클'도 PC로 영토 확장",
-     "url": "https://www.hankyung.com/article/202612102119i",
-     "source": "한국경제"
     }
    ]
   }
