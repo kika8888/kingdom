@@ -1,6 +1,137 @@
 {
- "updated": "2026-12-10 20:23",
+ "updated": "2026-12-10 21:23",
  "items": [
+  {
+   "kw": "신동",
+   "traffic": "200+",
+   "when": "12월 10일 20:20",
+   "news": [
+    {
+     "title": "슈주 신동, 테슬라 불법개조 소개 논란…\"법적 기준 몰라\" 사과",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210102936kK7",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "[단독]슈퍼주니어 신동, ‘테슬라 후진음 끄기’ 장치 소개 논란…신동 “진심으로 사과”",
+     "url": "https://ichannela.com/news/detail/000000563789.do",
+     "source": "채널A"
+    }
+   ]
+  },
+  {
+   "kw": "5월 5일",
+   "traffic": "100+",
+   "when": "12월 10일 20:00",
+   "news": [
+    {
+     "title": "일루미네이션 애니 '낫 얼론' 내년 5월5일에 본다",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903066",
+     "source": "뉴시스"
+    },
+    {
+     "title": "티모시 샬라메·셀레나 고메즈 재회…일루미네이션 신작 ‘낫 얼론’, 내년 5월 개봉",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135174266/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "kbl",
+   "traffic": "100+",
+   "when": "12월 10일 19:50",
+   "news": [
+    {
+     "title": "KBL sees first lead change this season, shifting from Samsung's solo run to a two-horse race... Cheongguanjang rises to 1st place by a 0.5-game margin",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/10/2026121008082477230",
+     "source": "스타뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "류현진",
+   "traffic": "100+",
+   "when": "12월 10일 19:50",
+   "news": [
+    {
+     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "이서진 지각 사태…류현진 “프로 세계에선 상상 불가” (비서진)",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135177457/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "김미애",
+   "traffic": "2000+",
+   "when": "12월 10일 19:30",
+   "news": [
+    {
+     "title": "국힘 여성의원들 줄부상…“국회의장 경호관이 물리력 행사”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261210/135179425/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "의장실 앞 드러누운 국힘‥표결하자 \"역사의 죄인!\" 고성",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872498_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "디에이치 반포124",
+   "traffic": "500+",
+   "when": "12월 10일 19:30",
+   "news": [
+    {
+     "title": "반포124 분양가 3.3㎡당 9,768만 원, 84㎡ 약 33.4억 (이 와중에 래미안원베일리 84㎡ 66.90억 — 서초는 17주 연속 하락",
+     "url": "https://contents.premium.naver.com/plaform/bg/contents/261209102711596qa",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각",
+     "url": "https://www.hankyung.com/article/2026120983641",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "a24",
+   "traffic": "200+",
+   "when": "12월 10일 19:30",
+   "news": [
+    {
+     "title": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’",
+     "url": "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/",
+     "source": "Variety"
+    },
+    {
+     "title": "Who is Kyle Edward Ball? The Skinamarink director behind A24's The Land of Nod",
+     "url": "https://www.nacionale.com/en/articles/who-is-kyle-edward-ball-skinamarink-director-land-of-nod-where-to-watch-skinamarink",
+     "source": "Nacionale"
+    }
+   ]
+  },
+  {
+   "kw": "국민연금",
+   "traffic": "100+",
+   "when": "12월 10일 19:30",
+   "news": [
+    {
+     "title": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733710",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+     "url": "https://www.yna.co.kr/view/AKR20261210182100530",
+     "source": "연합뉴스"
+    }
+   ]
+  },
   {
    "kw": "트로트",
    "traffic": "200+",
@@ -29,123 +160,9 @@
      "source": "문화일보"
     },
     {
-     "title": "금메달 들고 “군대 안 간다”던 이기혁…병역 특례 절차 돌입?",
-     "url": "https://www.mk.co.kr/news/society/12230385",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "대구 한국가스공사 대 원주 db",
-   "traffic": "1000+",
-   "when": "12월 10일 18:40",
-   "news": []
-  },
-  {
-   "kw": "조희대",
-   "traffic": "10000+",
-   "when": "12월 10일 18:30",
-   "news": [
-    {
-     "title": "[속보] 조희대 대법원장, 탄핵 소추의결서 송달로 직무 정지‥천대엽 권한 대행",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872494_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "민주 \"사명감으로 결단\"…청와대, \"헌법 절차 존중\" 입장",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887555",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박진영 배우",
-   "traffic": "200+",
-   "when": "12월 10일 18:30",
-   "news": [
-    {
-     "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
-     "url": "https://www.khan.co.kr/article/202612101010001",
-     "source": "경향신문"
-    },
-    {
-     "title": "독립유공자 후손 위해…배우 박진영의 뭉클한 기부 [지금이뉴스]",
-     "url": "https://m.ytn.co.kr/news_view.php?key=202612101150014508&s_mcd=0545",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "chatgpt",
-   "traffic": "2000+",
-   "when": "12월 10일 18:20",
-   "news": [
-    {
-     "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-     "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues",
-     "source": "Mashable"
-    },
-    {
-     "title": "Is OpenAI Down? Users Report Problems, According to Downdetector",
-     "url": "https://news.jkn.co.kr/editions/english/post/1156660",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "새마을금고",
-   "traffic": "100+",
-   "when": "12월 10일 17:40",
-   "news": []
-  },
-  {
-   "kw": "지수",
-   "traffic": "500+",
-   "when": "12월 10일 17:30",
-   "news": [
-    {
-     "title": "미래에셋운용, 'TIGER 미국3개지수액티브 ETF' 상장 기념 이벤트",
-     "url": "https://www.etnews.com/20261210000118",
-     "source": "전자신문"
-    },
-    {
-     "title": "미래에셋자산운용, ‘TIGER 미국3개지수액티브 ETF’ 상장 기념 이벤트",
-     "url": "https://biz.heraldcorp.com/article/10965061",
-     "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "개인정보",
-   "traffic": "2000+",
-   "when": "12월 10일 17:10",
-   "news": [
-    {
-     "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "롯데온, 회원 714만명 개인정보 침해 사고…통관부호·공동현관 비밀번호 노출 우려",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=851131",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "거제경찰서",
-   "traffic": "200+",
-   "when": "12월 10일 17:10",
-   "news": [
-    {
-     "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
-     "url": "https://www.yna.co.kr/view/AKR20261209182900063",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘부하 성추행·인사 개입’ 의혹 경찰 간부···경찰, 근무지 압수수색",
-     "url": "https://www.khan.co.kr/article/202612092239001",
-     "source": "경향신문"
+     "title": "\"군대 안 갑니다\" 이기혁, 진짜 안 가는 절차 밟는다…체육요원 편입 서류 제출",
+     "url": "https://news.jtbc.co.kr/article/NB12332105",
+     "source": "JTBC"
     }
    ]
   }
