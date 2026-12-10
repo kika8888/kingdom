@@ -1,20 +1,71 @@
 {
- "updated": "2026-12-10 17:23",
+ "updated": "2026-12-10 18:23",
  "items": [
   {
+   "kw": "스타 벅스 노동조합",
+   "traffic": "200+",
+   "when": "12월 10일 16:50",
+   "news": [
+    {
+     "title": "‘308억’ 구자욱이 쏘아올린 공…역대 가장 뜨거운 스토브리그",
+     "url": "https://www.donga.com/news/Society/article/all/20261210/135178811/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "SSG 구자욱 공식 입단식 \"유니폼만 바뀌었을 뿐, 나의 야구는 계속\"",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6872446_36946.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김민석",
+   "traffic": "1000+",
+   "when": "12월 10일 16:40",
+   "news": [
+    {
+     "title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6872447_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "與, 국민의힘에 \"국민보다 조희대냐…사죄하고 해산하라\"",
+     "url": "https://www.mt.co.kr/society/2026/12/10/2026121015395482510",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "10억",
+   "traffic": "1000+",
+   "when": "12월 10일 16:40",
+   "news": [
+    {
+     "title": "현금 10억 있으면 이자로 먹고산다?…퇴직 앞둔 5060에 냉혹한 조언",
+     "url": "https://www.mt.co.kr/society/2026/12/10/2026121006554082921",
+     "source": "머니투데이"
+    },
+    {
+     "title": "평생 일했는데 노후가 불안하다면…5060이 당장 점검해야 할 두 가지",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901726",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "잠수함",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 10일 16:20",
    "news": [
     {
-     "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
-     "url": "https://www.hankyung.com/article/202612101856i",
-     "source": "한국경제"
+     "title": "한화오션 \"칠레 해양방산 진출 분위기 긍정적\"",
+     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=600606",
+     "source": "경남매일"
     },
     {
-     "title": "세계 누비는 K함정… 무인함정도 공략",
-     "url": "https://www.donga.com/news/Economy/article/all/20261207/135145746/2",
-     "source": "동아일보"
+     "title": "필리핀 해군 첫 잠수함 도입 3파전…한화오션·네이벌 그룹·나반티아 경쟁",
+     "url": "https://www.g-enews.com/article/World/2026/12/20261208025855173720990b2dc5_1",
+     "source": "글로벌이코노믹"
     }
    ]
   },
@@ -37,18 +88,18 @@
   },
   {
    "kw": "롯데온",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 10일 15:30",
    "news": [
+    {
+     "title": "롯데온 \"외부 비인가 접속으로 회원 714만 명 개인정보 유출\"",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6872412_36932.html",
+     "source": "MBC 뉴스"
+    },
     {
      "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
      "url": "https://www.yna.co.kr/view/AKR20261210140000030",
      "source": "연합뉴스"
-    },
-    {
-     "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취",
-     "url": "https://www.etnews.com/20261210000423",
-     "source": "전자신문"
     }
    ]
   },
@@ -80,9 +131,9 @@
      "source": "YTN"
     },
     {
-     "title": "환자에 투여할 주사액에 락스·주방세제 섞은 30대 방사선사 구속심사",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872349_36918.html",
-     "source": "MBC 뉴스"
+     "title": "주사액에 락스·주방세제 섞어…30대 방사선사, 구속 갈림길",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735275",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "'수성못 100주년' 앞두고 대구 수성구의회 특위 구성",
      "url": "https://www.newsis.com/view/NISX20261210_0003903943",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "사모펀드",
-   "traffic": "100+",
-   "when": "12월 10일 15:00",
-   "news": [
-    {
-     "title": "사모펀드 운용 증권사 내부통제 허점…금감원, 개선 주문",
-     "url": "https://www.yna.co.kr/view/AKR20261209066900002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "사모펀드·랩·신탁 한 지붕 아래…금감원 \"업무 칸막이 확실히\"",
-     "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910470683315",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "더 시즌즈",
-   "traffic": "200+",
-   "when": "12월 10일 14:30",
-   "news": [
-    {
-     "title": "[잇슈 컬처] KBS2 ‘더 시즌즈’, 임영웅·성시경 한 무대",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734853",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "듄: 파트 3",
-   "traffic": "200+",
-   "when": "12월 10일 14:30",
-   "news": [
-    {
-     "title": "'듄3', 시리즈 역대 최고 사전 예매량...'듄친차' 출격 준비 완료",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121014217265044",
-     "source": "머니투데이"
-    },
-    {
-     "title": "아부다비 자연사박물관, 아부다비 속 아라키스를 조명하는 신규 기획전 듄: 하나의 사막, 두 개의 세계 개최",
-     "url": "https://www.news1.kr/partners/globalmarket/6405885",
-     "source": "뉴스1"
     }
    ]
   }
