@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-11 15:23",
+ "updated": "2026-12-11 16:23",
  "items": [
   {
-   "kw": "수사",
+   "kw": "nba",
    "traffic": "200+",
+   "when": "12월 11일 15:10",
+   "news": [
+    {
+     "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
+     "url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Toronto Raptors vs Milwaukee Bucks Dec 10, 2026 Box Scores",
+     "url": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "kw": "네일",
+   "traffic": "200+",
+   "when": "12월 11일 14:50",
+   "news": [
+    {
+     "title": "프로야구 KIA, 네일 통 큰 양보로 외국인 3명 전원 재계약",
+     "url": "https://www.yna.co.kr/view/AKR20261211105400007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851292",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "안세영 경기",
+   "traffic": "100+",
+   "when": "12월 11일 14:50",
+   "news": [
+    {
+     "title": "‘안세영 없으면 내가 왕이다!’ 야마구치, 월드투어 파이널스 2연승으로 4강 토너먼트 진출",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/10/MRQTQYJRMM2DEMTBGI3TGZRWME/",
+     "source": "조선일보"
+    },
+    {
+     "title": "안세영, 왕중왕전서 왕즈이에 0대2 충격 패‥57연승 마감·대회 탈락",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6872752_36946.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "카를로스 테베스",
+   "traffic": "200+",
+   "when": "12월 11일 14:30",
+   "news": [
+    {
+     "title": "박지성, 메시와 뛴다…맨유 옛 동료 테베스 은퇴경기 초청",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736158",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "메시·부폰과 한 팀! “PARK, 韓 축구 레전드+퍼거슨 맨유 핵심 선수” 주관사 극찬 속 테베스 고별전 ‘예상...",
+     "url": "https://sports.khan.co.kr/article/202612111513003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "수사",
+   "traffic": "500+",
    "when": "12월 11일 14:20",
    "news": [
     {
@@ -12,9 +80,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "수사받는 피의자와 해외 골프여행 의혹… 부안경찰서 경감 감찰",
-     "url": "https://www.chosun.com/national/incident/2026/12/11/Q5C7JIT5X5HC7HZQSVJJYVQ7TI/",
-     "source": "조선일보"
+     "title": "부안경찰 간부, 수사 대상 피의자와 필리핀 골프여행…경찰 감찰 착수",
+     "url": "https://m.segye.com/view/20261211511170?OutUrl=google",
+     "source": "세계일보"
     }
    ]
   },
@@ -30,14 +98,14 @@
     },
     {
      "title": "'마이클 조던' 데뷔 담은 美 잡지, 7억원에 낙찰돼",
-     "url": "https://www.asiae.co.kr/article/2026121114121333090",
+     "url": "https://view.asiae.co.kr/article/2026121114121333090",
      "source": "아시아경제"
     }
    ]
   },
   {
    "kw": "인권",
-   "traffic": "500+",
+   "traffic": "100+",
    "when": "12월 11일 14:10",
    "news": [
     {
@@ -54,7 +122,7 @@
   },
   {
    "kw": "권역 응급 의료 센터",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 11일 14:00",
    "news": [
     {
@@ -71,18 +139,18 @@
   },
   {
    "kw": "헤비급",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 11일 13:50",
    "news": [
     {
-     "title": "페레이라, 헤비급 재도전…파블로비치의 강펀치 넘어 세 체급 석권 도전 이어갈까",
-     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003293140",
-     "source": "오마이스타"
+     "title": "'백 사장'도 우려한다? 또 다시 역전 KO? 페레이라의 두 번째 헤비급 도전에 쏠린 시선",
+     "url": "https://isplus.com/article/view/isp202612110018",
+     "source": "일간스포츠"
     },
     {
-     "title": "올리베이라 vs 로페스, 상남자 BMF 타이틀전",
-     "url": "https://mbiz.heraldcorp.com/article/10966628",
-     "source": "헤럴드경제"
+     "title": "판정은 필요 없다… UFC 올해 마지막 대회서 브라질 ‘피니시 괴물’ 격돌",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02679766645677536&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -91,74 +159,6 @@
    "traffic": "200+",
    "when": "12월 11일 13:40",
    "news": []
-  },
-  {
-   "kw": "미라",
-   "traffic": "100+",
-   "when": "12월 11일 13:20",
-   "news": [
-    {
-     "title": "질문에 답하는 샤론 맷 앳킨스 부관장",
-     "url": "https://www.yna.co.kr/view/PYH20261210124400013",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "韓서 만나는 고대 이집트 일상…특별전 '미라, 봉인된 신비'",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905034",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "묵인희",
-   "traffic": "5000+",
-   "when": "12월 11일 13:00",
-   "news": [
-    {
-     "title": "김지은 (서울대학교 의과대학) | 한빛사 인터뷰 > 한빛사",
-     "url": "https://www.ibric.org/bric/hanbitsa/han-interview.do?mode=view&id=104249&authorId=54688",
-     "source": "BRIC"
-    },
-    {
-     "title": "알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘'",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60432",
-     "source": "주간조선"
-    }
-   ]
-  },
-  {
-   "kw": "신분증",
-   "traffic": "500+",
-   "when": "12월 11일 13:00",
-   "news": [
-    {
-     "title": "“술 마시러 왔는데요”…감자탕집 직원, 신분증 요구하자 여성이 한 행동",
-     "url": "https://www.mk.co.kr/news/society/12231655",
-     "source": "매일경제"
-    },
-    {
-     "title": "“QR만 보여줘도 술 팔아”… 미성년자 ‘위조 신분증 앱’ 기승",
-     "url": "https://www.munhwa.com/article/11638040",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "김다현",
-   "traffic": "2000+",
-   "when": "12월 11일 12:50",
-   "news": [
-    {
-     "title": "김다현, '심수봉 저격 논란' 딛고 마이웨이 간다..\"대학 진학하지 않기로\"[Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/11/ME2TGZTEHA3WGNBTMU2GINJSHA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121110491974697",
-     "source": "머니투데이"
-    }
-   ]
   }
  ]
 }
