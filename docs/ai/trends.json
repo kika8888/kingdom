@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-11 22:23",
+ "updated": "2026-12-11 23:23",
  "items": [
   {
-   "kw": "전화",
+   "kw": "김금희",
    "traffic": "100+",
+   "when": "12월 11일 22:20",
+   "news": [
+    {
+     "title": "[만물상] AI번역과 ‘유령 인간’",
+     "url": "https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "소설가 김금희도…동의 없는 출판사 AI 삽화에 \"신뢰 깨져\"",
+     "url": "https://www.newsis.com/view/NISX20261211_0003906115",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "경유",
+   "traffic": "100+",
+   "when": "12월 11일 21:50",
+   "news": [
+    {
+     "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&pWise=sub&pWiseSub=R5",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\"",
+     "url": "https://www.mt.co.kr/economy/2026/12/11/2026121116350459506",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "구속",
+   "traffic": "200+",
+   "when": "12월 11일 21:40",
+   "news": [
+    {
+     "title": "‘대장동 돈 거래’ 한겨레·중앙일보 전직 간부 징역형에 법정구속···김만배는 징역 3년",
+     "url": "https://www.khan.co.kr/article/202612111336001",
+     "source": "경향신문"
+    },
+    {
+     "title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전화",
+   "traffic": "200+",
    "when": "12월 11일 21:10",
    "news": [
     {
@@ -24,20 +75,20 @@
    "when": "12월 11일 21:10",
    "news": [
     {
-     "title": "강유정, ‘김어준 방송 1억 후원금’ 비판에 “떳떳한 십시일반”",
-     "url": "https://www.khan.co.kr/article/202612111659001",
-     "source": "경향신문"
+     "title": "강유정 교통위반 38건... \"남편이 거의 운전했다\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JK6WPIFA55B77K7UMXSDOQAP64/",
+     "source": "조선일보"
     },
     {
-     "title": "강유정 \"교통위반 송구\" 거듭 사과…\"모두 제가 운전한 건 아냐\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261211072052005",
+     "title": "강유정 청문회 공방…국힘 \"무법 운전자\"·與 \"문화예술 전문가\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261211081652001",
      "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "개고기",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 11일 20:50",
    "news": [
     {
@@ -54,24 +105,24 @@
   },
   {
    "kw": "은행",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 11일 20:40",
    "news": [
     {
-     "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
-     "url": "https://www.yna.co.kr/view/AKR20261211129900002",
-     "source": "연합뉴스"
+     "title": "BNK경남은행 권민규 계장, 경상남도지사 표창 수상",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612111639093974204ead0791_12",
+     "source": "로이슈"
     },
     {
-     "title": "우리은행, 이달 중도상환수수료 면제… 주담대·전세대출 금리 인하",
-     "url": "https://biz.chosun.com/stock/finance/2026/12/11/XEAMVCOGHVGETK2PRAFSMLCEZI/",
-     "source": "Chosunbiz"
+     "title": "BNK경남은행 권민규 계장, 경남도지사 표창… 도정 홍보 기여",
+     "url": "https://www.hankookilbo.com/news/article/A2026121114480003768",
+     "source": "한국일보"
     }
    ]
   },
   {
    "kw": "테라파워",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 11일 20:40",
    "news": [
     {
@@ -87,87 +138,36 @@
    ]
   },
   {
-   "kw": "양자 컴퓨터",
-   "traffic": "200+",
+   "kw": "아이들",
+   "traffic": "1000+",
    "when": "12월 11일 20:40",
    "news": [
     {
-     "title": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261210098000002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "양자쇼크·금리불안 못 이긴 비트코인…4만달러대 후퇴",
-     "url": "https://www.mt.co.kr/stock/2026/12/11/2026121116505159574",
+     "title": "아이들 슈화, 겨드랑이 털 합성 사진에 ...\"인생 재밌어졌냐\" 댓글 등판",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121022163249893",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "배그",
-   "traffic": "100+",
-   "when": "12월 11일 20:40",
-   "news": [
-    {
-     "title": "PGC 2026 그랜드 파이널 진출팀 안내",
-     "url": "https://pubgesports.com/ko/news/11482",
-     "source": "pubgesports.com"
     },
     {
-     "title": "총상금 450만달러…크래프톤, 배틀그라운드 세계 최강자 가린다",
-     "url": "https://www.mt.co.kr/tech/2026/12/11/2026121111153584224",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "펀치",
-   "traffic": "200+",
-   "when": "12월 11일 20:20",
-   "news": [
-    {
-     "title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
-     "url": "https://www.khan.co.kr/article/202612111918001",
-     "source": "경향신문"
-    },
-    {
-     "title": "'엄마 대신 인형' 품던 日아기원숭이 펀치 숨져…마지막까지 인형 곁에",
-     "url": "https://www.news1.kr/world/northeast-asia/6384530",
+     "title": "아이들 슈화, 악의적 체모 합성 사진에 일침 \"네 거지 같은 인생 재밌어졌냐\"",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6383807",
      "source": "뉴스1"
     }
    ]
   },
   {
-   "kw": "이순채",
-   "traffic": "1000+",
-   "when": "12월 11일 20:00",
+   "kw": "양자 컴퓨터",
+   "traffic": "200+",
+   "when": "12월 11일 20:40",
    "news": [
     {
-     "title": "'뚝딱' 토스트 굽는데 '홀린 듯'‥\"경이롭다\" 감동의 이유",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872818_37004.html",
-     "source": "MBC 뉴스"
+     "title": "구글, 양자컴퓨터 첫 외부 배치…‘과학 명문’ MIT와 손잡는다",
+     "url": "https://www.sedaily.com/article/20124894",
+     "source": "서울경제"
     },
     {
-     "title": "\"어려운 일을 쉽게 하면 고수\"…4년 차 알바생이 만든 1,800만 뷰의 기적",
-     "url": "https://premium.sbs.co.kr/article/ax0E0gwuth",
-     "source": "스브스프리미엄"
-    }
-   ]
-  },
-  {
-   "kw": "강호동",
-   "traffic": "500+",
-   "when": "12월 11일 19:30",
-   "news": [
-    {
-     "title": "강호동 폭로 나왔다, “‘1박2일’ 때 이승기 유독 편애” (아형)",
-     "url": "https://sports.donga.com/ent/article/all/20261211/135183627/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "이승기, 강호동과 여전히 가까웠다…이수근 \"유독 편애해\" [아는형님]",
-     "url": "https://mydaily.co.kr/page/view/2026121108463778816",
-     "source": "마이데일리"
+     "title": "구글 양자컴퓨터, 대학 캠퍼스에 처음 들어간다…MIT 양자시스템연구소, 2028년 문 연다",
+     "url": "https://www.wikitree.co.kr/articles/1181915",
+     "source": "위키트리"
     }
    ]
   }
