@@ -1,26 +1,134 @@
 {
- "updated": "2026-12-11 14:23",
+ "updated": "2026-12-11 15:23",
  "items": [
   {
-   "kw": "묵인희",
-   "traffic": "2000+",
-   "when": "12월 11일 13:00",
+   "kw": "수사",
+   "traffic": "200+",
+   "when": "12월 11일 14:20",
    "news": [
     {
-     "title": "'고물로 연매출 1억' 28세 고물상 대표 \"오픈런 비결은…\"",
-     "url": "https://www.newsis.com/view/NISX20261209_0003902684",
+     "title": "전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사",
+     "url": "https://www.yna.co.kr/view/AKR20261211086600055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "수사받는 피의자와 해외 골프여행 의혹… 부안경찰서 경감 감찰",
+     "url": "https://www.chosun.com/national/incident/2026/12/11/Q5C7JIT5X5HC7HZQSVJJYVQ7TI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "마이클 조던",
+   "traffic": "200+",
+   "when": "12월 11일 14:20",
+   "news": [
+    {
+     "title": "2500원 주고 샀는데…42년 뒤 7억4000만원 된 '조던 잡지' [타이밍이 예술]",
+     "url": "https://www.hankyung.com/article/2026121140987",
+     "source": "한국경제"
+    },
+    {
+     "title": "'마이클 조던' 데뷔 담은 美 잡지, 7억원에 낙찰돼",
+     "url": "https://www.asiae.co.kr/article/2026121114121333090",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "인권",
+   "traffic": "500+",
+   "when": "12월 11일 14:10",
+   "news": [
+    {
+     "title": "오산시, 4년 연속 경기도 '인권행정 우수 자치단체'",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905361",
      "source": "뉴시스"
     },
     {
-     "title": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/GU2TKYZVMQ4TGNTCGY2TCNTBMY/",
-     "source": "Chosunbiz"
+     "title": "수원시, 세계인권선언 78주년 행사…\"시민 체감 인권도시 조성\"",
+     "url": "https://www.news1.kr/local/gyeonggi/6383447",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "권역 응급 의료 센터",
+   "traffic": "500+",
+   "when": "12월 11일 14:00",
+   "news": [
+    {
+     "title": "권역응급센터 14곳 ‘A등급’ 29곳 ‘B등급’",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943590",
+     "source": "데일리메디"
+    },
+    {
+     "title": "응급실 중증환자 진료 개선‥의료취약지 인력난은 심화",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872712_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "헤비급",
+   "traffic": "500+",
+   "when": "12월 11일 13:50",
+   "news": [
+    {
+     "title": "페레이라, 헤비급 재도전…파블로비치의 강펀치 넘어 세 체급 석권 도전 이어갈까",
+     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003293140",
+     "source": "오마이스타"
+    },
+    {
+     "title": "올리베이라 vs 로페스, 상남자 BMF 타이틀전",
+     "url": "https://mbiz.heraldcorp.com/article/10966628",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
+  {
+   "kw": "전주시",
+   "traffic": "200+",
+   "when": "12월 11일 13:40",
+   "news": []
+  },
+  {
+   "kw": "미라",
+   "traffic": "100+",
+   "when": "12월 11일 13:20",
+   "news": [
+    {
+     "title": "질문에 답하는 샤론 맷 앳킨스 부관장",
+     "url": "https://www.yna.co.kr/view/PYH20261210124400013",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "韓서 만나는 고대 이집트 일상…특별전 '미라, 봉인된 신비'",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905034",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "묵인희",
+   "traffic": "5000+",
+   "when": "12월 11일 13:00",
+   "news": [
+    {
+     "title": "김지은 (서울대학교 의과대학) | 한빛사 인터뷰 > 한빛사",
+     "url": "https://www.ibric.org/bric/hanbitsa/han-interview.do?mode=view&id=104249&authorId=54688",
+     "source": "BRIC"
+    },
+    {
+     "title": "알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘'",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60432",
+     "source": "주간조선"
     }
    ]
   },
   {
    "kw": "신분증",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 11일 13:00",
    "news": [
     {
@@ -37,117 +145,20 @@
   },
   {
    "kw": "김다현",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 11일 12:50",
    "news": [
-    {
-     "title": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121110491974697",
-     "source": "머니투데이"
-    },
     {
      "title": "김다현, '심수봉 저격 논란' 딛고 마이웨이 간다..\"대학 진학하지 않기로\"[Oh!쎈 이슈]",
      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/11/ME2TGZTEHA3WGNBTMU2GINJSHA/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "메이플스토리",
-   "traffic": "200+",
-   "when": "12월 11일 12:50",
-   "news": [
-    {
-     "title": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779010",
-     "source": "국제뉴스"
     },
     {
-     "title": "메이플 셀렉션 쇼케이스 12일 오후 4시 생중계",
-     "url": "https://www.jejutwn.com/news/article.html?no=465442",
-     "source": "제주교통복지신문"
-    }
-   ]
-  },
-  {
-   "kw": "심진화",
-   "traffic": "100+",
-   "when": "12월 11일 12:40",
-   "news": [
-    {
-     "title": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)",
-     "url": "https://sports.donga.com/ent/article/all/20261209/135168706/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "충격받은 女연예인 결국 오열… 생일파티에 20명 초대했는데 1명만 왔다",
-     "url": "https://m.seoul.co.kr/news/2026/12/10/20261210500080",
-     "source": "서울신문"
-    }
-   ]
-  },
-  {
-   "kw": "일본 u-17 축구 국가대표팀",
-   "traffic": "100+",
-   "when": "12월 11일 12:40",
-   "news": []
-  },
-  {
-   "kw": "치매",
-   "traffic": "2000+",
-   "when": "12월 11일 12:20",
-   "news": [
-    {
-     "title": "“이 증상 있으면 이미 치매”…뇌 찌꺼기 싹 없애는 방법",
-     "url": "https://www.koreadaily.com/article/20261210164852150",
-     "source": "미주중앙일보"
-    },
-    {
-     "title": "치매 환자 100만 시대, '3040 치매' 비상…'초로기 치매' 증상은",
-     "url": "https://www.newsis.com/view/NISX20261209_0003902686",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "위쳐4",
-   "traffic": "100+",
-   "when": "12월 11일 12:20",
-   "news": [
-    {
-     "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
-     "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
-     "source": "Variety"
-    },
-    {
-     "title": "Lady Gaga Reveals ‘The Witcher IV’ Role In Surprise Game Awards Appearance: “A Dark & Savage Monster”",
-     "url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/",
-     "source": "Deadline"
-    }
-   ]
-  },
-  {
-   "kw": "금융감독원",
-   "traffic": "100+",
-   "when": "12월 11일 12:20",
-   "news": [
-    {
-     "title": "금감원장 '사람 살리는 금융' 캠페인 동참…금융위원장에 바통",
-     "url": "https://stock.mk.co.kr/news/view/1215029",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "메리츠·DB증권 등 '사람 살리는 금융' 릴레이 캠페인 참여",
-     "url": "https://www.mt.co.kr/stock/2026/12/10/2026121010395492736",
+     "title": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121110491974697",
      "source": "머니투데이"
     }
    ]
-  },
-  {
-   "kw": "자폭형 무인 항공기",
-   "traffic": "500+",
-   "when": "12월 11일 12:10",
-   "news": []
   }
  ]
 }
