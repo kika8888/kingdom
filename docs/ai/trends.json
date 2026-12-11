@@ -1,14 +1,71 @@
 {
- "updated": "2026-12-11 16:23",
+ "updated": "2026-12-11 17:23",
  "items": [
+  {
+   "kw": "충주시",
+   "traffic": "100+",
+   "when": "12월 11일 16:20",
+   "news": []
+  },
+  {
+   "kw": "치이 카와",
+   "traffic": "100+",
+   "when": "12월 11일 16:20",
+   "news": [
+    {
+     "title": "韓 맥도날드, '치이카와' 해피밀 토이 사재기 속수무책...소비자 불만↑",
+     "url": "https://zdnet.co.kr/view/?no=20261210095336",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "새벽 4시에 햄버거집 '오픈런'... 웃돈 얹어 팔려고? [앵커리포트]",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612111426529398",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "홍지윤",
+   "traffic": "100+",
+   "when": "12월 11일 16:00",
+   "news": [
+    {
+     "title": "홍지윤, 이찬원 6년 여사친이었네…응원하는 사이 (톡파원)",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135181084/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "홍지윤·이찬원, 트롯 절친 케미 뽐냈다…“알고 지낸 지 6년” (톡파원)",
+     "url": "https://sports.khan.co.kr/article/202612101006003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "호랑이",
+   "traffic": "200+",
+   "when": "12월 11일 15:50",
+   "news": [
+    {
+     "title": "인도 동물원서 ‘살인 전력’ 호랑이 탈출…주민들 닷새째 공포 [잇슈 SNS]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736071",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "‘살인 호랑이’ 동물원 탈출…코끼리-드론 동원에도 엿새째 못잡아 ‘공포’",
+     "url": "https://www.donga.com/news/Inter/article/all/20261211/135181737/2",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "nba",
    "traffic": "200+",
    "when": "12월 11일 15:10",
    "news": [
     {
-     "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
-     "url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score",
+     "title": "Cleveland Cavaliers vs Miami Heat Dec 10, 2026 Box Scores",
+     "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
      "source": "NBA.com"
     },
     {
@@ -24,9 +81,9 @@
    "when": "12월 11일 14:50",
    "news": [
     {
-     "title": "프로야구 KIA, 네일 통 큰 양보로 외국인 3명 전원 재계약",
-     "url": "https://www.yna.co.kr/view/AKR20261211105400007",
-     "source": "연합뉴스"
+     "title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736549",
+     "source": "KBS 뉴스"
     },
     {
      "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
@@ -41,20 +98,20 @@
    "when": "12월 11일 14:50",
    "news": [
     {
-     "title": "‘안세영 없으면 내가 왕이다!’ 야마구치, 월드투어 파이널스 2연승으로 4강 토너먼트 진출",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/10/MRQTQYJRMM2DEMTBGI3TGZRWME/",
+     "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/",
      "source": "조선일보"
     },
     {
-     "title": "안세영, 왕중왕전서 왕즈이에 0대2 충격 패‥57연승 마감·대회 탈락",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/6872752_36946.html",
-     "source": "MBC 뉴스"
+     "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905603",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "카를로스 테베스",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 11일 14:30",
    "news": [
     {
@@ -75,14 +132,14 @@
    "when": "12월 11일 14:20",
    "news": [
     {
-     "title": "전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사",
-     "url": "https://www.yna.co.kr/view/AKR20261211086600055",
-     "source": "연합뉴스"
+     "title": "중수청, FBI·DEA 등 美 수사기관과 국제수사 공조 논의",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905893",
+     "source": "뉴시스"
     },
     {
-     "title": "부안경찰 간부, 수사 대상 피의자와 필리핀 골프여행…경찰 감찰 착수",
-     "url": "https://m.segye.com/view/20261211511170?OutUrl=google",
-     "source": "세계일보"
+     "title": "김지용 중수청장, 주한 미대사관 차석 면담…국제수사공조 강화 논의",
+     "url": "https://www.newspim.com/news/view/20261211000990",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -102,63 +159,6 @@
      "source": "아시아경제"
     }
    ]
-  },
-  {
-   "kw": "인권",
-   "traffic": "100+",
-   "when": "12월 11일 14:10",
-   "news": [
-    {
-     "title": "오산시, 4년 연속 경기도 '인권행정 우수 자치단체'",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905361",
-     "source": "뉴시스"
-    },
-    {
-     "title": "수원시, 세계인권선언 78주년 행사…\"시민 체감 인권도시 조성\"",
-     "url": "https://www.news1.kr/local/gyeonggi/6383447",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "권역 응급 의료 센터",
-   "traffic": "1000+",
-   "when": "12월 11일 14:00",
-   "news": [
-    {
-     "title": "권역응급센터 14곳 ‘A등급’ 29곳 ‘B등급’",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943590",
-     "source": "데일리메디"
-    },
-    {
-     "title": "응급실 중증환자 진료 개선‥의료취약지 인력난은 심화",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872712_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "헤비급",
-   "traffic": "1000+",
-   "when": "12월 11일 13:50",
-   "news": [
-    {
-     "title": "'백 사장'도 우려한다? 또 다시 역전 KO? 페레이라의 두 번째 헤비급 도전에 쏠린 시선",
-     "url": "https://isplus.com/article/view/isp202612110018",
-     "source": "일간스포츠"
-    },
-    {
-     "title": "판정은 필요 없다… UFC 올해 마지막 대회서 브라질 ‘피니시 괴물’ 격돌",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02679766645677536&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "전주시",
-   "traffic": "200+",
-   "when": "12월 11일 13:40",
-   "news": []
   }
  ]
 }
