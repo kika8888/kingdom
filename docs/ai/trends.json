@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-11 18:23",
+ "updated": "2026-12-11 19:23",
  "items": [
   {
+   "kw": "박상원",
+   "traffic": "200+",
+   "when": "12월 11일 17:50",
+   "news": [
+    {
+     "title": "박상원, 우간다 초등학교 건립 지원…기업인들과 5억원 후원",
+     "url": "https://www.yna.co.kr/view/AKR20261211065100371",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "배우 박상원 등 4명, 우간다 초등학교 교육환경 개선에 5억원 후원",
+     "url": "https://www.fnnews.com/news/202612111518020580",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "경찰청",
+   "traffic": "100+",
+   "when": "12월 11일 17:40",
+   "news": [
+    {
+     "title": "서울경찰, 연말연시 특별치안 대응…\"학교 안전망 등 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20261210198600004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘아이들이 안전한 경남’… 도·경찰·교육청 학교 안전 합동 캠페인",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026121115042509034",
+     "source": "부산일보"
+    }
+   ]
+  },
+  {
    "kw": "제임스 네일",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 11일 17:20",
    "news": [
     {
@@ -15,6 +49,23 @@
      "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
      "url": "https://www.jemin.com/news/articleView.html?idxno=851292",
      "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "약수역 사고",
+   "traffic": "200+",
+   "when": "12월 11일 17:20",
+   "news": [
+    {
+     "title": "서울 약수사거리에서 교통사고...2명 사망, 1명 부상",
+     "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "약수역앞 60대 몰던 승용차 인도로 돌진 3명 사상…\"쾅 소리났다\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261211135652004",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -46,32 +97,15 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "또 왕즈이에 불의의 일격…안세영, 파이널스 조별리그 탈락",
-     "url": "https://www.donga.com/news/Society/article/all/20261211/135184272/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "약수역",
-   "traffic": "200+",
-   "when": "12월 11일 17:10",
-   "news": [
-    {
-     "title": "서울 약수역 사거리서 교통사고...2명 사망, 1명 부상",
-     "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "약수역 사거리서 인도 덮친 승용차…보행자 2명 숨져 [현장영상]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736602",
-     "source": "KBS 뉴스"
+     "title": "‘절대강자 안세영 충격의 탈락’ 2인자들 중 우승자 나온다! 야마구치-왕즈이, 미야자키-천위페이 파이널스 4강 대진표 완성",
+     "url": "https://www.mt.co.kr/sports/2026/12/11/202612111847771319O",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "제레미 비슬리",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 11일 17:00",
    "news": [
     {
@@ -98,14 +132,14 @@
    "when": "12월 11일 17:00",
    "news": [
     {
+     "title": "경찰, 서울시여성가족재단과 관계성범죄 피해자 지원 업무협약",
+     "url": "https://www.yna.co.kr/view/AKR20261211165500004",
+     "source": "연합뉴스"
+    },
+    {
      "title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
      "url": "https://www.newsis.com/view/NISX20261211_0003905884",
      "source": "뉴시스"
-    },
-    {
-     "title": "서혜진 경기도의원, 도교육청에 ‘학교 디지털 성범죄 전담팀 신설’ 촉구",
-     "url": "https://www.kyeonggi.com/article/20261210580694",
-     "source": "경기일보"
     }
    ]
   },
@@ -115,48 +149,14 @@
    "when": "12월 11일 16:50",
    "news": [
     {
-     "title": "한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론",
-     "url": "https://www.hankyung.com/article/2026120903507",
-     "source": "한국경제"
-    },
-    {
-     "title": "한동훈, 김형연 혁신당 의원과 대법원장 탄핵 찬반 토론",
-     "url": "https://www.news1.kr/politics/assembly/6381786",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "강금실 국정원장 후보자",
-   "traffic": "100+",
-   "when": "12월 11일 16:50",
-   "news": [
-    {
-     "title": "‘中 핵잠 있나 없나’ 묻자, 강금실 “경제 쪽을 해서...”",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/11/VHW2IQKZWNHRZCOMBZ4PK2C24I/",
+     "title": "김형연 \"민주당, 李 무죄면 조희대 탄핵 안했을 것\"…한동훈 \"그게 본질\"",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/11/CV5X5LIGR5A7LDAUEEKZXDRYQA/",
      "source": "조선일보"
     },
     {
-     "title": "강금실·강유정 청문회‥\"미국과도 교류\"·\"스쿨존 위반 송구\"",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6872690_36967.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국",
-   "traffic": "200+",
-   "when": "12월 11일 16:30",
-   "news": [
-    {
-     "title": "이 대통령 \"외국 군대가 안 도와주면 어쩌나 걱정 안 해도 돼\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/6872705_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "조선일보 “미 핵잠 안 와” 보도에···이 대통령 “외국 군대가 안 도와주면 어쩌나 걱정 안 해도 돼”",
-     "url": "https://www.khan.co.kr/article/202612111437001",
-     "source": "경향신문"
+     "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
+     "url": "https://www.yna.co.kr/view/AKR20261211161600001",
+     "source": "연합뉴스"
     }
    ]
   }
