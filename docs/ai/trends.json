@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-11 13:23",
+ "updated": "2026-12-11 14:23",
  "items": [
+  {
+   "kw": "묵인희",
+   "traffic": "2000+",
+   "when": "12월 11일 13:00",
+   "news": [
+    {
+     "title": "'고물로 연매출 1억' 28세 고물상 대표 \"오픈런 비결은…\"",
+     "url": "https://www.newsis.com/view/NISX20261209_0003902684",
+     "source": "뉴시스"
+    },
+    {
+     "title": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/GU2TKYZVMQ4TGNTCGY2TCNTBMY/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "신분증",
+   "traffic": "200+",
+   "when": "12월 11일 13:00",
+   "news": [
+    {
+     "title": "“술 마시러 왔는데요”…감자탕집 직원, 신분증 요구하자 여성이 한 행동",
+     "url": "https://www.mk.co.kr/news/society/12231655",
+     "source": "매일경제"
+    },
+    {
+     "title": "“QR만 보여줘도 술 팔아”… 미성년자 ‘위조 신분증 앱’ 기승",
+     "url": "https://www.munhwa.com/article/11638040",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "김다현",
+   "traffic": "1000+",
+   "when": "12월 11일 12:50",
+   "news": [
+    {
+     "title": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121110491974697",
+     "source": "머니투데이"
+    },
+    {
+     "title": "김다현, '심수봉 저격 논란' 딛고 마이웨이 간다..\"대학 진학하지 않기로\"[Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/11/ME2TGZTEHA3WGNBTMU2GINJSHA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "메이플스토리",
+   "traffic": "200+",
+   "when": "12월 11일 12:50",
+   "news": [
+    {
+     "title": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779010",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "메이플 셀렉션 쇼케이스 12일 오후 4시 생중계",
+     "url": "https://www.jejutwn.com/news/article.html?no=465442",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "심진화",
+   "traffic": "100+",
+   "when": "12월 11일 12:40",
+   "news": [
+    {
+     "title": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)",
+     "url": "https://sports.donga.com/ent/article/all/20261209/135168706/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "충격받은 女연예인 결국 오열… 생일파티에 20명 초대했는데 1명만 왔다",
+     "url": "https://m.seoul.co.kr/news/2026/12/10/20261210500080",
+     "source": "서울신문"
+    }
+   ]
+  },
+  {
+   "kw": "일본 u-17 축구 국가대표팀",
+   "traffic": "100+",
+   "when": "12월 11일 12:40",
+   "news": []
+  },
   {
    "kw": "치매",
    "traffic": "2000+",
@@ -19,19 +110,19 @@
    ]
   },
   {
-   "kw": "goty",
+   "kw": "위쳐4",
    "traffic": "100+",
    "when": "12월 11일 12:20",
    "news": [
     {
-     "title": "GTA 6 Faces Zelda for Game of the Year at The Game Awards",
-     "url": "https://www.chosun.com/english/industry-en/2026/12/11/MZRDYLRQJRGRBDXBZJHHDVXIRM/",
-     "source": "조선일보"
+     "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
+     "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
+     "source": "Variety"
     },
     {
-     "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-     "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-     "source": "GamesIndustry.biz"
+     "title": "Lady Gaga Reveals ‘The Witcher IV’ Role In Surprise Game Awards Appearance: “A Dark & Savage Monster”",
+     "url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/",
+     "source": "Deadline"
     }
    ]
   },
@@ -41,14 +132,14 @@
    "when": "12월 11일 12:20",
    "news": [
     {
-     "title": "李 대통령은 금융약자 보호 주문했는데…금감원 부산울산지원은 실직자에 소송 안내",
-     "url": "https://www.pennmike.com/news/articleView.html?idxno=134082",
-     "source": "펜앤마이크"
+     "title": "금감원장 '사람 살리는 금융' 캠페인 동참…금융위원장에 바통",
+     "url": "https://stock.mk.co.kr/news/view/1215029",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "“금융사기 피해 막는다”…장원재 메리츠증권 대표, ‘사람 살리는 금융’ 캠페인 동참",
-     "url": "https://stock.mk.co.kr/news/view/1215073",
-     "source": "매일경제 마켓"
+     "title": "메리츠·DB증권 등 '사람 살리는 금융' 릴레이 캠페인 참여",
+     "url": "https://www.mt.co.kr/stock/2026/12/10/2026121010395492736",
+     "source": "머니투데이"
     }
    ]
   },
@@ -57,97 +148,6 @@
    "traffic": "500+",
    "when": "12월 11일 12:10",
    "news": []
-  },
-  {
-   "kw": "기안84",
-   "traffic": "5000+",
-   "when": "12월 11일 12:00",
-   "news": [
-    {
-     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-     "url": "https://www.segye.com/newsView/20261203518392",
-     "source": "세계일보"
-    },
-    {
-     "title": "기안84, 소연 미담 터졌다..\"장인정신 있어\" 1대1 보컬레슨까지 ('인생84')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GY4DKYZZMVSWMNLDGE2DAY3GHE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "김소현",
-   "traffic": "100+",
-   "when": "12월 11일 11:50",
-   "news": [
-    {
-     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-     "url": "https://www.yna.co.kr/view/AKR20261211047100005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "신민아·송강·김희선까지…MBC, 2027년 드라마 라인업 공개",
-     "url": "https://sports.donga.com/ent/article/all/20261211/135182022/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "혜리",
-   "traffic": "2000+",
-   "when": "12월 11일 11:40",
-   "news": []
-  },
-  {
-   "kw": "기후변화",
-   "traffic": "100+",
-   "when": "12월 11일 11:40",
-   "news": [
-    {
-     "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
-     "url": "https://www.yna.co.kr/view/AKR20261210053000003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "로레알 그룹, CDP 환경평가서 세계 유일 11년 연속 AAA 등급 획득",
-     "url": "https://www.news1.kr/industry/distribution/6382104",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "이승우",
-   "traffic": "500+",
-   "when": "12월 11일 11:20",
-   "news": [
-    {
-     "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
-     "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/",
-     "source": "조선일보"
-    },
-    {
-     "title": "파울루 벤투, 전북 현대 신임 감독 공식 선임… 2년 계약·'벤투 사단' 4명 동반 합류 | 스탠딩아웃 STANDING OUT",
-     "url": "https://v.daum.net/v/Hnkzy3UZ6x",
-     "source": "Daum"
-    }
-   ]
-  },
-  {
-   "kw": "대기 오염",
-   "traffic": "1000+",
-   "when": "12월 11일 10:40",
-   "news": [
-    {
-     "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
-     "url": "https://edata.ekn.kr/article/view/ekn202612100002",
-     "source": "기후에너지데이터뱅크"
-    },
-    {
-     "title": "데이터센터의 대기오염, 보이지 않는 매연을 마시다",
-     "url": "https://www.pressian.com/pages/articles/2026121012430468906",
-     "source": "프레시안"
-    }
-   ]
   }
  ]
 }
