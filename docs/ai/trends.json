@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-12 07:23",
+ "updated": "2026-12-12 08:23",
  "items": [
+  {
+   "kw": "필라델피아 반도체 지수",
+   "traffic": "500+",
+   "when": "12월 12일 07:10",
+   "news": [
+    {
+     "title": "엔비디아, 애플, 브로드컴",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01495686645677536",
+     "source": "마켓인"
+    },
+    {
+     "title": "美 반도체지수 4.69% 급락…AI 데이터센터 자금난에 투매 재개",
+     "url": "https://www.news1.kr/world/international-economy/6383332",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "gpt 6.3",
+   "traffic": "100+",
+   "when": "12월 12일 07:10",
+   "news": [
+    {
+     "title": "GPT-6.3 Astra System Card",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+     "source": "OpenAI"
+    },
+    {
+     "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
+     "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/",
+     "source": "TestingCatalog AI News"
+    }
+   ]
+  },
+  {
+   "kw": "심진화",
+   "traffic": "200+",
+   "when": "12월 12일 07:10",
+   "news": [
+    {
+     "title": "충격받은 女연예인 결국 오열… 생일파티에 20명 초대했는데 1명만 왔다",
+     "url": "https://www.twig24.com/news/entertainments/broadcasting/2026/12/10/20261210500080",
+     "source": "TWIG"
+    },
+    {
+     "title": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)",
+     "url": "https://sports.donga.com/ent/article/all/20261209/135168706/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "이영애",
+   "traffic": "100+",
+   "when": "12월 12일 07:00",
+   "news": [
+    {
+     "title": "‘쌍둥이 엄마’ 이영애의 마트 나들이…딸과 오붓한 장보기 공개",
+     "url": "https://www.munhwa.com/article/11638103",
+     "source": "문화일보"
+    },
+    {
+     "title": "이영애, 아이돌 오디션 다니는 딸과 장보는 근황",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905064",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "손예진",
+   "traffic": "1000+",
+   "when": "12월 12일 06:40",
+   "news": [
+    {
+     "title": "공실 늪 빠졌던 손예진 244억 빌딩, '통임대' 승부수로 대반전",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905248",
+     "source": "뉴시스"
+    },
+    {
+     "title": "244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03958966645677536",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "200+",
+   "when": "12월 12일 06:40",
+   "news": [
+    {
+     "title": "화성시 보훈가족 250여명 한자리에…유공자 12명 표창",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905625",
+     "source": "뉴시스"
+    },
+    {
+     "title": "화성특례시의회 \"보훈은 오늘의 삶 책임지는 일\"… 보훈가족의 날 250명과 함께",
+     "url": "https://www.ggtimes.co.kr/news/articleView.html?idxno=400303",
+     "source": "경기타임스 e"
+    }
+   ]
+  },
+  {
+   "kw": "배당",
+   "traffic": "10000+",
+   "when": "12월 12일 06:30",
+   "news": [
+    {
+     "title": "SK증권 \"상속·증여세법 개정…지주회사 주주환원 확대 기대\"",
+     "url": "https://stock.mk.co.kr/news/view/1215550",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "[저PBR 기업 승계 셈법] ① BGF 홍석조 남은 32%의 계산서",
+     "url": "https://v.daum.net/v/pnXRC7B3E1",
+     "source": "Daum"
+    }
+   ]
+  },
   {
    "kw": "황희찬",
    "traffic": "1000+",
@@ -12,9 +131,26 @@
      "source": "스포츠경향"
     },
     {
-     "title": "샬케 04·프로시노네, 원정서 나란히 승리…경기 결과 종합",
-     "url": "https://news.jkn.co.kr/post/1159796",
-     "source": "재경일보"
+     "title": "‘데뷔골’ 터트리고도 세리머니 자제하는 품격 보였다… 韓 국가대표 황희찬, 친정팀 함부르크 상대 분데스리가 첫 골 작렬→ 팀은 3-1 승리",
+     "url": "https://www.besteleven.com/news/articleView.html?idxno=314832",
+     "source": "www.besteleven.com"
+    }
+   ]
+  },
+  {
+   "kw": "사기",
+   "traffic": "100+",
+   "when": "12월 12일 06:20",
+   "news": [
+    {
+     "title": "대학가 'AI 부정행위' 어쩌나...첫 감시 시스템 개발",
+     "url": "https://www.ytn.co.kr/_ln/0115_202612120621530570",
+     "source": "YTN"
+    },
+    {
+     "title": "[기고] 재난문자 울린 수능 고사장의 역설",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261211.22018003217",
+     "source": "국제신문"
     }
    ]
   },
@@ -29,145 +165,9 @@
      "source": "대한민국 정책브리핑"
     },
     {
-     "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
-     "url": "https://www.yna.co.kr/view/AKR20261211105800003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "겨울",
-   "traffic": "200+",
-   "when": "12월 12일 05:50",
-   "news": [
-    {
-     "title": "모스크바의 겨울은 연극으로 뜨거웠다 [건강한겨레]",
-     "url": "https://www.hani.co.kr/arti/hanihealth/healthlife/1291689.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "연차 다 썼는데 부모님 입원·자녀 휴원 닥쳤다면?",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779022",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "lpba 당구",
-   "traffic": "200+",
-   "when": "12월 12일 04:50",
-   "news": [
-    {
-     "title": "‘캄보디아 특급’ 스롱, ‘여제’ 김가영 꺾고 LPBA 7차투어 4강행",
-     "url": "https://www.donga.com/news/Sports/article/all/20261211/135183718/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "“이게 얼마만인가?” 김진아, 이미래 물리치고 LPBA 데뷔 4년6개월 만에 첫 결승行…박정현과 우승 격돌[하림LPBA]",
-     "url": "https://mkbn.mk.co.kr/news/sports/12232157",
-     "source": "mkbn.mk.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "칸",
-   "traffic": "100+",
-   "when": "12월 12일 01:00",
-   "news": [
-    {
-     "title": "‘2026 SLL 윈터’, 12일 개막… ‘칸’·‘너구리’·‘리헨즈’·‘쇼메이커’ 출격",
-     "url": "https://www.osen.co.kr/article/G1112922270",
-     "source": "OSEN"
-    },
-    {
-     "title": "'쇼메이커'ㆍ'샤벨'ㆍ'유칼' 누구 팀에?⋯SOOP 'SLL 윈터' 15일 본선 개막",
-     "url": "https://www.etoday.co.kr/news/view/2659778",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "강성태",
-   "traffic": "500+",
-   "when": "12월 12일 00:50",
-   "news": [
-    {
-     "title": "\"수능 만점 받고도 대학 떨어져\"…서울대 정시 개편에 분노한 강성태",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03890086645677536&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "\"한 번 넘어지면 끝?\"…'공신' 강성태, 서울대 정시 내신 40% 확대 비판",
-     "url": "https://www.newsis.com/view/NISX20261211_0003904994",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "한국경제신문",
-   "traffic": "100+",
-   "when": "12월 12일 00:20",
-   "news": [
-    {
-     "title": "[인사] 한국경제신문",
-     "url": "https://www.inthenews.co.kr/news/article.html?no=95852",
-     "source": "인더뉴스"
-    },
-    {
-     "title": "[인사] 한국경제신문",
-     "url": "http://www.ksw-news.com/news/articleView.html?idxno=3075330",
-     "source": "한국사회복지저널"
-    }
-   ]
-  },
-  {
-   "kw": "청계천",
-   "traffic": "200+",
-   "when": "12월 12일 00:00",
-   "news": [
-    {
-     "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
-     "url": "https://mediahub.seoul.go.kr/archives/2020319",
-     "source": "서울특별시"
-    },
-    {
-     "title": "내일 광화문광장서 서울윈터페스티벌 통합개막식",
-     "url": "https://www.yna.co.kr/view/AKR20261211029600004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "임금",
-   "traffic": "500+",
-   "when": "12월 11일 23:50",
-   "news": [
-    {
-     "title": "‘세계의 봉제공장’ 방글라 노동자의 슬픈 운명···임금은 올랐지만 일터는 잃었다",
-     "url": "https://weekly.khan.co.kr/article/202612120600041",
-     "source": "주간경향"
-    },
-    {
-     "title": "방글라데시 의류 노동자들 대규모 시위 후 2천500명 해고·정직",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885299",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "바타",
-   "traffic": "200+",
-   "when": "12월 11일 23:50",
-   "news": [
-    {
-     "title": "지예은·바타, 오늘 결혼…“알콩달콩 잘 살겠다”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135187756/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "주필산 전투로 반등 시작한 '문무'…진짜 '한 방' 필요한 때 [N초점]",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6384032",
-     "source": "뉴스1"
+     "title": "주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212070110czH",
+     "source": "연합뉴스TV"
     }
    ]
   }
