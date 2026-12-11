@@ -1,9 +1,162 @@
 {
- "updated": "2026-12-11 08:23",
+ "updated": "2026-12-11 09:23",
  "items": [
   {
-   "kw": "김지수",
+   "kw": "대관령",
+   "traffic": "200+",
+   "when": "12월 11일 08:20",
+   "news": [
+    {
+     "title": "역대 가장 긴 겨울비 끝났나…눈·비 뒤 기온 뚝",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736027",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "길었던 겨울비, 아침까지 대부분 그쳐…빙판 출근길 주의",
+     "url": "https://www.donga.com/news/Society/article/all/20261211/135181637/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "위례신도시",
+   "traffic": "100+",
+   "when": "12월 11일 08:10",
+   "news": [
+    {
+     "title": "강남·송파·판교 잇는 위례… \"자연을 품은 도심 속 정상\"",
+     "url": "https://www.chosun.com/special/special_section/2026/12/10/M2WYOR4NMZFERLTSZKFLMUPRCA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "청약통장 없이 위례 중대형 주거시설..호반써밋 에디션 위례 오늘 청약",
+     "url": "https://kpenews.com/View.aspx?No=4348535",
+     "source": "한국정경신문"
+    }
+   ]
+  },
+  {
+   "kw": "엔스케일",
+   "traffic": "200+",
+   "when": "12월 11일 08:00",
+   "news": [
+    {
+     "title": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449063",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "“데이터센터 업체 엔스케일, 자금 조달 난항…부지 매각 검토”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736178",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "코요태",
    "traffic": "1000+",
+   "when": "12월 11일 07:50",
+   "news": [
+    {
+     "title": "코요태 신지, 지간신경종 치료 근황…“어릴 때 건강 관리 잘해야”",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612101545486206",
+     "source": "YTN"
+    },
+    {
+     "title": "지간신경종 앓는 신지, 팔목에 시퍼런 멍…링거까지",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903269",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "traffic": "100+",
+   "when": "12월 11일 07:50",
+   "news": [
+    {
+     "title": "갤 폴드8, 아이폰 듀오와 대결서 완승",
+     "url": "https://www.donga.com/news/Economy/article/all/20261210/135179772/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "아이폰 이용자도 “갤폴드8이 더 낫다”···소비자 평가서 ‘아이폰 듀오’ 재친 ‘갤럭시 Z폴드8’",
+     "url": "https://www.khan.co.kr/article/202612101548001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "철도",
+   "traffic": "500+",
+   "when": "12월 11일 07:40",
+   "news": [
+    {
+     "title": "양산~부산 이동 편해진다…도시철도 양산선 31일 개통",
+     "url": "https://www.khan.co.kr/article/202612110846001",
+     "source": "경향신문"
+    },
+    {
+     "title": "부산 노포∼양산 북정 25분 주파…도시철도 양산선 31일 개통",
+     "url": "https://www.yna.co.kr/view/AKR20261211019100051",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "백화점",
+   "traffic": "100+",
+   "when": "12월 11일 07:40",
+   "news": [
+    {
+     "title": "롯데百, 오프프라이스 '마크오프' 출범…경기 의왕에 첫 매장",
+     "url": "https://www.yna.co.kr/view/AKR20261209152400030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
+     "url": "https://m.ekn.kr/view.php?key=20261210020201445",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "europa league",
+   "traffic": "100+",
+   "when": "12월 11일 07:30",
+   "news": [
+    {
+     "title": "AC Milan 3-0 Sunderland: Black Cats concede three in first 38 minutes",
+     "url": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
+     "source": "BBC"
+    },
+    {
+     "title": "Milan’s Camarda makes history with first goal for the club in Europe",
+     "url": "https://twaslnews1.twaslnews.com/9304846/",
+     "source": "شبكة تواصل الإخبارية"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 100",
+   "traffic": "200+",
+   "when": "12월 11일 07:30",
+   "news": [
+    {
+     "title": "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”",
+     "url": "https://www.sedaily.com/article/20124952",
+     "source": "서울경제"
+    },
+    {
+     "title": "앤트로픽, 상장 랠리 후 밸류에이션 천장에 갇히나",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448716",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "김지수",
+   "traffic": "2000+",
    "when": "12월 11일 07:20",
    "news": [
     {
@@ -15,148 +168,6 @@
      "title": "김지수, 프라하 단칸방 공개…\"너무 많이 소비하고 살았다\"",
      "url": "https://www.newsis.com/view/NISX20261211_0003904617",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "대기업",
-   "traffic": "200+",
-   "when": "12월 11일 07:20",
-   "news": [
-    {
-     "title": "대기업·중견기업 하반기 신입 채용 공고 23% 증가…중견기업이 견인",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612110812474316204ead0791_12",
-     "source": "로이슈"
-    },
-    {
-     "title": "\"하반기 신입채용 23% 반등…중기 주도·대기업은 제자리\"",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=788906",
-     "source": "싱글리스트"
-    }
-   ]
-  },
-  {
-   "kw": "vix",
-   "traffic": "500+",
-   "when": "12월 11일 07:00",
-   "news": [
-    {
-     "title": "ASX to drop, $A plunges as AI angst widens",
-     "url": "https://www.afr.com/markets/equity-markets/asx-to-drop-a-plunges-as-ai-trade-angst-widens-20261211-p61ljy",
-     "source": "AFR"
-    },
-    {
-     "title": "AI losses shake US shares, Australia steadies for UniSuper",
-     "url": "https://www.superreview.com.au/ai-losses-shake-us-shares-australia-steadies-for-unisuper/",
-     "source": "Super Review"
-    }
-   ]
-  },
-  {
-   "kw": "서장훈의 이웃집 백만장자",
-   "traffic": "200+",
-   "when": "12월 11일 07:00",
-   "news": [
-    {
-     "title": "서장훈 “재산 공개하면 어머니가 더 많을 듯” (이웃집 백만장자)",
-     "url": "https://sports.khan.co.kr/article/202612101837003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "나물 팔아 연 매출 230억원…서재호·김순실 모자 성공 비결 공개",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903893",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스: 둠스데이",
-   "traffic": "200+",
-   "when": "12월 11일 07:00",
-   "news": [
-    {
-     "title": "'어벤져스:둠스데이', 북미 오프닝 역대 최초 '4억 달러' 전망…신기록 세울까",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887309",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "로튼 77% '듄 'vs 로다주 리스크 '어벤져스', 예매율은 마블 일단 승 [N이슈]",
-     "url": "https://www.news1.kr/entertain/movie/6382422",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "연차",
-   "traffic": "500+",
-   "when": "12월 11일 06:50",
-   "news": []
-  },
-  {
-   "kw": "고려아연",
-   "traffic": "200+",
-   "when": "12월 11일 06:50",
-   "news": [
-    {
-     "title": "고려아연, 조달청과 전략물자 비축 위해 '맞손'",
-     "url": "https://www.mt.co.kr/industry/2026/12/10/2026121013530511076",
-     "source": "머니투데이"
-    },
-    {
-     "title": "조달청, 민간기업과 손잡고 공급망 안전판 넓힌다",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=461511",
-     "source": "서울Pn"
-    }
-   ]
-  },
-  {
-   "kw": "레스터 시티 대 셰필드 웬즈데이",
-   "traffic": "200+",
-   "when": "12월 11일 06:50",
-   "news": [
-    {
-     "title": "Leicester into play-off spots as Owls lose again",
-     "url": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt",
-     "source": "BBC"
-    },
-    {
-     "title": "'Understated' Bannan set for 500th Sheff Wed game • BCE Football News",
-     "url": "https://b-c-e.us/news/soccer/article.php?id=understated-bannan-set-for-500th-sheff-wed-game",
-     "source": "b-c-e.us"
-    }
-   ]
-  },
-  {
-   "kw": "milan vs sunderland",
-   "traffic": "100+",
-   "when": "12월 11일 06:50",
-   "news": [
-    {
-     "title": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
-     "source": "BBC"
-    },
-    {
-     "title": "Milan, Camarda makes history with first goal for the club in Europe",
-     "url": "https://www.goal.com/en/news/milan-camarda-makes-history-with-first-goal-for-the-club-in-europe/blte732e0849333ec81",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "하이브",
-   "traffic": "2000+",
-   "when": "12월 11일 06:30",
-   "news": [
-    {
-     "title": "민희진 '255억 풋옵션' vs 하이브 '콜옵션'…계약 해석에 달린 승패",
-     "url": "https://dealsite.co.kr/articles/174365",
-     "source": "딜사이트"
-    },
-    {
-     "title": "갈라진 뉴진스…민희진 vs 하이브 '225억 풋옵션' 항소심 오늘 시작",
-     "url": "https://www.mt.co.kr/society/2026/12/09/2026120906072533241",
-     "source": "머니투데이"
     }
    ]
   }
