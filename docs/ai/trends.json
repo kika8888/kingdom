@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-11 11:23",
+ "updated": "2026-12-11 12:19",
  "items": [
   {
-   "kw": "최정",
+   "kw": "대기 오염",
    "traffic": "500+",
+   "when": "12월 11일 10:40",
+   "news": [
+    {
+     "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+     "url": "https://edata.ekn.kr/article/view/ekn202612100002",
+     "source": "기후에너지데이터뱅크"
+    },
+    {
+     "title": "데이터센터의 대기오염, 보이지 않는 매연을 마시다",
+     "url": "https://www.pressian.com/pages/articles/2026121012430468906",
+     "source": "프레시안"
+    }
+   ]
+  },
+  {
+   "kw": "사이드카",
+   "traffic": "200+",
+   "when": "12월 11일 10:40",
+   "news": [
+    {
+     "title": "코스피, 미 증시 급락 영향에 4% 하락…매도 사이드카",
+     "url": "https://news.jtbc.co.kr/article/NB12332485",
+     "source": "JTBC"
+    },
+    {
+     "title": "코스피 장중 4%대 급락… AI과잉 우려 현실화",
+     "url": "https://www.munhwa.com/article/11638058",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "조권",
+   "traffic": "200+",
+   "when": "12월 11일 10:30",
+   "news": [
+    {
+     "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903389",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘구용규와 열애설’ 조권, 돌연 신동엽 영상 공유…“휘둘리는 삶 살지 마”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12230966",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "최정",
+   "traffic": "1000+",
    "when": "12월 11일 10:20",
    "news": [
     {
@@ -20,7 +71,7 @@
   },
   {
    "kw": "위성락",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 11일 10:20",
    "news": [
     {
@@ -37,18 +88,18 @@
   },
   {
    "kw": "폴란드",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 11일 10:00",
    "news": [
     {
-     "title": "Epic swamp rescue frees 9 European bison in western Poland",
-     "url": "https://apnews.com/article/poland-europe-bison-rescue-nature-reserve-conservation-750ccd87549200cb75bd400a11969755",
-     "source": "AP News"
+     "title": "Poland Makes Outreach to China as EU Goes For ‘Kill Switch’",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/poland-makes-outreach-to-china-as-eu-goes-for-kill-switch",
+     "source": "Bloomberg"
     },
     {
-     "title": "Polish firefighters rescue herd of bison stuck in muddy swamp | The Moment",
-     "url": "https://www.cbc.ca/player/play/video/9.7453711",
-     "source": "CBC"
+     "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -63,9 +114,9 @@
      "source": "YTN"
     },
     {
-     "title": "‘KIA행’ 홍창기, 손편지로 LG 팬에 작별 인사…“과분했지만 ‘창기 트윈스’ 참 좋아했다”",
-     "url": "https://www.donga.com/news/Sports/article/all/20261211/135182769/1",
-     "source": "동아일보"
+     "title": "‘100억’ 홍창기 떠난 LG 외야 수비 괜찮나요, 박해민의 솔직 심정…“재원 찬의 나가면 좌우 신경을 많이 써야죠”",
+     "url": "https://www.mt.co.kr/sports/2026/12/11/202612110532779023O",
+     "source": "머니투데이"
     }
    ]
   },
@@ -76,13 +127,13 @@
    "news": [
     {
      "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
-     "url": "https://stock.mk.co.kr/news/view/1215692",
-     "source": "매일경제 마켓"
+     "url": "https://www.mk.co.kr/news/stock/12231763",
+     "source": "매일경제"
     },
     {
-     "title": "'코스닥 데뷔' 엔키화이트햇, 첫날 190% 급등",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02138566645677536",
-     "source": "마켓인"
+     "title": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 장 초반 180%대 급등",
+     "url": "https://www.yna.co.kr/view/AKR20261211042100008",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -114,60 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "[동아광장/이정은]브런슨 사령관의 잠 못 드는 밤",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "메타뮤즈",
-   "traffic": "100+",
-   "when": "12월 11일 09:20",
-   "news": [
-    {
-     "title": "뮤즈, 무료·인스타로 韓 시장 공략…네이버·카카오·통신사와 AI 에이전트 대전",
-     "url": "https://www.etnews.com/20261210000308",
-     "source": "전자신문"
-    },
-    {
-     "title": "\"딜링을 도와줘\"…미국서 난리 난 AI 비서 뮤즈 써보니",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449118",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "필라데피아 대 디트로이트",
-   "traffic": "500+",
-   "when": "12월 11일 09:10",
-   "news": [
-    {
-     "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Play-by-Play",
-     "url": "https://www.nba.com/game/sas-vs-mem-0022601230/play-by-play",
-     "source": "NBA.com"
-    },
-    {
-     "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Charts",
-     "url": "https://www.nba.com/game/sas-vs-bos-0062600001/game-charts",
-     "source": "NBA.com"
-    }
-   ]
-  },
-  {
-   "kw": "twitch",
-   "traffic": "100+",
-   "when": "12월 11일 09:10",
-   "news": [
-    {
-     "title": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
-     "url": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
-     "source": "About Amazon"
-    },
-    {
-     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-     "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-     "source": "CNBC"
+     "title": "러시아 겨냥했던 美 미사일 부대, 중국 견제로 돌린다…독일 미군도 한국행 대기",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/5BTS5PZKXRHAZF5FCBRLJRBSDU/",
+     "source": "조선일보"
     }
    ]
   }
