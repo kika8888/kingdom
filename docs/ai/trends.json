@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-12 00:23",
+ "updated": "2026-12-12 01:23",
  "items": [
   {
-   "kw": "류현진",
+   "kw": "한국경제신문",
+   "traffic": "100+",
+   "when": "12월 12일 00:20",
+   "news": [
+    {
+     "title": "[인사] 한국경제신문",
+     "url": "https://www.chosun.com/national/obituary-personnel/2026/12/12/ZED6VTHAQJES7OZLTQGD47UJ54/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[인사] 한국경제TV",
+     "url": "http://www.ksw-news.com/news/articleView.html?idxno=3075341",
+     "source": "한국사회복지저널"
+    }
+   ]
+  },
+  {
+   "kw": "청계천",
+   "traffic": "100+",
+   "when": "12월 12일 00:00",
+   "news": [
+    {
+     "title": "[C컷] 퇴근길, 청계천에 등불이 떴다",
+     "url": "https://www.chosun.com/video_photo/2026/12/11/I3ZIFZAHYFANNG4DGZIMDMWZFU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "내일을 밝히는 꿈, 서울의 밤을 밝힌다 [정동길 옆 사진관]",
+     "url": "https://www.khan.co.kr/article/202612111522001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "임금",
    "traffic": "200+",
+   "when": "12월 11일 23:50",
+   "news": [
+    {
+     "title": "대구 달서구, 구청 근로자 위한 '생활임금 조례안' 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261211111800053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대구 달서구의회, '생활임금 조례' 본회의 통과…9개 구·군 중 최초",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6384237",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "바타",
+   "traffic": "200+",
+   "when": "12월 11일 23:50",
+   "news": [
+    {
+     "title": "'결혼 D-2' 지예은, 신혼여행도 미루고 이틀 뒤 '런닝맨' 출근",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121016063276925",
+     "source": "머니투데이"
+    },
+    {
+     "title": "지예은·바타, 웨딩화보 공개…이마 맞댄 예비부부",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612070957427835",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "제임스 매디슨",
+   "traffic": "200+",
+   "when": "12월 11일 23:30",
+   "news": [
+    {
+     "title": "韓에서 십자인대 파열 부상 당했던 소니 절친의 솔직 고백…\"관중석에서 경기를 지켜보는 것 정말 싫어, 지난 15개월 동안 충분히 했다\"",
+     "url": "https://mydaily.co.kr/page/view/2026121017032937820",
+     "source": "마이데일리"
+    },
+    {
+     "title": "‘손흥민 고별전에서 무릎 십자인대 파열→9개월 결장’ 토트넘 매디슨 “관중석에서 경기를 지켜보는 것이 정말 싫었어” 회상",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700423",
+     "source": "인터풋볼"
+    }
+   ]
+  },
+  {
+   "kw": "류현진",
+   "traffic": "500+",
    "when": "12월 11일 23:20",
    "news": [
     {
@@ -12,9 +97,26 @@
      "source": "스포츠동아"
     },
     {
-     "title": "‘비서진’ 이서진·김광규, 류현진·배지현 사이서 진땀…“부부싸움 부추긴 것 같아”",
-     "url": "https://www.ytn.co.kr/_ln/0117_202612111125533232",
-     "source": "YTN"
+     "title": "무엇이든 해줄지니 - 비서진 : 류현진, 모교 후배들에게 선배의 마음 담아 새로운 야구공 지원!",
+     "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC484652106",
+     "source": "programs.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "김호중",
+   "traffic": "100+",
+   "when": "12월 11일 23:10",
+   "news": [
+    {
+     "title": "'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[단독] 김호중, 8월 수술 이어 또 수술대…활동 재개 안갯속",
+     "url": "https://www.mk.co.kr/news/hot-issues/12232027",
+     "source": "매일경제"
     }
    ]
   },
@@ -53,23 +155,6 @@
    ]
   },
   {
-   "kw": "펀치 원숭이",
-   "traffic": "500+",
-   "when": "12월 11일 22:20",
-   "news": [
-    {
-     "title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
-     "url": "https://www.khan.co.kr/article/202612111918001",
-     "source": "경향신문"
-    },
-    {
-     "title": "죽은 아기 원숭이 펀치 곁엔…엄마 대신하던 오랑우탄 인형만 덩그러니",
-     "url": "https://www.hani.co.kr/arti/international/japan/1291677.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
    "kw": "김금희",
    "traffic": "200+",
    "when": "12월 11일 22:20",
@@ -83,91 +168,6 @@
      "title": "[만물상] AI번역과 ‘유령 인간’",
      "url": "https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "경유",
-   "traffic": "100+",
-   "when": "12월 11일 21:50",
-   "news": [
-    {
-     "title": "기름값 리터당 60원 인하…휘발유 1,724원·경유 1,713원",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736743",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&pWise=sub&pWiseSub=R5",
-     "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "구속",
-   "traffic": "200+",
-   "when": "12월 11일 21:40",
-   "news": [
-    {
-     "title": "‘대장동 돈 거래’ 한겨레·중앙일보 전직 간부 징역형에 법정구속···김만배는 징역 3년",
-     "url": "https://www.khan.co.kr/article/202612111336001",
-     "source": "경향신문"
-    },
-    {
-     "title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전화",
-   "traffic": "2000+",
-   "when": "12월 11일 21:10",
-   "news": [
-    {
-     "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대",
-     "url": "https://www.chosun.com/international/international_general/2026/12/11/CAMRZ2KCAFAVDIYHDAWFPTP7SU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘최장기 총리’ 네타냐후 실각…‘모자이크 연정’ 가시밭길 예고",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736918",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "유홍준",
-   "traffic": "200+",
-   "when": "12월 11일 21:10",
-   "news": [
-    {
-     "title": "강유정 교통위반 38건... \"남편이 거의 운전했다\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JK6WPIFA55B77K7UMXSDOQAP64/",
-     "source": "조선일보"
-    },
-    {
-     "title": "강유정 “교통위반 송구…“거의 남편이 운전”",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261211.99099003972&kid=",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "개고기",
-   "traffic": "2000+",
-   "when": "12월 11일 20:50",
-   "news": [
-    {
-     "title": "'개식용 종식법' 내년 2월 본격 시행…전업지원 예산 8배 확대",
-     "url": "https://www.yna.co.kr/view/AKR20261209130700017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "남원시, 개사육농장·개도축장 폐업 지원사업 마무리…17개소 대상",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779278",
-     "source": "국제뉴스"
     }
    ]
   }
