@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-11 19:23",
+ "updated": "2026-12-11 20:23",
  "items": [
   {
-   "kw": "박상원",
+   "kw": "천천히 강렬하게",
    "traffic": "200+",
+   "when": "12월 11일 19:20",
+   "news": [
+    {
+     "title": "이번 주 넷플릭스 뭐 보지?",
+     "url": "https://topclass.chosun.com/news/articleView.html?idxno=37178",
+     "source": "톱클래스"
+    },
+    {
+     "title": "[Y현장] 송혜교·공유, '천천히 강렬하게'로 첫 호흡 소감…\"활기찬 시간이었다\"",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612031139174673",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "서울 sk 대 부산 kcc",
+   "traffic": "1000+",
+   "when": "12월 11일 18:40",
+   "news": [
+    {
+     "title": "[포토] 고찬유 '킹 파워 만만치 않아'",
+     "url": "https://www.mt.co.kr/sports/2026/12/11/2026121119464826686",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[포토] 전희철 감독 '눈빛으로 레이저 발사'",
+     "url": "https://www.mt.co.kr/sports/2026/12/11/2026121119210898494",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "birkenstock",
+   "traffic": "200+",
+   "when": "12월 11일 18:40",
+   "news": [
+    {
+     "title": "Birkenstock Shares Plunge 23% on Boston Clog Oversupply",
+     "url": "https://en.sedaily.com/market/2026/12/11/birkenstock-shares-plunge-23-percent-on-boston-clog",
+     "source": "Seoul Economic Daily"
+    },
+    {
+     "title": "Piper Sandler cuts Birkenstock stock rating to Neutral on weak holiday start",
+     "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-birkenstock-stock-rating-to-neutral-on-weak-holiday-start-93CH-5081198",
+     "source": "Investing.com"
+    }
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 폴드",
+   "traffic": "500+",
+   "when": "12월 11일 18:30",
+   "news": [
+    {
+     "title": "아이폰 사용자도 ‘갤폴드8’ 높이 평가",
+     "url": "https://www.segye.com/newsView/20261210515982",
+     "source": "세계일보"
+    },
+    {
+     "title": "아이폰 이용자도 “갤폴드8이 더 낫다”···소비자 평가서 ‘아이폰 듀오’ 재친 ‘갤럭시 Z폴드8’",
+     "url": "https://www.khan.co.kr/article/202612101548001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "박상원",
+   "traffic": "500+",
    "when": "12월 11일 17:50",
    "news": [
     {
-     "title": "박상원, 우간다 초등학교 건립 지원…기업인들과 5억원 후원",
-     "url": "https://www.yna.co.kr/view/AKR20261211065100371",
-     "source": "연합뉴스"
+     "title": "프로야구 한화, 투수 박상원과 2+2년 최대 27억 원 FA 계약",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6872781_36946.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "배우 박상원 등 4명, 우간다 초등학교 교육환경 개선에 5억원 후원",
-     "url": "https://www.fnnews.com/news/202612111518020580",
-     "source": "파이낸셜뉴스"
+     "title": "박상원, 한화 이글스 잔류 확정…4년 최대 27억원 FA 계약 체결",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851303",
+     "source": "제민일보"
     }
    ]
   },
@@ -24,14 +92,14 @@
    "when": "12월 11일 17:40",
    "news": [
     {
-     "title": "서울경찰, 연말연시 특별치안 대응…\"학교 안전망 등 강화\"",
-     "url": "https://www.yna.co.kr/view/AKR20261210198600004",
-     "source": "연합뉴스"
+     "title": "서울경찰, 연말 치안 총력 대응‥돌봄교실엔 '경찰 직통 비상벨' 설치",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872571_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "‘아이들이 안전한 경남’… 도·경찰·교육청 학교 안전 합동 캠페인",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026121115042509034",
-     "source": "부산일보"
+     "title": "경남경찰·도·교육청·도의회, 창원 초교 통학로 안전 캠페인",
+     "url": "https://www.yna.co.kr/view/AKR20261211030600052",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -47,25 +115,8 @@
     },
     {
      "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851292",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851292",
      "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "약수역 사고",
-   "traffic": "200+",
-   "when": "12월 11일 17:20",
-   "news": [
-    {
-     "title": "서울 약수사거리에서 교통사고...2명 사망, 1명 부상",
-     "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "약수역앞 60대 몰던 승용차 인도로 돌진 3명 사상…\"쾅 소리났다\"(종합2보)",
-     "url": "https://www.yna.co.kr/view/AKR20261211135652004",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -87,6 +138,23 @@
    ]
   },
   {
+   "kw": "약수역",
+   "traffic": "500+",
+   "when": "12월 11일 17:10",
+   "news": [
+    {
+     "title": "서울 약수역 사거리서 승용차 돌진‥2명 사망·1명 부상",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872760_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "서울 약수역 사거리서 車 인도 돌진... 4차례 충돌, 보행자 2명 숨져",
+     "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "왕즈이",
    "traffic": "2000+",
    "when": "12월 11일 17:10",
@@ -97,66 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "‘절대강자 안세영 충격의 탈락’ 2인자들 중 우승자 나온다! 야마구치-왕즈이, 미야자키-천위페이 파이널스 4강 대진표 완성",
-     "url": "https://www.mt.co.kr/sports/2026/12/11/202612111847771319O",
+     "title": "‘57연승 마감 시즌 12승 좌절’ 안세영이 눈물로 토로한 부담감 “잘 쌓아온 기록들이 한 번에 무너진 기분”",
+     "url": "https://www.mt.co.kr/sports/2026/12/11/202612111951775395O",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "제레미 비슬리",
-   "traffic": "500+",
-   "when": "12월 11일 17:00",
-   "news": [
-    {
-     "title": "‘10승 듀오’ 로드리게스·비슬리, 내년에도 롯데와 동행",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736550",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "롯데, 로드리게스·비슬리 재계약…내년 시즌 외국인 구성 완료",
-     "url": "https://www.yna.co.kr/view/AKR20261211104500007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "000660",
-   "traffic": "2000+",
-   "when": "12월 11일 17:00",
-   "news": []
-  },
-  {
-   "kw": "서울경찰청",
-   "traffic": "100+",
-   "when": "12월 11일 17:00",
-   "news": [
-    {
-     "title": "경찰, 서울시여성가족재단과 관계성범죄 피해자 지원 업무협약",
-     "url": "https://www.yna.co.kr/view/AKR20261211165500004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905884",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "김형연",
-   "traffic": "200+",
-   "when": "12월 11일 16:50",
-   "news": [
-    {
-     "title": "김형연 \"민주당, 李 무죄면 조희대 탄핵 안했을 것\"…한동훈 \"그게 본질\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/11/CV5X5LIGR5A7LDAUEEKZXDRYQA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
-     "url": "https://www.yna.co.kr/view/AKR20261211161600001",
-     "source": "연합뉴스"
     }
    ]
   }
