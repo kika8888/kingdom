@@ -1,9 +1,140 @@
 {
- "updated": "2026-12-11 12:19",
+ "updated": "2026-12-11 13:23",
  "items": [
   {
-   "kw": "대기 오염",
+   "kw": "치매",
+   "traffic": "2000+",
+   "when": "12월 11일 12:20",
+   "news": [
+    {
+     "title": "“이 증상 있으면 이미 치매”…뇌 찌꺼기 싹 없애는 방법",
+     "url": "https://www.koreadaily.com/article/20261210164852150",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "치매 환자 100만 시대, '3040 치매' 비상…'초로기 치매' 증상은",
+     "url": "https://www.newsis.com/view/NISX20261209_0003902686",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "goty",
+   "traffic": "100+",
+   "when": "12월 11일 12:20",
+   "news": [
+    {
+     "title": "GTA 6 Faces Zelda for Game of the Year at The Game Awards",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/11/MZRDYLRQJRGRBDXBZJHHDVXIRM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+     "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+     "source": "GamesIndustry.biz"
+    }
+   ]
+  },
+  {
+   "kw": "금융감독원",
+   "traffic": "100+",
+   "when": "12월 11일 12:20",
+   "news": [
+    {
+     "title": "李 대통령은 금융약자 보호 주문했는데…금감원 부산울산지원은 실직자에 소송 안내",
+     "url": "https://www.pennmike.com/news/articleView.html?idxno=134082",
+     "source": "펜앤마이크"
+    },
+    {
+     "title": "“금융사기 피해 막는다”…장원재 메리츠증권 대표, ‘사람 살리는 금융’ 캠페인 동참",
+     "url": "https://stock.mk.co.kr/news/view/1215073",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "자폭형 무인 항공기",
    "traffic": "500+",
+   "when": "12월 11일 12:10",
+   "news": []
+  },
+  {
+   "kw": "기안84",
+   "traffic": "5000+",
+   "when": "12월 11일 12:00",
+   "news": [
+    {
+     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+     "url": "https://www.segye.com/newsView/20261203518392",
+     "source": "세계일보"
+    },
+    {
+     "title": "기안84, 소연 미담 터졌다..\"장인정신 있어\" 1대1 보컬레슨까지 ('인생84')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GY4DKYZZMVSWMNLDGE2DAY3GHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "김소현",
+   "traffic": "100+",
+   "when": "12월 11일 11:50",
+   "news": [
+    {
+     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+     "url": "https://www.yna.co.kr/view/AKR20261211047100005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "신민아·송강·김희선까지…MBC, 2027년 드라마 라인업 공개",
+     "url": "https://sports.donga.com/ent/article/all/20261211/135182022/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "혜리",
+   "traffic": "2000+",
+   "when": "12월 11일 11:40",
+   "news": []
+  },
+  {
+   "kw": "기후변화",
+   "traffic": "100+",
+   "when": "12월 11일 11:40",
+   "news": [
+    {
+     "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
+     "url": "https://www.yna.co.kr/view/AKR20261210053000003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "로레알 그룹, CDP 환경평가서 세계 유일 11년 연속 AAA 등급 획득",
+     "url": "https://www.news1.kr/industry/distribution/6382104",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "이승우",
+   "traffic": "500+",
+   "when": "12월 11일 11:20",
+   "news": [
+    {
+     "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
+     "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "파울루 벤투, 전북 현대 신임 감독 공식 선임… 2년 계약·'벤투 사단' 4명 동반 합류 | 스탠딩아웃 STANDING OUT",
+     "url": "https://v.daum.net/v/Hnkzy3UZ6x",
+     "source": "Daum"
+    }
+   ]
+  },
+  {
+   "kw": "대기 오염",
+   "traffic": "1000+",
    "when": "12월 11일 10:40",
    "news": [
     {
@@ -15,159 +146,6 @@
      "title": "데이터센터의 대기오염, 보이지 않는 매연을 마시다",
      "url": "https://www.pressian.com/pages/articles/2026121012430468906",
      "source": "프레시안"
-    }
-   ]
-  },
-  {
-   "kw": "사이드카",
-   "traffic": "200+",
-   "when": "12월 11일 10:40",
-   "news": [
-    {
-     "title": "코스피, 미 증시 급락 영향에 4% 하락…매도 사이드카",
-     "url": "https://news.jtbc.co.kr/article/NB12332485",
-     "source": "JTBC"
-    },
-    {
-     "title": "코스피 장중 4%대 급락… AI과잉 우려 현실화",
-     "url": "https://www.munhwa.com/article/11638058",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "조권",
-   "traffic": "200+",
-   "when": "12월 11일 10:30",
-   "news": [
-    {
-     "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903389",
-     "source": "뉴시스"
-    },
-    {
-     "title": "‘구용규와 열애설’ 조권, 돌연 신동엽 영상 공유…“휘둘리는 삶 살지 마”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12230966",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "최정",
-   "traffic": "1000+",
-   "when": "12월 11일 10:20",
-   "news": [
-    {
-     "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
-     "url": "https://www.newsis.com/view/NISX20261210_0003904168",
-     "source": "뉴시스"
-    },
-    {
-     "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735124",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "위성락",
-   "traffic": "200+",
-   "when": "12월 11일 10:20",
-   "news": [
-    {
-     "title": "위성락 \"핵잠 등 협의 신속 재개 합의\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872580_37012.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
-     "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "폴란드",
-   "traffic": "5000+",
-   "when": "12월 11일 10:00",
-   "news": [
-    {
-     "title": "Poland Makes Outreach to China as EU Goes For ‘Kill Switch’",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-09/poland-makes-outreach-to-china-as-eu-goes-for-kill-switch",
-     "source": "Bloomberg"
-    },
-    {
-     "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-     "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "kw": "야구",
-   "traffic": "5000+",
-   "when": "12월 11일 09:50",
-   "news": [
-    {
-     "title": "KIA, '출루 기계' 홍창기 영입...김도영과 시너지 낼까?",
-     "url": "https://www.ytn.co.kr/_ln/0107_202612102319479764",
-     "source": "YTN"
-    },
-    {
-     "title": "‘100억’ 홍창기 떠난 LG 외야 수비 괜찮나요, 박해민의 솔직 심정…“재원 찬의 나가면 좌우 신경을 많이 써야죠”",
-     "url": "https://www.mt.co.kr/sports/2026/12/11/202612110532779023O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "엔키화이트햇",
-   "traffic": "200+",
-   "when": "12월 11일 09:50",
-   "news": [
-    {
-     "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
-     "url": "https://www.mk.co.kr/news/stock/12231763",
-     "source": "매일경제"
-    },
-    {
-     "title": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 장 초반 180%대 급등",
-     "url": "https://www.yna.co.kr/view/AKR20261211042100008",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박지성",
-   "traffic": "100+",
-   "when": "12월 11일 09:50",
-   "news": [
-    {
-     "title": "박지성, 메시와 뛴다…맨유 옛 동료 테베스 은퇴경기 초청",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736158",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "박지성, 메시와 한 그라운드에…’맨유 옛 동료’ 테베즈 은퇴경기 초청",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261211094840JUJ",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "제이비어 브런슨",
-   "traffic": "200+",
-   "when": "12월 11일 09:30",
-   "news": [
-    {
-     "title": "유럽 초점 미국 장거리타격부대, 태평양 다영역작전 지원 재배치",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736175",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "러시아 겨냥했던 美 미사일 부대, 중국 견제로 돌린다…독일 미군도 한국행 대기",
-     "url": "https://www.chosun.com/international/international_general/2026/12/11/5BTS5PZKXRHAZF5FCBRLJRBSDU/",
-     "source": "조선일보"
     }
    ]
   }
