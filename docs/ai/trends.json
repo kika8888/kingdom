@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-12 21:23",
+ "updated": "2026-12-12 22:23",
  "items": [
+  {
+   "kw": "기프트",
+   "traffic": "1000+",
+   "when": "12월 12일 21:20",
+   "news": [
+    {
+     "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "로또",
+   "traffic": "2000+",
+   "when": "12월 12일 20:40",
+   "news": [
+    {
+     "title": "로또 1등 당첨번호 ‘24, 33, 36, 39, 41, 43’···보너스 번호 ‘23’",
+     "url": "https://www.khan.co.kr/article/202612122048001",
+     "source": "경향신문"
+    },
+    {
+     "title": "1254회 로또 1등 20명…당첨금 각 14억7천만원(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212046900002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "cuaca besok",
+   "traffic": "200+",
+   "when": "12월 12일 20:40",
+   "news": [
+    {
+     "title": "Waspada Banjir dan Longsor Besok Minggu! BMKG Peringatkan 16 Provinsi Diguyur Hujan Sangat Lebat",
+     "url": "https://afu.id/nasional/waspada-banjir-dan-longsor-besok-minggu-bmkg-peringatkan-16-provinsi-diguyur-hujan-sangat-lebat",
+     "source": "AFU.id"
+    },
+    {
+     "title": "Peringatan Dini Cuaca Kalimantan Tengah: Hujan Lebat Disertai Petir Malam Nanti, Mulai Pukul 18.00 WIB",
+     "url": "https://databoks.katadata.co.id/lingkungan/statistik/ef85c0a2540a850/peringatan-dini-cuaca-kalimantan-tengah-hujan-lebat-disertai-petir-malam-nanti-mulai-pukul-18-00-wib",
+     "source": "Databoks"
+    }
+   ]
+  },
+  {
+   "kw": "기온",
+   "traffic": "500+",
+   "when": "12월 12일 20:10",
+   "news": [
+    {
+     "title": "[오늘 날씨] 비 온 뒤 기온 '뚝'…아침 최저 영하 5도 '쌀쌀'",
+     "url": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
+     "source": "머니투데이"
+    },
+    {
+     "title": "일요일 전국 흐리고 곳곳 비·눈···밤부터 강원 산지 많은 눈",
+     "url": "https://www.khan.co.kr/article/202612122141001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "로몬",
    "traffic": "200+",
@@ -12,26 +80,9 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "로몬, '놀토' 김동현 외모에 반했다? \"눈이랑 하관 바꾸고 싶어\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6384839",
+     "title": "오존, '놀토' 넉살·태연 친분 의심…\"알맹이 없는 느낌\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6384842",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "기온",
-   "traffic": "200+",
-   "when": "12월 12일 20:10",
-   "news": [
-    {
-     "title": "[오늘 날씨] 비 온 뒤 기온 '뚝'…아침 최저 영하 5도 '쌀쌀'",
-     "url": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[날씨/XR] '쌀쌀'한 주말 계속…곳곳 비·눈 쏟아져",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890049",
-     "source": "SBS 뉴스"
     }
    ]
   },
@@ -46,9 +97,9 @@
      "source": "경향신문"
     },
     {
-     "title": "‘가능한 사랑’, BBC ‘올해 최고의 영화 26편’ 선정",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/12/MC6Q4QYQHBFDJBGKHIPEPYILIA/",
-     "source": "조선일보"
+     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261212032100009",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -71,7 +122,7 @@
   },
   {
    "kw": "대한민국 우주항공청",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 12일 20:00",
    "news": []
   },
@@ -93,23 +144,6 @@
    ]
   },
   {
-   "kw": "하루",
-   "traffic": "200+",
-   "when": "12월 12일 19:40",
-   "news": [
-    {
-     "title": "단독 인사평가 캐묻고 \"배신자들\"...금호타이어 \"조사 협조할 것\"",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612121651534639",
-     "source": "YTN"
-    },
-    {
-     "title": "입사 1년도 안 된 금호타이어 30대 직원 사망…생전 직장 내 괴롭힘 호소",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60694",
-     "source": "주간조선"
-    }
-   ]
-  },
-  {
    "kw": "유영우",
    "traffic": "200+",
    "when": "12월 12일 19:20",
@@ -120,32 +154,9 @@
      "source": "MBC"
     },
     {
-     "title": "‘놀면 뭐하니?’ 1995년 감성 부활…MBC 서울가요제 본선 무대 개막",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=851354",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "최예나",
-   "traffic": "200+",
-   "when": "12월 12일 19:10",
-   "news": []
-  },
-  {
-   "kw": "도경완",
-   "traffic": "200+",
-   "when": "12월 12일 18:10",
-   "news": [
-    {
-     "title": "'가난 코스프레 논란' 도경완, 이번엔 한정판 시계 자랑",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121213304719412",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[스경X이슈] ‘가난 코스프레 논란’ 도경완, 이번엔 400만원 日시계 자랑…“남자는 한정판에 열광”",
-     "url": "https://sports.khan.co.kr/article/202612121528003",
-     "source": "스포츠경향"
+     "title": "김희선, 호피 미니스커트로 뽐낸 각선미…50세 앞두고 전성기 미모 그대로",
+     "url": "https://www.newsis.com/view/NISX20261212_0003906392",
+     "source": "뉴시스"
     }
    ]
   }
