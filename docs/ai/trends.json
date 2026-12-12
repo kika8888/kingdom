@@ -1,6 +1,137 @@
 {
- "updated": "2026-12-12 19:59",
+ "updated": "2026-12-12 21:23",
  "items": [
+  {
+   "kw": "로몬",
+   "traffic": "200+",
+   "when": "12월 12일 20:10",
+   "news": [
+    {
+     "title": "로몬, 김동현 향한 팬심 고백…'외모 바꾸자' 제안에 \"하관을 바꾸고 싶다\"",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/12/MMZWMMDFGE4TMNDCMFRTMMJYMM/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "로몬, '놀토' 김동현 외모에 반했다? \"눈이랑 하관 바꾸고 싶어\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6384839",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "기온",
+   "traffic": "200+",
+   "when": "12월 12일 20:10",
+   "news": [
+    {
+     "title": "[오늘 날씨] 비 온 뒤 기온 '뚝'…아침 최저 영하 5도 '쌀쌀'",
+     "url": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[날씨/XR] '쌀쌀'한 주말 계속…곳곳 비·눈 쏟아져",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890049",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "가능한 사랑",
+   "traffic": "100+",
+   "when": "12월 12일 20:10",
+   "news": [
+    {
+     "title": "“‘기생충’보다 더 깊은 감동”···이창동의 ‘가능한 사랑’ BBC 올해 최고의 영화 26편에 선정",
+     "url": "https://www.khan.co.kr/article/202612121555001",
+     "source": "경향신문"
+    },
+    {
+     "title": "‘가능한 사랑’, BBC ‘올해 최고의 영화 26편’ 선정",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/12/MC6Q4QYQHBFDJBGKHIPEPYILIA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "아시아나항공",
+   "traffic": "500+",
+   "when": "12월 12일 20:00",
+   "news": [
+    {
+     "title": "“굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
+     "url": "https://www.mk.co.kr/news/business/12232109",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"아시아나 이제 안녕\"…38년 비행 마치고 16일 김포공항에 마지막 착륙",
+     "url": "https://news.jtbc.co.kr/video/NB12332051",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국 우주항공청",
+   "traffic": "100+",
+   "when": "12월 12일 20:00",
+   "news": []
+  },
+  {
+   "kw": "세르비아",
+   "traffic": "200+",
+   "when": "12월 12일 20:00",
+   "news": [
+    {
+     "title": "세르비아 폭발물 공장서 폭발 사고‥3백 명 부상",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000104_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "모두가 잠든 새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발···세르비아 폭약 제조 공장서 대규모 폭발, 300여 명 부상",
+     "url": "https://www.khan.co.kr/article/202612121655001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "하루",
+   "traffic": "200+",
+   "when": "12월 12일 19:40",
+   "news": [
+    {
+     "title": "단독 인사평가 캐묻고 \"배신자들\"...금호타이어 \"조사 협조할 것\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612121651534639",
+     "source": "YTN"
+    },
+    {
+     "title": "입사 1년도 안 된 금호타이어 30대 직원 사망…생전 직장 내 괴롭힘 호소",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60694",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "유영우",
+   "traffic": "200+",
+   "when": "12월 12일 19:20",
+   "news": [
+    {
+     "title": "놀면 뭐하니?",
+     "url": "https://m.imbc.com/VOD/VodView?progCode=1004711100000100000&broadcastID=1004711101385100006&type=Clip",
+     "source": "MBC"
+    },
+    {
+     "title": "‘놀면 뭐하니?’ 1995년 감성 부활…MBC 서울가요제 본선 무대 개막",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851354",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "최예나",
+   "traffic": "200+",
+   "when": "12월 12일 19:10",
+   "news": []
+  },
   {
    "kw": "도경완",
    "traffic": "200+",
@@ -15,148 +146,6 @@
      "title": "[스경X이슈] ‘가난 코스프레 논란’ 도경완, 이번엔 400만원 日시계 자랑…“남자는 한정판에 열광”",
      "url": "https://sports.khan.co.kr/article/202612121528003",
      "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "메이플 자유전직",
-   "traffic": "100+",
-   "when": "12월 12일 18:10",
-   "news": [
-    {
-     "title": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779010",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "겨울방학 특수 잡아라... K게임, 연말 라이브 서비스 경쟁 점화",
-     "url": "https://www.etnews.com/20261210000411",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "icc cwc qualifiers playoff",
-   "traffic": "500+",
-   "when": "12월 12일 18:00",
-   "news": [
-    {
-     "title": "ICC Cricket World Cup Qualifier play-off - Can Jersey earn ODI status?",
-     "url": "https://www.bbc.com/sport/cricket/articles/c6n831e42z04o",
-     "source": "BBC"
-    },
-    {
-     "title": "Nepal Restrict Jersey to 168 as Batting Chase Stumbles",
-     "url": "https://cwibc.co.id/en/nepal-jersey-kirtipur-odi-live",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "kw": "박현호",
-   "traffic": "5000+",
-   "when": "12월 12일 17:20",
-   "news": [
-    {
-     "title": "'은가은♥' 박현호, 母와 육아 문제 갈등? \"서원이 태어날 때부터 혈관종 있어\"",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/12/ME4DAY3EMEYGMYJXG5RWKNBTMQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "박현호 고백 \"딸 서원이, 태어날 때부터 혈관종 있었다\"",
-     "url": "https://www.newsis.com/view/NISX20261212_0003906379",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "풀무원",
-   "traffic": "200+",
-   "when": "12월 12일 17:20",
-   "news": [
-    {
-     "title": "“현관 비밀번호 바꾸세요”… 풀무원, 고객 개인정보 유출",
-     "url": "https://www.munhwa.com/article/11638203",
-     "source": "문화일보"
-    },
-    {
-     "title": "“택배 받으려 적어둔 현관 비번까지 털렸다”…당장 관리사무소 달려가야 하는 이유",
-     "url": "https://www.mk.co.kr/news/it/12232679",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "프랑스",
-   "traffic": "100+",
-   "when": "12월 12일 16:40",
-   "news": [
-    {
-     "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-     "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "kw": "이지호",
-   "traffic": "500+",
-   "when": "12월 12일 16:30",
-   "news": [
-    {
-     "title": "이재용 장남 이지호, UAE 아크부대 해외 파병 자원",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/11/5FORTDX6W5H3RCEIMEK527HV5U/",
-     "source": "조선일보"
-    },
-    {
-     "title": "해외파 재계 3·4세, 외국어 '특기' 살려 통역장교로…美 시민권 포기·파병 자원도 잇따라",
-     "url": "https://www.newsis.com/view/NISX20261211_0003906011",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "인벤",
-   "traffic": "500+",
-   "when": "12월 12일 16:30",
-   "news": []
-  },
-  {
-   "kw": "광주",
-   "traffic": "100+",
-   "when": "12월 12일 16:10",
-   "news": [
-    {
-     "title": "전남광주 통합지원금 최대 20조 원, 시민 사업 제안 17일까지",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851410",
-     "source": "제민일보"
-    },
-    {
-     "title": "영암사회단체 \"서남권 광역 복합컨벤션센터, 나불도에 건립해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261211129000054",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "넥슨",
-   "traffic": "1000+",
-   "when": "12월 12일 15:50",
-   "news": [
-    {
-     "title": "넥슨 ‘마비노기 모바일’ 시즌3…\"콘텐츠 더 자주, 반복 파밍 부담은 낮게\"",
-     "url": "https://zdnet.co.kr/view/?no=20261212002955",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "넥슨 '마비노기 모바일' 시즌3, 레이드 4종부터 오프라인 육성까지",
-     "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63149",
-     "source": "게임뷰"
     }
    ]
   }
