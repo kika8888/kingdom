@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-12 12:23",
+ "updated": "2026-12-12 13:23",
  "items": [
   {
-   "kw": "k리그1",
-   "traffic": "200+",
-   "when": "12월 12일 11:20",
+   "kw": "박서진",
+   "traffic": "1000+",
+   "when": "12월 12일 12:20",
    "news": [
     {
-     "title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
-     "url": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2",
-     "source": "동아일보"
+     "title": "박서진, 국가대표 무대 앞두고 대참사…박효정 결국 눈물",
+     "url": "https://sports.donga.com/ent/article/all/20261211/135183525/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL",
+     "title": "박서진, 명장이 선물한 장구 사라졌다…초유 사태에 동생 효정 눈물",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6384459",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "금융감독원",
+   "traffic": "100+",
+   "when": "12월 12일 12:20",
+   "news": [
+    {
+     "title": "금감원의 칼춤 법원에서 제동",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60642",
+     "source": "주간조선"
+    },
+    {
+     "title": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
+     "url": "https://www.hankyung.com/article/202612074206g",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "타이슨 퓨리",
+   "traffic": "1000+",
+   "when": "12월 12일 12:20",
+   "news": [
+    {
+     "title": "영국 ‘복싱 영웅’ 맞대결에 영국 팬들 뿔났다",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/V4TGUCN5M5BLDFERHQBA2Q3NPY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "대전료 2억弗 빅매치… ‘英 최강 핵주먹’ 가린다",
+     "url": "https://www.segye.com/newsView/20261210516003",
+     "source": "세계일보"
+    }
+   ]
+  },
+  {
+   "kw": "jer vs nep",
+   "traffic": "1000+",
+   "when": "12월 12일 12:00",
+   "news": [
+    {
+     "title": "Jersey out to take Nepal scalp at CWC27 Qualifier Play-off",
+     "url": "https://www.icc-cricket.com/news/jersey-out-to-take-nepal-scalp-at-cwc27-qualifier-play-off",
+     "source": "ICC"
+    },
+    {
+     "title": "NEP vs JER, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/178301/jer-vs-nep-13th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+     "source": "Cricbuzz"
+    }
+   ]
+  },
+  {
+   "kw": "australia vs new zealand",
+   "traffic": "100+",
+   "when": "12월 12일 12:00",
+   "news": [
+    {
+     "title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
+     "url": "https://www.bbc.com/sport/cricket/articles/c8wy50zxv9veo",
+     "source": "BBC"
+    },
+    {
+     "title": "Australia v New Zealand: first men’s cricket Test, day three – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "celtics vs spurs",
+   "traffic": "500+",
+   "when": "12월 12일 12:00",
+   "news": [
+    {
+     "title": "LIVE | Spurs 84, Celtics 94",
+     "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
+     "source": "NBA.com"
+    },
+    {
+     "title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+     "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "김정은",
+   "traffic": "1000+",
+   "when": "12월 12일 11:50",
+   "news": [
+    {
+     "title": "김정은, 올해 첫 지방공장 준공식…“지역경제 자립발전 추동”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8737054",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "김정은, 올해 첫 지방공장 준공식 참석…\"지역경제 자립발전\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212110318sbI",
      "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "산업 재해",
-   "traffic": "100+",
-   "when": "12월 12일 11:20",
+   "kw": "오마이뉴스",
+   "traffic": "500+",
+   "when": "12월 12일 11:50",
    "news": [
     {
-     "title": "특정 질병 걸리면 '자동 산재'…비상 걸린 기업들",
-     "url": "https://www.hankyung.com/article/2026121151001",
-     "source": "한국경제"
+     "title": "여수넷통뉴스, 13일 '클로드 AI 동영상 제작 강좌' 열어",
+     "url": "https://www.netongs.com/news/articleView.html?idxno=336978",
+     "source": "여수넷통뉴스"
     },
     {
-     "title": "(설명) 연합뉴스, \"경총, '업무상 질병 추정제' 국회 상임위 소위 통과 우려\" 기사 등 관련",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977568",
-     "source": "정책브리핑"
+     "title": "“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져",
+     "url": "https://www.chosun.com/politics/blue_house/2026/12/12/2UVED6KCYRCDNKMHYVSRCKCIMU/",
+     "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "집",
-   "traffic": "1000+",
-   "when": "12월 12일 10:40",
+   "kw": "fifa u-17 월드컵",
+   "traffic": "2000+",
+   "when": "12월 12일 11:40",
    "news": [
     {
-     "title": "\"강남보다 여기를 보세요\"…전문가가 말한 무주택자 내 집 마련 전략",
-     "url": "https://www.newsis.com/view/NISX20261210_0003904030",
+     "title": "이탈리아, 프랑스 완파하고 U-17 월드컵 결승행",
+     "url": "https://www.newsis.com/view/NISI20261211_0002317082",
      "source": "뉴시스"
     },
     {
-     "title": "\"돈 부족하면 평수 줄여서라도 여기 사세요\"…전문가의 내 집 마련 조언",
-     "url": "https://www.fnnews.com/news/202612070000597973",
-     "source": "파이낸셜뉴스"
+     "title": "사상 첫 우승 놓고 격돌…스페인·이탈리아, U-17 월드컵 결승 대진 성사",
+     "url": "https://sports.khan.co.kr/article/202612110903003",
+     "source": "스포츠경향"
     }
    ]
   },
   {
-   "kw": "김상식",
-   "traffic": "100+",
-   "when": "12월 12일 10:30",
+   "kw": "현대모비스",
+   "traffic": "1000+",
+   "when": "12월 12일 11:40",
    "news": [
     {
-     "title": "김상식 감독, 베트남 축구대표팀과 동행 이어간다…재계약 합의",
-     "url": "https://www.news1.kr/sports/overseas-soccer/6384547",
-     "source": "뉴스1"
-    },
-    {
-     "title": "김상식 감독, 베트남 대표팀과 동행 이어간다…“베트남 축구협회와 기본적 합의 도달”",
-     "url": "https://sports.donga.com/sports/article/all/20261211/135187134/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "창고",
-   "traffic": "100+",
-   "when": "12월 12일 10:30",
-   "news": [
-    {
-     "title": "인천 창고서 난로 쓰다 불…작업자 1명 중상",
-     "url": "https://www.kyeonggi.com/article/20261212580064",
-     "source": "경기일보"
-    },
-    {
-     "title": "인천 계양구 농산물 창고서 화목난로 쓰다 불‥20대 중상",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10000035_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "남자친구",
-   "traffic": "200+",
-   "when": "12월 12일 10:20",
-   "news": [
-    {
-     "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
-     "url": "https://www.hankyung.com/article/2026121153927",
+     "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
+     "url": "https://www.hankyung.com/article/2026121144446",
      "source": "한국경제"
     },
     {
-     "title": "13세 연하남과 쇼핑 간 30대女…\"아드님이신가요?\" 얘기 듣고는",
-     "url": "https://www.news1.kr/world/northeast-asia/6384211",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "이원주",
-   "traffic": "5000+",
-   "when": "12월 12일 10:00",
-   "news": [
-    {
-     "title": "이재용 딸 이원주, 삼성 아닌 구글에 입사했다···실리콘밸리서 근무 시작",
-     "url": "https://www.khan.co.kr/article/202612121133001",
-     "source": "경향신문"
-    },
-    {
-     "title": "[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
-     "url": "https://www.mk.co.kr/news/business/12232521",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "한준호",
-   "traffic": "10000+",
-   "when": "12월 12일 10:00",
-   "news": [
-    {
-     "title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
-     "url": "https://news.jtbc.co.kr/article/NB12332600",
-     "source": "JTBC"
-    },
-    {
-     "title": "“형님, 한준호입니다” 사과문자도 논란…국힘 “자리구걸, 지명철회하라”",
-     "url": "https://www.munhwa.com/article/11638194",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "백하나",
-   "traffic": "2000+",
-   "when": "12월 12일 10:00",
-   "news": [
-    {
-     "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현장?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8737044",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "셔틀콕 세계 1위 서승재·김원호, 왕중왕전 결승행…부활 날갯짓",
-     "url": "https://www.yna.co.kr/view/AKR20261212028100007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김경수",
-   "traffic": "500+",
-   "when": "12월 12일 10:00",
-   "news": [
-    {
-     "title": "김경수 청와대 정무특보, 창원서 진주로 이사…“서부경남 발전에 힘 보탤 것”",
-     "url": "https://www.idomin.com/news/articleView.html?idxno=2022024",
-     "source": "경남도민일보"
-    },
-    {
-     "title": "김경수 전 지사, 진주갑 출마 시사…4선 박대출 의원과 빅매치 주목",
-     "url": "https://www.news1.kr/local/busan-gyeongnam/6383708",
-     "source": "뉴스1"
+     "title": "현대모비스, '이제는 전동화 회복과 로보틱스 확장이 부각될 시점' 증권사 발표에 강세",
+     "url": "https://stock.mk.co.kr/news/view/1215657",
+     "source": "매일경제 마켓"
     }
    ]
   }
