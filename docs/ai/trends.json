@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-12 16:23",
+ "updated": "2026-12-12 17:22",
  "items": [
   {
+   "kw": "넥슨",
+   "traffic": "1000+",
+   "when": "12월 12일 15:50",
+   "news": [
+    {
+     "title": "넥슨, 코딩 없이 게임 만드는 AI 창작 기능 '휙' 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261211136200017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "넥슨, '메이플스토리 월드'에 AI 창작 기능 도입…게임·웹툰 제작 지원",
+     "url": "https://www.newspim.com/news/view/20261211000937",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "재정",
+   "traffic": "100+",
+   "when": "12월 12일 15:40",
+   "news": [
+    {
+     "title": "성결대, '제15회 대한민국 교육기부 대상' 교육부장관상 수상",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043857",
+     "source": "기호일보"
+    },
+    {
+     "title": "12월12일 알림",
+     "url": "https://www.hani.co.kr/arti/society/ngo/1291665.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "조국",
+   "traffic": "1000+",
+   "when": "12월 12일 15:30",
+   "news": [
+    {
+     "title": "2년 전 계엄 규탄했던 대학생들도 “대법원장 탄핵 반대”···대학가 전국 차원 공동행동 추진",
+     "url": "https://www.khan.co.kr/article/202612121419001",
+     "source": "경향신문"
+    },
+    {
+     "title": "곽상언 \"이 대통령, 노무현 추도사대로 했는지 국민이 물을 것\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212170318EvP",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
    "kw": "아 던트 뉴스",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 12일 15:20",
    "news": [
     {
@@ -19,19 +70,36 @@
    ]
   },
   {
+   "kw": "죽음",
+   "traffic": "200+",
+   "when": "12월 12일 15:00",
+   "news": [
+    {
+     "title": "정선희, 5살 조카에게 설명 못한 죽음…“슬픔에 매몰됐다”",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135174646/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "“5살 조카에게 그 일 설명 못 해”…’사별’ 정선희, 고통 속 묵묵히 견딘 삶→모두 ‘먹먹’ [MHN:픽]",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1731845",
+     "source": "MHN스포츠"
+    }
+   ]
+  },
+  {
    "kw": "빌 게이츠",
    "traffic": "100+",
    "when": "12월 12일 14:50",
    "news": [
     {
+     "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449269",
+     "source": "연합인포맥스"
+    },
+    {
      "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
      "url": "https://www.yna.co.kr/view/AKR20261212025400075",
      "source": "연합뉴스"
-    },
-    {
-     "title": "JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도”",
-     "url": "https://www.dt.co.kr/article/12100207",
-     "source": "www.dt.co.kr"
     }
    ]
   },
@@ -41,9 +109,9 @@
    "when": "12월 12일 14:40",
    "news": [
     {
-     "title": "\"내 결혼식 날 가게 닫아라\"…정지선, MZ 직원 요구에 '황당'",
-     "url": "https://www.hankyung.com/article/2026121258037",
-     "source": "한국경제"
+     "title": "정지선, MZ 직원 요구에 분노 \"결혼식날 매장 문 닫아달라더라\"",
+     "url": "https://www.newsis.com/view/NISX20261212_0003906442",
+     "source": "뉴시스"
     },
     {
      "title": "정지선 셰프, MZ 직원 황당 요구에 분노…“본인 결혼식 날 매장 문 닫아달라고”",
@@ -54,18 +122,18 @@
   },
   {
    "kw": "김가연",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 12일 14:40",
    "news": [
     {
-     "title": "임요환과 결혼한 김가연, ’600억 금수저' 딸이었다",
+     "title": "임요환과 결혼한 김가연, ’600억 금수저' 였다... “아버지 車가 황금 벤츠”",
      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MJRGIYRQGU4GIMJYGJRDEMTBGI/",
      "source": "조선일보"
     },
     {
-     "title": "“아버지가 학교 후문 지어주셔” 김가연, 전담 기사까지 있던 ‘넘사벽’ 금수저 일화 고백",
-     "url": "https://sports.khan.co.kr/article/202612120006003",
-     "source": "스포츠경향"
+     "title": "“금색 벤츠 타고 등교”…김가연, ‘600억 금수저’ 학창 시절 공개",
+     "url": "https://www.mk.co.kr/news/culture/12232519",
+     "source": "매일경제"
     }
    ]
   },
@@ -100,74 +168,6 @@
      "title": "Every New Creature & Biomod Added to Subnautica 2 in the Tar Trek Update",
      "url": "https://tech.yahoo.com/gaming/articles/every-creature-biomod-added-subnautica-084025953.html",
      "source": "Yahoo Tech"
-    }
-   ]
-  },
-  {
-   "kw": "음주 운전",
-   "traffic": "200+",
-   "when": "12월 12일 14:20",
-   "news": [
-    {
-     "title": "‘면허취소 3배’ 만취 상태서 260km 달린 운전자 집행유예…法 “사고 안 났다”",
-     "url": "https://www.donga.com/news/Society/article/all/20261212/135187932/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "술에 만취해 고속도로 260㎞ 달린 40대...징역형 집행유예",
-     "url": "https://www.kyeonggi.com/article/20261212580005",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "육상 경기",
-   "traffic": "1000+",
-   "when": "12월 12일 14:10",
-   "news": [
-    {
-     "title": "김철광 구미시육상연맹회장, 시 체육회장 출사표",
-     "url": "https://www.hidomin.com/news/articleView.html?idxno=733434",
-     "source": "www.hidomin.com"
-    },
-    {
-     "title": "대구 박영기 단독 출마...경북 김점두 vs 백락광 2파전",
-     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567613",
-     "source": "대구신문"
-    }
-   ]
-  },
-  {
-   "kw": "천무 다연장로켓",
-   "traffic": "200+",
-   "when": "12월 12일 14:10",
-   "news": [
-    {
-     "title": "“자폭 드론까지 품었다”…천무, 미 해군도 도입? [경제한방]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8737069",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "한화에어로, 노르웨이에 K9 포탑시뮬레이터 공급…수출장비 공개(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261210082801003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "창원 lg 대 울산 현대모비스",
-   "traffic": "500+",
-   "when": "12월 12일 14:00",
-   "news": [
-    {
-     "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
-     "url": "https://www.newspim.com/news/view/20261211000795",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "LG가 살려면 굿윈을 교체해야 한다[초점]",
-     "url": "https://www.hankooki.com/news/articleView.html?idxno=350683",
-     "source": "한국아이닷컴"
     }
    ]
   }
