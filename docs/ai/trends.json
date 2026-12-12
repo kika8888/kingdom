@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-12 23:22",
+ "updated": "2026-12-13 00:22",
  "items": [
   {
-   "kw": "고덕국제신도시",
+   "kw": "리버풀 대 리즈 유나이티드",
+   "traffic": "2000+",
+   "when": "12월 12일 23:10",
+   "news": [
+    {
+     "title": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가",
+     "url": "https://blog.naver.com/sports_complex/224513084860",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "실시간 축구 경기: 리버풀 vs 리즈: 프리미어 리그 15라운드",
+     "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-liverpool-vs-leeds-vong-15-ngoai-hang-anh",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "슈투트가르트 대 우니온 베를린",
    "traffic": "200+",
+   "when": "12월 12일 23:10",
+   "news": [
+    {
+     "title": "VfB 슈투트가르트 vs 유니온 베를린 예측: 두 팀 모두 승리에 대한 갈망이 큽니다.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-vfb-stuttgart-vs-union-berlin-ca-hai-cung-khat-thang",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "유니온 베를린 vs 함부르크 SV 예측: 두 팀 모두 승리에 대한 갈망이 큽니다.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-union-berlin-vs-hamburger-sv-ca-hai-cung-khat-thang",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "아이폰",
+   "traffic": "200+",
+   "when": "12월 12일 23:10",
+   "news": [
+    {
+     "title": "“100만원이나 더 비싼데 삼성 못 이기네”…329만원짜리 아이폰의 굴욕",
+     "url": "https://www.mk.co.kr/news/it/12232600",
+     "source": "매일경제"
+    },
+    {
+     "title": "갤 폴드8, 아이폰 듀오와 대결서 완승",
+     "url": "https://www.donga.com/news/Economy/article/all/20261210/135179772/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "스토킹",
+   "traffic": "100+",
+   "when": "12월 12일 23:10",
+   "news": [
+    {
+     "title": "또 학교서 스토킹···둔기 들고 서울 고교 침입한 20대 졸업생 구속영장",
+     "url": "https://www.khan.co.kr/article/202612122146001",
+     "source": "경향신문"
+    },
+    {
+     "title": "\"기부하겠다\"‥졸업 고등학교 둔기 들고 찾아간 20대 체포",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000119_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "lg그룹",
+   "traffic": "100+",
+   "when": "12월 12일 23:10",
+   "news": [
+    {
+     "title": "LG 3개 공익재단 이사장에 이명관 前 LG인화원장",
+     "url": "https://www.etnews.com/20261211000150",
+     "source": "전자신문"
+    },
+    {
+     "title": "LG연암문화재단·연암학원·상록재단 이사장에 이명관 前 LG인화원장",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449141",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "도르트문트 대 아우크스부르크",
+   "traffic": "1000+",
+   "when": "12월 12일 22:40",
+   "news": [
+    {
+     "title": "보루시아 도르트문트 vs FC 아우크스부르크 경기 예측: 원정팀이 연승 행진을 이어갈 수 있을까요?",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-borussia-dortmund-vs-fc-augsburg-khach-tiep-tuc-bay-cao",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "마그데부르크 vs 뉘른베르크 예측 시장 확률 – Yes/No 적정 가격 & 데이터 분석 | All Football",
+     "url": "https://m.dongqiudi.com/ko/prediction-markets/match/54494922",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "대장동",
+   "traffic": "200+",
+   "when": "12월 12일 22:30",
+   "news": [
+    {
+     "title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘대장동 돈 거래’ 한겨레·중앙일보 전직 간부 징역형에 법정구속···김만배는 징역 3년",
+     "url": "https://www.khan.co.kr/article/202612111336001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "고덕국제신도시",
+   "traffic": "500+",
    "when": "12월 12일 22:00",
    "news": [
     {
@@ -44,125 +163,6 @@
      "title": "얼짱 될 수 있을까요?” 친구가 지식인에 올린 서은수 셀카…19년째 댓글 0개",
      "url": "https://www.mk.co.kr/news/entertain/12232360",
      "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "기프트",
-   "traffic": "1000+",
-   "when": "12월 12일 21:20",
-   "news": [
-    {
-     "title": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "로또",
-   "traffic": "2000+",
-   "when": "12월 12일 20:40",
-   "news": [
-    {
-     "title": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
-     "url": "https://www.news1.kr/society/general-society/6384845",
-     "source": "뉴스1"
-    },
-    {
-     "title": "5000원어치 로또가 73억원으로? 한 복권방서 수동 1등 5건",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60698",
-     "source": "주간조선"
-    }
-   ]
-  },
-  {
-   "kw": "이하늬",
-   "traffic": "100+",
-   "when": "12월 12일 20:40",
-   "news": [
-    {
-     "title": "'두 딸 엄마' 이하늬, 43세에도 남다른 패션 감각",
-     "url": "https://www.newsis.com/view/NISX20261210_0003902966",
-     "source": "뉴시스"
-    },
-    {
-     "title": "이하늬, 5개월 만에 전한 근황…”12월 장마라니→우산 쓰고 외출” 어리둥절 [RE:스타]",
-     "url": "https://tvreport.co.kr/entertainment/article/1097443/",
-     "source": "TV리포트"
-    }
-   ]
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "200+",
-   "when": "12월 12일 20:40",
-   "news": [
-    {
-     "title": "Prakiraan Cuaca 13 Desember 2026, Enrekang dan Tana Toraja Hujan Sedang",
-     "url": "https://www.bonepos.com/2026/12/12/prakiraan-cuaca-13-desember-2026-enrekang-dan-tana-toraja-hujan-sedang",
-     "source": "Bonepos.com"
-    },
-    {
-     "title": "BMKG: Hujan Lebat disertai Petir di Sulawesi Selatan | 12 Des 2026 18.15–20.15 WIB",
-     "url": "https://cyrustimes.com/peringatan-bmkg-hujan-lebat-disertai-petir-di-sulawesi-selatan-12-desember-2026-2/",
-     "source": "Cyrustimes.com"
-    }
-   ]
-  },
-  {
-   "kw": "기온",
-   "traffic": "500+",
-   "when": "12월 12일 20:10",
-   "news": [
-    {
-     "title": "[오늘 날씨] 비 온 뒤 기온 '뚝'…아침 최저 영하 5도 '쌀쌀'",
-     "url": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[날씨] 주말 찬 바람에 종일 쌀쌀…내일 남부·제주 비",
-     "url": "https://www.yna.co.kr/view/MYH20261212004600038",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "로몬",
-   "traffic": "200+",
-   "when": "12월 12일 20:10",
-   "news": [
-    {
-     "title": "로몬, 김동현 향한 팬심 고백…'외모 바꾸자' 제안에 \"하관을 바꾸고 싶다\"",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/12/MMZWMMDFGE4TMNDCMFRTMMJYMM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "오존, '놀토' 넉살·태연 친분 의심…\"알맹이 없는 느낌\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6384842",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "가능한 사랑",
-   "traffic": "100+",
-   "when": "12월 12일 20:10",
-   "news": [
-    {
-     "title": "“‘기생충’보다 더 깊은 감동”···이창동의 ‘가능한 사랑’ BBC 올해 최고의 영화 26편에 선정",
-     "url": "https://www.khan.co.kr/article/202612121555001",
-     "source": "경향신문"
-    },
-    {
-     "title": "‘가능한 사랑’, BBC ‘올해 최고의 영화 26편’ 선정",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/12/MC6Q4QYQHBFDJBGKHIPEPYILIA/",
-     "source": "조선일보"
     }
    ]
   }
