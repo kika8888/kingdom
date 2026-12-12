@@ -1,173 +1,162 @@
 {
- "updated": "2026-12-12 08:23",
+ "updated": "2026-12-12 09:23",
  "items": [
   {
-   "kw": "필라델피아 반도체 지수",
+   "kw": "고현정",
    "traffic": "500+",
-   "when": "12월 12일 07:10",
+   "when": "12월 12일 08:20",
    "news": [
     {
-     "title": "엔비디아, 애플, 브로드컴",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01495686645677536",
-     "source": "마켓인"
+     "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
+     "url": "https://www.newsis.com/view/NISX20261211_0003906144",
+     "source": "뉴시스"
     },
     {
-     "title": "美 반도체지수 4.69% 급락…AI 데이터센터 자금난에 투매 재개",
-     "url": "https://www.news1.kr/world/international-economy/6383332",
-     "source": "뉴스1"
+     "title": "고현정, 제주 2박 3일 여행인데 바지만 최소 5개",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GYYDONJWHBRDANRTMI2TCMDCMY/",
+     "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "gpt 6.3",
-   "traffic": "100+",
-   "when": "12월 12일 07:10",
-   "news": [
-    {
-     "title": "GPT-6.3 Astra System Card",
-     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
-     "source": "OpenAI"
-    },
-    {
-     "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
-     "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/",
-     "source": "TestingCatalog AI News"
-    }
-   ]
-  },
-  {
-   "kw": "심진화",
+   "kw": "상장",
    "traffic": "200+",
-   "when": "12월 12일 07:10",
+   "when": "12월 12일 08:20",
    "news": [
     {
-     "title": "충격받은 女연예인 결국 오열… 생일파티에 20명 초대했는데 1명만 왔다",
-     "url": "https://www.twig24.com/news/entertainments/broadcasting/2026/12/10/20261210500080",
-     "source": "TWIG"
+     "title": "[단독]\"기술 좋다\"더니 \"퇴출 후보\"…기술특례기업 55곳 상폐 위기",
+     "url": "https://www.mt.co.kr/future/2026/12/11/2026121008125622601",
+     "source": "머니투데이"
     },
     {
-     "title": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)",
-     "url": "https://sports.donga.com/ent/article/all/20261209/135168706/1",
-     "source": "스포츠동아"
+     "title": "아이온큐 지원에도 에스디티 상장 좌절…기술특례 잔혹사 장기화 [시그널]",
+     "url": "https://signalm.sedaily.com/article/20124644",
+     "source": "서울경제"
     }
    ]
   },
   {
-   "kw": "이영애",
-   "traffic": "100+",
-   "when": "12월 12일 07:00",
+   "kw": "유해란",
+   "traffic": "200+",
+   "when": "12월 12일 08:20",
    "news": [
     {
-     "title": "‘쌍둥이 엄마’ 이영애의 마트 나들이…딸과 오붓한 장보기 공개",
-     "url": "https://www.munhwa.com/article/11638103",
+     "title": "김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위",
+     "url": "https://www.yna.co.kr/view/AKR20261212010000007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212074402N1L",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "손흥민",
+   "traffic": "2000+",
+   "when": "12월 12일 08:10",
+   "news": [
+    {
+     "title": "손흥민과 울고 웃었던 요리스, 20년 선수생활 마침표",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212050737cFw",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "도스 산토스 때문에 2년차 시즌 망한 손흥민, LAFC 새로 부임한 낭시 감독과 호흡은 어떨까?",
+     "url": "https://www.mt.co.kr/sports/2026/12/10/202612101756777996O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "옷",
+   "traffic": "200+",
+   "when": "12월 12일 08:00",
+   "news": [
+    {
+     "title": "\"1600만원 샤넬 왜 사요\"…MZ 열광한 '10만원짜리 옷' [트렌드+]",
+     "url": "https://www.hankyung.com/article/202612101845g",
+     "source": "한국경제"
+    },
+    {
+     "title": "올겨울엔 멋 부리려면 코트보다 이런 패딩이에요!",
+     "url": "https://www.vogue.co.kr/2026/12/08/%EC%98%AC%EA%B2%A8%EC%9A%B8%EC%97%94-%EB%A9%8B-%EB%B6%80%EB%A6%AC%EB%A0%A4%EB%A9%B4-%EC%BD%94%ED%8A%B8%EB%B3%B4%EB%8B%A4-%EC%9D%B4%EB%9F%B0-%ED%8C%A8%EB%94%A9%EC%9D%B4%EC%97%90%EC%9A%94/",
+     "source": "Vogue korea"
+    }
+   ]
+  },
+  {
+   "kw": "이소희",
+   "traffic": "500+",
+   "when": "12월 12일 07:50",
+   "news": [
+    {
+     "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현장?",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737044",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'세계 1위' 서승재·김원호, 월드투어 파이널스 3연승으로 준결승행",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6872713_36946.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "충주시",
+   "traffic": "100+",
+   "when": "12월 12일 07:50",
+   "news": []
+  },
+  {
+   "kw": "vix",
+   "traffic": "500+",
+   "when": "12월 12일 07:40",
+   "news": [
+    {
+     "title": "VIX Rises to 21.65... Market Focuses on Volatility Amid AI Trading Reversal",
+     "url": "https://news.jkn.co.kr/editions/english/post/1158161",
+     "source": "재경일보"
+    },
+    {
+     "title": "‘Fear Gauge’ Spikes as Markets Test Correction Levels",
+     "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121126/card/wall-street-selloff-stokes-fear-gauge-spike-as-markets-test-correction-levels-LqmgqBtfVMSV1xWiHI5A",
+     "source": "Barron's"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 100",
+   "traffic": "200+",
+   "when": "12월 12일 07:40",
+   "news": [
+    {
+     "title": "앤트로픽 나스닥100 입성…'25% 집중 투자' 국내 ETF 주목",
+     "url": "https://www.mt.co.kr/stock/2026/12/11/2026121111064045159",
+     "source": "머니투데이"
+    },
+    {
+     "title": "Anthropic, 12일 오전 Russell 지수 편입…패시브 매수 기대",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2207983",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  {
+   "kw": "압구정 현대아파트",
+   "traffic": "1000+",
+   "when": "12월 12일 07:30",
+   "news": [
+    {
+     "title": "60억 갔던 압구정 현대가 38억…‘급급매’ 속출 중인 강남3구",
+     "url": "https://www.munhwa.com/article/11638170",
      "source": "문화일보"
     },
     {
-     "title": "이영애, 아이돌 오디션 다니는 딸과 장보는 근황",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905064",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "손예진",
-   "traffic": "1000+",
-   "when": "12월 12일 06:40",
-   "news": [
-    {
-     "title": "공실 늪 빠졌던 손예진 244억 빌딩, '통임대' 승부수로 대반전",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905248",
-     "source": "뉴시스"
-    },
-    {
-     "title": "244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03958966645677536",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "국가유공자",
-   "traffic": "200+",
-   "when": "12월 12일 06:40",
-   "news": [
-    {
-     "title": "화성시 보훈가족 250여명 한자리에…유공자 12명 표창",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905625",
-     "source": "뉴시스"
-    },
-    {
-     "title": "화성특례시의회 \"보훈은 오늘의 삶 책임지는 일\"… 보훈가족의 날 250명과 함께",
-     "url": "https://www.ggtimes.co.kr/news/articleView.html?idxno=400303",
-     "source": "경기타임스 e"
-    }
-   ]
-  },
-  {
-   "kw": "배당",
-   "traffic": "10000+",
-   "when": "12월 12일 06:30",
-   "news": [
-    {
-     "title": "SK증권 \"상속·증여세법 개정…지주회사 주주환원 확대 기대\"",
-     "url": "https://stock.mk.co.kr/news/view/1215550",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "[저PBR 기업 승계 셈법] ① BGF 홍석조 남은 32%의 계산서",
-     "url": "https://v.daum.net/v/pnXRC7B3E1",
-     "source": "Daum"
-    }
-   ]
-  },
-  {
-   "kw": "황희찬",
-   "traffic": "1000+",
-   "when": "12월 12일 06:20",
-   "news": [
-    {
-     "title": "[분데스·리뷰] ‘쾅!’ 황희찬 ‘무려 281일’ 걸렸다···득점포 가동→쐐기골 작렬 샬케 04, 함부르크에 3...",
-     "url": "https://sports.khan.co.kr/article/202612120648003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "‘데뷔골’ 터트리고도 세리머니 자제하는 품격 보였다… 韓 국가대표 황희찬, 친정팀 함부르크 상대 분데스리가 첫 골 작렬→ 팀은 3-1 승리",
-     "url": "https://www.besteleven.com/news/articleView.html?idxno=314832",
-     "source": "www.besteleven.com"
-    }
-   ]
-  },
-  {
-   "kw": "사기",
-   "traffic": "100+",
-   "when": "12월 12일 06:20",
-   "news": [
-    {
-     "title": "대학가 'AI 부정행위' 어쩌나...첫 감시 시스템 개발",
-     "url": "https://www.ytn.co.kr/_ln/0115_202612120621530570",
-     "source": "YTN"
-    },
-    {
-     "title": "[기고] 재난문자 울린 수능 고사장의 역설",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261211.22018003217",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "휘발유",
-   "traffic": "200+",
-   "when": "12월 12일 06:00",
-   "news": [
-    {
-     "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212070110czH",
-     "source": "연합뉴스TV"
+     "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
+     "url": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1",
+     "source": "동아일보"
     }
    ]
   }
