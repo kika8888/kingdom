@@ -1,20 +1,37 @@
 {
- "updated": "2026-12-13 05:23",
+ "updated": "2026-12-13 06:22",
  "items": [
+  {
+   "kw": "김세진",
+   "traffic": "200+",
+   "when": "12월 13일 04:40",
+   "news": [
+    {
+     "title": "“서브와 서브 리시브, 영원한 숙제” 1세트 이후 패패패, 김세진 감독의 아쉬움 [현장인터뷰]",
+     "url": "https://www.mk.co.kr/news/sports/12232698",
+     "source": "매일경제"
+    },
+    {
+     "title": "김세진 감독 무릎 꿇린 SOOP `야전 사령관`의 반란...\"부임 이후 최고였다\" [유진형의 현장 1mm]",
+     "url": "https://mydaily.co.kr/page/view/2026121212334627704",
+     "source": "마이데일리"
+    }
+   ]
+  },
   {
    "kw": "바르셀로나",
    "traffic": "200+",
    "when": "12월 13일 04:00",
    "news": [
     {
-     "title": "[laliga.review] ‘쉽다 쉬워!’ 리그 선두 바르셀로나, 리그 꼴찌 말라가에 6골 퍼부으며 6-0 압승",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102208",
-     "source": "포포투"
+     "title": "스페인 핸드볼 아소발리그, 바르셀로나 12연승 무패로 굳건한 선두 독주",
+     "url": "https://www.mk.co.kr/news/sports/12231688",
+     "source": "매일경제"
     },
     {
-     "title": "12월 12일 생중계 축구 경기: 콩 푸옹 대 호앙 득, 바르셀로나의 말라가 원정 경기.",
-     "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-ngay-12-12-cong-phuong-so-tai-hoang-duc-barcelona-lam-khach-truoc-malaga",
-     "source": "Vietnam.vn"
+     "title": "바르셀로나 핸드볼 5연승 질주…스포르팅 꺾고 선두",
+     "url": "https://news.jkn.co.kr/post/1153006",
+     "source": "재경일보"
     }
    ]
   },
@@ -71,7 +88,7 @@
   },
   {
    "kw": "seoul weather",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 13일 02:40",
    "news": [
     {
@@ -87,19 +104,36 @@
    ]
   },
   {
-   "kw": "málaga vs barcelona",
-   "traffic": "1000+",
-   "when": "12월 13일 02:00",
+   "kw": "첼시",
+   "traffic": "2000+",
+   "when": "12월 13일 02:30",
    "news": [
     {
-     "title": "El calendario de los próximos 5 partidos del FC Barcelona tras vencer 6-0 al Málaga",
-     "url": "https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-fc-barcelona-tras-vencer-6-0-al-malaga",
-     "source": "Sports Illustrated"
+     "title": "마레스카, \"첼시, 최근 결과로 상승세를 타고 있다\"",
+     "url": "https://kr.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932606",
+     "source": "Manchester City FC"
     },
     {
-     "title": "Doblete de Gabriel Jesús ante Málaga: así fueron los goles para el Barca",
-     "url": "https://www.365scores.com/es/news/doblete-de-gabriel-jesus-barca-malaga/",
-     "source": "365Scores"
+     "title": "프리미어 리그 15라운드 프리뷰: 에티하드 스타디움에 집중, 치열한 강등권 싸움.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "al nassr",
+   "traffic": "200+",
+   "when": "12월 13일 02:30",
+   "news": [
+    {
+     "title": "Al Nassr vs Al Shabab Live Streaming: When And Where To Watch Cristiano Ronaldo's Saudi Pro League Match?",
+     "url": "https://www.ndtvprofit.com/sports/al-nassr-vs-al-shabab-live-streaming-when-and-where-to-watch-cristiano-ronaldos-saudi-pro-league-match-12452419",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
+     "url": "https://www.reutersconnect.com/item/al-nassr-v-al-shabab-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwVVQwOVIz",
+     "source": "Reuters Connect"
     }
    ]
   },
@@ -121,53 +155,19 @@
    ]
   },
   {
-   "kw": "psg vs paris fc",
-   "traffic": "200+",
-   "when": "12월 13일 01:50",
+   "kw": "málaga vs barcelona",
+   "traffic": "1000+",
+   "when": "12월 13일 02:00",
    "news": [
     {
-     "title": "PSG-Paris FC : Marquinhos revient, Dembélé sur le banc",
-     "url": "https://www.tufutbolero.com/fr/actualites/psg-paris-fc-marquinhos-revient-dembele-sur-le-banc-0dc175",
-     "source": "Tu Futbolero"
+     "title": "Barcelona consigue otra abultada victoria y arrolla al Málaga",
+     "url": "https://www.latimes.com/espanol/deportes/articulo/2026-12-12/barcelona-consigue-otra-abultada-victoria-y-arrolla-al-malaga",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "Ligue 1 : \"On a très bien fait le boulot\", estime Luis Enrique",
-     "url": "https://information.tv5monde.com/sport/ligue-1-tres-bien-fait-le-boulot-estime-luis-enrique-2848813",
-     "source": "tv5monde"
-    }
-   ]
-  },
-  {
-   "kw": "웨스트 햄 대 브리스틀 시티",
-   "traffic": "100+",
-   "when": "12월 13일 01:40",
-   "news": [
-    {
-     "title": "Louis Carey: Bristol City interim boss reacts to West Ham loss",
-     "url": "https://www.bbc.com/sport/football/articles/c61md1jm73r3o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "source": "BBC"
-    },
-    {
-     "title": "Carey on West Ham defeat",
-     "url": "https://www.bcfc.co.uk/video/interviews/carey-on-west-ham-defeat/",
-     "source": "Bristol City FC"
-    }
-   ]
-  },
-  {
-   "kw": "고아성",
-   "traffic": "100+",
-   "when": "12월 13일 01:30",
-   "news": [
-    {
-     "title": "고아성 “결혼이 인생 목표인 사람과 안 맞아…친한 친구 될 수 없어”",
-     "url": "https://sports.khan.co.kr/article/202612120853003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586",
-     "source": "스포츠조선"
+     "title": "Las notas del Barça ante el Málaga",
+     "url": "https://es-us.noticias.yahoo.com/deportes/notas-bar%C3%A7a-m%C3%A1laga-195600046.html",
+     "source": "Yahoo"
     }
    ]
   }
