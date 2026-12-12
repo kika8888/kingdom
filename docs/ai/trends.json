@@ -1,13 +1,64 @@
 {
- "updated": "2026-12-13 03:23",
+ "updated": "2026-12-13 04:23",
  "items": [
+  {
+   "kw": "엄지성",
+   "traffic": "200+",
+   "when": "12월 13일 03:00",
+   "news": [
+    {
+     "title": "엄지성, ‘메시급’ 돌파 후 ZD골! 더불어 최다 기회 창출까지 ‘순도 100%’ 에이스 인증",
+     "url": "http://www.footballist.co.kr/news/articleView.html?idxno=217928",
+     "source": "풋볼리스트"
+    },
+    {
+     "title": "손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환상 감아차기→新 감독 부임 후 3경기 3골+스완지 6위",
+     "url": "https://www.xportsnews.com/article/2228548",
+     "source": "www.xportsnews.com"
+    }
+   ]
+  },
+  {
+   "kw": "seoul weather",
+   "traffic": "100+",
+   "when": "12월 13일 02:40",
+   "news": [
+    {
+     "title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
+     "url": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
+     "url": "https://www.koreaherald.com/article/10967448",
+     "source": "The Korea Herald"
+    }
+   ]
+  },
+  {
+   "kw": "첼시",
+   "traffic": "1000+",
+   "when": "12월 13일 02:30",
+   "news": [
+    {
+     "title": "마레스카, \"첼시, 최근 결과로 상승세를 타고 있다\"",
+     "url": "https://kr.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932606",
+     "source": "Manchester City FC"
+    },
+    {
+     "title": "프리미어 리그 15라운드 프리뷰: 에티하드 스타디움에 집중, 치열한 강등권 싸움.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "málaga vs barcelona",
    "traffic": "500+",
    "when": "12월 13일 02:00",
    "news": [
     {
-     "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo|Flick repite el once de Champions ante el Manchester City",
+     "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Gabriel Jesus certifica la goleada azulgrana",
      "url": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html",
      "source": "EL PAÍS"
     },
@@ -29,26 +80,43 @@
      "source": "Sky Sports"
     },
     {
-     "title": "Dias and Semenyo start as City make two changes",
-     "url": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-team-news-and-tactics-63932686",
-     "source": "Manchester City FC"
+     "title": "Licensable picture: Manchester City v Chelsea FC - Premier League 2026/27",
+     "url": "https://www.reutersconnect.com/item/manchester-city-v-chelsea-fc-premier-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEhZRTgwNQ",
+     "source": "Reuters Connect"
     }
    ]
   },
   {
    "kw": "psg vs paris fc",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 13일 01:50",
    "news": [
     {
-     "title": "Le Derby de Paris en direct ! PSG - PFC sur ICI Paris Ile de France",
-     "url": "https://www.ici.fr/ile-de-france/paris-75/paris/le-derby-de-paris-en-direct-psg-pfc-sur-ici-paris-ile-de-france-5409210",
-     "source": "ici.fr"
+     "title": "Paris Saint Germain injury list: Players out and return dates",
+     "url": "https://rdcsport.cd/news/paris-saint-germain-injury-list-players-out-return-dates",
+     "source": "rdcsport.cd"
     },
     {
-     "title": "Infos, enjeux et pronostics Ligue 1 : le PSG roi de Paris, les Lensois solides à Nice",
-     "url": "https://www.433foot.fr/infos-enjeux-et-pronostics-ligue-1-le-psg-roi-de-paris-les-lensois-solides-a-nice/",
-     "source": "www.433foot.fr"
+     "title": "PSG-PFC, Rosenior : «On a joué contre la meilleure équipe du monde »",
+     "url": "https://www.footmercato.net/a405384221791261180-psg-pfc-rosenior-des-regrets-pour-le-resultat-on-a-joue-contre-la-meilleure-equipe-du-monde",
+     "source": "Foot Mercato"
+    }
+   ]
+  },
+  {
+   "kw": "al-nassr vs al-shabab",
+   "traffic": "200+",
+   "when": "12월 13일 01:40",
+   "news": [
+    {
+     "title": "Al Nassr Faces Riyadh Rival Al Shabab in Adjusted Saudi Pro League Clash",
+     "url": "https://news.jkn.co.kr/editions/english/post/1161613",
+     "source": "재경일보"
+    },
+    {
+     "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
+     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFRJSk8",
+     "source": "Reuters Connect"
     }
    ]
   },
@@ -63,9 +131,9 @@
      "source": "BBC"
     },
     {
-     "title": "West Ham United 2-0 Bristol City: Divine Mukasa and Pablo steer Hammers to victor",
-     "url": "https://www.skysports.com/football/news/13616479/west-ham-united-2-0-bristol-city-divine-mukasa-and-pablo-steer-hammers-to-victor",
-     "source": "Sky Sports"
+     "title": "Parker | The players stuck to the process and kept knocking on the door",
+     "url": "https://www.whufc.com/en/news/parker-or-the-players-stuck-to-the-process-and-kept-knocking-on-the-door",
+     "source": "West Ham United"
     }
    ]
   },
@@ -80,26 +148,9 @@
      "source": "스포츠경향"
     },
     {
-     "title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
-     "url": "https://www.xportsnews.com/article/2228520",
-     "source": "엑스포츠뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "sa vs ban",
-   "traffic": "500+",
-   "when": "12월 13일 01:10",
-   "news": [
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://www.cricbuzz.com/cricket-match-forecast/148017/rsa-vs-ban-2nd-t20i-bangladesh-tour-of-south-africa-2026",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Eyes on a whitewash: Can the Proteas send Tigers home winless",
-     "url": "https://novanews.co.za/proteas-target-all-format-clean-sweep-bangladesh-t20-series/",
-     "source": "https://novanews.co.za/"
+     "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586",
+     "source": "스포츠조선"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "\"Why Study at All?\"… Passing Exams Met With Doubt and Outrage",
      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889729",
      "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "알나스르 대 알샤바브",
-   "traffic": "1000+",
-   "when": "12월 13일 00:40",
-   "news": [
-    {
-     "title": "Al Nassr vs Al Shabab: Saudi Pro League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ck1wr4xv4yjdt",
-     "source": "BBC"
-    },
-    {
-     "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
-     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFQ4Sk4",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "seoul news",
-   "traffic": "100+",
-   "when": "12월 13일 00:40",
-   "news": [
-    {
-     "title": "Seoul Home Gifting Jumps 54% as Owners Pass Houses to Children",
-     "url": "https://en.sedaily.com/realestate/2026/12/12/seoul-home-gifting-jumps-54-percent-as-owners-pass-houses",
-     "source": "Seoul Economic Daily"
-    },
-    {
-     "title": "Seoul Homeowners Choose Gifting Over Selling as Prices Climb: South Korean Housing Gifts Jump 54% to 5-Year High",
-     "url": "https://finance.biggo.com/news/180d7f0a-3570-4ac6-8226-295af6abccff",
-     "source": "BigGo Finance"
-    }
-   ]
-  },
-  {
-   "kw": "비야레알 대 라요",
-   "traffic": "200+",
-   "when": "12월 13일 00:40",
-   "news": [
-    {
-     "title": "비야레알 vs 라요 바예카노 경기 예측: 홈팀이 연승 행진을 이어갈 수 있을까요?",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-villarreal-vs-rayo-vallecano-chu-nha-noi-dai-mach-thang-hoa",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "라스팔마스 vs Celta Vigo B 중계 – 라리가2 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4567407",
-     "source": "懂球帝"
     }
    ]
   }
