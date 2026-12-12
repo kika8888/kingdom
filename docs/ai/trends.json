@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-12 15:23",
+ "updated": "2026-12-12 16:23",
  "items": [
   {
-   "kw": "넥슨라이브",
-   "traffic": "200+",
-   "when": "12월 12일 14:20",
+   "kw": "아 던트 뉴스",
+   "traffic": "500+",
+   "when": "12월 12일 15:20",
    "news": [
     {
-     "title": "개발·라이브·AI 거친 강대현, 넥슨 총지휘한다",
-     "url": "https://zdnet.co.kr/view/?no=20261209175046",
-     "source": "지디넷코리아"
+     "title": "\"255억 원 들였다더니 숲 전체가 거대한 정원이네\"... 1박 5만 원으로 누리는 알뜰 힐링 휴양림",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22800",
+     "source": "아던트뉴스"
     },
+    {
+     "title": "괴산 트리하우스가든, 귀농 부부가 20년간 가꾼 1만6000평 정원",
+     "url": "https://thetravelnews.co.kr/2026/12/goesan-treehouse-garden/",
+     "source": "여행레저신문"
+    }
+   ]
+  },
+  {
+   "kw": "빌 게이츠",
+   "traffic": "100+",
+   "when": "12월 12일 14:50",
+   "news": [
+    {
+     "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
+     "url": "https://www.yna.co.kr/view/AKR20261212025400075",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도”",
+     "url": "https://www.dt.co.kr/article/12100207",
+     "source": "www.dt.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "정지선",
+   "traffic": "5000+",
+   "when": "12월 12일 14:40",
+   "news": [
+    {
+     "title": "\"내 결혼식 날 가게 닫아라\"…정지선, MZ 직원 요구에 '황당'",
+     "url": "https://www.hankyung.com/article/2026121258037",
+     "source": "한국경제"
+    },
+    {
+     "title": "정지선 셰프, MZ 직원 황당 요구에 분노…“본인 결혼식 날 매장 문 닫아달라고”",
+     "url": "https://sports.khan.co.kr/article/202612121003003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "김가연",
+   "traffic": "1000+",
+   "when": "12월 12일 14:40",
+   "news": [
+    {
+     "title": "임요환과 결혼한 김가연, ’600억 금수저' 딸이었다",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MJRGIYRQGU4GIMJYGJRDEMTBGI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "“아버지가 학교 후문 지어주셔” 김가연, 전담 기사까지 있던 ‘넘사벽’ 금수저 일화 고백",
+     "url": "https://sports.khan.co.kr/article/202612120006003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "넥슨라이브",
+   "traffic": "10000+",
+   "when": "12월 12일 14:20",
+   "news": [
     {
      "title": "‘메이플·던파’ 이끈 강대현, 넥슨 차기 수장 내정… 넥슨, ‘개발·AI 전문가’ 전면 글로벌 확장 박차",
      "url": "https://www.koreadaily.com/article/20261210153603470",
      "source": "미주중앙일보"
+    },
+    {
+     "title": "'사업통'서 '개발통'으로···게임업계, 흥행 주역 경영 전면에",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026121015063036427",
+     "source": "뉴스웨이"
     }
    ]
   },
@@ -58,20 +126,20 @@
    "when": "12월 12일 14:10",
    "news": [
     {
-     "title": "90세 최고령 스프린터… 폭염 뚫고 100m 트랙 질주",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/11/2WGNEFXTBNAGVD6GHXL5O5NBHE/",
-     "source": "조선일보"
+     "title": "김철광 구미시육상연맹회장, 시 체육회장 출사표",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=733434",
+     "source": "www.hidomin.com"
     },
     {
-     "title": "포천시체육회장 선거 정종근 단독 출마…민선 3기 연임 수순",
-     "url": "http://www.incheonilbo.com/news/articleView.html?idxno=1339192",
-     "source": "인천일보"
+     "title": "대구 박영기 단독 출마...경북 김점두 vs 백락광 2파전",
+     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567613",
+     "source": "대구신문"
     }
    ]
   },
   {
    "kw": "천무 다연장로켓",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 12일 14:10",
    "news": [
     {
@@ -97,66 +165,9 @@
      "source": "뉴스핌"
     },
     {
-     "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
-     "url": "https://www.newspim.com/news/view/20261211000795",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "안양 정관장 대 고양 소노",
-   "traffic": "500+",
-   "when": "12월 12일 14:00",
-   "news": []
-  },
-  {
-   "kw": "타이어",
-   "traffic": "100+",
-   "when": "12월 12일 14:00",
-   "news": [
-    {
-     "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만에 숨져",
-     "url": "https://www.khan.co.kr/article/202612121150001",
-     "source": "경향신문"
-    },
-    {
-     "title": "어머니 간절한 연락에도 끝내...A씨가 회사에서 당한 일 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612121337543521",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "광주 대 서울e",
-   "traffic": "2000+",
-   "when": "12월 12일 13:40",
-   "news": [
-    {
-     "title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
-     "url": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "2부 절대 안 간다…광주-서울E ’단두대 매치’",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612120847130xg",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "김우빈",
-   "traffic": "200+",
-   "when": "12월 12일 13:40",
-   "news": [
-    {
-     "title": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412",
-     "source": "머니투데이"
+     "title": "LG가 살려면 굿윈을 교체해야 한다[초점]",
+     "url": "https://www.hankooki.com/news/articleView.html?idxno=350683",
+     "source": "한국아이닷컴"
     }
    ]
   }
