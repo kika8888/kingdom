@@ -1,15 +1,83 @@
 {
- "updated": "2026-12-13 18:23",
+ "updated": "2026-12-13 19:22",
  "items": [
+  {
+   "kw": "최재훈",
+   "traffic": "200+",
+   "when": "12월 13일 18:10",
+   "news": [
+    {
+     "title": "양의지·김태군은 잔류…좁아진 FA 포수 시장, 박동원·최재훈의 거취는",
+     "url": "https://www.news1.kr/sports/baseball/6385017",
+     "source": "뉴스1"
+    },
+    {
+     "title": "\"홍창기보다 더 받을 줄 알았는데…\" 장타력 갖춘 주전 포수 박동원, 예상 밖 FA 한파에 짙어지는 아쉬움",
+     "url": "https://www.fnnews.com/news/202612131323411020",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "구조조정",
+   "traffic": "200+",
+   "when": "12월 13일 17:40",
+   "news": [
+    {
+     "title": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
+     "url": "https://www.mk.co.kr/news/society/12232841",
+     "source": "매일경제"
+    },
+    {
+     "title": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261213016100004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "유영우",
+   "traffic": "200+",
+   "when": "12월 13일 17:40",
+   "news": [
+    {
+     "title": "김희선, 왕리본·호피 미니스커트로 90년대 소환…\"좀 창피하다\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121311381314648",
+     "source": "머니투데이"
+    },
+    {
+     "title": "놀면 뭐하니?",
+     "url": "https://m.imbc.com/VOD/VodView?progCode=1004711100000100000&broadcastID=1004711101385100006&type=Clip",
+     "source": "MBC"
+    }
+   ]
+  },
+  {
+   "kw": "디스코드 피닉스",
+   "traffic": "100+",
+   "when": "12월 13일 17:20",
+   "news": [
+    {
+     "title": "Discord is ditching Electron for a new Rust-based client",
+     "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+     "source": "Ars Technica"
+    },
+    {
+     "title": "Discord's Rebuilt Rust Client Enters Nitro Early Access on Desktop and Mobile",
+     "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
+     "source": "TechPowerUp"
+    }
+   ]
+  },
   {
    "kw": "hd현대중공업",
    "traffic": "100+",
    "when": "12월 13일 17:20",
    "news": [
     {
-     "title": "HD현대重, 美 방산 사이버보안 인증…“높은 수준의 보안 역량 갖출 것”",
-     "url": "https://www.etnews.com/20261213000095",
-     "source": "전자신문"
+     "title": "HD현대重, 국내 조선사 최초 美 사이버보안 인증 'CMMC 레벨2' 획득",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01820406645678192",
+     "source": "마켓인"
     },
     {
      "title": "HD현대중공업, 美 CMMC 레벨2 인증…함정 공급망 진입 기반 확보",
@@ -24,14 +92,14 @@
    "when": "12월 13일 17:10",
    "news": [
     {
-     "title": "정상빈 교체출전 세인트루이스, 밴쿠버에 0-2 완패…MLS컵 탈락",
-     "url": "https://www.yna.co.kr/view/AKR20261213031200007",
-     "source": "연합뉴스"
+     "title": "정상빈 교체출전 세인트루이스, 밴쿠버에 0대 2 완패…MLS컵 탈락",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890612",
+     "source": "SBS 뉴스"
     },
     {
-     "title": "'정상빈 교체' 세인트루이스, 밴쿠버에 패배하며 MLS컵 탈락",
-     "url": "https://www.newsis.com/view/NISX20261213_0003906783",
-     "source": "뉴시스"
+     "title": "‘정상빈 교체 출전’ 세인트루이스, 밴쿠버에 패하며 결승 진출 좌절",
+     "url": "https://www.mk.co.kr/news/sports/12232829",
+     "source": "매일경제"
     }
    ]
   },
@@ -41,20 +109,20 @@
    "when": "12월 13일 17:00",
    "news": [
     {
+     "title": "Cricbuzz Live: Sri Lanka opt to bowl | Siraj & Shreyas miss out",
+     "url": "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out",
+     "source": "Cricbuzz"
+    },
+    {
      "title": "IND vs SL 2026/27, IND vs SL 1st ODI Match Preview - India and Sri Lanka meet after two years with eye on World Cup",
      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/match-preview",
      "source": "Cricinfo"
-    },
-    {
-     "title": "India vs. Sri Lanka first ODI: Men in Blue look to fill in the jigsaw puzzle",
-     "url": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-odi-men-in-blue-look-to-fill-in-the-jigsaw-puzzle/article71807724.ece",
-     "source": "The Hindu"
     }
    ]
   },
   {
    "kw": "케이크",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 13일 17:00",
    "news": [
     {
@@ -73,7 +141,18 @@
    "kw": "와퍼",
    "traffic": "100+",
    "when": "12월 13일 17:00",
-   "news": []
+   "news": [
+    {
+     "title": "“해장은 국밥”vs“버거가 낫다” 최자표 ‘해장 와퍼’…당신의 선택은[먹어보고서]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01259526645678192&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "“숙취엔 역시 버거가 최고지”…연말 해장 메뉴도 달라졌다",
+     "url": "https://www.mk.co.kr/news/business/12232103",
+     "source": "매일경제"
+    }
+   ]
   },
   {
    "kw": "아르헨티나",
@@ -89,63 +168,6 @@
      "title": "아르헨티나 빈곤율 43.4% 도달, 극빈율 6.8%에서 9.8%로 늘어나",
      "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065614878846973",
      "source": "울산저널i"
-    }
-   ]
-  },
-  {
-   "kw": "부산 kcc 대 대구 한국가스공사",
-   "traffic": "1000+",
-   "when": "12월 13일 16:10",
-   "news": []
-  },
-  {
-   "kw": "유가",
-   "traffic": "200+",
-   "when": "12월 13일 16:10",
-   "news": [
-    {
-     "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
-     "url": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
-     "url": "https://www.hani.co.kr/arti/economy/finance/1291776.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "홍준표",
-   "traffic": "500+",
-   "when": "12월 13일 16:00",
-   "news": [
-    {
-     "title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
-     "url": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "“대학생 일어나면 체제 무너지는 신호”…홍준표 경고 속 대구 대학가도 거리로",
-     "url": "https://www.mk.co.kr/news/society/12232882",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "5000+",
-   "when": "12월 13일 15:30",
-   "news": [
-    {
-     "title": "李 언급한 '일본 부동산 버블 붕괴'…정말 그럴까?[손바닥부동산]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
-     "url": "https://www.newsis.com/view/NISX20261213_0003906725",
-     "source": "뉴시스"
     }
    ]
   }
