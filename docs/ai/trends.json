@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-13 16:22",
+ "updated": "2026-12-13 17:23",
  "items": [
+  {
+   "kw": "부산 kcc 대 대구 한국가스공사",
+   "traffic": "1000+",
+   "when": "12월 13일 16:10",
+   "news": []
+  },
+  {
+   "kw": "유가",
+   "traffic": "200+",
+   "when": "12월 13일 16:10",
+   "news": [
+    {
+     "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+     "url": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1291776.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "홍준표",
+   "traffic": "500+",
+   "when": "12월 13일 16:00",
+   "news": [
+    {
+     "title": "홍준표 \"대학생 일어나면 체제 무너져…이승만·박근혜·윤석열 때도 그랬다\"",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612120033",
+     "source": "KBC광주방송"
+    },
+    {
+     "title": "조희대 탄핵에 홍준표, 野에 일갈 “진정 니들이 야당이라면 총사퇴하라”",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60690",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "아파트",
+   "traffic": "5000+",
+   "when": "12월 13일 15:30",
+   "news": [
+    {
+     "title": "李대통령 언급한 일본 부동산, 지금은 어떤 모습일까[손바닥부동산]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
+     "url": "https://www.newsis.com/view/NISX20261213_0003906725",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "동국제강(포항공장)",
+   "traffic": "500+",
+   "when": "12월 13일 15:30",
+   "news": [
+    {
+     "title": "포항 동국제강 공장 화재…1시간 만에 진화",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8736670",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "동국제강 포항공장서 불…소방 당국 \"진화 중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261211069900053",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "상장지수 펀드",
+   "traffic": "100+",
+   "when": "12월 13일 15:30",
+   "news": [
+    {
+     "title": "지수ETF 쏠림에…실종된 순환매",
+     "url": "https://stock.mk.co.kr/news/view/1216343",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "주도주 좇는 모멘텀ETF, 종목 집중도 낮춰 수익률 쑥",
+     "url": "https://www.sedaily.com/article/20125376",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "올림피아드",
+   "traffic": "200+",
+   "when": "12월 13일 15:20",
+   "news": [
+    {
+     "title": "과학올림피아드 세계 1위 중학생이 ‘AI’에 정답 묻지 않는 이유",
+     "url": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3457080",
+     "source": "천지일보"
+    }
+   ]
+  },
+  {
+   "kw": "송가인",
+   "traffic": "100+",
+   "when": "12월 13일 15:20",
+   "news": [
+    {
+     "title": "송가인 “배는 없어야 예쁘다”…공복 다이어트 효과는",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135188512/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'153cm 44kg' 송가인, 야윈 모습에 부모님 '한숨' 푹..\"건강 챙겨라\"",
+     "url": "https://www.koreadaily.com/article/20261207042121729",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
   {
    "kw": "투수",
    "traffic": "2000+",
@@ -19,23 +144,6 @@
    ]
   },
   {
-   "kw": "클리블랜드 캐벌리어스 대 골든스테이트 워리어스",
-   "traffic": "200+",
-   "when": "12월 13일 15:00",
-   "news": [
-    {
-     "title": "Cavs shrug off boos, have 'no doubt' they will overcome slump",
-     "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
-     "source": "ESPN"
-    },
-    {
-     "title": "Donovan Mitchell’s argument with James Harden during Cavaliers’ loss vs. Warriors has fans concerned",
-     "url": "https://sports.yahoo.com/nba/articles/donovan-mitchell-argument-james-harden-054347647.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
    "kw": "스미싱",
    "traffic": "500+",
    "when": "12월 13일 14:40",
@@ -49,114 +157,6 @@
      "title": "택배 배송비 4000원 냈는데 270만원 결제…금감원, 택배·범칙금 사칭 스미싱에 소비자경보",
      "url": "https://www.chosun.com/economy/economy_general/2026/12/13/GR73NZFNQJA37L5SW6QU7K5GGA/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "테슬라",
-   "traffic": "1000+",
-   "when": "12월 13일 14:30",
-   "news": [
-    {
-     "title": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
-     "url": "https://www.mk.co.kr/news/business/12232786",
-     "source": "매일경제"
-    },
-    {
-     "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여부 촉각",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851328",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "김범석",
-   "traffic": "500+",
-   "when": "12월 13일 14:30",
-   "news": []
-  },
-  {
-   "kw": "투기",
-   "traffic": "100+",
-   "when": "12월 13일 14:30",
-   "news": [
-    {
-     "title": "[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”",
-     "url": "https://www.munhwa.com/article/11638263",
-     "source": "문화일보"
-    },
-    {
-     "title": "李 \"서울 지역 내년 종부세 줄어들 것... 내후년은 훨씬 더 줄어\"",
-     "url": "https://www.chosun.com/politics/blue_house/2026/12/13/UGQTBF64A5H3DLEGA5IKBJBE6M/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "리벨리온",
-   "traffic": "1000+",
-   "when": "12월 13일 14:20",
-   "news": [
-    {
-     "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449329",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261213155529Ar8",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "강소휘",
-   "traffic": "100+",
-   "when": "12월 13일 14:20",
-   "news": [
-    {
-     "title": "'킨델란·자스티스 맹폭' 흥국생명, 풀세트 접전 끝 승전보",
-     "url": "https://www.yna.co.kr/view/MYH20261212000400038",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'8억 안겼는데' 연봉퀸이 수상하다, 5점-공격성공률 30%대 실화? 팀도 풀세트 끝 패배→연패 수렁 빠지다",
-     "url": "https://www.chosun.com/sports/volleyball/2026/12/12/GVRDEMZYMFRTAMRQHAYWEYZQMQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "코즐로두이",
-   "traffic": "100+",
-   "when": "12월 13일 14:10",
-   "news": [
-    {
-     "title": "현대건설, 불가리아 코즐로두이 원전 설계 추가 수주",
-     "url": "https://www.chosun.com/economy/real_estate/2026/12/13/YK7J4CTRYNBTRMJOQ3A3NXOSDU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "현대건설, 불가리아 대형원전 2기 ESC+ 계약 체결",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375994",
-     "source": "전기신문"
-    }
-   ]
-  },
-  {
-   "kw": "달러",
-   "traffic": "500+",
-   "when": "12월 13일 14:10",
-   "news": [
-    {
-     "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
-     "url": "https://www.hankyung.com/article/202612136254i",
-     "source": "한국경제"
-    },
-    {
-     "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449292",
-     "source": "연합인포맥스"
     }
    ]
   }
