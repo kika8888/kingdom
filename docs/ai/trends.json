@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-14 02:26",
+ "updated": "2026-12-14 03:23",
  "items": [
+  {
+   "kw": "분데스리가",
+   "traffic": "5000+",
+   "when": "12월 14일 02:00",
+   "news": [
+    {
+     "title": "\"나도 계속 손흥민 세리머니 쓰고 싶다\" 英 19세 유망주가 도대체 왜? \"SON은 롤모델이자 레전드, 그 이유는...\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/13/2026121320105646887",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘손흥민의 추억’ 독일서 되살린 마이키 무어…멀티골 폭발에 찰칵 세리머니까지",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=851520",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "김승현",
+   "traffic": "100+",
+   "when": "12월 14일 02:00",
+   "news": [
+    {
+     "title": "김승현, 딸 결혼 앞두고 전처 언급…\"상견례에 불러야 하나\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121321192542383",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘연봉 1억 남친♥’ 김승현 딸, 김포 신혼집 공개..“삶이 너무 쾌적해” (광산김씨패밀리)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/GYZWIZTGMQZGIYLFMNSWIYLBGU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "bangladesh vs south africa",
+   "traffic": "100+",
+   "when": "12월 14일 01:40",
+   "news": [
+    {
+     "title": "RSA vs BAN, 3rd T20I, Bangladesh tour of South Africa, 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/148019/ban-vs-rsa-3rd-t20i-bangladesh-tour-of-south-africa-2026",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Ball by Ball Commentary & Live Score - SA vs BAN, 2nd T20I",
+     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-t20i-1525668/ball-by-ball-commentary",
+     "source": "Cricinfo"
+    }
+   ]
+  },
+  {
+   "kw": "실버 팰리스",
+   "traffic": "2000+",
+   "when": "12월 14일 00:50",
+   "news": [
+    {
+     "title": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파",
+     "url": "https://zdnet.co.kr/view/?no=20261211174928",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "[커밍쑨] 액션 RPG에 추리까지…3500만이 기다린 ‘실버 팰리스’",
+     "url": "https://m.ekn.kr/view.php?key=20261211022282051",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "데포르티보 대 아틀레틱",
+   "traffic": "500+",
+   "when": "12월 13일 23:50",
+   "news": [
+    {
+     "title": "Nhận định Deportivo La Coruna vs Athletic Club: Hứa hẹn màn đôi công",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-athletic-club-hua-hen-man-doi-cong",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "데포르티보 1-1 아틀레틱…후반 84분 동점골 터졌다",
+     "url": "https://news.jkn.co.kr/post/1163365",
+     "source": "재경일보"
+    }
+   ]
+  },
   {
    "kw": "arsenal đấu với bournemouth",
    "traffic": "200+",
    "when": "12월 13일 23:20",
    "news": [
     {
-     "title": "Gyökeres được khuyên đá chính thay Havertz khi Arsenal tiếp Bournemouth",
-     "url": "https://m.dongqiudi.com/vi/news/414934",
-     "source": "懂球帝"
+     "title": "Video bóng đá Arsenal - Bournemouth: Sụp đổ hoàn toàn trong hiệp hai (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-arsenal-bournemouth-sup-do-hoan-toan-trong-hiep-hai-ngoai-hang-anh-c48a1818912.html",
+     "source": "Tin tức 24h"
     },
     {
-     "title": "Arteta thoát khỏi 'vết xe đổ' của HLV từng bị Arsenal sa thải",
-     "url": "https://thethao247.vn/426-arteta-thoat-khoi-vet-xe-do-cua-hlv-tung-bi-arsenal-sa-thai-c2-d451005.html",
-     "source": "Thể Thao 247"
+     "title": "아스널 vs 본머스 4-1 (전반전): 골!!! 외데가르드, 두 골 기록",
+     "url": "https://www.vietnam.vn/ko/truc-tiep-arsenal-vs-bournemouth-4-1-h2-vao-odegaard-lap-cu-dup",
+     "source": "Vietnam.vn"
     }
    ]
   },
@@ -32,23 +117,6 @@
      "title": "2026년에 버려야 할 6가지 패션 트렌드",
      "url": "https://www.vietnam.vn/ko/6-xu-huong-thoi-trang-nen-bo-lai-trong-nam-2026",
      "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "실버팰리스 사전예약",
-   "traffic": "2000+",
-   "when": "12월 13일 23:00",
-   "news": [
-    {
-     "title": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파",
-     "url": "https://zdnet.co.kr/view/?no=20261211174928",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "[커밍쑨] 액션 RPG에 추리까지…3500만이 기다린 ‘실버 팰리스’",
-     "url": "https://m.ekn.kr/view.php?key=20261211022282051",
-     "source": "에너지경제신문"
     }
    ]
   },
@@ -80,9 +148,9 @@
      "source": "이데일리"
     },
     {
-     "title": "원더독스, '대학 최강'과 맞대결…'신인감독 김연경2' 경일대 戰",
-     "url": "https://www.etnews.com/20261213000069",
-     "source": "전자신문"
+     "title": "'신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121313327253138",
+     "source": "머니투데이"
     }
    ]
   },
@@ -100,74 +168,6 @@
      "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
      "url": "https://www.yna.co.kr/view/AKR20261212046600004",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "배유나",
-   "traffic": "200+",
-   "when": "12월 13일 22:30",
-   "news": [
-    {
-     "title": "메가 공백 메우는 현대건설의 ‘경력직 같은 새내기’ 조던, 아포짓 스파이커로 깜짝 변신…낯선 역할에도 빛나는 존재감",
-     "url": "https://sports.donga.com/sports/article/all/20261213/135190136/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "[사진]조나현 치어리더, 배꼽 피어싱",
-     "url": "https://www.mt.co.kr/sports/2026/12/12/202612121244775555O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "그랜드 테프트 오토",
-   "traffic": "200+",
-   "when": "12월 13일 22:20",
-   "news": [
-    {
-     "title": "GTA6 바이스시티로 취재 다녀왔습니다",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090507",
-     "source": "전남일보|진일보"
-    },
-    {
-     "title": "새로운 17분 분량의 1인칭 시점 게임플레이 영상에서 그랜드 테프트 오토 VI가 공개되었습니다.",
-     "url": "https://ko.gamegpu.com/news/igry/grand-theft-auto-vi-pokazali-v-novom-17-minutnom-gejmplee-ot-pervogo-litsa",
-     "source": "GameGPU"
-    }
-   ]
-  },
-  {
-   "kw": "arsenal vs bournemouth",
-   "traffic": "1000+",
-   "when": "12월 13일 22:20",
-   "news": [
-    {
-     "title": "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-     "source": "BBC"
-    },
-    {
-     "title": "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
-     "url": "https://www.reutersconnect.com/item/premier-league-arsenal-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxNjhPRkw",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "아스널 대 본머스",
-   "traffic": "10000+",
-   "when": "12월 13일 22:10",
-   "news": [
-    {
-     "title": "외데가르드, 본머스전서 아스널 네 번째 골…동료들과 기쁨",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780699",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "“아스널 9번 공격수의 무게, 알고 있지?”… ‘EPL 11경기 0골’ 요케레스 향한 아르테타 감독의 조언, “외부 얘기 신경 쓰지 마”",
-     "url": "https://www.besteleven.com/news/articleView.html?idxno=314853",
-     "source": "베스트일레븐"
     }
    ]
   }
