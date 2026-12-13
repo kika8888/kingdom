@@ -1,20 +1,94 @@
 {
- "updated": "2026-12-13 11:46",
+ "updated": "2026-12-13 12:23",
  "items": [
   {
+   "kw": "한국거래소",
+   "traffic": "200+",
+   "when": "12월 13일 11:20",
+   "news": [
+    {
+     "title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
+     "url": "https://www.yna.co.kr/view/AKR20261212026200008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "올해 금값 24%↓…연간 기준 최대폭 하락",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261213115302pG5",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "포스코퓨처엠",
+   "traffic": "200+",
+   "when": "12월 13일 11:20",
+   "news": [
+    {
+     "title": "에코프로비엠, 캐나다 양극재 공장 공사 중단 1년 반…에코프로 측 \"퀘벡 입지 유지\"",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612091810405025fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "포스코퓨처엠 국내외 삼원계 양극재 공장 가동 차질, 엄기천 돌파구가 안 보인다",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454194",
+     "source": "비즈니스포스트"
+    }
+   ]
+  },
+  {
+   "kw": "티빙",
+   "traffic": "500+",
+   "when": "12월 13일 11:20",
+   "news": []
+  },
+  {
+   "kw": "진영승",
+   "traffic": "100+",
+   "when": "12월 13일 11:00",
+   "news": [
+    {
+     "title": "진영승 합참의장, 볼음도 해병대 소초·해군 전탐감시대 현장점검…“적 도발 시 단호 대응” 지시",
+     "url": "https://www.munhwa.com/article/11638206",
+     "source": "문화일보"
+    },
+    {
+     "title": "해군 군사대비태세 점검하는 진영승 합참의장",
+     "url": "https://www.news1.kr/photos/8259992",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "이영지",
+   "traffic": "200+",
+   "when": "12월 13일 10:50",
+   "news": [
+    {
+     "title": "“다시 돌려주세요. 제발” 이영지 1200만뷰 영상 날아갔다…유튜브가 문제 삼은 건",
+     "url": "https://www.sedaily.com/article/20125938",
+     "source": "서울경제"
+    },
+    {
+     "title": "이영지, 다이어트 영상 규정위반 삭제…\"어디가 위반, 얼굴?\"",
+     "url": "https://www.newsis.com/view/NISX20261212_0003906261",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "화이트캡스 대 세인트루이스 시티 sc",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 13일 10:40",
    "news": [
+    {
+     "title": "손흥민도 100% 동의, \"MLS 압박감 없다\" 슈퍼스타 폭탄 발언...사실은 오해, \"경기 스타일 말한 것\"",
+     "url": "https://www.sportschosun.com/football/2026-12-13/202612130100075350005831",
+     "source": "스포츠조선"
+    },
     {
      "title": "[오피셜]\"상처에 소금 뿌리고 싶어\" 손흥민 울린 정상빈, 이번엔 독일 레전드 꺾는다…'자신만만' 뮐러의 광역 도발",
      "url": "https://www.sportschosun.com/football/2026-12-11/202612110100069210005283",
      "source": "스포츠조선"
-    },
-    {
-     "title": "손흥민과 함께 MLS 수준 비판하더니 이번에는 SON 저격인가...밴쿠버 뮐러 “우리는 공이 한 선수에게만 집중되는 일부 MLS 팀들과는 달라”",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102126",
-     "source": "포포투"
     }
    ]
   },
@@ -24,14 +98,14 @@
    "when": "12월 13일 10:30",
    "news": [
     {
-     "title": "[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”",
-     "url": "https://www.munhwa.com/article/11638263",
-     "source": "문화일보"
+     "title": "李 “불법 부동산 투기 전담기구 설치…투기 이익 넘는 환수조치“",
+     "url": "https://www.donga.com/news/Politics/article/all/20261213/135189080/1",
+     "source": "동아일보"
     },
     {
-     "title": "이 대통령 “불법 부동산 투기 전담기구 설치…투기이익 이상 환수”",
-     "url": "https://www.hani.co.kr/arti/politics/bluehouse/1291734.html",
-     "source": "한겨레"
+     "title": "李대통령 \"모든 불법적 부동산 투기 행위 전수조사...전담팀도 구성\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/13/2026121309211511079",
+     "source": "머니투데이"
     }
    ]
   },
@@ -42,30 +116,13 @@
    "news": [
     {
      "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851501",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851501",
      "source": "제민일보"
     },
     {
      "title": "'UFC 두 체급 석권' 페레이라, 파블로비치 상대로 헤비급 재도전",
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780206",
      "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김수민",
-   "traffic": "200+",
-   "when": "12월 13일 10:30",
-   "news": [
-    {
-     "title": "‘25세 결혼’ 김수민, 고아성 발언에…“난 언제나 나였는데”",
-     "url": "https://www.mk.co.kr/news/culture/12232805",
-     "source": "매일경제"
-    },
-    {
-     "title": "김수민, 고아성 발언에 씁쓸한 심경 \"이른 결혼이 자격 미달\"",
-     "url": "https://www.hankookilbo.com/news/article/A2026121310050005609",
-     "source": "한국일보"
     }
    ]
   },
@@ -92,82 +149,14 @@
    "when": "12월 13일 10:20",
    "news": [
     {
-     "title": "Live Now! UFC 335 ‘Oliveira vs. Lopes’ play-by-play, results & round scoring",
-     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
-     "source": "Sherdog"
-    },
-    {
-     "title": "UFC 335 Embedded | Episode 6",
-     "url": "https://www.ufc.com/video/162647",
+     "title": "Damian Pinas Racks Up His Fourth First-Round Finish Of 2026 | UFC 335",
+     "url": "https://www.ufc.com/video/162668",
      "source": "UFC.com"
-    }
-   ]
-  },
-  {
-   "kw": "액추에이터",
-   "traffic": "100+",
-   "when": "12월 13일 10:20",
-   "news": [
-    {
-     "title": "현대모비스·보스턴 다이내믹스, 휴머노이드 핵심 부품 협력…로봇 시장 공략",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851523",
-     "source": "제민일보"
     },
     {
-     "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
-     "url": "https://www.hankyung.com/article/2026121144446",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "지예은",
-   "traffic": "2000+",
-   "when": "12월 13일 10:10",
-   "news": [
-    {
-     "title": "지예은♥바타 결혼식, 유재석 사회·김종국 축가…\"행복한 신부\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121219380092170",
-     "source": "머니투데이"
-    },
-    {
-     "title": "교회서 만난 지예은·바타 오늘 결혼…사회 유재석·축가 김종국",
-     "url": "https://www.kyeonggi.com/article/20261212580126",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "g20",
-   "traffic": "200+",
-   "when": "12월 13일 10:10",
-   "news": [
-    {
-     "title": "Lee set to depart for U.S. to attend G20 summit in Miami",
-     "url": "https://en.yna.co.kr/view/AEN20261213000500315",
-     "source": "Yonhap News Agency"
-    },
-    {
-     "title": "President Lee departs today to attend the G20…Attention on the possibility of a South Korea–U.S. summit",
-     "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=906489",
-     "source": "뉴스웍스"
-    }
-   ]
-  },
-  {
-   "kw": "창원 lg 세이커스",
-   "traffic": "200+",
-   "when": "12월 13일 10:00",
-   "news": [
-    {
-     "title": "LG 세이커스의 첫 번째 선택…신인 손유찬의 프로 적응기",
-     "url": "https://www.idomin.com/news/articleView.html?idxno=2022057",
-     "source": "경남도민일보"
-    },
-    {
-     "title": "창원 LG, 울산 현대모비스에 94-81 승리…아치 굿윈 25점",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=851428",
-     "source": "제민일보"
+     "title": "Chris Ewert Credits Coach for UFC 335 Opportunity",
+     "url": "https://cwibc.co.id/en/ewert-ufc-335-career-comeback",
+     "source": "cwibc.co.id"
     }
    ]
   }
