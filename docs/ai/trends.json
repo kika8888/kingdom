@@ -1,61 +1,44 @@
 {
- "updated": "2026-12-13 13:23",
+ "updated": "2026-12-13 14:23",
  "items": [
   {
-   "kw": "주하이 에어쇼",
+   "kw": "피겨스케이팅",
    "traffic": "500+",
-   "when": "12월 13일 12:20",
+   "when": "12월 13일 13:20",
    "news": [
     {
-     "title": "전기차처럼 軍무인기 대량생산…中 여객기 시장도 공세",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212084431Iul",
-     "source": "연합뉴스TV"
+     "title": "4회전 점프 실수…피겨 최하빈, 주니어 GP 파이널 최종 4위",
+     "url": "https://www.yna.co.kr/view/AKR20261212043400007",
+     "source": "연합뉴스"
     },
     {
-     "title": "中 군용 휴머노이드 로봇 첫 공개…美와 AI 분쟁 심화되나[시사쇼]",
-     "url": "https://view.asiae.co.kr/article/2026121208440388493",
-     "source": "아시아경제"
+     "title": "‘4회전 점프 실수’ 최하빈, 주니어 그랑프이 파이널 최종 4위 [피겨 그랑프리 파이널]",
+     "url": "https://programs.sbs.co.kr/sports/isu2026/clip/90136/22000641180",
+     "source": "programs.sbs.co.kr"
     }
    ]
   },
   {
-   "kw": "무료중계",
-   "traffic": "200+",
-   "when": "12월 13일 11:50",
-   "news": [
-    {
-     "title": "Hantharwady United vs Ayeyawady United 중계 – 미얀마 내셔널리그 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4640999",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Yangon United vs Rakhine United 중계 – 미얀마 2부 리그 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4678551",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "법관",
-   "traffic": "2000+",
-   "when": "12월 13일 11:30",
-   "news": [
-    {
-     "title": "조희대 탄핵에 ‘대학 시국선언 지도’ 등장…사흘새 87곳서 선언문",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1291747.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "오세훈 \"원하는 판결 얻어내기 위한 권력 오남용이 바로 독재\"",
-     "url": "https://www.chosun.com/national/national_general/2026/12/13/LFWBMLPJ4RHA3G6S5ABTLZIZPE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "스테이블코인",
+   "kw": "김주형",
    "traffic": "500+",
-   "when": "12월 13일 11:30",
+   "when": "12월 13일 13:20",
+   "news": [
+    {
+     "title": "김주형·유해란, 13언더파 합작…새로운 조합의 찰떡 호흡",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645677864&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "김주형-유해란 팀, PGA-LPGA 혼성 그랜트 손턴 인비테이셔널 2라운드 공동 7위",
+     "url": "https://www.viva100.com/article/20261213500276",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "스테이 블코 인",
+   "traffic": "1000+",
+   "when": "12월 13일 13:10",
    "news": [
     {
      "title": "“똑같은 100만원인데”…디지털로 바뀐 내 돈, 누가 지켜주나?",
@@ -63,111 +46,128 @@
      "source": "매일경제"
     },
     {
-     "title": "일본, 국채도 블록체인으로 거래…스테이블코인 결제·담보금융 실증",
-     "url": "https://www.etnews.com/20261211000289",
+     "title": "스테이블코인, 예보 밖 '사각지대'…수탁은행 부실 땐 이용자 손실",
+     "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2715",
+     "source": "동행일보"
+    }
+   ]
+  },
+  {
+   "kw": "김부겸",
+   "traffic": "200+",
+   "when": "12월 13일 13:10",
+   "news": [
+    {
+     "title": "오늘의부고-김부겸 전 국무총리 모친상",
+     "url": "https://www.khan.co.kr/article/202612131346001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[부음]김부겸(전 국무총리)씨 모친상",
+     "url": "https://www.etnews.com/20261213000065",
      "source": "전자신문"
     }
    ]
   },
   {
-   "kw": "ai 데이터센터",
-   "traffic": "200+",
-   "when": "12월 13일 11:30",
-   "news": [
-    {
-     "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단",
-     "url": "https://story.pay.naver.com/content/4199",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212091401uto",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "한국거래소",
+   "kw": "김동현",
    "traffic": "500+",
-   "when": "12월 13일 11:20",
+   "when": "12월 13일 13:10",
    "news": [
     {
-     "title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
-     "url": "https://www.yna.co.kr/view/AKR20261212026200008",
-     "source": "연합뉴스"
+     "title": "로몬, 김동현 향한 팬심 고백…'외모 바꾸자' 제안에 \"하관을 바꾸고 싶다\"",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/12/MMZWMMDFGE4TMNDCMFRTMMJYMM/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "[뉴욕 금가격] 유가 급락에 상승 후 반락…0.4%↓",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449270",
-     "source": "연합인포맥스"
+     "title": "“도파민 폭발!” 넉살, 아무 말로 던진 ‘인어 아가씨’가 정답? 신동엽도 경악 (‘놀토’)[종합]",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12232723",
+     "source": "매일경제"
     }
    ]
   },
   {
-   "kw": "포스코퓨처엠",
+   "kw": "nba",
+   "traffic": "500+",
+   "when": "12월 13일 13:10",
+   "news": [
+    {
+     "title": "Celtics players don’t want banner for NBA Cup: ‘We only hang championships’ - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7856820/2026/12/12/boston-celtics-banner-nba-cup/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "\"The Only Thing We Hang Up Is Championship Banners.\" - Jayson Tatum Had The Perfect Response To Whether The Celtics Should Raise Their NBA Cup Banner To The Rafters",
+     "url": "https://www.barstoolsports.com/blog/3582594/the-only-thing-we-hang-up-is-championship-banners.-jayson-tatum-had-the-to-to",
+     "source": "Barstool Sports"
+    }
+   ]
+  },
+  {
+   "kw": "스테픈 커리",
    "traffic": "200+",
-   "when": "12월 13일 11:20",
+   "when": "12월 13일 12:50",
    "news": [
     {
-     "title": "포스코그룹 차기 회장, 안정이냐 변화냐…이달 후보추천위 가동",
-     "url": "https://www.yna.co.kr/view/AKR20261212037800003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "포스코그룹, 이달 차기 회장 후보추천위 가동…16일 임시이사회",
-     "url": "https://www.etnews.com/20261213000040",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "진영승",
-   "traffic": "100+",
-   "when": "12월 13일 11:00",
-   "news": [
-    {
-     "title": "진영승 합참의장, 볼음도 해병대 소초·해군 전탐감시대 현장점검…“적 도발 시 단호 대응” 지시",
-     "url": "https://www.munhwa.com/article/11638206",
-     "source": "문화일보"
-    },
-    {
-     "title": "해군 군사대비태세 점검하는 진영승 합참의장",
-     "url": "https://www.news1.kr/photos/8259992",
+     "title": "NBA 골든스테이트, 커리 복귀 후 3연승 행진…클리블랜드 격파",
+     "url": "https://www.news1.kr/sports/basketball/6385074",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "이영지",
-   "traffic": "500+",
-   "when": "12월 13일 10:50",
-   "news": [
-    {
-     "title": "“다시 돌려주세요. 제발” 이영지 1200만뷰 영상 날아갔다…유튜브가 문제 삼은 건",
-     "url": "https://www.sedaily.com/article/20125938",
-     "source": "서울경제"
     },
     {
-     "title": "이영지, 다이어트 영상 규정위반 삭제…\"어디가 위반, 얼굴?\"",
-     "url": "https://www.newsis.com/view/NISX20261212_0003906261",
+     "title": "'커리 23점' NBA 골든스테이트, 덴버 꺾고 2연승 질주",
+     "url": "https://www.newsis.com/view/NISX20261211_0003905410",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "화이트캡스 대 세인트루이스 시티 sc",
-   "traffic": "5000+",
-   "when": "12월 13일 10:40",
+   "kw": "황민호",
+   "traffic": "200+",
+   "when": "12월 13일 12:50",
    "news": [
     {
-     "title": "[MLS 리뷰] '대충격' 한국인 MLS 우승 2시즌 연속 불발...손흥민 이어 정상빈마저 벤쿠버한테 탈락, 0-2 완패",
-     "url": "https://www.sportschosun.com/football/2026-12-13/202612130100076250005893",
-     "source": "스포츠조선"
+     "title": "박지현·황민호에 신승태까지…트롯 프린스들 '전국노래자랑' 충주시 편 출격",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/13/GYYDINDDMZRTOOJRGFTDKMRXGQ/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "손흥민과 함께 MLS 수준 비판하더니 이번에는 SON 저격인가...밴쿠버 뮐러 “우리는 공이 한 선수에게만 집중되는 일부 MLS 팀들과는 달라”",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102126",
-     "source": "포포투"
+     "title": "‘전국노래자랑’ 충주, 박지현·신승태·황민호·미스김·조성희 출격",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780399",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "차정원",
+   "traffic": "500+",
+   "when": "12월 13일 12:40",
+   "news": [
+    {
+     "title": "'10년 연애' 하정우·차정원 오늘 결혼...사회는 김남길·주지훈",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121308034894412",
+     "source": "머니투데이"
+    },
+    {
+     "title": "하정우·차정원 오늘 결혼…\"열 번째 겨울, 마침내 평생 약속\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261213135849YAA",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "찰스 존슨",
+   "traffic": "200+",
+   "when": "12월 13일 12:30",
+   "news": [
+    {
+     "title": "UFC 335 live blog: Brandon Moreno vs. Charles Johnson",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-live-blog-brandon-032922299.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Brandon Moreno vs. Charles Johnson prediction, pick, start time, odds for UFC 335",
+     "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/12/brandon-moreno-vs-charles-johnson-ufc-335-prediction-expert-pick/93200468007/",
+     "source": "MMA Junkie"
     }
    ]
   }
