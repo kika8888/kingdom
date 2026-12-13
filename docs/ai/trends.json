@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-13 12:23",
+ "updated": "2026-12-13 13:23",
  "items": [
   {
-   "kw": "한국거래소",
+   "kw": "주하이 에어쇼",
+   "traffic": "500+",
+   "when": "12월 13일 12:20",
+   "news": [
+    {
+     "title": "전기차처럼 軍무인기 대량생산…中 여객기 시장도 공세",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212084431Iul",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "中 군용 휴머노이드 로봇 첫 공개…美와 AI 분쟁 심화되나[시사쇼]",
+     "url": "https://view.asiae.co.kr/article/2026121208440388493",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "무료중계",
    "traffic": "200+",
+   "when": "12월 13일 11:50",
+   "news": [
+    {
+     "title": "Hantharwady United vs Ayeyawady United 중계 – 미얀마 내셔널리그 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4640999",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Yangon United vs Rakhine United 중계 – 미얀마 2부 리그 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4678551",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "법관",
+   "traffic": "2000+",
+   "when": "12월 13일 11:30",
+   "news": [
+    {
+     "title": "조희대 탄핵에 ‘대학 시국선언 지도’ 등장…사흘새 87곳서 선언문",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1291747.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "오세훈 \"원하는 판결 얻어내기 위한 권력 오남용이 바로 독재\"",
+     "url": "https://www.chosun.com/national/national_general/2026/12/13/LFWBMLPJ4RHA3G6S5ABTLZIZPE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "스테이블코인",
+   "traffic": "500+",
+   "when": "12월 13일 11:30",
+   "news": [
+    {
+     "title": "“똑같은 100만원인데”…디지털로 바뀐 내 돈, 누가 지켜주나?",
+     "url": "https://www.mk.co.kr/news/stock/12232766",
+     "source": "매일경제"
+    },
+    {
+     "title": "일본, 국채도 블록체인으로 거래…스테이블코인 결제·담보금융 실증",
+     "url": "https://www.etnews.com/20261211000289",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "ai 데이터센터",
+   "traffic": "200+",
+   "when": "12월 13일 11:30",
+   "news": [
+    {
+     "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단",
+     "url": "https://story.pay.naver.com/content/4199",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212091401uto",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "한국거래소",
+   "traffic": "500+",
    "when": "12월 13일 11:20",
    "news": [
     {
@@ -12,9 +97,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "올해 금값 24%↓…연간 기준 최대폭 하락",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261213115302pG5",
-     "source": "연합뉴스TV"
+     "title": "[뉴욕 금가격] 유가 급락에 상승 후 반락…0.4%↓",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449270",
+     "source": "연합인포맥스"
     }
    ]
   },
@@ -24,22 +109,16 @@
    "when": "12월 13일 11:20",
    "news": [
     {
-     "title": "에코프로비엠, 캐나다 양극재 공장 공사 중단 1년 반…에코프로 측 \"퀘벡 입지 유지\"",
-     "url": "https://www.g-enews.com/article/World/2026/12/202612091810405025fbbec65dfb_1",
-     "source": "글로벌이코노믹"
+     "title": "포스코그룹 차기 회장, 안정이냐 변화냐…이달 후보추천위 가동",
+     "url": "https://www.yna.co.kr/view/AKR20261212037800003",
+     "source": "연합뉴스"
     },
     {
-     "title": "포스코퓨처엠 국내외 삼원계 양극재 공장 가동 차질, 엄기천 돌파구가 안 보인다",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454194",
-     "source": "비즈니스포스트"
+     "title": "포스코그룹, 이달 차기 회장 후보추천위 가동…16일 임시이사회",
+     "url": "https://www.etnews.com/20261213000040",
+     "source": "전자신문"
     }
    ]
-  },
-  {
-   "kw": "티빙",
-   "traffic": "500+",
-   "when": "12월 13일 11:20",
-   "news": []
   },
   {
    "kw": "진영승",
@@ -60,7 +139,7 @@
   },
   {
    "kw": "이영지",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 13일 10:50",
    "news": [
     {
@@ -81,82 +160,14 @@
    "when": "12월 13일 10:40",
    "news": [
     {
-     "title": "손흥민도 100% 동의, \"MLS 압박감 없다\" 슈퍼스타 폭탄 발언...사실은 오해, \"경기 스타일 말한 것\"",
-     "url": "https://www.sportschosun.com/football/2026-12-13/202612130100075350005831",
+     "title": "[MLS 리뷰] '대충격' 한국인 MLS 우승 2시즌 연속 불발...손흥민 이어 정상빈마저 벤쿠버한테 탈락, 0-2 완패",
+     "url": "https://www.sportschosun.com/football/2026-12-13/202612130100076250005893",
      "source": "스포츠조선"
     },
     {
-     "title": "[오피셜]\"상처에 소금 뿌리고 싶어\" 손흥민 울린 정상빈, 이번엔 독일 레전드 꺾는다…'자신만만' 뮐러의 광역 도발",
-     "url": "https://www.sportschosun.com/football/2026-12-11/202612110100069210005283",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "형사",
-   "traffic": "200+",
-   "when": "12월 13일 10:30",
-   "news": [
-    {
-     "title": "李 “불법 부동산 투기 전담기구 설치…투기 이익 넘는 환수조치“",
-     "url": "https://www.donga.com/news/Politics/article/all/20261213/135189080/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "李대통령 \"모든 불법적 부동산 투기 행위 전수조사...전담팀도 구성\"",
-     "url": "https://www.mt.co.kr/politics/2026/12/13/2026121309211511079",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "찰스 올리베이라",
-   "traffic": "100+",
-   "when": "12월 13일 10:30",
-   "news": [
-    {
-     "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=851501",
-     "source": "제민일보"
-    },
-    {
-     "title": "'UFC 두 체급 석권' 페레이라, 파블로비치 상대로 헤비급 재도전",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780206",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "여군",
-   "traffic": "100+",
-   "when": "12월 13일 10:30",
-   "news": [
-    {
-     "title": "여군 상관 몸매 품평하며 \"유격의 묘미\"… 1심 무죄, 2심서 벌금형",
-     "url": "https://www.chosun.com/national/national_general/2026/12/12/23CGCCAI45BZJBOA7ZIVKBYM3A/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“쟤 엉덩이 골 OO지 않냐”…여군 상관에 성적 모욕 20대 결국",
-     "url": "https://www.joongang.co.kr/article/25486992",
-     "source": "중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "ufc",
-   "traffic": "5000+",
-   "when": "12월 13일 10:20",
-   "news": [
-    {
-     "title": "Damian Pinas Racks Up His Fourth First-Round Finish Of 2026 | UFC 335",
-     "url": "https://www.ufc.com/video/162668",
-     "source": "UFC.com"
-    },
-    {
-     "title": "Chris Ewert Credits Coach for UFC 335 Opportunity",
-     "url": "https://cwibc.co.id/en/ewert-ufc-335-career-comeback",
-     "source": "cwibc.co.id"
+     "title": "손흥민과 함께 MLS 수준 비판하더니 이번에는 SON 저격인가...밴쿠버 뮐러 “우리는 공이 한 선수에게만 집중되는 일부 MLS 팀들과는 달라”",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102126",
+     "source": "포포투"
     }
    ]
   }
