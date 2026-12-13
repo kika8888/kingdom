@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-13 19:22",
+ "updated": "2026-12-13 20:23",
  "items": [
+  {
+   "kw": "복면가왕",
+   "traffic": "200+",
+   "when": "12월 13일 18:30",
+   "news": [
+    {
+     "title": "‘복면가왕 : 황금마스크’ 김범수 극찬한 고음 실력자 정체 누구?",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780550",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "[TF초점] '복면가왕', 장수 예능의 이유 있는 변신",
+     "url": "https://news.tf.co.kr/read/entertain/2400066.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
   {
    "kw": "최재훈",
    "traffic": "200+",
@@ -24,31 +41,14 @@
    "when": "12월 13일 17:40",
    "news": [
     {
-     "title": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
-     "url": "https://www.mk.co.kr/news/society/12232841",
-     "source": "매일경제"
-    },
-    {
      "title": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"",
      "url": "https://www.yna.co.kr/view/AKR20261213016100004",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "유영우",
-   "traffic": "200+",
-   "when": "12월 13일 17:40",
-   "news": [
-    {
-     "title": "김희선, 왕리본·호피 미니스커트로 90년대 소환…\"좀 창피하다\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121311381314648",
-     "source": "머니투데이"
     },
     {
-     "title": "놀면 뭐하니?",
-     "url": "https://m.imbc.com/VOD/VodView?progCode=1004711100000100000&broadcastID=1004711101385100006&type=Clip",
-     "source": "MBC"
+     "title": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
+     "url": "https://www.mk.co.kr/news/society/12232841",
+     "source": "매일경제"
     }
    ]
   },
@@ -80,9 +80,9 @@
      "source": "마켓인"
     },
     {
-     "title": "HD현대중공업, 美 CMMC 레벨2 인증…함정 공급망 진입 기반 확보",
-     "url": "https://www.newspim.com/news/view/20261213000093",
-     "source": "뉴스핌"
+     "title": "HD현대重, 美 방산 사이버보안 인증…“높은 수준의 보안 역량 갖출 것”",
+     "url": "https://www.etnews.com/20261213000095",
+     "source": "전자신문"
     }
    ]
   },
@@ -92,9 +92,9 @@
    "when": "12월 13일 17:10",
    "news": [
     {
-     "title": "정상빈 교체출전 세인트루이스, 밴쿠버에 0대 2 완패…MLS컵 탈락",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890612",
-     "source": "SBS 뉴스"
+     "title": "정상빈 교체출전 세인트루이스, 밴쿠버에 0-2 완패…MLS컵 탈락",
+     "url": "https://www.yna.co.kr/view/AKR20261213031200007",
+     "source": "연합뉴스"
     },
     {
      "title": "‘정상빈 교체 출전’ 세인트루이스, 밴쿠버에 패하며 결승 진출 좌절",
@@ -105,18 +105,18 @@
   },
   {
    "kw": "india vs sri lanka",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 13일 17:00",
    "news": [
     {
-     "title": "Cricbuzz Live: Sri Lanka opt to bowl | Siraj & Shreyas miss out",
-     "url": "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out",
-     "source": "Cricbuzz"
+     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 1st ODI",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/ball-by-ball-commentary",
+     "source": "Cricinfo"
     },
     {
-     "title": "IND vs SL 2026/27, IND vs SL 1st ODI Match Preview - India and Sri Lanka meet after two years with eye on World Cup",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/match-preview",
-     "source": "Cricinfo"
+     "title": "Ro-Ko Fever Grabs Vizag As India Lock Horns With Sri Lanka In 1st ODI",
+     "url": "https://www.sportscapemagazine.com/blog/ro-ko-fever-grabs-vizag-as-india-lock-horns-with-sri-lanka-in-1st-odi",
+     "source": "Sportscape Magazine"
     }
    ]
   },
@@ -160,14 +160,14 @@
    "when": "12월 13일 16:50",
    "news": [
     {
-     "title": "[르포] 아르헨티나 교민 \"42년 장사했지만, 이런 불경기는 처음\"",
-     "url": "https://www.yna.co.kr/view/AKR20261213013300009",
+     "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+     "url": "https://www.yna.co.kr/view/AKR20261211161900530",
      "source": "연합뉴스"
     },
     {
-     "title": "아르헨티나 빈곤율 43.4% 도달, 극빈율 6.8%에서 9.8%로 늘어나",
-     "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065614878846973",
-     "source": "울산저널i"
+     "title": "행안부, 아르헨티나·우루과이와 AI 정부·재난관리 협력 확대",
+     "url": "https://www.fnnews.com/news/202612131158482876",
+     "source": "파이낸셜뉴스"
     }
    ]
   }
