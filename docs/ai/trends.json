@@ -1,26 +1,111 @@
 {
- "updated": "2026-12-14 18:23",
+ "updated": "2026-12-14 19:22",
  "items": [
+  {
+   "kw": "icc cwc qualifiers playoff",
+   "traffic": "500+",
+   "when": "12월 14일 18:00",
+   "news": [
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "url": "https://www.cricbuzz.com/player-match-performance/match/178260/player/6808/batting",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
+     "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap",
+     "source": "ICC"
+    }
+   ]
+  },
+  {
+   "kw": "bias",
+   "traffic": "200+",
+   "when": "12월 14일 18:00",
+   "news": [
+    {
+     "title": "Essays Link Reflective AI Course With Students’ Bias Awareness",
+     "url": "https://bioengineer.org/essays-link-reflective-ai-course-with-students-bias-awareness/",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "Geode Spectrometer Tunes Bias To Identify Light Wavelengths",
+     "url": "https://quantumzeitgeist.com/ariel-university-geode-spectrometer-tunes-bias/",
+     "source": "Quantum Zeitgeist"
+    }
+   ]
+  },
+  {
+   "kw": "주제 무리뉴",
+   "traffic": "100+",
+   "when": "12월 14일 18:00",
+   "news": [
+    {
+     "title": "'초대형 베팅 스캔들' 축구계 발칵! 선수·심판 구속→황의조·오현규에 악영향 우려…390억 규모 '자금세탁' 의혹까지",
+     "url": "https://www.sportschosun.com/football/2026-12-13/202612130100075220005823",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "무리뉴 감독의 비난으로 여러 축구 스타들이 투옥되었습니다.",
+     "url": "https://www.vietnam.vn/ko/hang-loat-ten-tuoi-lang-bong-da-vao-tu-sau-loi-to-cao-cua-hlv-mourinho",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "1호선",
+   "traffic": "1000+",
+   "when": "12월 14일 17:30",
+   "news": [
+    {
+     "title": "[속보] 서울지하철 1호선 방학역 선로 위로 사다리차 레일 쓰러져‥1호선 운행 차질",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000447_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] 의정부-창동역 지하철 운행중지…방학역 선로에 사다리차 전도",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214173604r3V",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "세븐",
+   "traffic": "10000+",
+   "when": "12월 14일 17:20",
+   "news": [
+    {
+     "title": "이다해, 출산 12일 만에 신생아 두 명 엄마 됐다?... \"생후 42년\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/G4ZWGZRUGQZGKYJSGBSDAMBTGY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘세븐♥’ 이다해, 생후 14일 된 딸 공개…“본명도 해븐”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12233541",
+     "source": "매일경제"
+    }
+   ]
+  },
   {
    "kw": "조명우",
    "traffic": "1000+",
    "when": "12월 14일 17:10",
    "news": [
     {
-     "title": "시즌 3승 조명우 ‘3쿠션월드컵 시즌 챔피언’ 2연패…2위 멕스 44점차 여유있게 제쳐",
-     "url": "https://mkbn.mk.co.kr/news/sports/12233524",
-     "source": "mkbn.mk.co.kr"
+     "title": "3쿠션 조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
+     "url": "https://www.yna.co.kr/view/AKR20261214162700007",
+     "source": "연합뉴스"
     },
     {
-     "title": "'부활' 블롬달, 3년 7개월 만에 후르가다 당구월드컵 결승…쩐뀌엣찌엔도 1년 7개월 만에 복귀",
-     "url": "https://www.thebilliards.kr/news/articleView.html?idxno=32762",
-     "source": "빌리어즈"
+     "title": "조명우, 亞 최초 3쿠션 월드컵 2연속 ‘시즌 우승’ 위업… 올해 18년 만에 3개 대회 우승",
+     "url": "https://www.chosun.com/national/people/2026/12/14/E2TMERHOYVEY7DNLQCEKWZNSXA/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "래미안원베일리",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 14일 17:10",
    "news": [
     {
@@ -41,7 +126,7 @@
    "when": "12월 14일 17:10",
    "news": [
     {
-     "title": "문형배 \"내가 설득해 尹 파면 8대0\"... 文에 헌재 중립성 훼손 발언 논란",
+     "title": "문형배 \"내가 尹 파면 8대0 설득... 임명해놓고 나 못 믿었나\"",
      "url": "https://www.chosun.com/national/court_law/2026/12/14/PUADTPWALVF3PDBIC2QC6VRSVU/",
      "source": "조선일보"
     },
@@ -71,7 +156,7 @@
   },
   {
    "kw": "녹십자",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 14일 16:50",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "GC녹십자엠에스 대표 폭언 의혹…그룹 \"사실관계 확인 후 조치\"",
      "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121415565860963",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "우지원",
-   "traffic": "2000+",
-   "when": "12월 14일 16:30",
-   "news": [
-    {
-     "title": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
-     "url": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907818",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "서울특별시",
-   "traffic": "200+",
-   "when": "12월 14일 16:30",
-   "news": [
-    {
-     "title": "연도별 시유지 현황 [2025년]",
-     "url": "https://news.seoul.go.kr/gov/archives/582492",
-     "source": "분야별 정보"
-    },
-    {
-     "title": "물재생센터 채수확대지점 수질검사 결과(2026년11월)",
-     "url": "https://news.seoul.go.kr/env/archives/571815",
-     "source": "분야별 정보"
-    }
-   ]
-  },
-  {
-   "kw": "바이올린",
-   "traffic": "200+",
-   "when": "12월 14일 16:20",
-   "news": [
-    {
-     "title": "바이올린·피아노 선율이 전하는 겨울 서정",
-     "url": "https://www.mdilbo.com/detail/761381",
-     "source": "무등일보"
-    },
-    {
-     "title": "바이올린 케이스는 반입 안 된다?…항공사 ’55cm 규정’ 시끌",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214111417euR",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "김어준",
-   "traffic": "200+",
-   "when": "12월 14일 16:00",
-   "news": [
-    {
-     "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
-     "url": "https://www.hankyung.com/article/202612136642i",
-     "source": "한국경제"
-    },
-    {
-     "title": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "성심당",
-   "traffic": "1000+",
-   "when": "12월 14일 15:50",
-   "news": [
-    {
-     "title": "[포토] 임은성 청주시의회 의장, 사랑의열매 나눔리더 가입",
-     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350106.html",
-     "source": "뉴데일리 충청세종"
-    },
-    {
-     "title": "[포토] 횡성 김도형내과의원, 희망2027 캠페인에 성금 500만원 '기탁'",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780790",
-     "source": "국제뉴스"
     }
    ]
   }
