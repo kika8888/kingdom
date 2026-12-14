@@ -1,14 +1,82 @@
 {
- "updated": "2026-12-14 23:23",
+ "updated": "2026-12-15 00:23",
  "items": [
   {
-   "kw": "우리들의 발라드2",
+   "kw": "기예르모 에레디 아",
+   "traffic": "1000+",
+   "when": "12월 14일 23:10",
+   "news": [
+    {
+     "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
+     "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
+     "url": "https://www.fnnews.com/news/202612140954391863",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "kbs",
+   "traffic": "100+",
+   "when": "12월 14일 23:00",
+   "news": [
+    {
+     "title": "Shin Dong-yup, Sung Si-kyung and Twice's Nayeon Host KBS Entertainment Awards",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/JPZOTMKG75AJRKRZDWEIXNDYCA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "From Insooni to RESCENE, 2026 KBS Entertainment Awards to Feature Cross-Generational Celebratory Performances",
+     "url": "https://www.mk.co.kr/en/broadcasting-service/12230770",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "벌금",
    "traffic": "200+",
+   "when": "12월 14일 22:30",
+   "news": [
+    {
+     "title": "여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원",
+     "url": "https://www.kyeonggi.com/article/20261212580024",
+     "source": "경기일보"
+    },
+    {
+     "title": "“여군이 군대의 묘미”…여군 상관 모욕 20대 무죄→유죄",
+     "url": "https://www.dt.co.kr/article/12100225",
+     "source": "www.dt.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "조현아",
+   "traffic": "100+",
+   "when": "12월 14일 22:30",
+   "news": [
+    {
+     "title": "\"조현아 맞아?\" 위고비 요요 후 17㎏ 감량, 긴생머리까지 '청순'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121410480845694",
+     "source": "머니투데이"
+    },
+    {
+     "title": "조현아, 맞아?…17㎏ 감량 후 확 달라진 얼굴",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907171",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "우리들의 발라드2",
+   "traffic": "500+",
    "when": "12월 14일 22:20",
    "news": [
     {
-     "title": "우리들의 발라드 2 : 로이킴×주우재×정승환, 감미로운 목소리로 파이널 무대 여는",
-     "url": "https://programs.sbs.co.kr/enter/theballad2/clip/89099/OC485059463",
+     "title": "우리들의 발라드 2 : 허채민, 할머니의 한결같은 사랑에 보답하는 마음 담아 보내는",
+     "url": "https://programs.sbs.co.kr/enter/theballad2/clip/89099/OC485059859",
      "source": "programs.sbs.co.kr"
     },
     {
@@ -41,20 +109,20 @@
    "when": "12월 14일 21:50",
    "news": [
     {
-     "title": "김해시, 자원봉사 한마음대회서 나눔 실천 유공자 83명 시상",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725509",
-     "source": "뉴스타운"
+     "title": "해남 배추에 나주 쌀까지···‘중국산 둔갑’ 허위영상에 지역 혐오 확산",
+     "url": "https://www.khan.co.kr/article/202612141457001",
+     "source": "경향신문"
     },
     {
-     "title": "오늘의 자원봉사로 내일의 김해 꽃피운다",
-     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=600872",
-     "source": "경남매일"
+     "title": "해남군 “AI 가짜 영상에 농가 피해 안 된다”… 절임배추 허위영상 강력 대응",
+     "url": "https://sports.donga.com/region/article/all/20261213/135188608/1",
+     "source": "스포츠동아"
     }
    ]
   },
   {
    "kw": "내포신도시",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 14일 21:50",
    "news": [
     {
@@ -63,9 +131,9 @@
      "source": "국제뉴스"
     },
     {
-     "title": "예산 내포하수처리장 용량 두 배로…하루 4만 4000톤 처리",
-     "url": "https://m.anewsa.com/article_sub3.php?number=3227681&type=&mobile=",
-     "source": "아시아뉴스통신"
+     "title": "예산 내포신도시 하수처리 능력 2배 확대…하루 4만4000톤 처리 체계 구축",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20261214010004445",
+     "source": "중도일보"
     }
    ]
   },
@@ -75,14 +143,14 @@
    "when": "12월 14일 21:50",
    "news": [
     {
-     "title": "\"전세계서 2300조 날아갈 수도\"…한국이 유독 위험한 이유",
-     "url": "https://www.hankyung.com/article/202612149510i",
-     "source": "한국경제"
-    },
-    {
      "title": "AI 인프라 투자 9조달러… \"빚으로 지은 데이터센터 위험\"",
      "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
      "source": "조선일보"
+    },
+    {
+     "title": "[글로벌 특징주] AI 거품 붕괴부터 대만해협 전운까지… 2027년 세계 경제 흔들 '8대 뇌관'",
+     "url": "https://www.newspim.com/news/view/20261214001369",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -92,71 +160,14 @@
    "when": "12월 14일 21:20",
    "news": [
     {
-     "title": "“이게 한국이지” 가게 유리문안 현금 쌓인 사연",
-     "url": "https://www.munhwa.com/article/11638637",
-     "source": "문화일보"
+     "title": "하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977928",
+     "source": "대한민국 정책브리핑"
     },
     {
-     "title": "주인 없는 옷가게 바닥에 지폐가 수북…\"이게 바로 대한민국\"",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60746",
-     "source": "주간조선"
-    }
-   ]
-  },
-  {
-   "kw": "persib bandung vs pss",
-   "traffic": "200+",
-   "when": "12월 14일 21:10",
-   "news": [
-    {
-     "title": "Persib Kehilangan Peralta Saat Menjamu PSS di GBLA",
-     "url": "https://twaslnews1.twaslnews.com/9521135/",
-     "source": "شبكة تواصل الإخبارية"
-    },
-    {
-     "title": "Polrestabes Bandung Kerahkan 2.605 Personel Gabungan Amankan Laga Persib vs PSS Sleman",
-     "url": "https://tribratanews.polri.go.id/article/polrestabes-bandung-kerahkan-2605-personel-gabungan-amankan-laga-persib-vs-pss-sleman",
-     "source": "Tribratanews"
-    }
-   ]
-  },
-  {
-   "kw": "국민의힘 국회 일정 보이콧 선언 관련 최신 뉴스 알려줘",
-   "traffic": "200+",
-   "when": "12월 14일 21:10",
-   "news": []
-  },
-  {
-   "kw": "축의금",
-   "traffic": "200+",
-   "when": "12월 14일 21:10",
-   "news": [
-    {
-     "title": "“혼주에 들어온 축의금, 자식에게 주면 증여” 절세미녀 회계사의 조언",
-     "url": "https://www.munhwa.com/article/11638634",
-     "source": "문화일보"
-    },
-    {
-     "title": "아빠 손님 축의금 몽땅 챙겼다간 낭패?…결혼식 축의금도 증여세 대상",
-     "url": "https://www.mk.co.kr/news/society/12233613",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "세율",
-   "traffic": "2000+",
-   "when": "12월 14일 20:50",
-   "news": [
-    {
-     "title": "“식당 장사는 망하란 말인가”…日 37년 만에 식료품 소비세 8%→1%",
-     "url": "https://www.mk.co.kr/news/world/12233969",
-     "source": "매일경제"
-    },
-    {
-     "title": "일본, 식료품 소비세 8%→1% 추진…37년 만에 첫 감세 성사될까",
-     "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do;JSESSIONID_KITA=D75C02B07F1466CB6ECE008583616A3E.Hyper?no=106937&siteId=2",
-     "source": "한국무역협회-KITA.NET"
+     "title": "하숙비·놀이방 이용료도 10만 원 이상이면 현금영수증 의무 발급",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10000453_36932.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
