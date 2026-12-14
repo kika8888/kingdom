@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-14 16:23",
+ "updated": "2026-12-14 16:43",
  "items": [
+  {
+   "kw": "조영수",
+   "traffic": "200+",
+   "when": "12월 14일 15:30",
+   "news": [
+    {
+     "title": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'미스터트롯4', 현역·비현역 정면승부…\"도파민 줄 것\"",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907822",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "석유",
+   "traffic": "100+",
+   "when": "12월 14일 15:30",
+   "news": [
+    {
+     "title": "13차 석유최고가격 리터당 60원 인하! - 전체 | 카드/한컷 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977863",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "직영주유소 콕 집어 “인하분 신속 반영” 강조한 정부…“재고는 어쩌나” 정유사 고민",
+     "url": "https://www.khan.co.kr/article/202612141537001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "현대엘리베이터",
    "traffic": "100+",
@@ -29,9 +63,9 @@
      "source": "YTN"
     },
     {
-     "title": "오늘 밤 별똥별 쏟아진다...밤 11시 쌍둥이자리 유성우 절정",
-     "url": "https://www.chosun.com/economy/science/2026/12/14/5SLXK24BUVENROCQK3HG75VFXE/",
-     "source": "조선일보"
+     "title": "오늘 밤 9시부터 ‘별똥별’ 비처럼~…유튜브서 4시간 특별 생중계",
+     "url": "https://www.hani.co.kr/arti/science/science_general/1291924.html",
+     "source": "한겨레"
     }
    ]
   },
@@ -109,14 +143,14 @@
    "when": "12월 14일 14:20",
    "news": [
     {
-     "title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일",
-     "url": "https://news.jtbc.co.kr/article/NB12332877",
-     "source": "JTBC"
+     "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가",
+     "url": "https://www.khan.co.kr/article/202612141418001",
+     "source": "경향신문"
     },
     {
-     "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu",
-     "source": "연합뉴스TV"
+     "title": "李대통령, 지지율 하락 속 '한준호 임명' 정면 돌파…野 \"민심과 전쟁 선포\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449490",
+     "source": "연합인포맥스"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 14일 14:20",
    "news": [
     {
-     "title": "구미시, 사회복무요원 복무관리 빈틈없게…담당자 전문교육 실시",
-     "url": "https://www.timenews.co.kr/article/1790009",
-     "source": "타임뉴스"
+     "title": "인천 미추홀구, 모범사회복무요원 10명 표창…소양교육도 실시",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2030756",
+     "source": "매일일보"
     },
     {
-     "title": "구미시, 사회복무요원 관리 혼선·갈등 막는다",
-     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094061",
-     "source": "경북일보"
-    }
-   ]
-  },
-  {
-   "kw": "신민아",
-   "traffic": "1000+",
-   "when": "12월 14일 14:10",
-   "news": [
-    {
-     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-     "url": "https://www.yna.co.kr/view/AKR20261214090900075",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "instagram",
-   "traffic": "2000+",
-   "when": "12월 14일 14:00",
-   "news": [
-    {
-     "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
-     "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Meta says some users 'having trouble' accessing platforms including Instagram, Facebook and WhatsApp",
-     "url": "https://www.bbc.com/news/live/crq8lekel478t",
-     "source": "BBC"
+     "title": "미추홀구, 모범사회복무요원 표창 및 소양 교육 실시",
+     "url": "https://www.sejungfocus.com/news/articleView.html?idxno=24497",
+     "source": "세정포커스"
     }
    ]
   }
