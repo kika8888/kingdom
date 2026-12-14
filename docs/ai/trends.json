@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-14 16:43",
+ "updated": "2026-12-14 17:23",
  "items": [
   {
-   "kw": "조영수",
+   "kw": "바이올린",
+   "traffic": "100+",
+   "when": "12월 14일 16:20",
+   "news": [
+    {
+     "title": "바이올린·피아노 선율이 전하는 겨울 서정",
+     "url": "https://www.mdilbo.com/detail/761381",
+     "source": "무등일보"
+    },
+    {
+     "title": "바이올린 케이스는 반입 안 된다?…항공사 ’55cm 규정’ 시끌",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214111417euR",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "김어준",
    "traffic": "200+",
+   "when": "12월 14일 16:00",
+   "news": [
+    {
+     "title": "강유정 청문보고서 여당 주도로 채택…국힘 반발해 퇴장",
+     "url": "https://news.jtbc.co.kr/article/NB12332833",
+     "source": "JTBC"
+    },
+    {
+     "title": "[속보] 서울중앙지법 부장판사회의, 의결 정족수 미달로 폐회",
+     "url": "https://www.hankyung.com/article/2026121484167",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "성심당",
+   "traffic": "500+",
+   "when": "12월 14일 15:50",
+   "news": [
+    {
+     "title": "[포토] 임은성 청주시의회 의장, 사랑의열매 나눔리더 가입",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350106.html",
+     "source": "뉴데일리 충청세종"
+    },
+    {
+     "title": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450",
+     "source": "충청매일"
+    }
+   ]
+  },
+  {
+   "kw": "무명전설",
+   "traffic": "100+",
+   "when": "12월 14일 15:50",
+   "news": [
+    {
+     "title": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
+     "url": "https://www.ytn.co.kr/_ln/0117_202612141000540302",
+     "source": "YTN"
+    },
+    {
+     "title": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261214033400005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "배치표",
+   "traffic": "500+",
+   "when": "12월 14일 15:50",
+   "news": [
+    {
+     "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737057",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "정시, '상아탑'을 향한 또 하나의 도전",
+     "url": "https://www.yna.co.kr/view/PYH20261213070000013",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "조영수",
+   "traffic": "500+",
    "when": "12월 14일 15:30",
    "news": [
     {
@@ -12,20 +97,20 @@
      "source": "조선일보"
     },
     {
-     "title": "'미스터트롯4', 현역·비현역 정면승부…\"도파민 줄 것\"",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907822",
-     "source": "뉴시스"
+     "title": "[Y현장] \"올하트 쉽게 못 받는다\"…문턱 높인 '미스터트롯4'의 자신감",
+     "url": "https://www.ytn.co.kr/_ln/0117_202612141253413217",
+     "source": "YTN"
     }
    ]
   },
   {
    "kw": "석유",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 14일 15:30",
    "news": [
     {
-     "title": "13차 석유최고가격 리터당 60원 인하! - 전체 | 카드/한컷 | 멀티미디어",
-     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977863",
+     "title": "석유 최고가격 ℓ당 60원 인하…주유소 판매가격 신속 반영 점검",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977924",
      "source": "대한민국 정책브리핑"
     },
     {
@@ -37,7 +122,7 @@
   },
   {
    "kw": "현대엘리베이터",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 14일 15:00",
    "news": [
     {
@@ -58,14 +143,14 @@
    "when": "12월 14일 14:50",
    "news": [
     {
-     "title": "오늘밤 9시부터 별똥별 비처럼 쏟아진다...시간당 최대 150개 예상",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612141051541782_005.html",
-     "source": "YTN"
+     "title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+     "url": "https://www.khan.co.kr/article/202612141255001",
+     "source": "경향신문"
     },
     {
-     "title": "오늘 밤 9시부터 ‘별똥별’ 비처럼~…유튜브서 4시간 특별 생중계",
-     "url": "https://www.hani.co.kr/arti/science/science_general/1291924.html",
-     "source": "한겨레"
+     "title": "오늘 밤 11시 별똥별 쏟아진다…올해 마지막 우주쇼 '쌍둥이자리 유성우'",
+     "url": "https://www.newsis.com/view/NISX20261214_0003908139",
+     "source": "뉴시스"
     }
    ]
   },
@@ -80,94 +165,9 @@
      "source": "JTBC"
     },
     {
-     "title": "경찰, ‘리트 만점자’ 이모씨 2023년 수능 시험지 확보",
-     "url": "https://www.chosun.com/national/incident/2026/12/14/YN2HPZQRSZA5RCWYKBDVO6JCNQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "포스코그룹",
-   "traffic": "500+",
-   "when": "12월 14일 14:30",
-   "news": [
-    {
-     "title": "포스코 회장 레이스 시동…장인화, '우대 없는' 연임 시험대",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01679366645678192",
-     "source": "마켓인"
-    },
-    {
-     "title": "포스코그룹, 지주사에 핵심 전략통 전진배치…장인화號 '트리플 코어' 힘 싣는다",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907648",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "후티",
-   "traffic": "200+",
-   "when": "12월 14일 14:30",
-   "news": [
-    {
-     "title": "[영상] 후티 \"리야드·제다 공격\"…사우디 \"후티 미사일·드론 요격\"",
-     "url": "https://www.yna.co.kr/view/AKR20261214087900704",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10000303_36925.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "농작물",
-   "traffic": "200+",
-   "when": "12월 14일 14:30",
-   "news": [
-    {
-     "title": "\"올겨울 기온 변동 커\"…제천시, 농작물 관리 주의 당부",
-     "url": "https://www.news1.kr/local/sejong-chungbuk/6385601",
-     "source": "뉴스1"
-    },
-    {
-     "title": "강한 엘니뇨에 과수 동해·과습 우려…경북농기원, “가온 (加溫) 1월 중순 이후로”",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/13/20261213500007",
-     "source": "서울신문"
-    }
-   ]
-  },
-  {
-   "kw": "한준호 임명",
-   "traffic": "2000+",
-   "when": "12월 14일 14:20",
-   "news": [
-    {
-     "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가",
-     "url": "https://www.khan.co.kr/article/202612141418001",
-     "source": "경향신문"
-    },
-    {
-     "title": "李대통령, 지지율 하락 속 '한준호 임명' 정면 돌파…野 \"민심과 전쟁 선포\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449490",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "사회복무요원",
-   "traffic": "100+",
-   "when": "12월 14일 14:20",
-   "news": [
-    {
-     "title": "인천 미추홀구, 모범사회복무요원 10명 표창…소양교육도 실시",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2030756",
-     "source": "매일일보"
-    },
-    {
-     "title": "미추홀구, 모범사회복무요원 표창 및 소양 교육 실시",
-     "url": "https://www.sejungfocus.com/news/articleView.html?idxno=24497",
-     "source": "세정포커스"
+     "title": "경찰, 숨진 ‘리트 만점자’ 2024학년도 수능 시험지 추가 확보",
+     "url": "https://www.donga.com/news/Society/article/all/20261214/135196781/1",
+     "source": "동아일보"
     }
    ]
   }
