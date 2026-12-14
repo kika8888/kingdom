@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-15 06:23",
+ "updated": "2026-12-15 07:23",
  "items": [
   {
-   "kw": "경제",
-   "traffic": "200+",
-   "when": "12월 15일 05:20",
+   "kw": "주식",
+   "traffic": "1000+",
+   "when": "12월 15일 06:20",
    "news": [
     {
-     "title": "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261215/135200616/1",
+     "title": "이 대통령 \"韓증시 여전히 저평가…지금이 가장 싸게 살 시점\"",
+     "url": "https://www.hankyung.com/article/202612147435i",
+     "source": "한국경제"
+    },
+    {
+     "title": "李 “지금 할 수 있는 것은 북핵-미사일 진전 막는 것”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261215/135200218/2",
      "source": "동아일보"
-    },
-    {
-     "title": "이 대통령 \"기술혁신으로 구조적 저성장 돌파\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215055349Rhk",
-     "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "배성재",
-   "traffic": "200+",
-   "when": "12월 15일 04:50",
+   "kw": "조희대",
+   "traffic": "2000+",
+   "when": "12월 15일 06:20",
    "news": [
     {
-     "title": "배성재·김다영 부부 득남…“육아휴직 없이 더 열심히 일할 것”",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738417",
-     "source": "KBS 뉴스"
+     "title": "헌재, 29일 첫 변론준비기일 지정… 曺 탄핵심판 尹 때보다 6일 늦어",
+     "url": "https://www.chosun.com/national/court_law/2026/12/15/JVEKAC7UDJFL5NEM2U5PLKBJNE/",
+     "source": "조선일보"
     },
     {
-     "title": "14살 연하 김다영과 결혼한 배성재, 아빠 됐다…“육아 휴직은 없다”",
-     "url": "https://www.kyeonggi.com/article/20261214580588",
-     "source": "경기일보"
+     "title": "첫 준비기일 지정…수명재판관에 보수·진보 1명씩",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892877",
+     "source": "SBS 뉴스"
     }
    ]
   },
   {
-   "kw": "군사작전",
+   "kw": "신민아",
+   "traffic": "2000+",
+   "when": "12월 15일 06:20",
+   "news": [
+    {
+     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "역시 신민아, 美 시상식 휘잡은 드레스룩의 정석 '고혹의 블랙 드레스+레드립'",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025233",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "부산일보",
    "traffic": "100+",
-   "when": "12월 15일 04:40",
+   "when": "12월 15일 06:20",
    "news": [
     {
-     "title": "트럼프 \"이란 군사작전 제한하는 국방수권법엔 거부권 행사\"",
-     "url": "https://www.yna.co.kr/view/AKR20261214116300009",
-     "source": "연합뉴스"
+     "title": "반짝이는 문장 속 인간의 마음을 담았다!",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026121416243308763",
+     "source": "부산일보"
     },
     {
-     "title": "트럼프, 이란 공격 재개 시사…\"공세로 모든 것 끝낼 수도\"",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907772",
+     "title": "2027년 영남일보 신춘문예 3천790편 응모 ‘역대 최다’",
+     "url": "https://www.yeongnam.com/web/view.php?key=20261213021306391",
+     "source": "영남일보"
+    }
+   ]
+  },
+  {
+   "kw": "암호화폐",
+   "traffic": "200+",
+   "when": "12월 15일 06:10",
+   "news": [
+    {
+     "title": "FBI, 사이버범죄 혐의 북한인 24명 공개수배",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612122312243982",
+     "source": "YTN"
+    },
+    {
+     "title": "\"美 FBI, 사이버범죄 혐의 北 국적자 24명 공개수배\"",
+     "url": "https://www.newsis.com/view/NISX20261212_0003906387",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "오현규",
-   "traffic": "100+",
-   "when": "12월 15일 04:00",
-   "news": [
-    {
-     "title": "[오피셜]베식타스 깜짝 '공식발표', '韓 국가대표 공격수' 오현규 날벼락, 선발 제외 시그널인가...'부상 이탈' 블라호비치 원정 명단 합류 확정",
-     "url": "https://www.sportschosun.com/football/2026-12-14/202612140100080360006150",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "'韓 축구 에이스' 오현규의 베식타시 '초비상'…레버쿠젠에 0-4 대패→블라호비치 이어 트로사르까지 부상 OUT",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%A6%E1%84%89%E1%85%B5%E1%86%A8%E1%84%90%E1%85%A1%E1%84%89%E1%85%B5-%E1%84%8E%E1%85%A9%E1%84%87%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC--%E1%84%85%E1%85%A6%E1%84%87%E1%85%A5%E1%84%8F%E1%85%AE%E1%84%8C%E1%85%A6%E1%86%AB%E1%84%8B%E1%85%A6-0-4-%E1%84%83%E1%85%A2%E1%84%91%E1%85%A2%E2%86%92%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%92%E1%85%A9%E1%84%87%E1%85%B5%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5-%E1%84%90%E1%85%B3%E1%84%85%E1%85%A9%E1%84%89%E1%85%A1%E1%84%85%E1%85%B3%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%87%E1%85%AE%E1%84%89%E1%85%A1%E1%86%BC-out/bltb3eb43c85e8e8591",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "가지안테프 대 베식타시",
-   "traffic": "1000+",
-   "when": "12월 15일 01:20",
-   "news": [
-    {
-     "title": "Italiano says Beşiktaş missing Trossard and ill Emirhan Topçu before Gaziantep FK",
-     "url": "https://m.dongqiudi.com/en/news/425232",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Licensable picture: Gaziantep FK v Besiktas - Turkish Super Lig",
-     "url": "https://www.reutersconnect.com/item/gaziantep-fk-v-besiktas-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOU4xUElG",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "여주시",
+   "kw": "택배",
    "traffic": "200+",
-   "when": "12월 15일 00:10",
+   "when": "12월 15일 06:10",
    "news": [
     {
-     "title": "여주시 흥천면 문장2리,",
-     "url": "https://hnrsm.com/news/view.php?no=183953",
-     "source": "하나로신문/일보"
+     "title": "한진·GS건설, 로봇으로 아파트 택배 문 앞까지 배송한다",
+     "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323985",
+     "source": "물류신문"
     },
     {
-     "title": "여주시 흥천면 문장2리, 진입도로 확포장공사 개통식 열려",
-     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2415162",
-     "source": "웹이코노미"
+     "title": "한진 조현민-GS건설 허윤홍 '현관 앞 배송 로봇' 맞손…휴머노이드 시연도 참관",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907259",
+     "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "12·3 내란",
+   "kw": "hull vs spurs",
    "traffic": "200+",
-   "when": "12월 14일 23:30",
+   "when": "12월 15일 06:10",
    "news": [
     {
-     "title": "\"너무 오래 걸렸다\" 여권 탄식‥국힘, 사과 없이 한 말은‥",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000480_37004.html",
+     "title": "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
+     "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
+     "source": "BBC"
+    },
+    {
+     "title": "Hull City v Tottenham: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "이자",
+   "traffic": "200+",
+   "when": "12월 15일 06:10",
+   "news": [
+    {
+     "title": "중기중앙회, 내년 중소·벤처기업 정책 방향 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261214033000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대규모 지역 벤처투자 늘리는데…“기술창업 위축에 투자 성과 제한적”",
+     "url": "https://www.etnews.com/20261214000317",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "lg 트윈스",
+   "traffic": "2000+",
+   "when": "12월 15일 06:10",
+   "news": [
+    {
+     "title": "프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10000346_36946.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "대법 “12·3 비상계엄은 내란” 741일만에 첫 확정 판결",
-     "url": "https://www.donga.com/news/Society/article/all/20261215/135200222/2",
-     "source": "동아일보"
+     "title": "꼴찌팀 미쳤다! 롯데와 깜짝 트레이드→4년 만에 FA 12억 투자…‘ERA 꼴찌 추락’ 무너진 불펜 재건할까",
+     "url": "https://www.mt.co.kr/sports/2026/12/15/202612141630778045O",
+     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "육군",
-   "traffic": "100+",
-   "when": "12월 14일 23:30",
-   "news": [
-    {
-     "title": "전남광주 육군 부대서 20대 부사관 숨져···경찰, 부내 내 가혹행위 여부 등 수사",
-     "url": "https://www.khan.co.kr/article/202612141631011",
-     "source": "경향신문"
-    },
-    {
-     "title": "전남광주 군부대서 20대 하사 숨져…경찰 수사",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738523",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "기예르모 에레디 아",
-   "traffic": "1000+",
-   "when": "12월 14일 23:10",
-   "news": [
-    {
-     "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
-     "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
-     "url": "https://www.fnnews.com/news/202612140954391863",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "kbs",
+   "kw": "오라클 주가",
    "traffic": "200+",
-   "when": "12월 14일 23:00",
+   "when": "12월 15일 06:00",
    "news": [
     {
-     "title": "Shin Dong-yup, Sung Si-kyung and Twice's Nayeon Host KBS Entertainment Awards",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/JPZOTMKG75AJRKRZDWEIXNDYCA/",
-     "source": "조선일보"
+     "title": "AI 투자 불안, 실적으로 잠재울까? 오라클·마이크론 관전 포인트와 서학개미의 선택 [이번주 미 증시는]",
+     "url": "https://www.mt.co.kr/video/channel/476400",
+     "source": "머니투데이"
     },
     {
-     "title": "From Insooni to RESCENE, 2026 KBS Entertainment Awards to Feature Cross-Generational Celebratory Performances",
-     "url": "https://www.mk.co.kr/en/broadcasting-service/12230770",
-     "source": "매일경제"
+     "title": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449535",
+     "source": "연합인포맥스"
     }
    ]
   }
