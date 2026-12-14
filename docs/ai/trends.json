@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-15 07:23",
+ "updated": "2026-12-15 08:23",
  "items": [
   {
-   "kw": "주식",
+   "kw": "강사",
    "traffic": "1000+",
-   "when": "12월 15일 06:20",
+   "when": "12월 15일 07:20",
    "news": [
     {
-     "title": "이 대통령 \"韓증시 여전히 저평가…지금이 가장 싸게 살 시점\"",
-     "url": "https://www.hankyung.com/article/202612147435i",
-     "source": "한국경제"
-    },
-    {
-     "title": "李 “지금 할 수 있는 것은 북핵-미사일 진전 막는 것”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261215/135200218/2",
+     "title": "50만 뷰 터진 ‘인형 미모’ 영어 강사, 성형 의혹에 직접 입 열었다",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135200558/1",
      "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "조희대",
-   "traffic": "2000+",
-   "when": "12월 15일 06:20",
-   "news": [
-    {
-     "title": "헌재, 29일 첫 변론준비기일 지정… 曺 탄핵심판 尹 때보다 6일 늦어",
-     "url": "https://www.chosun.com/national/court_law/2026/12/15/JVEKAC7UDJFL5NEM2U5PLKBJNE/",
-     "source": "조선일보"
     },
     {
-     "title": "첫 준비기일 지정…수명재판관에 보수·진보 1명씩",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892877",
-     "source": "SBS 뉴스"
+     "title": "\"AI인 줄 알았다? 그 정도 아닙니다\" 미모로 화제된 영어 강사, '성형 의혹' 직접 해명",
+     "url": "https://www.fnnews.com/news/202612150642585816",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "kw": "신민아",
-   "traffic": "2000+",
-   "when": "12월 15일 06:20",
+   "kw": "필라델피아 반도체 지수",
+   "traffic": "500+",
+   "when": "12월 15일 07:20",
    "news": [
     {
-     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "역시 신민아, 美 시상식 휘잡은 드레스룩의 정석 '고혹의 블랙 드레스+레드립'",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025233",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "부산일보",
-   "traffic": "100+",
-   "when": "12월 15일 06:20",
-   "news": [
-    {
-     "title": "반짝이는 문장 속 인간의 마음을 담았다!",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121416243308763",
-     "source": "부산일보"
-    },
-    {
-     "title": "2027년 영남일보 신춘문예 3천790편 응모 ‘역대 최다’",
-     "url": "https://www.yeongnam.com/web/view.php?key=20261213021306391",
-     "source": "영남일보"
-    }
-   ]
-  },
-  {
-   "kw": "암호화폐",
-   "traffic": "200+",
-   "when": "12월 15일 06:10",
-   "news": [
-    {
-     "title": "FBI, 사이버범죄 혐의 북한인 24명 공개수배",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612122312243982",
-     "source": "YTN"
-    },
-    {
-     "title": "\"美 FBI, 사이버범죄 혐의 北 국적자 24명 공개수배\"",
-     "url": "https://www.newsis.com/view/NISX20261212_0003906387",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "택배",
-   "traffic": "200+",
-   "when": "12월 15일 06:10",
-   "news": [
-    {
-     "title": "한진·GS건설, 로봇으로 아파트 택배 문 앞까지 배송한다",
-     "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323985",
-     "source": "물류신문"
-    },
-    {
-     "title": "한진 조현민-GS건설 허윤홍 '현관 앞 배송 로봇' 맞손…휴머노이드 시연도 참관",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907259",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "hull vs spurs",
-   "traffic": "200+",
-   "when": "12월 15일 06:10",
-   "news": [
-    {
-     "title": "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
-     "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
-     "source": "BBC"
-    },
-    {
-     "title": "Hull City v Tottenham: Premier League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "kw": "이자",
-   "traffic": "200+",
-   "when": "12월 15일 06:10",
-   "news": [
-    {
-     "title": "중기중앙회, 내년 중소·벤처기업 정책 방향 논의",
-     "url": "https://www.yna.co.kr/view/AKR20261214033000030",
+     "title": "'美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
+     "url": "https://www.yna.co.kr/view/AKR20261215012700009",
      "source": "연합뉴스"
     },
     {
-     "title": "대규모 지역 벤처투자 늘리는데…“기술창업 위축에 투자 성과 제한적”",
-     "url": "https://www.etnews.com/20261214000317",
-     "source": "전자신문"
+     "title": "엔비디아 19개월 만에 최저…오라클 실적이 AI주 살릴까",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01826966645678848",
+     "source": "마켓인"
     }
    ]
   },
   {
-   "kw": "lg 트윈스",
+   "kw": "s&p 500",
+   "traffic": "500+",
+   "when": "12월 15일 07:20",
+   "news": [
+    {
+     "title": "Dow drops nearly 500 points as tech and bank stocks flounder",
+     "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "New York Stock Exchange Indices Fall Over 1% on AI Investment and High Interest Rate Concerns",
+     "url": "https://www.chosun.com/english/market-money-en/2026/12/15/34ESCELWXJCYRBBBNVHM4HKDDU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "대동",
+   "traffic": "100+",
+   "when": "12월 15일 07:20",
+   "news": [
+    {
+     "title": "국내 최대 농기계 업체 대동, 경영권 매각 추진",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6386620",
+     "source": "뉴스1"
+    },
+    {
+     "title": "몸값 5000억 거론되는 대동…LS엠트론·PEF 등 물망 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224513109706&redirect=Dlog",
+     "source": "Naver Blog"
+    }
+   ]
+  },
+  {
+   "kw": "서은수",
    "traffic": "2000+",
-   "when": "12월 15일 06:10",
+   "when": "12월 15일 07:10",
    "news": [
     {
-     "title": "프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10000346_36946.html",
-     "source": "MBC 뉴스"
+     "title": "서은수, 김우빈과 제대로 맞붙었다…'기프트'",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907408",
+     "source": "뉴시스"
     },
     {
-     "title": "꼴찌팀 미쳤다! 롯데와 깜짝 트레이드→4년 만에 FA 12억 투자…‘ERA 꼴찌 추락’ 무너진 불펜 재건할까",
-     "url": "https://www.mt.co.kr/sports/2026/12/15/202612141630778045O",
+     "title": "'기프트' 김우빈, 차빈에게 새 가능성 열어줬다...자체 최고 시청률 7.0% [종합]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121408347224789",
      "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "오라클 주가",
-   "traffic": "200+",
-   "when": "12월 15일 06:00",
+   "kw": "사랑이 온다",
+   "traffic": "500+",
+   "when": "12월 15일 07:00",
    "news": [
     {
-     "title": "AI 투자 불안, 실적으로 잠재울까? 오라클·마이크론 관전 포인트와 서학개미의 선택 [이번주 미 증시는]",
-     "url": "https://www.mt.co.kr/video/channel/476400",
-     "source": "머니투데이"
+     "title": "‘사랑이 온다’ 안희연, 아들 뺏긴 이유 ‘건물’이었나… “내 남편에 꼬리치지마” 협박까지",
+     "url": "https://sports.khan.co.kr/article/202612132203003",
+     "source": "스포츠경향"
     },
     {
-     "title": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449535",
-     "source": "연합인포맥스"
+     "title": "‘사랑이 온다’ 한결, 친부모 떠나 엄마 한규림 품으로 복귀",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780559",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "삼전 닉스",
+   "traffic": "2000+",
+   "when": "12월 15일 06:50",
+   "news": [
+    {
+     "title": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더]",
+     "url": "https://www.ekn.kr/web/view.php?key=20261214020482956",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나",
+     "url": "https://www.dailian.co.kr/news/view/1727149/%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4-%EB%82%B4%EB%85%84-%EB%AC%BC%EB%9F%89-%EC%99%84%ED%8C%90%EC%9D%B4%EB%9D%BC%EB%8D%94%EB%8B%88AI-2026",
+     "source": "데일리안"
+    }
+   ]
+  },
+  {
+   "kw": "수비수",
+   "traffic": "200+",
+   "when": "12월 15일 06:50",
+   "news": [
+    {
+     "title": "[공식발표] '승격 완료' 대구FC, 홍재석 완전 영입...2029시즌까지 동행한다 \"K리그1 우승 도전에 기여할 것\"",
+     "url": "https://www.chosun.com/sports/football/2026/12/14/MUZWMOLEMZRTSZBVHBRTCZJZMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "대구FC, 수비수 홍재석 임대→완전 영입",
+     "url": "https://www.imaeil.com/page/view/2026121414055136573",
+     "source": "매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "감기",
+   "traffic": "100+",
+   "when": "12월 15일 06:50",
+   "news": [
+    {
+     "title": "면역 약한 어르신만 맞으면 된다? 건강한 사람도 독감 접종해야 하는 이유",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612140641564130",
+     "source": "YTN"
+    },
+    {
+     "title": "질병청 \"독감 유행 아직 정점 안 와…지금이라도 백신 맞아야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214085900530",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "klasemen persib bandung vs pss sleman",
+   "traffic": "500+",
+   "when": "12월 15일 06:50",
+   "news": [
+    {
+     "title": "Jadwal Ekstrem Desember, Persib Bandung Rotasi Pemain Jaga Kebugaran",
+     "url": "https://news.republika.co.id/berita/tq20do2730000/jadwal-ekstrem-desember-persib-bandung-rotasi-pemain-jaga-kebugaran",
+     "source": "republika.co.id"
+    },
+    {
+     "title": "Klasemen Super League Hari Ini: Kalahkan PSS Sleman, Persib Bandung Tempel Persita Tangerang - GenPI.co",
+     "url": "https://www.genpi.co/sport/295450/klasemen-super-league-hari-ini-kalahkan-pss-sleman-persib-bandung-tempel-persita-tangerang",
+     "source": "GenPI.co"
     }
    ]
   }
