@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-14 17:23",
+ "updated": "2026-12-14 18:23",
  "items": [
   {
-   "kw": "바이올린",
+   "kw": "조명우",
+   "traffic": "1000+",
+   "when": "12월 14일 17:10",
+   "news": [
+    {
+     "title": "시즌 3승 조명우 ‘3쿠션월드컵 시즌 챔피언’ 2연패…2위 멕스 44점차 여유있게 제쳐",
+     "url": "https://mkbn.mk.co.kr/news/sports/12233524",
+     "source": "mkbn.mk.co.kr"
+    },
+    {
+     "title": "'부활' 블롬달, 3년 7개월 만에 후르가다 당구월드컵 결승…쩐뀌엣찌엔도 1년 7개월 만에 복귀",
+     "url": "https://www.thebilliards.kr/news/articleView.html?idxno=32762",
+     "source": "빌리어즈"
+    }
+   ]
+  },
+  {
+   "kw": "래미안원베일리",
+   "traffic": "200+",
+   "when": "12월 14일 17:10",
+   "news": [
+    {
+     "title": "‘세금폭탄’에 강남 대장주 약세… 원베일리 20억 하락",
+     "url": "https://www.munhwa.com/article/11638505",
+     "source": "문화일보"
+    },
+    {
+     "title": "원베일리 재건축 신의 조언 “이런 빌라, 주식·코인보다 낫다”",
+     "url": "https://www.joongang.co.kr/article/25486024",
+     "source": "중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "문형배",
    "traffic": "100+",
+   "when": "12월 14일 17:10",
+   "news": [
+    {
+     "title": "문형배 \"내가 설득해 尹 파면 8대0\"... 文에 헌재 중립성 훼손 발언 논란",
+     "url": "https://www.chosun.com/national/court_law/2026/12/14/PUADTPWALVF3PDBIC2QC6VRSVU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
+     "url": "https://www.hankyung.com/article/202612149114H",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "mbc 가요대제전",
+   "traffic": "200+",
+   "when": "12월 14일 16:50",
+   "news": [
+    {
+     "title": "MBC 가요대제전, 37팀 출연…민호·카리나·도훈 MC",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907896",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[NOTICE] LNGSHOT 261218 KBS 가요대축제 글로벌 페스",
+     "url": "https://weverse.io/lngshot/notice/41812?hl=ko",
+     "source": "Weverse"
+    }
+   ]
+  },
+  {
+   "kw": "녹십자",
+   "traffic": "100+",
+   "when": "12월 14일 16:50",
+   "news": [
+    {
+     "title": "\"XX새끼! X새끼!\"...녹십자MS 대표, 직원에 욕설·폭언 논란",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612141523193289",
+     "source": "YTN"
+    },
+    {
+     "title": "GC녹십자엠에스 대표 폭언 의혹…그룹 \"사실관계 확인 후 조치\"",
+     "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121415565860963",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "우지원",
+   "traffic": "2000+",
+   "when": "12월 14일 16:30",
+   "news": [
+    {
+     "title": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+     "url": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907818",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "서울특별시",
+   "traffic": "200+",
+   "when": "12월 14일 16:30",
+   "news": [
+    {
+     "title": "연도별 시유지 현황 [2025년]",
+     "url": "https://news.seoul.go.kr/gov/archives/582492",
+     "source": "분야별 정보"
+    },
+    {
+     "title": "물재생센터 채수확대지점 수질검사 결과(2026년11월)",
+     "url": "https://news.seoul.go.kr/env/archives/571815",
+     "source": "분야별 정보"
+    }
+   ]
+  },
+  {
+   "kw": "바이올린",
+   "traffic": "200+",
    "when": "12월 14일 16:20",
    "news": [
     {
@@ -24,20 +143,20 @@
    "when": "12월 14일 16:00",
    "news": [
     {
-     "title": "강유정 청문보고서 여당 주도로 채택…국힘 반발해 퇴장",
-     "url": "https://news.jtbc.co.kr/article/NB12332833",
-     "source": "JTBC"
+     "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612136642i",
+     "source": "한국경제"
     },
     {
-     "title": "[속보] 서울중앙지법 부장판사회의, 의결 정족수 미달로 폐회",
-     "url": "https://www.hankyung.com/article/2026121484167",
-     "source": "한국경제"
+     "title": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "성심당",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 14일 15:50",
    "news": [
     {
@@ -46,128 +165,9 @@
      "source": "뉴데일리 충청세종"
     },
     {
-     "title": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450",
-     "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "무명전설",
-   "traffic": "100+",
-   "when": "12월 14일 15:50",
-   "news": [
-    {
-     "title": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
-     "url": "https://www.ytn.co.kr/_ln/0117_202612141000540302",
-     "source": "YTN"
-    },
-    {
-     "title": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
-     "url": "https://www.yna.co.kr/view/AKR20261214033400005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "배치표",
-   "traffic": "500+",
-   "when": "12월 14일 15:50",
-   "news": [
-    {
-     "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737057",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "정시, '상아탑'을 향한 또 하나의 도전",
-     "url": "https://www.yna.co.kr/view/PYH20261213070000013",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "조영수",
-   "traffic": "500+",
-   "when": "12월 14일 15:30",
-   "news": [
-    {
-     "title": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[Y현장] \"올하트 쉽게 못 받는다\"…문턱 높인 '미스터트롯4'의 자신감",
-     "url": "https://www.ytn.co.kr/_ln/0117_202612141253413217",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "석유",
-   "traffic": "200+",
-   "when": "12월 14일 15:30",
-   "news": [
-    {
-     "title": "석유 최고가격 ℓ당 60원 인하…주유소 판매가격 신속 반영 점검",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977924",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "직영주유소 콕 집어 “인하분 신속 반영” 강조한 정부…“재고는 어쩌나” 정유사 고민",
-     "url": "https://www.khan.co.kr/article/202612141537001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "현대엘리베이터",
-   "traffic": "200+",
-   "when": "12월 14일 15:00",
-   "news": [
-    {
-     "title": "현대엘리베이터, 2026 임팩트 실천공동체(CoP) 성과 공개",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376021",
-     "source": "전기신문"
-    },
-    {
-     "title": "손글씨 검사기록 AI로 분석…현대엘리베이터, AI 혁신 성과공유회 개최",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01669526645678192",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "유성우",
-   "traffic": "200+",
-   "when": "12월 14일 14:50",
-   "news": [
-    {
-     "title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
-     "url": "https://www.khan.co.kr/article/202612141255001",
-     "source": "경향신문"
-    },
-    {
-     "title": "오늘 밤 11시 별똥별 쏟아진다…올해 마지막 우주쇼 '쌍둥이자리 유성우'",
-     "url": "https://www.newsis.com/view/NISX20261214_0003908139",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "이진우",
-   "traffic": "10000+",
-   "when": "12월 14일 14:30",
-   "news": [
-    {
-     "title": "경찰, 리트 만점자 고려대 입학 수능시험지 확보…\"실물 남아있었다\"",
-     "url": "https://news.jtbc.co.kr/article/NB12332870",
-     "source": "JTBC"
-    },
-    {
-     "title": "경찰, 숨진 ‘리트 만점자’ 2024학년도 수능 시험지 추가 확보",
-     "url": "https://www.donga.com/news/Society/article/all/20261214/135196781/1",
-     "source": "동아일보"
+     "title": "[포토] 횡성 김도형내과의원, 희망2027 캠페인에 성금 500만원 '기탁'",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780790",
+     "source": "국제뉴스"
     }
    ]
   }
