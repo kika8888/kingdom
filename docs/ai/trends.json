@@ -1,26 +1,145 @@
 {
- "updated": "2026-12-14 15:23",
+ "updated": "2026-12-14 16:23",
  "items": [
   {
-   "kw": "한준호 임명",
-   "traffic": "200+",
-   "when": "12월 14일 14:20",
+   "kw": "현대엘리베이터",
+   "traffic": "100+",
+   "when": "12월 14일 15:00",
    "news": [
     {
-     "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu",
-     "source": "연합뉴스TV"
+     "title": "현대엘리베이터, 2026 임팩트 실천공동체(CoP) 성과 공개",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376021",
+     "source": "전기신문"
     },
+    {
+     "title": "손글씨 검사기록 AI로 분석…현대엘리베이터, AI 혁신 성과공유회 개최",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01669526645678192",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "유성우",
+   "traffic": "200+",
+   "when": "12월 14일 14:50",
+   "news": [
+    {
+     "title": "오늘밤 9시부터 별똥별 비처럼 쏟아진다...시간당 최대 150개 예상",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612141051541782_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "오늘 밤 별똥별 쏟아진다...밤 11시 쌍둥이자리 유성우 절정",
+     "url": "https://www.chosun.com/economy/science/2026/12/14/5SLXK24BUVENROCQK3HG75VFXE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "이진우",
+   "traffic": "10000+",
+   "when": "12월 14일 14:30",
+   "news": [
+    {
+     "title": "경찰, 리트 만점자 고려대 입학 수능시험지 확보…\"실물 남아있었다\"",
+     "url": "https://news.jtbc.co.kr/article/NB12332870",
+     "source": "JTBC"
+    },
+    {
+     "title": "경찰, ‘리트 만점자’ 이모씨 2023년 수능 시험지 확보",
+     "url": "https://www.chosun.com/national/incident/2026/12/14/YN2HPZQRSZA5RCWYKBDVO6JCNQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "포스코그룹",
+   "traffic": "500+",
+   "when": "12월 14일 14:30",
+   "news": [
+    {
+     "title": "포스코 회장 레이스 시동…장인화, '우대 없는' 연임 시험대",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01679366645678192",
+     "source": "마켓인"
+    },
+    {
+     "title": "포스코그룹, 지주사에 핵심 전략통 전진배치…장인화號 '트리플 코어' 힘 싣는다",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907648",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "후티",
+   "traffic": "200+",
+   "when": "12월 14일 14:30",
+   "news": [
+    {
+     "title": "[영상] 후티 \"리야드·제다 공격\"…사우디 \"후티 미사일·드론 요격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214087900704",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10000303_36925.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "농작물",
+   "traffic": "200+",
+   "when": "12월 14일 14:30",
+   "news": [
+    {
+     "title": "\"올겨울 기온 변동 커\"…제천시, 농작물 관리 주의 당부",
+     "url": "https://www.news1.kr/local/sejong-chungbuk/6385601",
+     "source": "뉴스1"
+    },
+    {
+     "title": "강한 엘니뇨에 과수 동해·과습 우려…경북농기원, “가온 (加溫) 1월 중순 이후로”",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/13/20261213500007",
+     "source": "서울신문"
+    }
+   ]
+  },
+  {
+   "kw": "한준호 임명",
+   "traffic": "2000+",
+   "when": "12월 14일 14:20",
+   "news": [
     {
      "title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일",
      "url": "https://news.jtbc.co.kr/article/NB12332877",
      "source": "JTBC"
+    },
+    {
+     "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "사회복무요원",
+   "traffic": "100+",
+   "when": "12월 14일 14:20",
+   "news": [
+    {
+     "title": "구미시, 사회복무요원 복무관리 빈틈없게…담당자 전문교육 실시",
+     "url": "https://www.timenews.co.kr/article/1790009",
+     "source": "타임뉴스"
+    },
+    {
+     "title": "구미시, 사회복무요원 관리 혼선·갈등 막는다",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094061",
+     "source": "경북일보"
     }
    ]
   },
   {
    "kw": "신민아",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 14일 14:10",
    "news": [
     {
@@ -37,7 +156,7 @@
   },
   {
    "kw": "instagram",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 14일 14:00",
    "news": [
     {
@@ -46,128 +165,9 @@
      "source": "Reuters"
     },
     {
-     "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down",
-     "url": "https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026",
-     "source": "Mashable"
-    }
-   ]
-  },
-  {
-   "kw": "인스타그램",
-   "traffic": "10000+",
-   "when": "12월 14일 13:50",
-   "news": [
-    {
-     "title": "[속보] 인스타그램·페이스북 등 오류 발생…이용자 접속 불편 호소",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121414185704258",
-     "source": "부산일보"
-    },
-    {
-     "title": "[속보] 인스타그램·페이스북 등 메타 접속 장애·오류",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781267",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대관령",
-   "traffic": "100+",
-   "when": "12월 14일 13:50",
-   "news": [
-    {
-     "title": "강원 산간 또다시 함박눈...겨울 관광지는 활기",
-     "url": "https://www.ytn.co.kr/_ln/0115_202612141440226985",
-     "source": "YTN"
-    },
-    {
-     "title": "[날씨] 남부 비, 강원 산지 폭설…주 중반 전국 비 소식",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214144816R0U",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "사기",
-   "traffic": "2000+",
-   "when": "12월 14일 13:30",
-   "news": [
-    {
-     "title": "\"전기차 소화포 납품해주세요\"…포항시 공무원 사칭 사기 기승",
-     "url": "https://www.yna.co.kr/view/AKR20261214070800053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "포항시 '공무원 사칭 사기 기승'…업체 납품 유도",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907898",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "한수아",
-   "traffic": "200+",
-   "when": "12월 14일 13:30",
-   "news": [
-    {
-     "title": "“카리나 그만 팔아” 악플 세례에…한수아, 사진 삭제·댓글창 폐쇄",
-     "url": "https://www.mk.co.kr/news/hot-issues/12233611",
-     "source": "매일경제"
-    },
-    {
-     "title": "한수아 생일 사진 삭제…카리나 친분 비난 댓글 여파",
-     "url": "https://www.jejutwn.com/news/article.html?no=465549",
-     "source": "제주교통복지신문"
-    }
-   ]
-  },
-  {
-   "kw": "이다해",
-   "traffic": "5000+",
-   "when": "12월 14일 13:20",
-   "news": [
-    {
-     "title": "'세븐♥' 이다해, 출산 12일 만에 신생아 두 명 엄마 됐다..\"생후 42년\"[핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/12/GQ3WEYJXMEYDMNBWMMZDCYLCMQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "이다해, 세븐과 얻은 첫 딸 공개…태명 그대로 이름도 ’해븐’",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214144509egQ",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "정윤희",
-   "traffic": "1000+",
-   "when": "12월 14일 13:10",
-   "news": [
-    {
-     "title": "‘단군이래 최고 미녀’ 찬사, 산업화 시대 스타의 상징… 절정기에 돌연 떠나 ‘애틋’[장재선의 한국문화 ‘논란의 초상들’]",
-     "url": "https://www.munhwa.com/article/11638422",
-     "source": "문화일보"
-    },
-    {
-     "title": "'한국 최고 미인 배우', 일산 땅 뺏기고 압구정현대까지 잃은 이유",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/13/2026121300399.html",
-     "source": "땅집고"
-    }
-   ]
-  },
-  {
-   "kw": "어뢰발사관",
-   "traffic": "5000+",
-   "when": "12월 14일 13:00",
-   "news": [
-    {
-     "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사",
-     "url": "https://www.hankyung.com/article/202612148197i",
-     "source": "한국경제"
-    },
-    {
-     "title": "어뢰발사관 대만 밀반출 의혹…‘실물 미수출’ 감형 근거 흔들리나",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300562",
-     "source": "톱스타뉴스"
+     "title": "Meta says some users 'having trouble' accessing platforms including Instagram, Facebook and WhatsApp",
+     "url": "https://www.bbc.com/news/live/crq8lekel478t",
+     "source": "BBC"
     }
    ]
   }
