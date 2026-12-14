@@ -1,15 +1,49 @@
 {
- "updated": "2026-12-15 00:23",
+ "updated": "2026-12-15 01:23",
  "items": [
+  {
+   "kw": "여주시",
+   "traffic": "100+",
+   "when": "12월 15일 00:10",
+   "news": [
+    {
+     "title": "여주시 흥천면 문장2리,",
+     "url": "https://hnrsm.com/news/view.php?no=183953",
+     "source": "하나로신문/일보"
+    },
+    {
+     "title": "여주시 흥천면 문장2리, 진입도로 확포장공사 개통식 열려",
+     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2415162",
+     "source": "웹이코노미"
+    }
+   ]
+  },
+  {
+   "kw": "12·3 내란",
+   "traffic": "200+",
+   "when": "12월 14일 23:30",
+   "news": [
+    {
+     "title": "\"너무 오래 걸렸다\" 여권 탄식‥국힘, 사과 없이 한 말은‥",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000480_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[사설]대법, 이상민 징역 9년… ‘12·3’ 2년 만의 첫 ‘내란죄’ 확정 판결",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261214/135200032/2",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "기예르모 에레디 아",
    "traffic": "1000+",
    "when": "12월 14일 23:10",
    "news": [
     {
-     "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
-     "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
-     "source": "스포츠동아"
+     "title": "SSG와 4년 동행 마친 에레디아 \"함께한 모든 시간에 감사\"",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907152",
+     "source": "뉴시스"
     },
     {
      "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
@@ -36,19 +70,19 @@
    ]
   },
   {
-   "kw": "벌금",
-   "traffic": "200+",
-   "when": "12월 14일 22:30",
+   "kw": "알렉시스 디아즈",
+   "traffic": "100+",
+   "when": "12월 14일 22:40",
    "news": [
     {
-     "title": "여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원",
-     "url": "https://www.kyeonggi.com/article/20261212580024",
-     "source": "경기일보"
+     "title": "‘통산 75SV’ 올스타 출신 알렉시스 디아즈, 보스턴과 마이너 계약",
+     "url": "https://www.mk.co.kr/news/sports/12233255",
+     "source": "매일경제"
     },
     {
-     "title": "“여군이 군대의 묘미”…여군 상관 모욕 20대 무죄→유죄",
-     "url": "https://www.dt.co.kr/article/12100225",
-     "source": "www.dt.co.kr"
+     "title": "'ML 올스타' 선정됐던 다저스 911억 마무리 동생 대굴욕…콜업도 안 되더니, 급기야 마이너 계약이라니",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025124",
+     "source": "SPOTV NEWS"
     }
    ]
   },
@@ -75,31 +109,48 @@
    "when": "12월 14일 22:20",
    "news": [
     {
-     "title": "우리들의 발라드 2 : 허채민, 할머니의 한결같은 사랑에 보답하는 마음 담아 보내는",
-     "url": "https://programs.sbs.co.kr/enter/theballad2/clip/89099/OC485059859",
+     "title": "우리들의 발라드 2 : 김소연, 투명한 목소리로 듣는 이의 마음 울리는",
+     "url": "https://programs.sbs.co.kr/enter/theballad2/clip/89099/OC485060504",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "'우리들의 발라드2', 드디어 최종 우승자 탄생",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121420007292623",
-     "source": "머니투데이"
+     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ('우발라2')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GI3GIZRSGUZTGNDGGMZDAOBQGM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "경상북도교육청",
+   "traffic": "100+",
+   "when": "12월 14일 22:10",
+   "news": [
+    {
+     "title": "옹진군의회, 청렴·폭력 예방교육으로 의정 책임성 강화",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725485",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "영양군 폭력예방 교육서 고위직 역할 강조…상호 존중 조직문화 조성",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781275",
+     "source": "국제뉴스"
     }
    ]
   },
   {
    "kw": "군대",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 14일 22:00",
    "news": [
     {
-     "title": "[횡성뉴스] (기자수첩)장병들의‘군대 이야기’가 횡성관광 500만 시대를 연다",
-     "url": "http://www.hsgnews.net/default/index_view_page.php?part_idx=4670&idx=35716",
-     "source": "횡성신문"
+     "title": "여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원",
+     "url": "https://www.kyeonggi.com/article/20261212580024",
+     "source": "경기일보"
     },
     {
-     "title": "“충성! ‘홍보대사’를 명받았습니다, 이에 신고합니다”",
-     "url": "http://www.hsgnews.net/default/index_view_page.php?part_idx=700&idx=35730",
-     "source": "횡성신문"
+     "title": "“여군이 군대의 묘미”…여군 상관 모욕 20대 무죄→유죄",
+     "url": "https://www.dt.co.kr/article/12100225",
+     "source": "www.dt.co.kr"
     }
    ]
   },
@@ -109,65 +160,14 @@
    "when": "12월 14일 21:50",
    "news": [
     {
-     "title": "해남 배추에 나주 쌀까지···‘중국산 둔갑’ 허위영상에 지역 혐오 확산",
-     "url": "https://www.khan.co.kr/article/202612141457001",
-     "source": "경향신문"
+     "title": "엔비디아 中 핵심 협력사, 반도체 구매 보증 절반 축소 추진",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026121418551143419a1f309431_1",
+     "source": "글로벌이코노믹"
     },
     {
-     "title": "해남군 “AI 가짜 영상에 농가 피해 안 된다”… 절임배추 허위영상 강력 대응",
-     "url": "https://sports.donga.com/region/article/all/20261213/135188608/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "내포신도시",
-   "traffic": "200+",
-   "when": "12월 14일 21:50",
-   "news": [
-    {
-     "title": "예산군, 내포 하수처리시설 증설 시운전…계획인구 10만명 대비",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780900",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "예산 내포신도시 하수처리 능력 2배 확대…하루 4만4000톤 처리 체계 구축",
-     "url": "https://www.joongdo.co.kr/web/view.php?key=20261214010004445",
-     "source": "중도일보"
-    }
-   ]
-  },
-  {
-   "kw": "ai 버블",
-   "traffic": "100+",
-   "when": "12월 14일 21:50",
-   "news": [
-    {
-     "title": "AI 인프라 투자 9조달러… \"빚으로 지은 데이터센터 위험\"",
-     "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[글로벌 특징주] AI 거품 붕괴부터 대만해협 전운까지… 2027년 세계 경제 흔들 '8대 뇌관'",
-     "url": "https://www.newspim.com/news/view/20261214001369",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "현금",
-   "traffic": "5000+",
-   "when": "12월 14일 21:20",
-   "news": [
-    {
-     "title": "하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977928",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "하숙비·놀이방 이용료도 10만 원 이상이면 현금영수증 의무 발급",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10000453_36932.html",
-     "source": "MBC 뉴스"
+     "title": "충남도 연말 정기인사 촉각…하마평 무성",
+     "url": "https://www.ccnnews.co.kr/news/articleView.html?idxno=419466",
+     "source": "충청뉴스"
     }
    ]
   }
