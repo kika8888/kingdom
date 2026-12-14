@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-14 14:23",
+ "updated": "2026-12-14 15:23",
  "items": [
   {
-   "kw": "이다해",
+   "kw": "한준호 임명",
+   "traffic": "200+",
+   "when": "12월 14일 14:20",
+   "news": [
+    {
+     "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일",
+     "url": "https://news.jtbc.co.kr/article/NB12332877",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "신민아",
+   "traffic": "500+",
+   "when": "12월 14일 14:10",
+   "news": [
+    {
+     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
+     "url": "https://www.yna.co.kr/view/AKR20261214090900075",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "instagram",
+   "traffic": "1000+",
+   "when": "12월 14일 14:00",
+   "news": [
+    {
+     "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+     "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down",
+     "url": "https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026",
+     "source": "Mashable"
+    }
+   ]
+  },
+  {
+   "kw": "인스타그램",
+   "traffic": "10000+",
+   "when": "12월 14일 13:50",
+   "news": [
+    {
+     "title": "[속보] 인스타그램·페이스북 등 오류 발생…이용자 접속 불편 호소",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026121414185704258",
+     "source": "부산일보"
+    },
+    {
+     "title": "[속보] 인스타그램·페이스북 등 메타 접속 장애·오류",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781267",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "대관령",
+   "traffic": "100+",
+   "when": "12월 14일 13:50",
+   "news": [
+    {
+     "title": "강원 산간 또다시 함박눈...겨울 관광지는 활기",
+     "url": "https://www.ytn.co.kr/_ln/0115_202612141440226985",
+     "source": "YTN"
+    },
+    {
+     "title": "[날씨] 남부 비, 강원 산지 폭설…주 중반 전국 비 소식",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214144816R0U",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "사기",
    "traffic": "2000+",
+   "when": "12월 14일 13:30",
+   "news": [
+    {
+     "title": "\"전기차 소화포 납품해주세요\"…포항시 공무원 사칭 사기 기승",
+     "url": "https://www.yna.co.kr/view/AKR20261214070800053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "포항시 '공무원 사칭 사기 기승'…업체 납품 유도",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907898",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "한수아",
+   "traffic": "200+",
+   "when": "12월 14일 13:30",
+   "news": [
+    {
+     "title": "“카리나 그만 팔아” 악플 세례에…한수아, 사진 삭제·댓글창 폐쇄",
+     "url": "https://www.mk.co.kr/news/hot-issues/12233611",
+     "source": "매일경제"
+    },
+    {
+     "title": "한수아 생일 사진 삭제…카리나 친분 비난 댓글 여파",
+     "url": "https://www.jejutwn.com/news/article.html?no=465549",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "이다해",
+   "traffic": "5000+",
    "when": "12월 14일 13:20",
    "news": [
     {
@@ -12,15 +131,32 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "이다해, 딸 이름 짓는데 세븐의 확고한 의지 있었다",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261214/135195869/1",
-     "source": "동아일보"
+     "title": "이다해, 세븐과 얻은 첫 딸 공개…태명 그대로 이름도 ’해븐’",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214144509egQ",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "정윤희",
+   "traffic": "1000+",
+   "when": "12월 14일 13:10",
+   "news": [
+    {
+     "title": "‘단군이래 최고 미녀’ 찬사, 산업화 시대 스타의 상징… 절정기에 돌연 떠나 ‘애틋’[장재선의 한국문화 ‘논란의 초상들’]",
+     "url": "https://www.munhwa.com/article/11638422",
+     "source": "문화일보"
+    },
+    {
+     "title": "'한국 최고 미인 배우', 일산 땅 뺏기고 압구정현대까지 잃은 이유",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/13/2026121300399.html",
+     "source": "땅집고"
     }
    ]
   },
   {
    "kw": "어뢰발사관",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 14일 13:00",
    "news": [
     {
@@ -29,145 +165,9 @@
      "source": "한국경제"
     },
     {
-     "title": "잠항 중 어뢰관으로 로봇 띄운 美 잠수함, 수중전 판 바꾼다",
-     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3425",
-     "source": "데일리방산"
-    }
-   ]
-  },
-  {
-   "kw": "연금 개혁",
-   "traffic": "200+",
-   "when": "12월 14일 13:00",
-   "news": [
-    {
-     "title": "국민연금 203만원 내고 5400만원 받았다…초창기 가입자 대박",
-     "url": "https://www.donga.com/news/Economy/article/all/20261214/135194672/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'내 월급 40% 떼간다'…국민연금 기금 소진 뒤 닥칠 '현실'",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01918806645678520",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "커피",
-   "traffic": "1000+",
-   "when": "12월 14일 12:30",
-   "news": [
-    {
-     "title": "스타벅스, '마이 스타 커피' 주인공 100명 찾는다…고객 사연 공모",
-     "url": "https://www.etnews.com/20261214000077",
-     "source": "전자신문"
-    },
-    {
-     "title": "스타벅스, 고객 사연 100개 선정해 커피차 보낸다…사연당 최대 1000잔",
-     "url": "https://zdnet.co.kr/view/?no=20261214094905",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "12 월 14 일",
-   "traffic": "500+",
-   "when": "12월 14일 12:30",
-   "news": [
-    {
-     "title": "12월 13일 캐시워크 돈버는퀴즈 정답 공개",
-     "url": "https://www.wikitree.co.kr/articles/1182812",
-     "source": "위키트리"
-    },
-    {
-     "title": "AGE20S 물광팩트…캐시워크 돈버는퀴즈 정답 공개",
-     "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113999",
-     "source": "게임톡"
-    }
-   ]
-  },
-  {
-   "kw": "셀트리온",
-   "traffic": "500+",
-   "when": "12월 14일 12:30",
-   "news": [
-    {
-     "title": "셀트리온 ‘허쥬마’ SC제형 유럽 승인 권고 획득",
-     "url": "https://pharm.edaily.co.kr/News/Read?newsId=01564566645678520",
-     "source": "팜이데일리"
-    },
-    {
-     "title": "투약시간 90→5분 … 셀트리온, 4.6조 유방암 치료제 시장 공략 확대",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450144.html",
-     "source": "뉴데일리 경제"
-    }
-   ]
-  },
-  {
-   "kw": "뉴스1",
-   "traffic": "200+",
-   "when": "12월 14일 12:30",
-   "news": [
-    {
-     "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "AI 비서 각축장 된 한국…업계 합의는 '숙제'",
-     "url": "https://zdnet.co.kr/view/?no=20261214110321",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "나솔사계",
-   "traffic": "1000+",
-   "when": "12월 14일 12:20",
-   "news": [
-    {
-     "title": "20기 영철→30기 상철까지…'나솔사계' 출격",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02056566645677864&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "‘뽀뽀남’ 20기 영호, 살 빠진 모습으로 돌아왔다 (나솔사계)",
-     "url": "https://sports.donga.com/ent/article/all/20261212/135188370/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "서울주택도시개발공사",
-   "traffic": "200+",
-   "when": "12월 14일 12:20",
-   "news": [
-    {
-     "title": "SH 공공관리 첫 성과…쌍문동 모아타운 2-5구역 조합 출범",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376015",
-     "source": "전기신문"
-    },
-    {
-     "title": "SH 공공관리 첫 결실…쌍문동 모아타운 조합설립 눈앞",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907737",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "방탄소년단",
-   "traffic": "100+",
-   "when": "12월 14일 12:20",
-   "news": [
-    {
-     "title": "BTS, 日 국립경기장 사상 첫 7회 콘서트…10년 만 삿포로 공연도",
-     "url": "https://www.yna.co.kr/view/AKR20261214015000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방탄소년단, 도쿄서 월드투어 피날레",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121408037268390",
-     "source": "머니투데이"
+     "title": "어뢰발사관 대만 밀반출 의혹…‘실물 미수출’ 감형 근거 흔들리나",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300562",
+     "source": "톱스타뉴스"
     }
    ]
   }
