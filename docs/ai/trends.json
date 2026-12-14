@@ -1,9 +1,134 @@
 {
- "updated": "2026-12-14 09:23",
+ "updated": "2026-12-14 10:23",
  "items": [
   {
-   "kw": "전원주",
+   "kw": "해군사관학교",
+   "traffic": "200+",
+   "when": "12월 14일 09:20",
+   "news": [
+    {
+     "title": "해군사관학교는 제35회 베트남 학생 정보 올림피아드에서 6개 부문 상을 수상했습니다.",
+     "url": "https://www.vietnam.vn/ko/hoc-vien-hai-quan-dat-6-giai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "박닌특수고등학교 학생들이 ICPC 아시아 다낭 2026 국제 정보학 경진대회에서 두각을 나타냈습니다.",
+     "url": "https://www.vietnam.vn/ko/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc-quoc-te-icpc-asia-danang-2026",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "상속세",
    "traffic": "500+",
+   "when": "12월 14일 09:00",
+   "news": [
+    {
+     "title": "한국이 ‘세금지옥’ 유럽 이겼다…재산세·상속세 비중 OECD 1위",
+     "url": "https://www.mk.co.kr/news/economy/12233235",
+     "source": "매일경제"
+    },
+    {
+     "title": "'세금 지옥' 한국...재산세·상속세 OECD 3년째 1위",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01722006645678520",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "샌안토니오 대 la 클리퍼스",
+   "traffic": "1000+",
+   "when": "12월 14일 08:50",
+   "news": [
+    {
+     "title": "It’s time for Basketball: San Antonio Spurs vs Los Angeles Clippers",
+     "url": "https://www.poundingtherock.com/spurs-discussion-threads/111900/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-clippers",
+     "source": "Pounding The Rock"
+    },
+    {
+     "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Spurs",
+     "url": "https://www.nba.com/clippers/news/clippers-vs-spurs-2026-12-13",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "kw": "골드뱅킹",
+   "traffic": "500+",
+   "when": "12월 14일 08:40",
+   "news": [
+    {
+     "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
+     "url": "https://www.mk.co.kr/news/stock/12233076",
+     "source": "매일경제"
+    },
+    {
+     "title": "금 한돈, 100만원 주고 샀는데 58만원으로 폭락…증권가 점찍은 바닥 시점은",
+     "url": "https://www.etnews.com/20261214000046",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "유담",
+   "traffic": "200+",
+   "when": "12월 14일 08:40",
+   "news": [
+    {
+     "title": "감사원 \"인천대, 유승민 딸 교수 채용 때 공정성 훼손\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/14/LNSC7VID3RHDZOBI6B7H2SNSCE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "감사원 \"유승민 자녀 교수 임용 과정서 부정청탁\"…유승민 \"정치감사\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/14/2026121409373144293",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "박기량",
+   "traffic": "2000+",
+   "when": "12월 14일 08:30",
+   "news": [
+    {
+     "title": "SK ‘득점왕 출신’ 신인 고찬유 빛났다…선두 정관장 꺾고 2연승",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737530",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'잠실 워니' SK 통산 최다 득점자 우뚝…SK, 선두 정관장 격파(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213038451007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "수도권 광역급행철도",
+   "traffic": "200+",
+   "when": "12월 14일 08:30",
+   "news": [
+    {
+     "title": "중부권 동서횡단철도 국가계획안 반영 (이 와중에 탕정 84㎡ 8.50억 신고가, 아산 중위의 2.7배",
+     "url": "https://contents.premium.naver.com/plaform/bg/contents/261213222614757lh",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "서산~울진 99분 단축…중부권 동서횡단철도 ‘7조3000억 사업’ 조기 착공 전략 나왔다",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357290",
+     "source": "녹색경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "변호사",
+   "traffic": "100+",
+   "when": "12월 14일 08:30",
+   "news": []
+  },
+  {
+   "kw": "전원주",
+   "traffic": "1000+",
    "when": "12월 14일 08:20",
    "news": [
     {
@@ -20,145 +145,20 @@
   },
   {
    "kw": "맥스 할로웨이",
-   "traffic": "5000+",
+   "traffic": "500+",
    "when": "12월 14일 08:20",
    "news": [
+    {
+     "title": "‘파격 결단’ 맥그리거 “다시 싸우자” 제안에도 거절…“타이틀전 뛰고 싶다” 할로웨이 공언",
+     "url": "https://isplus.com/article/view/isp202612130022",
+     "source": "일간스포츠"
+    },
     {
      "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
      "url": "http://www.jemin.com/news/articleView.html?idxno=851501",
      "source": "제민일보"
-    },
-    {
-     "title": "페레이라, 파블로비치 제압…UFC 헤비급 첫 승 신고",
-     "url": "https://www.newsis.com/view/NISX20261213_0003906921",
-     "source": "뉴시스"
     }
    ]
-  },
-  {
-   "kw": "환율",
-   "traffic": "1000+",
-   "when": "12월 14일 08:20",
-   "news": [
-    {
-     "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
-     "url": "https://www.hankyung.com/article/2026121144836",
-     "source": "한국경제"
-    },
-    {
-     "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓(재송)",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449355",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "리 메이저스",
-   "traffic": "200+",
-   "when": "12월 14일 08:10",
-   "news": [
-    {
-     "title": "'600만불의 사나이' 리 메이저스 별세…韓안방극장 평정한 액션스타",
-     "url": "https://www.yna.co.kr/view/AKR20261214001100075",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한국 안방극장 잡은 액션스타…’600만 불의 사나이’ 하늘로",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214082245lGS",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "thứ hạng của real madrid gặp osasuna",
-   "traffic": "200+",
-   "when": "12월 14일 08:10",
-   "news": [
-    {
-     "title": "Video bóng đá Real Madrid - Osasuna: Mbappe & dàn sao phô diễn đẳng cấp (La Liga)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-osasuna-mbappe-dan-sao-pho-dien-dang-cap-la-liga-c48a1818931.html",
-     "source": "Tin tức 24h"
-    },
-    {
-     "title": "Mourinho đi vào lịch sử sau trận thắng 5-0",
-     "url": "https://znews.vn/mourinho-di-vao-lich-su-sau-tran-thang-5-0-post1702930.html",
-     "source": "Znews"
-    }
-   ]
-  },
-  {
-   "kw": "가덕도신공항",
-   "traffic": "100+",
-   "when": "12월 14일 08:10",
-   "news": [
-    {
-     "title": "가덕신공항 제2활주로·노선, 수도권이 관여? 독립성 근거 둬야",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22002004256",
-     "source": "국제신문"
-    },
-    {
-     "title": "[전문가 기고] 가덕도 신공항, 정치적 명분 넘어 경제성 따져야",
-     "url": "https://www.ajunews.com/view/20261213094503045",
-     "source": "아주경제"
-    }
-   ]
-  },
-  {
-   "kw": "왕즈이",
-   "traffic": "2000+",
-   "when": "12월 14일 08:00",
-   "news": [
-    {
-     "title": "'73승 2패' 유일하게 안세영 꺾은 주인공, 결국 왕중왕전 우승! 中 왕즈이, 천위페이마저 '21-7' 압도...세계 1·2·4위 모두 2-0 꺾고 정상 탈환",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/13/GE3TSNJVGU3WKNJVGA3TKMLEGU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "패배한 안세영 울먹이며 “기록 무너진 느낌”…기자들 격려는",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1291768.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "3호선",
-   "traffic": "200+",
-   "when": "12월 14일 08:00",
-   "news": [
-    {
-     "title": "서울 지하철 3호선 서버 장애로 한때 운행 차질",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8737659",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "출근길 서울 지하철 3호선 한때 지연…제어장치 서버 장애",
-     "url": "https://www.kyeonggi.com/article/20261214580021",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "롭 레프스나이더",
-   "traffic": "100+",
-   "when": "12월 14일 08:00",
-   "news": [
-    {
-     "title": "한국계 선수인데 태극마크 거부 논란→고작 35세 왜 은퇴 선언했나 \"15년 커리어 마감 결단, 타격 분석가 변신\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/13/MVRTSNTDME4TGNJXMEYWKOBVGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "한국 출신 레프스나이더, 15년 선수 생활 마감…카디널스 타격 분석가로 새 출발",
-     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436627",
-     "source": "데일리스포츠한국"
-    }
-   ]
-  },
-  {
-   "kw": "klasemen crystal palace vs manchester united f.c.",
-   "traffic": "100+",
-   "when": "12월 14일 07:40",
-   "news": []
   }
  ]
 }
