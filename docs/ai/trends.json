@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15 02:22",
+ "updated": "2026-12-15 03:23",
  "items": [
   {
    "kw": "가지안테프 대 베식타시",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 15일 01:20",
    "news": [
     {
@@ -12,9 +12,26 @@
      "source": "Sports Mole"
     },
     {
-     "title": "Beşiktaş without five for Gaziantep FK trip as Trossard suspended",
-     "url": "https://m.dongqiudi.com/en/news/414630",
-     "source": "懂球帝"
+     "title": "Good news for Beşiktaş: They are back",
+     "url": "https://en.haberler.com/good-news-for-besiktas-they-are-back-2357015/",
+     "source": "Haberler.com"
+    }
+   ]
+  },
+  {
+   "kw": "허채민",
+   "traffic": "500+",
+   "when": "12월 15일 00:50",
+   "news": [
+    {
+     "title": "우리들의 발라드 2 : ♥[EVENT]콘서트 초대",
+     "url": "https://programs.sbs.co.kr/enter/theballad2/form/91217",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ('우발라2')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GI3GIZRSGUZTGNDGGMZDAOBQGM/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -36,30 +53,13 @@
    ]
   },
   {
-   "kw": "증여",
-   "traffic": "500+",
-   "when": "12월 14일 23:50",
-   "news": [
-    {
-     "title": "\"축의금 딸한테 다 줬는데 증여세\"...'이것' 챙겨야 안심",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03712966645678520&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "“혼주에 들어온 축의금, 자식에게 주면 증여” 절세미녀 회계사의 조언",
-     "url": "https://www.munhwa.com/article/11638634",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
    "kw": "12·3 내란",
-   "traffic": "2000+",
+   "traffic": "200+",
    "when": "12월 14일 23:30",
    "news": [
     {
-     "title": "'언론사 단전·단수' 이상민 징역 9년 확정",
-     "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10000525_36989.html",
+     "title": "\"너무 오래 걸렸다\" 여권 탄식‥국힘, 사과 없이 한 말은‥",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000480_37004.html",
      "source": "MBC 뉴스"
     },
     {
@@ -70,36 +70,19 @@
    ]
   },
   {
-   "kw": "기예르모 에레디 아",
-   "traffic": "1000+",
-   "when": "12월 14일 23:10",
-   "news": [
-    {
-     "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
-     "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
-     "url": "https://www.fnnews.com/news/202612140954391863",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
    "kw": "kbs",
    "traffic": "100+",
    "when": "12월 14일 23:00",
    "news": [
     {
-     "title": "KBS 보도국장에 송현정 기자 지명...첫 여성 보도국장 탄생할까 : 사회",
-     "url": "https://veritas.kr/news/38915",
-     "source": "veritas.kr"
+     "title": "Shin Dong-yeob, Sung Si Kyung and TWICE’s Na-yeon to host KBS awards",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/14/LM744PDTFRAQRKKPVCCS2ZZJ6M/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "송현정 KBS 보도국장 후보 지명…임명동의 절차 시작",
-     "url": "https://news.jkn.co.kr/post/1154752",
-     "source": "재경일보"
+     "title": "From Insooni to RESCENE, 2026 KBS Entertainment Awards to Feature Cross-Generational Celebratory Performances",
+     "url": "https://www.mk.co.kr/en/broadcasting-service/12230770",
+     "source": "매일경제"
     }
    ]
   },
@@ -131,25 +114,8 @@
      "source": "머니투데이"
     },
     {
-     "title": "조현아, 맞아?…17㎏ 감량 후 확 달라진 얼굴",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907171",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "우리들의 발라드2",
-   "traffic": "500+",
-   "when": "12월 14일 22:20",
-   "news": [
-    {
-     "title": "우리들의 발라드 2 : ♥[EVENT]콘서트 초대",
-     "url": "https://programs.sbs.co.kr/enter/theballad2/form/91217",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ('우발라2')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GI3GIZRSGUZTGNDGGMZDAOBQGM/",
+     "title": "'위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 '물오른 미모'",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/G42GEZRVGE4DCMTBMU2WINBQGA/",
      "source": "Chosunbiz"
     }
    ]
@@ -165,9 +131,43 @@
      "source": "뉴스타운"
     },
     {
-     "title": "영양군 폭력예방 교육서 고위직 역할 강조…상호 존중 조직문화 조성",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781275",
-     "source": "국제뉴스"
+     "title": "경북교육청, 고위직 공직자 110여 명 대상 폭력 예방 교육 실시",
+     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890661",
+     "source": "글로벌경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "군대",
+   "traffic": "500+",
+   "when": "12월 14일 22:00",
+   "news": [
+    {
+     "title": "여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원",
+     "url": "https://www.kyeonggi.com/article/20261212580024",
+     "source": "경기일보"
+    },
+    {
+     "title": "“여군이 군대의 묘미”…여군 상관 모욕 20대 무죄→유죄",
+     "url": "https://www.dt.co.kr/article/12100225",
+     "source": "www.dt.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "뉴스",
+   "traffic": "2000+",
+   "when": "12월 14일 21:50",
+   "news": [
+    {
+     "title": "콜롬비아서 총격으로 13명 사망…정부, 배후로 반군단체 지목",
+     "url": "https://www.yna.co.kr/view/AKR20261215004100087",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한자리에 모인 금융수장들",
+     "url": "https://stock.mk.co.kr/news/view/1215272",
+     "source": "매일경제 마켓"
     }
    ]
   }
