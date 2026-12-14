@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-15 05:23",
+ "updated": "2026-12-15 06:23",
  "items": [
+  {
+   "kw": "경제",
+   "traffic": "200+",
+   "when": "12월 15일 05:20",
+   "news": [
+    {
+     "title": "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261215/135200616/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "이 대통령 \"기술혁신으로 구조적 저성장 돌파\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215055349Rhk",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "배성재",
+   "traffic": "200+",
+   "when": "12월 15일 04:50",
+   "news": [
+    {
+     "title": "배성재·김다영 부부 득남…“육아휴직 없이 더 열심히 일할 것”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738417",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "14살 연하 김다영과 결혼한 배성재, 아빠 됐다…“육아 휴직은 없다”",
+     "url": "https://www.kyeonggi.com/article/20261214580588",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "군사작전",
+   "traffic": "100+",
+   "when": "12월 15일 04:40",
+   "news": [
+    {
+     "title": "트럼프 \"이란 군사작전 제한하는 국방수권법엔 거부권 행사\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214116300009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "트럼프, 이란 공격 재개 시사…\"공세로 모든 것 끝낼 수도\"",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907772",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "오현규",
    "traffic": "100+",
@@ -24,31 +75,14 @@
    "when": "12월 15일 01:20",
    "news": [
     {
-     "title": "Gaziantep vs Beşiktaş: Turkish Süper Lig stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cx1l0y5ynv6rt",
-     "source": "BBC"
+     "title": "Italiano says Beşiktaş missing Trossard and ill Emirhan Topçu before Gaziantep FK",
+     "url": "https://m.dongqiudi.com/en/news/425232",
+     "source": "懂球帝"
     },
     {
      "title": "Licensable picture: Gaziantep FK v Besiktas - Turkish Super Lig",
      "url": "https://www.reutersconnect.com/item/gaziantep-fk-v-besiktas-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOU4xUElG",
      "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "허채민",
-   "traffic": "500+",
-   "when": "12월 15일 00:50",
-   "news": [
-    {
-     "title": "우리들의 발라드 2 : 허채민, 할머니의 한결같은 사랑에 보답하는 마음 담아 보내는",
-     "url": "https://programs.sbs.co.kr/enter/theballad2/clip/89099/OC485059859",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "김소연, '우리들의 발라드2' 최종 우승",
-     "url": "https://www.newsis.com/view/NISX20261215_0003908736",
-     "source": "뉴시스"
     }
    ]
   },
@@ -70,93 +104,70 @@
    ]
   },
   {
+   "kw": "12·3 내란",
+   "traffic": "200+",
+   "when": "12월 14일 23:30",
+   "news": [
+    {
+     "title": "\"너무 오래 걸렸다\" 여권 탄식‥국힘, 사과 없이 한 말은‥",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000480_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "대법 “12·3 비상계엄은 내란” 741일만에 첫 확정 판결",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135200222/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "육군",
+   "traffic": "100+",
+   "when": "12월 14일 23:30",
+   "news": [
+    {
+     "title": "전남광주 육군 부대서 20대 부사관 숨져···경찰, 부내 내 가혹행위 여부 등 수사",
+     "url": "https://www.khan.co.kr/article/202612141631011",
+     "source": "경향신문"
+    },
+    {
+     "title": "전남광주 군부대서 20대 하사 숨져…경찰 수사",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738523",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "기예르모 에레디 아",
    "traffic": "1000+",
    "when": "12월 14일 23:10",
    "news": [
     {
+     "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
+     "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
+     "source": "스포츠동아"
+    },
+    {
      "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
      "url": "https://www.fnnews.com/news/202612140954391863",
      "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "SSG와 4년 동행 마친 에레디아 \"함께한 모든 시간에 감사\"",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907152",
-     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "kbs",
-   "traffic": "100+",
-   "when": "12월 14일 23:00",
-   "news": []
-  },
-  {
-   "kw": "알렉시스 디아즈",
-   "traffic": "100+",
-   "when": "12월 14일 22:40",
-   "news": [
-    {
-     "title": "‘통산 75SV’ 올스타 출신 알렉시스 디아즈, 보스턴과 마이너 계약",
-     "url": "https://www.mk.co.kr/news/sports/12233255",
-     "source": "매일경제"
-    },
-    {
-     "title": "'ML 올스타' 선정됐던 다저스 911억 마무리 동생 대굴욕…콜업도 안 되더니, 급기야 마이너 계약이라니",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025124",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "벌금",
    "traffic": "200+",
-   "when": "12월 14일 22:30",
+   "when": "12월 14일 23:00",
    "news": [
     {
-     "title": "한인 목사 부동산 사업 ‘800만불’ 벌금 위기",
-     "url": "https://www.koreadaily.com/article/20261213080004604",
-     "source": "미주중앙일보"
+     "title": "Shin Dong-yup, Sung Si-kyung and Twice's Nayeon Host KBS Entertainment Awards",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/JPZOTMKG75AJRKRZDWEIXNDYCA/",
+     "source": "조선일보"
     },
     {
-     "title": "[심층] 한국 교단 총회장 출신 유명 목사, 미국서 800만 달러 벌금 위기 … 도대체 무슨 일?",
-     "url": "https://knewsla.com/kcommunity/2026121330303000/",
-     "source": "KNEWSLA"
-    }
-   ]
-  },
-  {
-   "kw": "조현아",
-   "traffic": "100+",
-   "when": "12월 14일 22:30",
-   "news": [
-    {
-     "title": "\"조현아 맞아?\" 위고비 요요 후 17㎏ 감량, 긴생머리까지 '청순'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121410480845694",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 '물오른 미모'",
-     "url": "https://www.koreadaily.com/article/20261213131852864",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "경상북도교육청",
-   "traffic": "100+",
-   "when": "12월 14일 22:10",
-   "news": [
-    {
-     "title": "옹진군의회, 청렴·폭력 예방교육으로 의정 책임성 강화",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725485",
-     "source": "뉴스타운"
-    },
-    {
-     "title": "성남도시개발공사, 고위직 대상 폭력예방 통합교육 실시",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=810276",
-     "source": "일간투데이"
+     "title": "From Insooni to RESCENE, 2026 KBS Entertainment Awards to Feature Cross-Generational Celebratory Performances",
+     "url": "https://www.mk.co.kr/en/broadcasting-service/12230770",
+     "source": "매일경제"
     }
    ]
   }
