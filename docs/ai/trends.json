@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-14 13:23",
+ "updated": "2026-12-14 14:23",
  "items": [
   {
-   "kw": "나솔사계",
+   "kw": "이다해",
+   "traffic": "2000+",
+   "when": "12월 14일 13:20",
+   "news": [
+    {
+     "title": "'세븐♥' 이다해, 출산 12일 만에 신생아 두 명 엄마 됐다..\"생후 42년\"[핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/12/GQ3WEYJXMEYDMNBWMMZDCYLCMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "이다해, 딸 이름 짓는데 세븐의 확고한 의지 있었다",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261214/135195869/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "어뢰발사관",
+   "traffic": "2000+",
+   "when": "12월 14일 13:00",
+   "news": [
+    {
+     "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사",
+     "url": "https://www.hankyung.com/article/202612148197i",
+     "source": "한국경제"
+    },
+    {
+     "title": "잠항 중 어뢰관으로 로봇 띄운 美 잠수함, 수중전 판 바꾼다",
+     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3425",
+     "source": "데일리방산"
+    }
+   ]
+  },
+  {
+   "kw": "연금 개혁",
+   "traffic": "200+",
+   "when": "12월 14일 13:00",
+   "news": [
+    {
+     "title": "국민연금 203만원 내고 5400만원 받았다…초창기 가입자 대박",
+     "url": "https://www.donga.com/news/Economy/article/all/20261214/135194672/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'내 월급 40% 떼간다'…국민연금 기금 소진 뒤 닥칠 '현실'",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01918806645678520",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "커피",
+   "traffic": "1000+",
+   "when": "12월 14일 12:30",
+   "news": [
+    {
+     "title": "스타벅스, '마이 스타 커피' 주인공 100명 찾는다…고객 사연 공모",
+     "url": "https://www.etnews.com/20261214000077",
+     "source": "전자신문"
+    },
+    {
+     "title": "스타벅스, 고객 사연 100개 선정해 커피차 보낸다…사연당 최대 1000잔",
+     "url": "https://zdnet.co.kr/view/?no=20261214094905",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "12 월 14 일",
    "traffic": "500+",
+   "when": "12월 14일 12:30",
+   "news": [
+    {
+     "title": "12월 13일 캐시워크 돈버는퀴즈 정답 공개",
+     "url": "https://www.wikitree.co.kr/articles/1182812",
+     "source": "위키트리"
+    },
+    {
+     "title": "AGE20S 물광팩트…캐시워크 돈버는퀴즈 정답 공개",
+     "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113999",
+     "source": "게임톡"
+    }
+   ]
+  },
+  {
+   "kw": "셀트리온",
+   "traffic": "500+",
+   "when": "12월 14일 12:30",
+   "news": [
+    {
+     "title": "셀트리온 ‘허쥬마’ SC제형 유럽 승인 권고 획득",
+     "url": "https://pharm.edaily.co.kr/News/Read?newsId=01564566645678520",
+     "source": "팜이데일리"
+    },
+    {
+     "title": "투약시간 90→5분 … 셀트리온, 4.6조 유방암 치료제 시장 공략 확대",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450144.html",
+     "source": "뉴데일리 경제"
+    }
+   ]
+  },
+  {
+   "kw": "뉴스1",
+   "traffic": "200+",
+   "when": "12월 14일 12:30",
+   "news": [
+    {
+     "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "AI 비서 각축장 된 한국…업계 합의는 '숙제'",
+     "url": "https://zdnet.co.kr/view/?no=20261214110321",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "나솔사계",
+   "traffic": "1000+",
    "when": "12월 14일 12:20",
    "news": [
     {
@@ -29,9 +148,9 @@
      "source": "전기신문"
     },
     {
-     "title": "SH 공공관리 첫 성과…쌍문동 모아타운 2-5구역 조합 출범",
-     "url": "https://www.yna.co.kr/view/RPR20261214001500353",
-     "source": "연합뉴스"
+     "title": "SH 공공관리 첫 결실…쌍문동 모아타운 조합설립 눈앞",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907737",
+     "source": "뉴시스"
     }
    ]
   },
@@ -46,117 +165,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[센터엔터] BTS, 日 국립경기장서 7회 공연…월드투어 대미 外",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214131238Fe9",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "타자",
-   "traffic": "100+",
-   "when": "12월 14일 12:20",
-   "news": [
-    {
-     "title": "교통사고 딛고 돌아온 MLB 투수 에르난데스, 日 요코하마와 계약",
-     "url": "https://www.newsis.com/view/NISX20261213_0003906832",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'아시아 야구 진출 위해 방출' 행선지는 한국 아닌 일본이었다…ML 246경기 37홈런 거포, DeNA 입단",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025087",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "can vs nep",
-   "traffic": "1000+",
-   "when": "12월 14일 12:10",
-   "news": [
-    {
-     "title": "Nepal vs Canada and Jersey vs Namibia: ICC World Cup Qualifier Playoff 2026 Predictions",
-     "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-17th-18th-match-nepal-vs-canada-jersey-vs-namibia-14th-december-2026/114781.htm",
-     "source": "Cricket World"
-    },
-    {
-     "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-     "url": "https://www.indiatoday.in/live-score/cricket/nepal-canada-live-cricket-scorecard-276104",
-     "source": "India Today"
-    }
-   ]
-  },
-  {
-   "kw": "백화점",
-   "traffic": "100+",
-   "when": "12월 14일 12:10",
-   "news": []
-  },
-  {
-   "kw": "민호",
-   "traffic": "1000+",
-   "when": "12월 14일 12:00",
-   "news": [
-    {
-     "title": "'수영과 결별' 정경호, 하정우 결혼식 포착…\"굳은 표정 야윈 얼굴\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121407311430796",
+     "title": "방탄소년단, 도쿄서 월드투어 피날레",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121408037268390",
      "source": "머니투데이"
-    },
-    {
-     "title": "하정우, ‘첫 연출작 주연’ 정경호→‘추격자’ 나홍진·김윤석…결혼식서 빛난 영화 인연 [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GZRDSNJTHA3DMNBQMQ3TOMZXMY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "인사청문회",
-   "traffic": "500+",
-   "when": "12월 14일 11:40",
-   "news": [
-    {
-     "title": "“한준호 거짓말, 이재명 정부의 얼굴 돼” “여론조사도 안 보나”... 여야 격돌 끝에 한준호 보고서 채택",
-     "url": "https://news.jtbc.co.kr/article/NB12332853",
-     "source": "JTBC"
-    },
-    {
-     "title": "[영상] 청문보고서 채택 ... 임명 강행으로?",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612141208263580",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "낙원",
-   "traffic": "100+",
-   "when": "12월 14일 11:40",
-   "news": [
-    {
-     "title": "원불교 \"마음의 주인, 낙원의 주역 되자\"…신년 법문 발표",
-     "url": "https://www.yna.co.kr/view/AKR20261214071600005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "원불교 신년 법문 “마음의 주인돼라”",
-     "url": "https://www.mk.co.kr/news/culture/12233417",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "유방암",
-   "traffic": "200+",
-   "when": "12월 14일 11:30",
-   "news": [
-    {
-     "title": "유방암 병리 판독하는 AI, 정확도 높아도 놓치는 암 있다",
-     "url": "https://www.seoul.co.kr/news/society/health-medical/2026/12/14/20261214500099",
-     "source": "서울신문"
-    },
-    {
-     "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907334",
-     "source": "뉴시스"
     }
    ]
   }
