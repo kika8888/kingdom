@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-15 23:23",
+ "updated": "2026-12-16 00:23",
  "items": [
+  {
+   "kw": "리사",
+   "traffic": "200+",
+   "when": "12월 15일 23:10",
+   "news": [
+    {
+     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 \"책임 물을 것\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003910399",
+     "source": "뉴시스"
+    },
+    {
+     "title": "리사 악플러 처단 “법적 조치 이미 진행, 책임 물을 것” [공식]",
+     "url": "https://sports.donga.com/ent/article/all/20261215/135207168/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "재판",
+   "traffic": "200+",
+   "when": "12월 15일 22:30",
+   "news": [
+    {
+     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
+     "url": "https://news.jtbc.co.kr/article/NB12333089",
+     "source": "JTBC"
+    }
+   ]
+  },
   {
    "kw": "전청조",
    "traffic": "200+",
@@ -20,18 +54,35 @@
   },
   {
    "kw": "김도현",
+   "traffic": "200+",
+   "when": "12월 15일 22:10",
+   "news": [
+    {
+     "title": "연극 ‘슛 더 크로우’ 국내 초연…임하룡·박지일·김도현·최재웅 등 캐스팅",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739022",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "연극 '슛 더 크로우' 프리뷰 마치고 본공연 돌입…2027년 3월까지 공연",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782266",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김희애",
    "traffic": "100+",
    "when": "12월 15일 22:10",
    "news": [
     {
-     "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
-     "url": "https://www.ytn.co.kr/_ln/0117_202612150800012247",
-     "source": "YTN"
+     "title": "하정우♥차정원 신혼집에 쏠린 관심…120억대 이태원 빌라?",
+     "url": "https://m.imbc.com/enews/view/528194",
+     "source": "MBC"
     },
     {
-     "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533",
-     "source": "SPOTV NEWS"
+     "title": "김지민, 출산 두 달 전인데도 날씬…\"4개월 차 배 같다더라\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522292187824",
+     "source": "머니투데이"
     }
    ]
   },
@@ -46,9 +97,9 @@
      "source": "CNBC"
     },
     {
-     "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-     "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
-     "source": "The New York Times"
+     "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+     "source": "Bloomberg"
     }
    ]
   },
@@ -71,13 +122,13 @@
   },
   {
    "kw": "이마트 트레이더스",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 15일 21:10",
    "news": [
     {
-     "title": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
-     "url": "https://www.yna.co.kr/view/AKR20261215112000030",
-     "source": "연합뉴스"
+     "title": "이마트 트레이더스 의정부점, 나흘간 10만명 방문…광역상권 공략 통했다",
+     "url": "https://www.etnews.com/20261215000187",
+     "source": "전자신문"
     },
     {
      "title": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
@@ -97,9 +148,9 @@
      "source": "YTN 사이언스"
     },
     {
-     "title": "[날씨] 수~목 전국 비…강원 산지 또 폭설",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612152241417bo",
-     "source": "연합뉴스TV"
+     "title": "[오늘날씨] “출근길 우산 챙기세요”…수도권부터 전국 비, 경기내륙엔 눈까지",
+     "url": "https://www.kyeonggi.com/article/20261215580533",
+     "source": "경기일보"
     }
    ]
   },
@@ -109,65 +160,14 @@
    "when": "12월 15일 20:50",
    "news": [
     {
-     "title": "빨래 바구니엔 현금, 옷방엔 억대 명품‥고액체납자 914명 추적",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000808_37004.html",
+     "title": "[단독] 참깨왕, 체납 중에도 협회 만들어 광폭 행보‥유관기관은 '화환'",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000807_37004.html",
      "source": "MBC 뉴스"
     },
     {
      "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
      "url": "https://www.segye.com/newsView/20261215507831",
      "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "공유",
-   "traffic": "100+",
-   "when": "12월 15일 20:50",
-   "news": [
-    {
-     "title": "\"예뻐졌다\" 공유, 장도연과 번호 교환…3년 만에 또 핑크빛 기류 '달달'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121520241936129",
-     "source": "머니투데이"
-    },
-    {
-     "title": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MEZGCY3BGY3TGMJVG43DSMRZGA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "weather tomorrow",
-   "traffic": "5000+",
-   "when": "12월 15일 20:40",
-   "news": [
-    {
-     "title": "Winter weather advisory issued for parts of area as snow continues to fall",
-     "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
-     "source": "NBC 5 Chicago"
-    },
-    {
-     "title": "News flash: First flurries of the season",
-     "url": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/",
-     "source": "Evanston RoundTable"
-    }
-   ]
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "1000+",
-   "when": "12월 15일 20:40",
-   "news": [
-    {
-     "title": "Peringatan Dini Cuaca Besok (16/12), Hujan Sangat Deras di 9 Daerah Jabodetabek Ini",
-     "url": "https://momsmoney.kontan.co.id/news/peringatan-dini-cuaca-besok-1612-hujan-sangat-deras-di-9-daerah-jabodetabek-ini",
-     "source": "kontan.co.id"
-    },
-    {
-     "title": "Foto Hujan Lebat Disertai Petir Guyur Puncak dan Jabodetabek, BMKG Ungkap 3 Penyebabnya",
-     "url": "https://bogor.viva.co.id/foto/8518-hujan-lebat-disertai-petir-guyur-puncak-dan-jabodetabek-bmkg-ungkap-3-penyebabnya",
-     "source": "VIVA Bogor"
     }
    ]
   }
