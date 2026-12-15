@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-15 18:23",
+ "updated": "2026-12-15 19:23",
  "items": [
   {
-   "kw": "한덕수",
+   "kw": "김동아",
+   "traffic": "100+",
+   "when": "12월 15일 18:20",
+   "news": [
+    {
+     "title": "與, '조희대·한준호 정국' 돌파구 고심…당내 \"민심 살벌\" 우려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261215096151001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국회 탄핵소추단 “조희대 탄핵 증거 추가로 확보하겠다”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739381",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "영남대",
+   "traffic": "100+",
+   "when": "12월 15일 18:10",
+   "news": [
+    {
+     "title": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+     "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
+     "url": "https://www.khan.co.kr/article/202612151822001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "상여금",
+   "traffic": "200+",
+   "when": "12월 15일 18:00",
+   "news": [
+    {
+     "title": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
+     "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+     "source": "참여와혁신"
+    },
+    {
+     "title": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+     "url": "https://www.yna.co.kr/view/AKR20261215076000002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "traffic": "200+",
+   "when": "12월 15일 18:00",
+   "news": [
+    {
+     "title": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
+     "url": "https://www.mk.co.kr/news/it/12233770",
+     "source": "매일경제"
+    },
+    {
+     "title": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
+     "url": "https://www.hankyung.com/article/2026121501881",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "천무 다연장로켓",
    "traffic": "500+",
+   "when": "12월 15일 17:30",
+   "news": [
+    {
+     "title": "韓 FA-50 18대 산 말레이…이번엔 천무·K2까지 눈여겨본 이유 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261214601015",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "방산진흥회, 경남중기청과 말레이 바이어 초청 방산 수출상담회",
+     "url": "https://www.news1.kr/press/press-release/6385535",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "한덕수",
+   "traffic": "1000+",
    "when": "12월 15일 17:20",
    "news": [
+    {
+     "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
+     "url": "https://www.khan.co.kr/article/202612151715001",
+     "source": "경향신문"
+    },
     {
      "title": "특검, 한덕수 파기환송심에 尹 \"유신 당시 美 지지 필요\" 진술 증거 신청",
      "url": "https://imnews.imbc.com/news/2026/society/article/10000658_36918.html",
      "source": "MBC 뉴스"
-    },
-    {
-     "title": "한덕수 파기환송 범위 두고 공방…재판부 \"계엄선포 후도 포함\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215097700004",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -29,15 +114,15 @@
      "source": "JTBC"
     },
     {
-     "title": "[속보] 윤석열 ‘명태균 여론조사’ 혐의, 24일 대법원 선고",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739301",
-     "source": "KBS 뉴스"
+     "title": "대법원, 윤석열 '명태균 무상 여론조사' 의혹 24일 선고",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000749_36918.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "kw": "고양시",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 15일 17:10",
    "news": [
     {
@@ -54,120 +139,35 @@
   },
   {
    "kw": "면직",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 15일 17:00",
    "news": [
     {
-     "title": "[속보] ‘대북 송금 수사’ 박상용 검사 면직 처분",
+     "title": "대북 송금 수사했다고... 박상용 검사 면직 처분",
      "url": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
      "source": "조선일보"
     },
     {
-     "title": "[속보] 법무부, '진술 회유' 의혹 박상용 검사 면직 처분",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612151652480544_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "traffic": "1000+",
-   "when": "12월 15일 16:30",
-   "news": [
-    {
-     "title": "개봉 하루 앞둔 어벤져스 둠스데이",
-     "url": "https://www.newsis.com/view/NISI20261215_0021568944",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'어벤져스: 둠스데이', 예매량 133만 장 돌파…역대 사전 예매량 TOP2",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892478",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "절대 평가",
-   "traffic": "500+",
-   "when": "12월 15일 16:30",
-   "news": [
-    {
-     "title": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=462529",
-     "source": "서울Pn"
-    },
-    {
-     "title": "교육발전계획에 수능 서논술형 전환 담길까…18일 논의 '촉각'",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910144",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "삼현",
-   "traffic": "200+",
-   "when": "12월 15일 16:10",
-   "news": [
-    {
-     "title": "[단독] 삼현, 방산에 다 쏟는다…전용 공장 짓고 M&A 추진 [배창학의 방산인사이드]",
-     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150095",
-     "source": "한국경제TV"
-    },
-    {
-     "title": "삼현, 휴머노이드 양산 기대에 장중 23% 급등 [종목NOW]",
-     "url": "https://www.fnnews.com/news/202612100955363388",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "평가",
-   "traffic": "500+",
-   "when": "12월 15일 16:00",
-   "news": [
-    {
-     "title": "기상청, 종합청렴도 1등급 달성…중앙행정기관 중 유일",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376090",
-     "source": "전기신문"
-    },
-    {
-     "title": "포천시 종합청렴도 4등급→2등급…1년 만에 우수등급 회복",
-     "url": "https://www.kyeonggi.com/article/20261215580321",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "네이버페이",
-   "traffic": "2000+",
-   "when": "12월 15일 15:50",
-   "news": [
-    {
-     "title": "팀네이버·티오리, 정보보호 역량 강화 위한 업무협약",
-     "url": "https://www.yna.co.kr/view/PYH20261215044700017",
+     "title": "[속보] '진술회유 의혹' 박상용 검사 \"법무부서 면직 통보받아\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215159800004",
      "source": "연합뉴스"
-    },
-    {
-     "title": "네이버(NAVER)·네이버페이, 티오리와 AI 보안 동맹…해킹 위협 선제 차단 나선다.",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852074",
-     "source": "제민일보"
     }
    ]
   },
   {
-   "kw": "dl그룹",
-   "traffic": "200+",
-   "when": "12월 15일 15:50",
+   "kw": "노소영",
+   "traffic": "2000+",
+   "when": "12월 15일 16:40",
    "news": [
     {
-     "title": "[단독]야간집합 이어 세금폭탄…DL, 계열사·합작사 포함 2000억대 추징",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01220166645678848&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "[속보] 대법, 최태원·노소영 재산분할 재상고심 24일 선고",
+     "url": "https://www.khan.co.kr/article/202612151456001",
+     "source": "경향신문"
     },
     {
-     "title": "DL이앤씨노조, 이해욱 회장에 16일까지 직접 사과 요구",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738059",
-     "source": "KBS 뉴스"
+     "title": "노소영 몫 9440억 원 그대로 갈까…최태원 재산분할 24일 대법 선고",
+     "url": "https://news.jtbc.co.kr/article/NB12333091",
+     "source": "JTBC"
     }
    ]
   }
