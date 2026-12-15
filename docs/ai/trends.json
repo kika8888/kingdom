@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-16 02:23",
+ "updated": "2026-12-16 03:23",
  "items": [
   {
+   "kw": "아틀레티코 마드리드",
+   "traffic": "100+",
+   "when": "12월 16일 02:20",
+   "news": [
+    {
+     "title": "\"이강인 미용사들 감옥 가야 해!\" '축구 아버지' 아기레 감독, 애정 어린 농담...\"월드컵 때도 머리 보고 부끄러웠다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/14/GRRGGMRRMVSTGNBWGRTGCOJTGY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "李만 바라보는 ATM…더 커진 ‘7번의 무게’",
+     "url": "https://sports.khan.co.kr/article/202612150000006",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "남해고속도로",
+   "traffic": "100+",
+   "when": "12월 16일 01:10",
+   "news": [
+    {
+     "title": "남해고속도로 400m 구간서 한 달 새 10명 사상…긴급 안전대책 논의",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739333",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "죽음의 곡선 구간?‥또 '추돌사고' 사망",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000501_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "축구 선수",
-   "traffic": "2000+",
+   "traffic": "200+",
    "when": "12월 16일 01:00",
    "news": [
     {
@@ -42,6 +76,23 @@
    "news": []
   },
   {
+   "kw": "리그컵",
+   "traffic": "100+",
+   "when": "12월 15일 23:40",
+   "news": [
+    {
+     "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "'1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 \"김민수!\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000513_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "김구라",
    "traffic": "1000+",
    "when": "12월 15일 23:30",
@@ -52,9 +103,9 @@
      "source": "매일경제"
     },
     {
-     "title": "김구라, 일산 식사동 집 내놨다…\"비싸지 않은데 매수자 없어\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909744",
-     "source": "뉴시스"
+     "title": "김구라, 일산 식사동 아파트 매물로…\"비싸게 안 내놨는데 집 보러 안 와\"",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6387206",
+     "source": "뉴스1"
     }
    ]
   },
@@ -64,20 +115,20 @@
    "when": "12월 15일 23:10",
    "news": [
     {
-     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 \"책임 물을 것\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910399",
-     "source": "뉴시스"
+     "title": "블랙핑크 리사 측, 성적 모욕·허위 주장에 “선처 없다” [공식]",
+     "url": "https://www.mk.co.kr/news/hot-issues/12234999",
+     "source": "매일경제"
     },
     {
-     "title": "블랙핑크 리사, 가족 향한 악성 게시물에 칼 빼들었다…\"법적 조치\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522441935934",
-     "source": "머니투데이"
+     "title": "리사 악플러 처단 “법적 조치 이미 진행, 책임 물을 것” [공식]",
+     "url": "https://sports.donga.com/ent/article/all/20261215/135207168/1",
+     "source": "스포츠동아"
     }
    ]
   },
   {
    "kw": "재판",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 15일 22:30",
    "news": [
     {
@@ -86,9 +137,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
-     "url": "https://www.chosun.com/national/court_law/2026/12/16/JCKLLV5NYFGY5E4X6TZN7POVEQ/",
-     "source": "조선일보"
+     "title": "文 국민참여재판 취소…법원 \"배심원 공정한 판단 어려울 수도\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261215126752004",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -106,57 +157,6 @@
      "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현장 '충격'('악인 취재기')",
      "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025168",
      "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "김도현",
-   "traffic": "200+",
-   "when": "12월 15일 22:10",
-   "news": [
-    {
-     "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612150800012247",
-     "source": "YTN"
-    },
-    {
-     "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "김희애",
-   "traffic": "200+",
-   "when": "12월 15일 22:10",
-   "news": [
-    {
-     "title": "\"주름 자글자글, 김희애 맞아?\" 급노화 지적에…관계자들 해명",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121517473321861",
-     "source": "머니투데이"
-    },
-    {
-     "title": "59세 김희애 급 노화 영상에 “역광·조명 탓”…전문가의 시선",
-     "url": "https://sports.donga.com/ent/article/all/20261215/135207278/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "ppi",
-   "traffic": "200+",
-   "when": "12월 15일 21:50",
-   "news": [
-    {
-     "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
-     "url": "https://finance.yahoo.com/economy/policy/article/hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-143450382.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-     "source": "CNBC"
     }
    ]
   }
