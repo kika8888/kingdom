@@ -1,54 +1,122 @@
 {
- "updated": "2026-12-15 13:57",
+ "updated": "2026-12-15 15:22",
  "items": [
   {
-   "kw": "호랑이",
-   "traffic": "100+",
-   "when": "12월 15일 12:50",
+   "kw": "케일라 해리슨",
+   "traffic": "200+",
+   "when": "12월 15일 14:00",
    "news": [
     {
-     "title": "동물원 탈출한 인도 ‘살인 호랑이’…8일 만에 극적 생포 [잇슈 SNS]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738780",
-     "source": "KBS 뉴스"
+     "title": "팔 부러진 선수 앞 ‘조롱 세리머니’ 논란…“패배·부상 기뻐한 것 아냐” UFC 챔피언 해명",
+     "url": "https://isplus.com/article/view/isp202612150015",
+     "source": "일간스포츠"
     },
+    {
+     "title": "오른팔 '뚝' 부러지는 소리까지 생중계…UFC 女 경기 충격적인 장면, 시청자도 놀랐다→미셸 몬태규 9전 전승 질주, 해설위원도 \"듣기 힘들었다\"",
+     "url": "https://m.news.nate.com/view/20261213n16200",
+     "source": "네이트"
+    }
+   ]
+  },
+  {
+   "kw": "박성광",
+   "traffic": "500+",
+   "when": "12월 15일 13:50",
+   "news": [
+    {
+     "title": "'이혼설' 부인 이솔이 \"박성광 함께 여행 가고파, 그런 날 올까\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121507411128537",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'박성광♥' 이솔이, 부부 여행에 의미심장 \"과연 그럴 날이 올까\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908975",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "삼성물산",
+   "traffic": "200+",
+   "when": "12월 15일 13:50",
+   "news": [
+    {
+     "title": "흥국證 \"삼성물산, 건설·바이오 실적 호조…저평가 여전해\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908864",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[리포트 브리핑]삼성물산, '2차 리레이팅을 위한 준비' 목표가 420,000원 - 흥국증권",
+     "url": "https://www.newspim.com/news/view/20261215000168",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "엔제리너스",
+   "traffic": "200+",
+   "when": "12월 15일 13:20",
+   "news": [
+    {
+     "title": "저가에 밀린 1세대 커피…엔제리너스 건대역점, 22년 만에 폐점",
+     "url": "https://www.yna.co.kr/view/AKR20261214087200030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "24년 영업한 스타벅스 광화문점 자리, 올리브영이 채운다",
+     "url": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/15/WUHNNYXF3NCNVM5SUCKXPWD664/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "백화점",
+   "traffic": "500+",
+   "when": "12월 15일 13:10",
+   "news": [
+    {
+     "title": "신세계백화점, 한국유통대상 '대규모점포 안전 유공' 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261215114100030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'글로벌 스낵' 해송식품 유통대상 동탑산업훈장",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909513",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "호랑이",
+   "traffic": "200+",
+   "when": "12월 15일 12:50",
+   "news": [
     {
      "title": "식인호랑이 잡으러 코끼리까지 출동… 발칵 뒤집어진 인도",
      "url": "https://www.chosun.com/culture-life/2026/12/14/W4WKRESUVBBWHJPESPRAL33QLY/",
      "source": "조선일보"
+    },
+    {
+     "title": "동물원 탈출한 인도 ‘살인 호랑이’…8일 만에 극적 생포 [잇슈 SNS]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738780",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "데이비드 베이커",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 15일 12:40",
    "news": [
-    {
-     "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
-     "url": "https://news.hada.io/topic?id=38869",
-     "source": "GeekNews"
-    },
     {
      "title": "노벨화학상 교수도 AI 검증에 사과…“일부 데이터 인위적 생성”",
      "url": "https://www.hani.co.kr/arti/science/science_general/1292032.html",
      "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "미스터 트롯 4",
-   "traffic": "2000+",
-   "when": "12월 15일 12:40",
-   "news": [
-    {
-     "title": "현역vs비현역 대격돌… 시작 전부터 치열한 ‘미스터트롯4’",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/15/5CODLPO57ZGLLP62XUAV63OV5A/",
-     "source": "조선일보"
     },
     {
-     "title": "미스터트롯4 \"임영웅·안성훈·김용빈 이을 육각형 인재 찾는다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261214091400005",
-     "source": "연합뉴스"
+     "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
+     "url": "https://news.hada.io/topic?id=38869",
+     "source": "GeekNews"
     }
    ]
   },
@@ -63,15 +131,15 @@
      "source": "경향신문"
     },
     {
-     "title": "AMC의 'Avengers: Doomsday' 및 'Dune: Part Three' \"DunesDay\" 사전 예매액 1억 달러 돌파",
-     "url": "https://hypebeast.kr/2026/12/dunesday-advance-ticket-sales-avengers-doomsday-dune-part-three-surpass-100-million-usd-amc",
-     "source": "Hypebeast.KR"
+     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215021000075",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "돔 경기장",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 15일 12:30",
    "news": [
     {
@@ -80,15 +148,15 @@
      "source": "국제신문"
     },
     {
-     "title": "[대구소식] 달서구, 두류공원 돔구장 유치 기원 SNS 홍보",
-     "url": "https://www.yna.co.kr/view/AKR20261215082000053",
-     "source": "연합뉴스"
+     "title": "[단독] ‘프로야구 11구단’ 띄우더니…이원택 돔구장, 타석에도 못 섰다",
+     "url": "https://www.jjan.kr/article/20261215500009",
+     "source": "전북일보 인터넷신문"
     }
    ]
   },
   {
    "kw": "박동원",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 15일 12:30",
    "news": [
     {
@@ -97,77 +165,9 @@
      "source": "머니투데이"
     },
     {
-     "title": "양의지·김태군은 잔류…좁아진 FA 포수 시장, 박동원·최재훈의 거취는",
-     "url": "https://www.news1.kr/sports/baseball/6385017",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "카를로스 알카라스",
-   "traffic": "500+",
-   "when": "12월 15일 12:30",
-   "news": [
-    {
-     "title": "“시너보다 알카라스와 경기하는 게 낫다”…홀거 루네 “알카라스 백핸드 높은 쪽이 공략 포인트”",
-     "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54491",
-     "source": "테니스코리아"
-    },
-    {
-     "title": "시너와 알카라즈의 ATP 랭킹 주요 기록.",
-     "url": "https://www.vietnam.vn/ko/cot-moc-dang-chu-y-cua-sinner-alcaraz-tren-bang-xep-hang-atp",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "부산 kcc 이지스",
-   "traffic": "200+",
-   "when": "12월 15일 12:30",
-   "news": [
-    {
-     "title": "허훈, 6시즌 만에 프로농구 라운드 MVP…통산 4번째 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261214105800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'무려 6시즌 만에 수상' KCC 허훈, KT 배스 제치고 KBL 2R MVP 선정",
-     "url": "https://www.mt.co.kr/sports/2026/12/14/2026121413380519079",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "마우리시오 포체티노",
-   "traffic": "1000+",
-   "when": "12월 15일 12:30",
-   "news": [
-    {
-     "title": "\"경기를 치를수록 강등 이야기가…\" 기자의 돌직구 질문에 포체티노가 밝힌 속내",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891711",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "맨유, 꼴찌 팀에도 졌다! 95년 만의 최악 성적...\"놀라지 않았다\" 포체티노 깜짝 발언→\"이것도 지면 대체 언제 이겨?\" 英 언론 일침",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/14/HBSWMMRTGVSTMM3DMFQWMYZWGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "과학기술유공자",
-   "traffic": "500+",
-   "when": "12월 15일 12:20",
-   "news": [
-    {
-     "title": "과기정통부, 과학기술유공자 6명 새로 선정",
-     "url": "https://www.chosun.com/economy/science/2026/12/15/52CKOAAMCFC7JDZ4MDCKARSC7M/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'韓 인터넷 개척' 전길남·'국내 첫 간이식' 故김수태 등 6명 과기유공자 지정",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909014",
-     "source": "뉴시스"
+     "title": "[SW포커스] 허인서 성장 이끈 ‘선배의 힘’… FA 최재훈이 그려갈 다음 챕터는",
+     "url": "https://www.sportsworldi.com/newsView/20261213504425",
+     "source": "스포츠월드"
     }
    ]
   }
