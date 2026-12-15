@@ -1,20 +1,156 @@
 {
- "updated": "2026-12-15 21:22",
+ "updated": "2026-12-15 22:23",
  "items": [
   {
-   "kw": "장유빈",
+   "kw": "유럽",
+   "traffic": "2000+",
+   "when": "12월 15일 21:10",
+   "news": [
+    {
+     "title": "유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739589",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "\"이것이 새로운 디자인의 유로화 지폐\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0002320053",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "내일 날씨",
+   "traffic": "200000+",
+   "when": "12월 15일 20:50",
+   "news": [
+    {
+     "title": "[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215145454q6h",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
+     "source": "YTN 사이언스"
+    }
+   ]
+  },
+  {
+   "kw": "강제 징수",
+   "traffic": "500+",
+   "when": "12월 15일 20:50",
+   "news": [
+    {
+     "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
+     "url": "https://www.segye.com/newsView/20261215507831",
+     "source": "세계일보"
+    },
+    {
+     "title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739668",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "공유",
    "traffic": "100+",
+   "when": "12월 15일 20:50",
+   "news": [
+    {
+     "title": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852113",
+     "source": "제민일보"
+    },
+    {
+     "title": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MEZGCY3BGY3TGMJVG43DSMRZGA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "weather tomorrow",
+   "traffic": "5000+",
+   "when": "12월 15일 20:40",
+   "news": [
+    {
+     "title": "News flash: First flurries of the season",
+     "url": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/",
+     "source": "Evanston RoundTable"
+    },
+    {
+     "title": "NW Indiana businesses that rely on snow navigate warm temperatures",
+     "url": "https://www.cbsnews.com/chicago/video/nw-indiana-businesses-that-rely-on-snow-navigate-warm-temperatures/",
+     "source": "CBS News"
+    }
+   ]
+  },
+  {
+   "kw": "cuaca besok",
+   "traffic": "500+",
+   "when": "12월 15일 20:40",
+   "news": [
+    {
+     "title": "Sejumlah Wilayah RI Berpotensi Diguyur Hujan hingga 21 Desember, Ini Daftarnya",
+     "url": "https://health.detik.com/berita-detikhealth/d-8799296/sejumlah-wilayah-ri-berpotensi-diguyur-hujan-hingga-21-desember-ini-daftarnya",
+     "source": "detikHealth"
+    },
+    {
+     "title": "Peringatan Dini Cuaca Ekstrem 15 Desember 2026: Ini Daftar 12 Provinsi Berstatus Siaga Hujan Lebat",
+     "url": "https://nusantara-news.co/2026/12/15/peringatan-dini-cuaca-ekstrem-15-desember-2026-ini-daftar-12-provinsi-berstatus-siaga-hujan-lebat/",
+     "source": "Nusantara news"
+    }
+   ]
+  },
+  {
+   "kw": "thời tiết ngày mai",
+   "traffic": "2000+",
+   "when": "12월 15일 20:30",
+   "news": [
+    {
+     "title": "Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội",
+     "url": "https://znews.vn/dien-ao-dai-chup-anh-duoi-troi-mua-lanh-o-ha-noi-post1703539.html",
+     "source": "Znews"
+    },
+    {
+     "title": "Thời tiết Tuyên Quang ngày 16/12/2026",
+     "url": "https://baotuyenquang.com.vn/thoi-tiet-tuyen-quang-ngay-16-12-2026",
+     "source": "Báo và Phát thanh, truyền hình Tuyên Quang"
+    }
+   ]
+  },
+  {
+   "kw": "xsmb",
+   "traffic": "500+",
+   "when": "12월 15일 20:20",
+   "news": [
+    {
+     "title": "kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play",
+     "url": "https://huengaynay.vn/diemdanh-20261215/ket-qua-xo-so-hom-nay-mien-bac/",
+     "source": "HueNgayNay"
+    },
+    {
+     "title": "XSMB 15/12 - Kết quả xổ số miền Bắc hôm nay 15/12/2026",
+     "url": "https://cafef.vn/xsmb-15-12-ket-qua-xo-so-mien-bac-hom-nay-15-12-2026-188261215174037514.chn",
+     "source": "CafeF"
+    }
+   ]
+  },
+  {
+   "kw": "장유빈",
+   "traffic": "200+",
    "when": "12월 15일 20:10",
    "news": [
     {
-     "title": "스크린골프에 임성재·장유빈·황유민 뜬다…골프존 차이나 오픈 17일 개막",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03224246645678520&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전",
+     "url": "https://m.viva100.com/article/20261214501325",
+     "source": "브릿지경제"
     },
     {
-     "title": "골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전",
-     "url": "https://www.viva100.com/article/20261214501325",
-     "source": "브릿지경제"
+     "title": "임성재, 스크린골프 대회에 뜬다…'골프존 차이나 오픈' 출격",
+     "url": "https://view.asiae.co.kr/article/2026121511034645616",
+     "source": "아시아경제"
     }
    ]
   },
@@ -24,139 +160,14 @@
    "when": "12월 15일 20:00",
    "news": [
     {
-     "title": "맨유 또 패배 '19위'…프리미어리그 순위는?",
-     "url": "https://www.etoday.co.kr/news/view/2660243",
-     "source": "이투데이"
+     "title": "김민재 초대박 소식! 'PL 디펜딩 챔피언' 아스널 공격수 하베르츠, 케인 부상 속 뮌헨 이적 가능성! \"재계약 논의 X....855억에 영입 가능\"",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700690",
+     "source": "인터풋볼"
     },
     {
-     "title": "‘6경기 무승 끝’ 아스널, 본머스 4-1 완파…외데고르 멀티골로 선두 독주 재시동",
-     "url": "https://sports.khan.co.kr/article/202612141007003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "서장훈의 이웃집 백만장자",
-   "traffic": "500+",
-   "when": "12월 15일 19:40",
-   "news": [
-    {
-     "title": "서장훈도 놀란 연매출 300억 빵집…애플파이에 사과만 7개 (이웃집 백만장자)",
-     "url": "https://sports.donga.com/ent/article/all/20261215/135204721/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "‘연 매출 300억·연간 250만 명’ 부산 빵지순례 성지 주인 김상용 “빌딩 한 채 날렸다” 폭탄 고백! (이...",
-     "url": "https://sports.khan.co.kr/article/202612151940003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "한동훈 영남대",
-   "traffic": "2000+",
-   "when": "12월 15일 19:30",
-   "news": [
-    {
-     "title": "[속보] 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 폭행당해",
-     "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "한동훈, 집회 현장서 봉변…물건 던진 70대 여성 조사",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215205941JC9",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "송지아",
-   "traffic": "500+",
-   "when": "12월 15일 19:30",
-   "news": [
-    {
-     "title": "'송종국 딸' 송지아, 골프선수로 훌쩍 컸다…호주 투어 5위 쾌거",
-     "url": "https://www.mt.co.kr/sports/2026/12/15/2026121518240254636",
-     "source": "머니투데이"
-    },
-    {
-     "title": "‘송종국 딸’ 송지아, 호주 WPGA 투어 조건부 시드 획득…Q스쿨 5위",
-     "url": "https://www.koreadaily.com/article/20261215004422545",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "sll",
-   "traffic": "500+",
-   "when": "12월 15일 19:20",
-   "news": []
-  },
-  {
-   "kw": "울릉도",
-   "traffic": "200+",
-   "when": "12월 15일 19:20",
-   "news": [
-    {
-     "title": "울릉크루즈 대형여객선 정박 중 너울로 파손…대체여객선 투입",
-     "url": "https://www.yna.co.kr/view/AKR20261215176300053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "울릉도 뱃길 끊기면서 주민 9000여 명 전면 고립 위기",
-     "url": "https://www.kbmaeil.com/article/20261215500395",
-     "source": "경북매일"
-    }
-   ]
-  },
-  {
-   "kw": "최영중",
-   "traffic": "100+",
-   "when": "12월 15일 19:20",
-   "news": [
-    {
-     "title": "’아동 성매매’ 최영중, 징역 15년 구형…“사리분별 못해“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR2026121517500940B",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "‘아동 성범죄’ 최영중 전 청주시의원 징역 15년 구형",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739349",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "doomsday",
-   "traffic": "100+",
-   "when": "12월 15일 19:20",
-   "news": [
-    {
-     "title": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom",
-     "url": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
-     "source": "Variety"
-    },
-    {
-     "title": "'Avengers: Doomsday' Early Reviews: 'The Worst Movie In The MCU'",
-     "url": "https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-reactions-reviews-mcu-disaster/",
-     "source": "Forbes"
-    }
-   ]
-  },
-  {
-   "kw": "서울 sk 대 수원 kt",
-   "traffic": "1000+",
-   "when": "12월 15일 18:50",
-   "news": [
-    {
-     "title": "◇오늘의 경기(15일)",
-     "url": "https://www.yna.co.kr/view/AKR20261214171700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "볼을 향한 집념",
-     "url": "https://www.newsis.com/view/NISI20261215_0021569512",
-     "source": "뉴시스"
+     "title": "바이에른 뮌헨은 아스널의 스타 선수를 저렴한 가격에 영입하려 하고 있다.",
+     "url": "https://www.vietnam.vn/ko/bayern-munich-nham-mua-sao-arsenal-gia-hoi",
+     "source": "Vietnam.vn"
     }
    ]
   }
