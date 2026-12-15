@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16 03:23",
+ "updated": "2026-12-16 04:23",
  "items": [
   {
    "kw": "아틀레티코 마드리드",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 16일 02:20",
    "news": [
     {
@@ -24,14 +24,14 @@
    "when": "12월 16일 01:10",
    "news": [
     {
-     "title": "남해고속도로 400m 구간서 한 달 새 10명 사상…긴급 안전대책 논의",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739333",
+     "title": "전남광주 교통기반시설 1조 4천억 확보",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8737700",
      "source": "KBS 뉴스"
     },
     {
-     "title": "죽음의 곡선 구간?‥또 '추돌사고' 사망",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000501_37004.html",
-     "source": "MBC 뉴스"
+     "title": "완도군, '농어촌 기본소득' 비전 선포식 가져",
+     "url": "https://www.mt.co.kr/policy/2026/12/15/2026121514585554592",
+     "source": "머니투데이"
     }
    ]
   },
@@ -41,20 +41,20 @@
    "when": "12월 16일 01:00",
    "news": [
     {
-     "title": "‘기내 플래시 민폐’ 축구 국대는 이동경…사과하며 \"아이와 첫 해외여행이라\"",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60754",
-     "source": "주간조선"
+     "title": "'은퇴 후 새로운 도전 돕는다' K리그어시스트, '넥스트 플레이' 2기 수료식 개최...김호남 선수 출신 현직자 토크콘서트 개최",
+     "url": "https://www.mt.co.kr/sports/2026/12/15/202612151542771023O",
+     "source": "머니투데이"
     },
     {
-     "title": "다들 잠든 어둠 속 번쩍! ‘국가대표 축구선수’의 민폐",
-     "url": "https://news.jtbc.co.kr/video/ND10784919",
-     "source": "JTBC"
+     "title": "그라운드 밖에서도 이어지는 축구 인생…‘ 넥스트 플레이’ 2기 수료",
+     "url": "https://www.sportsworldi.com/newsView/20261215517589",
+     "source": "스포츠월드"
     }
    ]
   },
   {
    "kw": "위대한",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 15일 23:50",
    "news": [
     {
@@ -73,7 +73,18 @@
    "kw": "생계",
    "traffic": "1000+",
    "when": "12월 15일 23:50",
-   "news": []
+   "news": [
+    {
+     "title": "김정일 15주기 앞둔 北, 특별경비 선포…생계·일상 제약에 불만",
+     "url": "https://www.dailynk.com/20261215-1/",
+     "source": "데일리NK"
+    },
+    {
+     "title": "생계급여 대상자 선정 기준…어떤 요건을 갖춰야 하나",
+     "url": "http://www.ksw-news.com/news/articleView.html?idxno=3076447",
+     "source": "한국사회복지저널"
+    }
+   ]
   },
   {
    "kw": "리그컵",
@@ -81,9 +92,9 @@
    "when": "12월 15일 23:40",
    "news": [
     {
-     "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
-     "source": "연합뉴스TV"
+     "title": "차세대 공격수 김민수, 1골 1도움 활약",
+     "url": "https://www.donga.com/news/Sports/article/all/20261215/135199920/2",
+     "source": "동아일보"
     },
     {
      "title": "'1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 \"김민수!\"",
