@@ -1,26 +1,145 @@
 {
- "updated": "2026-12-15 10:23",
+ "updated": "2026-12-15 11:22",
  "items": [
+  {
+   "kw": "가석방",
+   "traffic": "1000+",
+   "when": "12월 15일 10:20",
+   "news": [
+    {
+     "title": "법무부, 오늘 성탄절 가석방 심사…‘대북송금’ 이화영 요건 미충족",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135200706/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "성탄·신년 특사, 올해도 없을 듯",
+     "url": "https://www.chosun.com/national/court_law/2026/12/14/ZVUFK43PX5BL3OXD4BM4YNSW7A/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "의약품",
+   "traffic": "200+",
+   "when": "12월 15일 10:20",
+   "news": [
+    {
+     "title": "검역본부, 동물용의약품 전문심사관 15명 채용…인허가 신속화",
+     "url": "https://www.yna.co.kr/view/AKR20261215050100030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "수수료 623배 올리고 허가 120일 앞당긴다…검역본부, 규제혁신 승부수",
+     "url": "https://www.mt.co.kr/economy/2026/12/15/2026121507265653971",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "특별시",
+   "traffic": "100+",
+   "when": "12월 15일 10:10",
+   "news": [
+    {
+     "title": "전남광주특별시 스마튀기기 구매단가 '제각각'…광주·전남 70만원 차",
+     "url": "https://www.etoday.co.kr/news/view/2660281",
+     "source": "이투데이"
+    },
+    {
+     "title": "김미연 특별시의원 “기정예산 80% 육박하는 291억원 추경 증액… 신설학교 주먹구구식 예산 편성 바로잡아야”",
+     "url": "http://www.bizwnews.com/news/articleView.html?idxno=155055",
+     "source": "비즈월드"
+    }
+   ]
+  },
+  {
+   "kw": "카트라이더",
+   "traffic": "200+",
+   "when": "12월 15일 10:00",
+   "news": [
+    {
+     "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
+     "url": "https://www.yna.co.kr/view/AKR20261215056700017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"멈췄던 시간이 다시 흐릅니다\"…넥슨, 카트라이더 재출시 본격 시동",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893348",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "강릉시",
+   "traffic": "200+",
+   "when": "12월 15일 09:50",
+   "news": [
+    {
+     "title": "이번 겨울 강릉, 거대한 달 속에 우리 이야기를 띄우다",
+     "url": "https://www.yna.co.kr/view/RPR20261215001300353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“거대한 달 속에 우리 이야기를 띄워보세요”···강릉시 ‘경포 달빛 아트쇼’ 전격 개편",
+     "url": "https://www.khan.co.kr/article/202612150958001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "skydive",
+   "traffic": "200+",
+   "when": "12월 15일 09:40",
+   "news": [
+    {
+     "title": "OpenAI unveils voice-based PC control feature for ChatGPT",
+     "url": "https://biz.chosun.com/en/en-it/2026/12/15/D6DTVBOGBJD3PKIEHMXG477SFE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "Tell ChatGPT What to Do, and It Will Operate Your Computer... From Writing Emails to Editing Videos",
+     "url": "https://www.mk.co.kr/en/it/12233574",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "한정승인",
+   "traffic": "500+",
+   "when": "12월 15일 09:30",
+   "news": [
+    {
+     "title": "물려받은 만큼 갚는 ‘한정승인’에도, 통장 묶어놓고 “돈 내놔라”",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135200229/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "조상 묘에 '월세' 32만원씩?…수십년 만에 날아든 청구서 [판결문 속의 세상]",
+     "url": "https://www.hankyung.com/article/202612114700i",
+     "source": "한국경제"
+    }
+   ]
+  },
   {
    "kw": "패딩",
    "traffic": "2000+",
    "when": "12월 15일 09:20",
    "news": [
     {
-     "title": "한파 대비해 패딩 준비했는데…정작 불티나게 팔린 '이것' [장서우의 하입:hype]",
-     "url": "https://www.hankyung.com/article/202612149227i",
+     "title": "\"숏패딩은 춥고 롱패딩은 답답\"…요즘 불티나는 '이 옷' [트렌드+]",
+     "url": "https://www.hankyung.com/article/202612147298g",
      "source": "한국경제"
     },
     {
-     "title": "‘슈퍼 엘니뇨’에 따뜻한 겨울…패딩 대신 ‘퍼 재킷’ 불티",
-     "url": "https://www.mk.co.kr/news/business/12232070",
+     "title": "5천원 다이소부터 200만원대 명품까지…가격대 가리지 않는 경량 패딩 ‘인기’",
+     "url": "https://www.mk.co.kr/news/business/12233213",
      "source": "매일경제"
     }
    ]
   },
   {
    "kw": "올랜도 대 필라데피아",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 15일 09:10",
    "news": [
     {
@@ -36,138 +155,19 @@
    ]
   },
   {
-   "kw": "윤태화",
-   "traffic": "200+",
-   "when": "12월 15일 09:10",
-   "news": [
-    {
-     "title": "천명훈·빽가·솔지·설하윤·타쿠야까지…‘아침마당’ 프로필·나이 총정리",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782093",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "'아침마당', '나홀로 12년차' 솔지 \"친오빠 올해 결혼⋯외로움 커져\"",
-     "url": "https://www.joynews24.com/view/2037354",
-     "source": "조이뉴스24"
-    }
-   ]
-  },
-  {
    "kw": "지상파",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 15일 09:10",
    "news": [
-    {
-     "title": "한국 방송사 100년 앞두고…지상파 3사 모두 ‘여성 보도국장’ 시대",
-     "url": "https://www.khan.co.kr/article/202612150110001",
-     "source": "경향신문"
-    },
     {
      "title": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
      "url": "https://www.munhwa.com/article/11638646",
      "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "정형식",
-   "traffic": "1000+",
-   "when": "12월 15일 09:10",
-   "news": [
-    {
-     "title": "헌재 “曺탄핵 매주 평의, 필요땐 수시로”… 주심 재판관 정계선",
-     "url": "https://www.donga.com/news/Society/article/all/20261215/135200225/2",
-     "source": "동아일보"
     },
     {
-     "title": "‘조희대 탄핵심판’ 본격화…29일 첫 변론준비기일",
-     "url": "https://news.jtbc.co.kr/article/NB12332993",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "인플루엔자",
-   "traffic": "200+",
-   "when": "12월 15일 09:00",
-   "news": [
-    {
-     "title": "호흡기세포융합바이러스 감염증 증가세…영유아·고령자 주의해야",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117452",
-     "source": "충청매일"
-    },
-    {
-     "title": "‘헉’ 소리나는 RSV 예방주사…왜 비쌀까?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8735801",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "변호사",
-   "traffic": "200+",
-   "when": "12월 15일 09:00",
-   "news": [
-    {
-     "title": "광주변호사회 신임 회장에 최정희 변호사",
-     "url": "https://www.yna.co.kr/view/AKR20261214170700054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "광주지방변호사회 제59대 회장에 최정희 변호사 당선",
-     "url": "https://www.newsis.com/view/NISX20261214_0003908605",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "트레킹",
-   "traffic": "200+",
-   "when": "12월 15일 09:00",
-   "news": [
-    {
-     "title": "\"4시간이면 아홉 마을 잇는 9.4km 옛길 완주해요\"... 150년 동백 군락 품은 섬 트레킹 코스",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22928",
-     "source": "아던트뉴스"
-    },
-    {
-     "title": "'생생정보' 한눈에 반했섬, 통영 두미도와 굴밭기미리조트 소개",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297454",
-     "source": "톱스타뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "트레이드",
-   "traffic": "2000+",
-   "when": "12월 15일 08:40",
-   "news": [
-    {
-     "title": "'충격' 샌프란시스코 이정후, 결국 트레이드 후보로 떠올랐다... \"가능성 매우 높아보여, 다른 팀서 가치 더 클 것\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/15/2026121507135432395",
-     "source": "머니투데이"
-    },
-    {
-     "title": "선구안 개선·초반 활약 필요…과제 안은 빅리거들",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207235205RbV",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "청담동",
-   "traffic": "500+",
-   "when": "12월 15일 08:40",
-   "news": [
-    {
-     "title": "[단독] 아파트 지상 출입 막고 \"손수레 써\"…택배기사들 ‘분통’",
-     "url": "https://news.jtbc.co.kr/article/NB12332955",
-     "source": "JTBC"
-    },
-    {
-     "title": "“걸어서 배달하라더니 감시 초소까지 세워”…청담동 아파트에 무슨 일이",
-     "url": "https://www.mk.co.kr/news/society/12234364",
-     "source": "매일경제"
+     "title": "KBS·MBC·SBS…지상파 3사 모두 ‘여성 보도국장’ 시대 [플랫]",
+     "url": "https://www.khan.co.kr/article/202612151103001",
+     "source": "경향신문"
     }
    ]
   }
