@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-15 15:22",
+ "updated": "2026-12-15 16:23",
  "items": [
   {
-   "kw": "케일라 해리슨",
+   "kw": "노동자",
+   "traffic": "100+",
+   "when": "12월 15일 15:10",
+   "news": [
+    {
+     "title": "금속노조 광주전남지부 \"조선소서 숨진 노동자 사인은 질식사\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215117100054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "HD현대삼호 청년 하청노동자 ‘질식사’ 소견···노조 “밀폐공간 중대재해 인정해야”",
+     "url": "https://www.khan.co.kr/article/202612151457001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "화순전남대학교병원",
    "traffic": "200+",
+   "when": "12월 15일 15:00",
+   "news": [
+    {
+     "title": "상급종합병원 지정 탈락 ‘후폭풍’…수가·지원금 등 경영 직격탄",
+     "url": "http://www.whosaeng.com/176170",
+     "source": "후생신보"
+    },
+    {
+     "title": "﻿고신대복음병원 “상급종병 탈락 아니다” 진화",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943646",
+     "source": "데일리메디"
+    }
+   ]
+  },
+  {
+   "kw": "장윤기",
+   "traffic": "100+",
+   "when": "12월 15일 15:00",
+   "news": [
+    {
+     "title": "1심 무기징역 장윤기, 항소심 첫 공판서 '양형 부당' 주장",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000656_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"기절시켰다면\"…납치 못하고 살해, 범행 곱씹은 장윤기(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261215033752054?section=society/all",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "갈등",
+   "traffic": "5000+",
+   "when": "12월 15일 14:40",
+   "news": [
+    {
+     "title": "‘오토바이 출입금지’ 청담동 아파트...분신 시도한 배달기사",
+     "url": "https://news.jtbc.co.kr/article/NB12333100",
+     "source": "JTBC"
+    },
+    {
+     "title": "청담 르엘 앞 배달기사 분신 소동… 노조 “진짜 천룡인인가”",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/O2BDRH5CLNAJVI52RFYTYHEVPM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "케일라 해리슨",
+   "traffic": "500+",
    "when": "12월 15일 14:00",
    "news": [
     {
@@ -63,9 +131,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "24년 영업한 스타벅스 광화문점 자리, 올리브영이 채운다",
-     "url": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/15/WUHNNYXF3NCNVM5SUCKXPWD664/",
-     "source": "Chosunbiz"
+     "title": "내국인 매출 주춤에도 올리브영, 스벅 떠난 자리 꿰찼다",
+     "url": "https://www.mt.co.kr/living/2026/12/15/2026121513311176527",
+     "source": "머니투데이"
     }
    ]
   },
@@ -80,94 +148,26 @@
      "source": "연합뉴스"
     },
     {
-     "title": "'글로벌 스낵' 해송식품 유통대상 동탑산업훈장",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909513",
+     "title": "신세계百, 안전한 쇼핑 환경 조성 공로…한국유통대상 신설 부문 첫 수상",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909874",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "호랑이",
+   "kw": "부천시",
    "traffic": "200+",
-   "when": "12월 15일 12:50",
+   "when": "12월 15일 13:10",
    "news": [
     {
-     "title": "식인호랑이 잡으러 코끼리까지 출동… 발칵 뒤집어진 인도",
-     "url": "https://www.chosun.com/culture-life/2026/12/14/W4WKRESUVBBWHJPESPRAL33QLY/",
-     "source": "조선일보"
+     "title": "의왕시, 소규모 주거용 위반건축물 18개월 한시 양성화 접수",
+     "url": "https://www.kyeonggi.com/article/20261215580214",
+     "source": "경기일보"
     },
     {
-     "title": "동물원 탈출한 인도 ‘살인 호랑이’…8일 만에 극적 생포 [잇슈 SNS]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738780",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "데이비드 베이커",
-   "traffic": "500+",
-   "when": "12월 15일 12:40",
-   "news": [
-    {
-     "title": "노벨화학상 교수도 AI 검증에 사과…“일부 데이터 인위적 생성”",
-     "url": "https://www.hani.co.kr/arti/science/science_general/1292032.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
-     "url": "https://news.hada.io/topic?id=38869",
-     "source": "GeekNews"
-    }
-   ]
-  },
-  {
-   "kw": "듄3",
-   "traffic": "100+",
-   "when": "12월 15일 12:40",
-   "news": [
-    {
-     "title": "독재자가 된 메시아, 적이 돼버린 연인 그가 본 미래는…",
-     "url": "https://www.khan.co.kr/article/202612142029005",
-     "source": "경향신문"
-    },
-    {
-     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215021000075",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "돔 경기장",
-   "traffic": "2000+",
-   "when": "12월 15일 12:30",
-   "news": [
-    {
-     "title": "쇼핑몰 갖춘 돔, 콘서트장 품은 축구장…북항 돔이 갈 길",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22008004253",
-     "source": "국제신문"
-    },
-    {
-     "title": "[단독] ‘프로야구 11구단’ 띄우더니…이원택 돔구장, 타석에도 못 섰다",
-     "url": "https://www.jjan.kr/article/20261215500009",
-     "source": "전북일보 인터넷신문"
-    }
-   ]
-  },
-  {
-   "kw": "박동원",
-   "traffic": "5000+",
-   "when": "12월 15일 12:30",
-   "news": [
-    {
-     "title": "'39세 양의지 55억·37세 김태군 25억' 36세 박동원 얼마가 적정가인가... 홍창기 떠난 LG도 느긋할 수 없다",
-     "url": "https://www.mt.co.kr/sports/2026/12/14/2026121414513836850",
+     "title": "사용승인 못 받은 주택에 기회…부천시, 위반건축물 한시적 양성화",
+     "url": "https://www.mt.co.kr/policy/2026/12/15/2026121514555963360",
      "source": "머니투데이"
-    },
-    {
-     "title": "[SW포커스] 허인서 성장 이끈 ‘선배의 힘’… FA 최재훈이 그려갈 다음 챕터는",
-     "url": "https://www.sportsworldi.com/newsView/20261213504425",
-     "source": "스포츠월드"
     }
    ]
   }
