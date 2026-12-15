@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-15 22:23",
+ "updated": "2026-12-15 23:23",
  "items": [
   {
+   "kw": "전청조",
+   "traffic": "200+",
+   "when": "12월 15일 22:20",
+   "news": [
+    {
+     "title": "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극",
+     "url": "https://www.mk.co.kr/news/entertain/12233995",
+     "source": "매일경제"
+    },
+    {
+     "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현장 '충격'('악인 취재기')",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025168",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "김도현",
+   "traffic": "100+",
+   "when": "12월 15일 22:10",
+   "news": [
+    {
+     "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
+     "url": "https://www.ytn.co.kr/_ln/0117_202612150800012247",
+     "source": "YTN"
+    },
+    {
+     "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "ppi",
+   "traffic": "200+",
+   "when": "12월 15일 21:50",
+   "news": [
+    {
+     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+     "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
    "kw": "유럽",
-   "traffic": "2000+",
+   "traffic": "1000+",
    "when": "12월 15일 21:10",
    "news": [
     {
-     "title": "유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739589",
-     "source": "KBS 뉴스"
+     "title": "유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비상",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380042.html",
+     "source": "인베스트조선"
     },
     {
-     "title": "\"이것이 새로운 디자인의 유로화 지폐\"",
-     "url": "https://www.newsis.com/view/NISI20261215_0002320053",
-     "source": "뉴시스"
+     "title": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
+     "url": "https://www.mt.co.kr/world/2026/12/15/2026121520480918431",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "이마트 트레이더스",
+   "traffic": "100+",
+   "when": "12월 15일 21:10",
+   "news": [
+    {
+     "title": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
+     "url": "https://www.yna.co.kr/view/AKR20261215112000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
+     "url": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
+     "source": "머니투데이"
     }
    ]
   },
@@ -24,31 +92,31 @@
    "when": "12월 15일 20:50",
    "news": [
     {
-     "title": "[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215145454q6h",
-     "source": "연합뉴스TV"
-    },
-    {
      "title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
      "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
      "source": "YTN 사이언스"
+    },
+    {
+     "title": "[날씨] 수~목 전국 비…강원 산지 또 폭설",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612152241417bo",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "kw": "강제 징수",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 15일 20:50",
    "news": [
+    {
+     "title": "빨래 바구니엔 현금, 옷방엔 억대 명품‥고액체납자 914명 추적",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000808_37004.html",
+     "source": "MBC 뉴스"
+    },
     {
      "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
      "url": "https://www.segye.com/newsView/20261215507831",
      "source": "세계일보"
-    },
-    {
-     "title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739668",
-     "source": "KBS 뉴스"
     }
    ]
   },
@@ -58,9 +126,9 @@
    "when": "12월 15일 20:50",
    "news": [
     {
-     "title": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852113",
-     "source": "제민일보"
+     "title": "\"예뻐졌다\" 공유, 장도연과 번호 교환…3년 만에 또 핑크빛 기류 '달달'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121520241936129",
+     "source": "머니투데이"
     },
     {
      "title": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
@@ -75,99 +143,31 @@
    "when": "12월 15일 20:40",
    "news": [
     {
+     "title": "Winter weather advisory issued for parts of area as snow continues to fall",
+     "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
+     "source": "NBC 5 Chicago"
+    },
+    {
      "title": "News flash: First flurries of the season",
      "url": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/",
      "source": "Evanston RoundTable"
-    },
-    {
-     "title": "NW Indiana businesses that rely on snow navigate warm temperatures",
-     "url": "https://www.cbsnews.com/chicago/video/nw-indiana-businesses-that-rely-on-snow-navigate-warm-temperatures/",
-     "source": "CBS News"
     }
    ]
   },
   {
    "kw": "cuaca besok",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 15일 20:40",
    "news": [
     {
-     "title": "Sejumlah Wilayah RI Berpotensi Diguyur Hujan hingga 21 Desember, Ini Daftarnya",
-     "url": "https://health.detik.com/berita-detikhealth/d-8799296/sejumlah-wilayah-ri-berpotensi-diguyur-hujan-hingga-21-desember-ini-daftarnya",
-     "source": "detikHealth"
+     "title": "Peringatan Dini Cuaca Besok (16/12), Hujan Sangat Deras di 9 Daerah Jabodetabek Ini",
+     "url": "https://momsmoney.kontan.co.id/news/peringatan-dini-cuaca-besok-1612-hujan-sangat-deras-di-9-daerah-jabodetabek-ini",
+     "source": "kontan.co.id"
     },
     {
-     "title": "Peringatan Dini Cuaca Ekstrem 15 Desember 2026: Ini Daftar 12 Provinsi Berstatus Siaga Hujan Lebat",
-     "url": "https://nusantara-news.co/2026/12/15/peringatan-dini-cuaca-ekstrem-15-desember-2026-ini-daftar-12-provinsi-berstatus-siaga-hujan-lebat/",
-     "source": "Nusantara news"
-    }
-   ]
-  },
-  {
-   "kw": "thời tiết ngày mai",
-   "traffic": "2000+",
-   "when": "12월 15일 20:30",
-   "news": [
-    {
-     "title": "Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội",
-     "url": "https://znews.vn/dien-ao-dai-chup-anh-duoi-troi-mua-lanh-o-ha-noi-post1703539.html",
-     "source": "Znews"
-    },
-    {
-     "title": "Thời tiết Tuyên Quang ngày 16/12/2026",
-     "url": "https://baotuyenquang.com.vn/thoi-tiet-tuyen-quang-ngay-16-12-2026",
-     "source": "Báo và Phát thanh, truyền hình Tuyên Quang"
-    }
-   ]
-  },
-  {
-   "kw": "xsmb",
-   "traffic": "500+",
-   "when": "12월 15일 20:20",
-   "news": [
-    {
-     "title": "kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play",
-     "url": "https://huengaynay.vn/diemdanh-20261215/ket-qua-xo-so-hom-nay-mien-bac/",
-     "source": "HueNgayNay"
-    },
-    {
-     "title": "XSMB 15/12 - Kết quả xổ số miền Bắc hôm nay 15/12/2026",
-     "url": "https://cafef.vn/xsmb-15-12-ket-qua-xo-so-mien-bac-hom-nay-15-12-2026-188261215174037514.chn",
-     "source": "CafeF"
-    }
-   ]
-  },
-  {
-   "kw": "장유빈",
-   "traffic": "200+",
-   "when": "12월 15일 20:10",
-   "news": [
-    {
-     "title": "골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전",
-     "url": "https://m.viva100.com/article/20261214501325",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "임성재, 스크린골프 대회에 뜬다…'골프존 차이나 오픈' 출격",
-     "url": "https://view.asiae.co.kr/article/2026121511034645616",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "카이 하베르츠",
-   "traffic": "200+",
-   "when": "12월 15일 20:00",
-   "news": [
-    {
-     "title": "김민재 초대박 소식! 'PL 디펜딩 챔피언' 아스널 공격수 하베르츠, 케인 부상 속 뮌헨 이적 가능성! \"재계약 논의 X....855억에 영입 가능\"",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700690",
-     "source": "인터풋볼"
-    },
-    {
-     "title": "바이에른 뮌헨은 아스널의 스타 선수를 저렴한 가격에 영입하려 하고 있다.",
-     "url": "https://www.vietnam.vn/ko/bayern-munich-nham-mua-sao-arsenal-gia-hoi",
-     "source": "Vietnam.vn"
+     "title": "Foto Hujan Lebat Disertai Petir Guyur Puncak dan Jabodetabek, BMKG Ungkap 3 Penyebabnya",
+     "url": "https://bogor.viva.co.id/foto/8518-hujan-lebat-disertai-petir-guyur-puncak-dan-jabodetabek-bmkg-ungkap-3-penyebabnya",
+     "source": "VIVA Bogor"
     }
    ]
   }
