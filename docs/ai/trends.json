@@ -1,9 +1,162 @@
 {
- "updated": "2026-12-15 11:22",
+ "updated": "2026-12-15 12:23",
  "items": [
   {
+   "kw": "안병훈",
+   "traffic": "500+",
+   "when": "12월 15일 11:20",
+   "news": [
+    {
+     "title": "안병훈, LIV골프서 260억 원 못 받아… 전현직 선수 13명, 2300억대 채권 청구 소송",
+     "url": "https://www.donga.com/news/Sports/article/all/20261215/135202121/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "돈 잔치 끝… LIV, 이젠 빚잔치 시간",
+     "url": "https://www.munhwa.com/article/11638769",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "사위",
+   "traffic": "10000+",
+   "when": "12월 15일 11:10",
+   "news": [
+    {
+     "title": "‘사위와 불륜’ 60대 장모, 딸 이혼시키고 결국 살림까지",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261215/135200910/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "수십억 자산가 60대 女, 노래 동호회서 '늦바람'",
+     "url": "https://www.fnnews.com/news/202612141150474435",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "북한이탈주민",
+   "traffic": "500+",
+   "when": "12월 15일 11:10",
+   "news": [
+    {
+     "title": "북한에 남편 있는 탈북 여성이 국내 다른 남성 사이에서 자녀를 출산하면 가족관계등록은?",
+     "url": "https://www.munhwa.com/article/11638730",
+     "source": "문화일보"
+    },
+    {
+     "title": "법원 \"북한이탈주민 국내에서 낳은 자녀, 북에 두고 온 전남편 친생추정 깨져\"",
+     "url": "https://www.asiae.co.kr/article/2026121511074173241",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "관악구",
+   "traffic": "100+",
+   "when": "12월 15일 11:10",
+   "news": [
+    {
+     "title": "관악구, 난곡·신림 교통 불편 해소에 힘 모았다…신천신림선 공동건의",
+     "url": "https://www.yna.co.kr/view/RPR20261215000900353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "시흥·광명·금천·관악, 신천신림선 국가철도망 신규 반영 ‘공동전선’",
+     "url": "https://www.kyeonggi.com/article/20261215580052",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "제주항공",
+   "traffic": "500+",
+   "when": "12월 15일 11:00",
+   "news": [
+    {
+     "title": "IPARK현대산업개발, 기업혁신대상 산업부 장관상",
+     "url": "https://www.yna.co.kr/view/AKR20261215039600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "아이패밀리에스씨, '기업혁신대상' 국무총리상 수상… AI·ESG 경영 성과",
+     "url": "https://www.mt.co.kr/stock/2026/12/15/2026121510005628594",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "남구",
+   "traffic": "100+",
+   "when": "12월 15일 11:00",
+   "news": [
+    {
+     "title": "전남광주통합특별시 남구, 에너지 절약으로 ‘알뜰 겨울’ 만든다",
+     "url": "https://www.sankyungilbo.com/news/articleView.html?idxno=543938",
+     "source": "산경일보"
+    },
+    {
+     "title": "전남광주 남구, 가로수 12곳 정비... 공공기관 난방 20℃ 이하로 관리",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519762",
+     "source": "뉴스워커"
+    }
+   ]
+  },
+  {
+   "kw": "소송",
+   "traffic": "2000+",
+   "when": "12월 15일 10:30",
+   "news": [
+    {
+     "title": "송은이, 157억 사옥서 불륜 사건…\"법원에 CCTV 영상 제출\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121508523291407",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'불륜 소송 연루' 송은이 \"법원 명령으로 CCTV 영상 제출\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908933",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "올림픽 경기 종목",
+   "traffic": "200+",
+   "when": "12월 15일 10:30",
+   "news": [
+    {
+     "title": "130년 전통도 안 통한다… 인기 없는 종목은 올림픽서 퇴출",
+     "url": "https://www.chosun.com/international/international_general/2026/12/15/2KLO4JZCW5HCFJ7ZNCXWF7ZSPE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "레슬링 그레코로만·근대5종 운명 걸렸다…IOC 집행위 14일 개막",
+     "url": "https://www.yna.co.kr/view/AKR20261214040900007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "황희두",
+   "traffic": "200+",
+   "when": "12월 15일 10:30",
+   "news": [
+    {
+     "title": "황희두 \"靑, 유시민 손절 요구하며 비서관 제의…영혼 파느니 柳 부하로\"",
+     "url": "https://www.news1.kr/politics/general-politics/6385976",
+     "source": "뉴스1"
+    },
+    {
+     "title": "[속보] 황희두 “유시민·김어준과 거리 두라는 요구 받아…靑 합류 무산”",
+     "url": "https://www.kyeonggi.com/article/20261215580024",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
    "kw": "가석방",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 15일 10:20",
    "news": [
     {
@@ -15,159 +168,6 @@
      "title": "성탄·신년 특사, 올해도 없을 듯",
      "url": "https://www.chosun.com/national/court_law/2026/12/14/ZVUFK43PX5BL3OXD4BM4YNSW7A/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "의약품",
-   "traffic": "200+",
-   "when": "12월 15일 10:20",
-   "news": [
-    {
-     "title": "검역본부, 동물용의약품 전문심사관 15명 채용…인허가 신속화",
-     "url": "https://www.yna.co.kr/view/AKR20261215050100030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "수수료 623배 올리고 허가 120일 앞당긴다…검역본부, 규제혁신 승부수",
-     "url": "https://www.mt.co.kr/economy/2026/12/15/2026121507265653971",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "특별시",
-   "traffic": "100+",
-   "when": "12월 15일 10:10",
-   "news": [
-    {
-     "title": "전남광주특별시 스마튀기기 구매단가 '제각각'…광주·전남 70만원 차",
-     "url": "https://www.etoday.co.kr/news/view/2660281",
-     "source": "이투데이"
-    },
-    {
-     "title": "김미연 특별시의원 “기정예산 80% 육박하는 291억원 추경 증액… 신설학교 주먹구구식 예산 편성 바로잡아야”",
-     "url": "http://www.bizwnews.com/news/articleView.html?idxno=155055",
-     "source": "비즈월드"
-    }
-   ]
-  },
-  {
-   "kw": "카트라이더",
-   "traffic": "200+",
-   "when": "12월 15일 10:00",
-   "news": [
-    {
-     "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
-     "url": "https://www.yna.co.kr/view/AKR20261215056700017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"멈췄던 시간이 다시 흐릅니다\"…넥슨, 카트라이더 재출시 본격 시동",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893348",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "강릉시",
-   "traffic": "200+",
-   "when": "12월 15일 09:50",
-   "news": [
-    {
-     "title": "이번 겨울 강릉, 거대한 달 속에 우리 이야기를 띄우다",
-     "url": "https://www.yna.co.kr/view/RPR20261215001300353",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“거대한 달 속에 우리 이야기를 띄워보세요”···강릉시 ‘경포 달빛 아트쇼’ 전격 개편",
-     "url": "https://www.khan.co.kr/article/202612150958001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "skydive",
-   "traffic": "200+",
-   "when": "12월 15일 09:40",
-   "news": [
-    {
-     "title": "OpenAI unveils voice-based PC control feature for ChatGPT",
-     "url": "https://biz.chosun.com/en/en-it/2026/12/15/D6DTVBOGBJD3PKIEHMXG477SFE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Tell ChatGPT What to Do, and It Will Operate Your Computer... From Writing Emails to Editing Videos",
-     "url": "https://www.mk.co.kr/en/it/12233574",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "한정승인",
-   "traffic": "500+",
-   "when": "12월 15일 09:30",
-   "news": [
-    {
-     "title": "물려받은 만큼 갚는 ‘한정승인’에도, 통장 묶어놓고 “돈 내놔라”",
-     "url": "https://www.donga.com/news/Society/article/all/20261215/135200229/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "조상 묘에 '월세' 32만원씩?…수십년 만에 날아든 청구서 [판결문 속의 세상]",
-     "url": "https://www.hankyung.com/article/202612114700i",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "패딩",
-   "traffic": "2000+",
-   "when": "12월 15일 09:20",
-   "news": [
-    {
-     "title": "\"숏패딩은 춥고 롱패딩은 답답\"…요즘 불티나는 '이 옷' [트렌드+]",
-     "url": "https://www.hankyung.com/article/202612147298g",
-     "source": "한국경제"
-    },
-    {
-     "title": "5천원 다이소부터 200만원대 명품까지…가격대 가리지 않는 경량 패딩 ‘인기’",
-     "url": "https://www.mk.co.kr/news/business/12233213",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "올랜도 대 필라데피아",
-   "traffic": "500+",
-   "when": "12월 15일 09:10",
-   "news": [
-    {
-     "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
-     "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
-     "source": "ESPN"
-    },
-    {
-     "title": "Franz Wagner Injury Update | Orlando Magic",
-     "url": "https://orlandomagic.com/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
-     "source": "NBA.com"
-    }
-   ]
-  },
-  {
-   "kw": "지상파",
-   "traffic": "500+",
-   "when": "12월 15일 09:10",
-   "news": [
-    {
-     "title": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
-     "url": "https://www.munhwa.com/article/11638646",
-     "source": "문화일보"
-    },
-    {
-     "title": "KBS·MBC·SBS…지상파 3사 모두 ‘여성 보도국장’ 시대 [플랫]",
-     "url": "https://www.khan.co.kr/article/202612151103001",
-     "source": "경향신문"
     }
    ]
   }
