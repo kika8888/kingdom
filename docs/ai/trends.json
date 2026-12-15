@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16 00:23",
+ "updated": "2026-12-16 01:23",
  "items": [
+  {
+   "kw": "위대한",
+   "traffic": "500+",
+   "when": "12월 15일 23:50",
+   "news": [
+    {
+     "title": "‘100일의 거짓말’ 봤다면, 여긴 꼭 가봐요 ‘플리즈~’···위대한 ‘대한 독립 외침’ 실제 역사는",
+     "url": "https://www.khan.co.kr/article/202612150600061",
+     "source": "경향신문"
+    },
+    {
+     "title": "[배지완의 문화횡단] 1905년의 거짓말과 멕시코 한인들의 독립운동",
+     "url": "https://www.pressian.com/pages/articles/2026121110540263782",
+     "source": "프레시안"
+    }
+   ]
+  },
+  {
+   "kw": "생계",
+   "traffic": "1000+",
+   "when": "12월 15일 23:50",
+   "news": []
+  },
+  {
+   "kw": "김구라",
+   "traffic": "500+",
+   "when": "12월 15일 23:30",
+   "news": [
+    {
+     "title": "김구라, 일산 식사동 집 매물로 내놨다…“보러 오지를 않네”",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12234424",
+     "source": "매일경제"
+    },
+    {
+     "title": "김구라, 일산 식사동 집 내놨다…\"비싸지 않은데 매수자 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909744",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "리사",
    "traffic": "200+",
@@ -12,9 +52,9 @@
      "source": "뉴시스"
     },
     {
-     "title": "리사 악플러 처단 “법적 조치 이미 진행, 책임 물을 것” [공식]",
-     "url": "https://sports.donga.com/ent/article/all/20261215/135207168/1",
-     "source": "스포츠동아"
+     "title": "블랙핑크 리사, 가족 향한 악성 루머에 칼 빼들었다…소속사 법적 대응 착수",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852143",
+     "source": "제민일보"
     }
    ]
   },
@@ -29,9 +69,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
-     "url": "https://news.jtbc.co.kr/article/NB12333089",
-     "source": "JTBC"
+     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
+     "url": "https://www.chosun.com/national/court_law/2026/12/16/JCKLLV5NYFGY5E4X6TZN7POVEQ/",
+     "source": "조선일보"
     }
    ]
   },
@@ -46,9 +86,9 @@
      "source": "매일경제"
     },
     {
-     "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현장 '충격'('악인 취재기')",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025168",
-     "source": "SPOTV NEWS"
+     "title": "“현, 제발 한 번만”…‘징역 13년’ 전청조, 남현희 집 앞 체포 순간",
+     "url": "https://www.seoul.co.kr/news/world/2026/12/15/20261215500013",
+     "source": "서울신문"
     }
    ]
   },
@@ -71,18 +111,18 @@
   },
   {
    "kw": "김희애",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 15일 22:10",
    "news": [
     {
-     "title": "하정우♥차정원 신혼집에 쏠린 관심…120억대 이태원 빌라?",
-     "url": "https://m.imbc.com/enews/view/528194",
-     "source": "MBC"
+     "title": "\"주름 자글자글, 김희애 맞아?\" 급노화 지적에…관계자들 해명",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121517473321861",
+     "source": "머니투데이"
     },
     {
-     "title": "김지민, 출산 두 달 전인데도 날씬…\"4개월 차 배 같다더라\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522292187824",
-     "source": "머니투데이"
+     "title": "59세 김희애 급 노화 영상에 “역광·조명 탓”…전문가의 시선",
+     "url": "https://sports.donga.com/ent/article/all/20261215/135207278/1",
+     "source": "스포츠동아"
     }
    ]
   },
@@ -92,20 +132,20 @@
    "when": "12월 15일 21:50",
    "news": [
     {
+     "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+     "url": "https://finance.yahoo.com/economy/policy/article/hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-143450382.html",
+     "source": "Yahoo Finance"
+    },
+    {
      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
      "source": "CNBC"
-    },
-    {
-     "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-     "source": "Bloomberg"
     }
    ]
   },
   {
    "kw": "유럽",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 15일 21:10",
    "news": [
     {
@@ -117,57 +157,6 @@
      "title": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
      "url": "https://www.mt.co.kr/world/2026/12/15/2026121520480918431",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "이마트 트레이더스",
-   "traffic": "200+",
-   "when": "12월 15일 21:10",
-   "news": [
-    {
-     "title": "이마트 트레이더스 의정부점, 나흘간 10만명 방문…광역상권 공략 통했다",
-     "url": "https://www.etnews.com/20261215000187",
-     "source": "전자신문"
-    },
-    {
-     "title": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
-     "url": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "내일 날씨",
-   "traffic": "200000+",
-   "when": "12월 15일 20:50",
-   "news": [
-    {
-     "title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "[오늘날씨] “출근길 우산 챙기세요”…수도권부터 전국 비, 경기내륙엔 눈까지",
-     "url": "https://www.kyeonggi.com/article/20261215580533",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "강제 징수",
-   "traffic": "1000+",
-   "when": "12월 15일 20:50",
-   "news": [
-    {
-     "title": "[단독] 참깨왕, 체납 중에도 협회 만들어 광폭 행보‥유관기관은 '화환'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000807_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
-     "url": "https://www.segye.com/newsView/20261215507831",
-     "source": "세계일보"
     }
    ]
   }
