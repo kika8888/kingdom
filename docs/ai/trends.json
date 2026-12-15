@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-16 06:23",
+ "updated": "2026-12-16 07:23",
  "items": [
   {
-   "kw": "xrp 레저",
+   "kw": "погода",
+   "traffic": "1000+",
+   "when": "12월 16일 06:20",
+   "news": [
+    {
+     "title": "Снег, метели и гололед ожидаются в Казахстане на этой неделе",
+     "url": "https://informburo.kz/novosti/morozy-do-33-gradusov-i-meteli-ozidaiut-kazaxstancev-v-blizaisie-dni",
+     "source": "Informburo.kz"
+    },
+    {
+     "title": "Сильный ветер, метель и туман. Штормовые предупреждения объявили по всему Казахстану",
+     "url": "https://tengrinews.kz/kazakhstan_news/silnyiy-veter-metel-tuman-shtormovyie-preduprejdeniya-615349/",
+     "source": "TengriNews"
+    }
+   ]
+  },
+  {
+   "kw": "реал сарагоса – барселона",
    "traffic": "100+",
-   "when": "12월 16일 05:10",
+   "when": "12월 16일 06:20",
    "news": [
     {
-     "title": "리플 XRP 레저 3.5.0 설치 늘어도 거래 규칙은 그대로…개정안 찬성 8표",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=851965",
-     "source": "제민일보"
+     "title": "Федерация футбола Испании сделала заявление после нападения на автобус «Барселоны",
+     "url": "https://www.championat.ru/football/news-6741952-federaciya-futbola-ispanii-sdelala-zayavlenie-posle-napadeniya-na-avtobus-barselony.html",
+     "source": "https://www.championat.ru/"
     },
     {
-     "title": "XRP 레저, 3.5.0 채택률 집계 엇갈려",
-     "url": "https://www.tokenpost.kr/news/blockchain/454586",
-     "source": "토큰포스트"
+     "title": "Сарагоса — Барселона: прогнозы и составы команд 15 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/15-12-2026-real-zaragoza-barcelona",
+     "source": "Ставка ТВ"
     }
    ]
   },
   {
-   "kw": "real zaragoza vs barcelona",
-   "traffic": "500+",
-   "when": "12월 16일 04:50",
-   "news": [
-    {
-     "title": "Flick: «Queremos ganar la Copa del Rey... queremos todos los títulos»",
-     "url": "https://www.elbotola.com/es/article/2026-12-14-17-57-542.html",
-     "source": "Elbotola"
-    },
-    {
-     "title": "Posiciones de Real Zaragoza vs Barcelona: Estadísticas, horarios y dónde ver",
-     "url": "https://xpectrofm.com/posiciones-de-real-zaragoza-vs-barcelona-estadisticas-horarios-y-donde-ver/",
-     "source": "Xpectro"
-    }
-   ]
-  },
-  {
-   "kw": "맨 시티 대 브래드퍼드 시티",
+   "kw": "스토브리그",
    "traffic": "2000+",
-   "when": "12월 16일 04:10",
+   "when": "12월 16일 06:10",
    "news": [
     {
-     "title": "Man City vs Bradford LIVE! Carabao Cup match updates, news, score and how to stream and watch",
-     "url": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch",
-     "source": "Sky Sports"
+     "title": "‘야구 레전드’ 류현진·이대호, ‘런닝맨’ 동반 출격… 27일 방송",
+     "url": "https://www.viva100.com/article/20261215501242",
+     "source": "브릿지경제"
     },
     {
-     "title": "‘I’m Thinking’—Enzo Maresca Breaks Silence on Start of Man City’s Appeal Against Guilty Verdict",
-     "url": "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict",
-     "source": "Sports Illustrated"
+     "title": "‘바타와 결혼’ 지예은, 신혼여행 미뤘다…결혼식 올린 지 이틀 만에 ‘런닝맨’ 출근",
+     "url": "https://www.mk.co.kr/news/hot-issues/12234782",
+     "source": "매일경제"
     }
    ]
   },
   {
-   "kw": "사모라 대 레알 베티스",
-   "traffic": "1000+",
-   "when": "12월 16일 03:10",
-   "news": [
-    {
-     "title": "레알 사라고사 vs 바르셀로나 경기 예측, 12월 16일: 바르셀로나, 이변에 대비해야 할 것이다.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-real-zaragoza-vs-barcelona-ngay-16-12-barca-coi-chung-bat-ngo",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "사모라 CF 대 레알 베티스 경기 결과 (0-3): 선발 라인업·순위·통계 – 코파 델 레이 | All Football",
-     "url": "https://m.dongqiudi.com/ko/match/54664587",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "아틀레티코 마드리드",
-   "traffic": "500+",
-   "when": "12월 16일 02:20",
-   "news": [
-    {
-     "title": "'9경기 17실점&4경기 무승' 최악 부진 이강인의 ATM 회장 입 열었다, \"시메오네 감독 재계약은...\"",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/9%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-17%E1%84%89%E1%85%B5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%B7-4%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8E%E1%85%AC%E1%84%8B%E1%85%A1%E1%86%A8-%E1%84%87%E1%85%AE%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B4-atm-%E1%84%92%E1%85%AC%E1%84%8C%E1%85%A1%E1%86%BC-%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A5%E1%86%BB%E1%84%83%E1%85%A1--%E1%84%89%E1%85%B5%E1%84%86%E1%85%A6%E1%84%8B%E1%85%A9%E1%84%82%E1%85%A6-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8-%E1%84%8C%E1%85%A2%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8%E1%84%8B%E1%85%B3%E1%86%AB-/blta141a5d4cea36890",
-     "source": "Goal.com"
-    },
-    {
-     "title": "이강인 무쓸모인가? \"아틀레티코에 뛰어난 선수 없다\" 스페인 기자 일침…\"생각 만큼 강한 팀 아냐\"→감독 교체설까지",
-     "url": "https://www.xportsnews.com/article/2229253",
-     "source": "www.xportsnews.com"
-    }
-   ]
-  },
-  {
-   "kw": "남해고속도로",
+   "kw": "크리스 페덱",
    "traffic": "100+",
-   "when": "12월 16일 01:10",
+   "when": "12월 16일 06:10",
    "news": [
     {
-     "title": "남해고속도로 400m 구간서 한 달 새 10명 사상…긴급 안전대책 논의",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739333",
-     "source": "KBS 뉴스"
+     "title": "'페덱 떠난' 삼성, 日 경험 160km 괴물 외인이 온다…전격 한국行 \"계약 임박, 메디컬 테스트만 남았다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/15/GY2DGOJXMJTDOZTFGU3WEMBRHE/",
+     "source": "조선일보"
     },
     {
-     "title": "죽음의 곡선 구간?‥또 '추돌사고' 사망",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000501_37004.html",
-     "source": "MBC 뉴스"
+     "title": "'최고 164㎞' 보스턴 특급 유망주, 한국 KBO 온다! \"메디컬 위해 이동 중, KBO 계약 마무리 전망\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517313079289",
+     "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "둠스데이 개봉일",
-   "traffic": "200+",
-   "when": "12월 16일 01:10",
+   "kw": "lg그룹",
+   "traffic": "100+",
+   "when": "12월 16일 06:10",
    "news": [
     {
-     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215021000075",
-     "source": "연합뉴스"
+     "title": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 취득",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4161",
+     "source": "동아비즈니스리뷰"
     },
     {
-     "title": "‘폭군’ 샬라메의 마지막 여정, 경이로운 피날레",
-     "url": "https://www.donga.com/news/Culture/article/all/20261216/135207253/2",
-     "source": "동아일보"
+     "title": "LG전자, 산업용 로봇 AI 글로벌 안전 인증 획득",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/15/LNBKTZI4CRGWFMLMC245MB6HWA/",
+     "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "축구 선수",
-   "traffic": "200+",
-   "when": "12월 16일 01:00",
-   "news": [
-    {
-     "title": "[DM왔어요] 어두운 기내서 '찰칵찰칵'…축구 국대 이동경, 사과 外",
-     "url": "https://www.yna.co.kr/view/MYH20261215020100038",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "’K리그1 MVP’ 이동경, 기내 플래시 논란에 “진심으로 사과“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261215093101Fi1",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "생계",
+   "kw": "성과급",
    "traffic": "1000+",
-   "when": "12월 15일 23:50",
-   "news": []
-  },
-  {
-   "kw": "위대한",
-   "traffic": "1000+",
-   "when": "12월 15일 23:50",
+   "when": "12월 16일 06:00",
    "news": [
     {
-     "title": "‘100일의 거짓말’ 봤다면, 여긴 꼭 가봐요 ‘플리즈~’···위대한 ‘대한 독립 외침’ 실제 역사는",
-     "url": "https://www.khan.co.kr/article/202612150600061",
-     "source": "경향신문"
+     "title": "삼성, '실적 호조' 6개 계열사 연말 특별 성과급 쏜다(종합)",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04473926645678848&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "[배지완의 문화횡단] 1905년의 거짓말과 멕시코 한인들의 독립운동",
-     "url": "https://www.pressian.com/pages/articles/2026121110540263782",
-     "source": "프레시안"
+     "title": "삼성, 전기·중공업 등 6곳에 최대 300% 한계돌파 격려금",
+     "url": "https://www.yna.co.kr/view/AKR20261215138000003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전투기",
+   "traffic": "500+",
+   "when": "12월 16일 06:00",
+   "news": [
+    {
+     "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
+     "url": "https://www.newspim.com/news/view/20261211000807",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "디 이코노미 리뷰, 한화 폴란드 공장 우선순위 공백 짚어",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612151006035770fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    }
+   ]
+  },
+  {
+   "kw": "man city đấu với bradford",
+   "traffic": "200+",
+   "when": "12월 16일 06:00",
+   "news": [
+    {
+     "title": "Bình luận CĐV: Man City thắng 8 trong 9 trận tứ kết League Cup gần nhất",
+     "url": "https://m.dongqiudi.com/vi/article/100091578/comments",
+     "source": "懂球帝"
+    },
+    {
+     "title": "LIVE Μάντσεστερ Σίτι εναντίον Μπράντφορντ: Στο ημίχρονο, η Μάντσεστερ Σίτι προηγείται με 2-0",
+     "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-manchester-city-vs-bradford-het-hiep-1-manchester-city-dan-2-0",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "육아휴직",
+   "traffic": "200+",
+   "when": "12월 16일 06:00",
+   "news": [
+    {
+     "title": "이동업 경북도의원 \"부부간 육아휴직 양도 제도 도입해야 \"",
+     "url": "https://www.segye.com/newsView/20261214518789",
+     "source": "세계일보"
+    },
+    {
+     "title": "\"못 쓴 육아휴직 배우자에게\"… 이동업 경북도의원, 부부간 육아휴직 양도제 도입 촉구",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750735",
+     "source": "폴리뉴스 Polinews"
+    }
+   ]
+  },
+  {
+   "kw": "노동조합",
+   "traffic": "200+",
+   "when": "12월 16일 05:50",
+   "news": [
+    {
+     "title": "기아만 40만원 선물 지급에 반발… 현대차 노조, 사내 방송국 장비 훼손",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/5K6SA5RJYFAJ5O2JWLNHNAHWUA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[단독] 현대차 노조, 사내 방송국 '타격' 투쟁…노사 갈등 격화",
+     "url": "https://www.hankyung.com/article/202612150914i",
+     "source": "한국경제"
     }
    ]
   }
