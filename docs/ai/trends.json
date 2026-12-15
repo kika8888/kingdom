@@ -1,15 +1,100 @@
 {
- "updated": "2026-12-15 16:23",
+ "updated": "2026-12-15 17:23",
  "items": [
   {
-   "kw": "노동자",
+   "kw": "평가",
+   "traffic": "500+",
+   "when": "12월 15일 16:00",
+   "news": [
+    {
+     "title": "충북교육청, 청렴체감도 2등급 전년 대비 1등급 상승 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224517056970&redirect=Dlog",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "권익위 \"작년보다 부패사건 증가‥광역의회 청렴도 대폭 낮아져\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10000641_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "네이버페이",
+   "traffic": "1000+",
+   "when": "12월 15일 15:50",
+   "news": [
+    {
+     "title": "[테크스냅] 네이버페이, 해외결제 2% 적립 3D 선불카드 한정판 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261214039800017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“공중에 지구 형상이…” 네이버페이, ‘Npay 머니카드 3D 에디션’ 한정판 출시",
+     "url": "https://www.donga.com/news/Economy/article/all/20261214/135195383/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "dl그룹",
+   "traffic": "200+",
+   "when": "12월 15일 15:50",
+   "news": [
+    {
+     "title": "DL이앤씨노조, 이해욱 회장에 16일까지 직접 사과 요구",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738059",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "야간집합 이어 세금폭탄…DL, 계열사·합작사 포함 2000억대 추징",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01220166645678848",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "루이바오",
+   "traffic": "1000+",
+   "when": "12월 15일 15:40",
+   "news": [
+    {
+     "title": "'푸바오 동생' 쌍둥이 판다 루이·후이바오 오늘 중국으로 떠나",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000636_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"안녕, 루이·후이바오\" 쌍둥이 판다, 1258일 만에 중국으로(종합)",
+     "url": "https://www.newsis.com/view/NISX20261215_0003910150",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국 국무총리",
    "traffic": "100+",
+   "when": "12월 15일 15:30",
+   "news": [
+    {
+     "title": "롯데百, ‘대한민국 착한 기부대상’ 행안부 표창 수상…사회공헌 캠페인 지속 공로",
+     "url": "https://www.donga.com/news/Economy/article/all/20261215/135205434/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "대한항공, 25년간 취약계층 집짓기 후원…'착한 기부대상' 대통령 표창",
+     "url": "https://www.mt.co.kr/industry/2026/12/15/2026121513162549218",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "노동자",
+   "traffic": "200+",
    "when": "12월 15일 15:10",
    "news": [
     {
-     "title": "금속노조 광주전남지부 \"조선소서 숨진 노동자 사인은 질식사\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215117100054",
-     "source": "연합뉴스"
+     "title": "금속노조 \"영암 조선소 노동자 사인은 질식사…중대재해 인정해야\"",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6387816",
+     "source": "뉴스1"
     },
     {
      "title": "HD현대삼호 청년 하청노동자 ‘질식사’ 소견···노조 “밀폐공간 중대재해 인정해야”",
@@ -19,25 +104,8 @@
    ]
   },
   {
-   "kw": "화순전남대학교병원",
-   "traffic": "200+",
-   "when": "12월 15일 15:00",
-   "news": [
-    {
-     "title": "상급종합병원 지정 탈락 ‘후폭풍’…수가·지원금 등 경영 직격탄",
-     "url": "http://www.whosaeng.com/176170",
-     "source": "후생신보"
-    },
-    {
-     "title": "﻿고신대복음병원 “상급종병 탈락 아니다” 진화",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943646",
-     "source": "데일리메디"
-    }
-   ]
-  },
-  {
    "kw": "장윤기",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 15일 15:00",
    "news": [
     {
@@ -53,121 +121,53 @@
    ]
   },
   {
+   "kw": "화순전남대학교병원",
+   "traffic": "200+",
+   "when": "12월 15일 15:00",
+   "news": [
+    {
+     "title": "상급종합병원 지정 탈락 ‘후폭풍’…수가·지원금 등 경영 직격탄",
+     "url": "http://www.whosaeng.com/176170",
+     "source": "후생신보"
+    },
+    {
+     "title": "상급종합병원 간판에 걸린 병원 경영…중증진료 투자한 병원들 촉각",
+     "url": "https://www.medigatenews.com/news/3193173381",
+     "source": "MEDI:GATE NEWS"
+    }
+   ]
+  },
+  {
    "kw": "갈등",
    "traffic": "5000+",
    "when": "12월 15일 14:40",
    "news": [
     {
-     "title": "‘오토바이 출입금지’ 청담동 아파트...분신 시도한 배달기사",
-     "url": "https://news.jtbc.co.kr/article/NB12333100",
-     "source": "JTBC"
+     "title": "[속보]오토바이 막은 청담아파트서 배달기사 분신 시도",
+     "url": "https://www.munhwa.com/article/11638872",
+     "source": "문화일보"
     },
     {
-     "title": "청담 르엘 앞 배달기사 분신 소동… 노조 “진짜 천룡인인가”",
-     "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/O2BDRH5CLNAJVI52RFYTYHEVPM/",
-     "source": "Chosunbiz"
+     "title": "청담동 아파트서 라이더 분신 시도…\"출입통제 항의\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215165903Gtl",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "케일라 해리슨",
-   "traffic": "500+",
-   "when": "12월 15일 14:00",
-   "news": [
-    {
-     "title": "팔 부러진 선수 앞 ‘조롱 세리머니’ 논란…“패배·부상 기뻐한 것 아냐” UFC 챔피언 해명",
-     "url": "https://isplus.com/article/view/isp202612150015",
-     "source": "일간스포츠"
-    },
-    {
-     "title": "오른팔 '뚝' 부러지는 소리까지 생중계…UFC 女 경기 충격적인 장면, 시청자도 놀랐다→미셸 몬태규 9전 전승 질주, 해설위원도 \"듣기 힘들었다\"",
-     "url": "https://m.news.nate.com/view/20261213n16200",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "박성광",
-   "traffic": "500+",
-   "when": "12월 15일 13:50",
-   "news": [
-    {
-     "title": "'이혼설' 부인 이솔이 \"박성광 함께 여행 가고파, 그런 날 올까\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121507411128537",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'박성광♥' 이솔이, 부부 여행에 의미심장 \"과연 그럴 날이 올까\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003908975",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "삼성물산",
+   "kw": "종합 부동산 세",
    "traffic": "200+",
-   "when": "12월 15일 13:50",
+   "when": "12월 15일 14:30",
    "news": [
     {
-     "title": "흥국證 \"삼성물산, 건설·바이오 실적 호조…저평가 여전해\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003908864",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[리포트 브리핑]삼성물산, '2차 리레이팅을 위한 준비' 목표가 420,000원 - 흥국증권",
-     "url": "https://www.newspim.com/news/view/20261215000168",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "엔제리너스",
-   "traffic": "200+",
-   "when": "12월 15일 13:20",
-   "news": [
-    {
-     "title": "저가에 밀린 1세대 커피…엔제리너스 건대역점, 22년 만에 폐점",
-     "url": "https://www.yna.co.kr/view/AKR20261214087200030",
+     "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
+     "url": "https://www.yna.co.kr/view/AKR20261215061700053",
      "source": "연합뉴스"
     },
     {
-     "title": "내국인 매출 주춤에도 올리브영, 스벅 떠난 자리 꿰찼다",
-     "url": "https://www.mt.co.kr/living/2026/12/15/2026121513311176527",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "백화점",
-   "traffic": "500+",
-   "when": "12월 15일 13:10",
-   "news": [
-    {
-     "title": "신세계백화점, 한국유통대상 '대규모점포 안전 유공' 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261215114100030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "신세계百, 안전한 쇼핑 환경 조성 공로…한국유통대상 신설 부문 첫 수상",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909874",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "부천시",
-   "traffic": "200+",
-   "when": "12월 15일 13:10",
-   "news": [
-    {
-     "title": "의왕시, 소규모 주거용 위반건축물 18개월 한시 양성화 접수",
-     "url": "https://www.kyeonggi.com/article/20261215580214",
-     "source": "경기일보"
-    },
-    {
-     "title": "사용승인 못 받은 주택에 기회…부천시, 위반건축물 한시적 양성화",
-     "url": "https://www.mt.co.kr/policy/2026/12/15/2026121514555963360",
-     "source": "머니투데이"
+     "title": "종부세 줄이려 친인척에게 아파트 명의신탁 꼼수…법인대표 등 적발",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261215165230DJw",
+     "source": "연합뉴스TV"
     }
    ]
   }
