@@ -1,15 +1,140 @@
 {
- "updated": "2026-12-16 13:22",
+ "updated": "2026-12-16 14:23",
  "items": [
   {
-   "kw": "삼전닉스",
+   "kw": "아시아나항공",
+   "traffic": "2000+",
+   "when": "12월 16일 13:10",
+   "news": [
+    {
+     "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'통합 출범 D-1' 대한항공, 국토부 운항증명 승인",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449900",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국의 합동참모의장",
+   "traffic": "100+",
+   "when": "12월 16일 13:10",
+   "news": []
+  },
+  {
+   "kw": "은마아파트",
+   "traffic": "1000+",
+   "when": "12월 16일 12:50",
+   "news": [
+    {
+     "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216024100004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
+     "url": "https://view.asiae.co.kr/article/2026121612403683254",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "버스",
    "traffic": "500+",
+   "when": "12월 16일 12:50",
+   "news": [
+    {
+     "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "경찰, 영등포 ‘8중 추돌사고’ 버스기사 입건",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/16/KBNKL33YDVDJZJY5C52QDOLIRI/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "김민수",
+   "traffic": "500+",
+   "when": "12월 16일 12:30",
+   "news": [
+    {
+     "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909906",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "ces",
+   "traffic": "200+",
+   "when": "12월 16일 12:30",
+   "news": [
+    {
+     "title": "ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027",
+     "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027",
+     "source": "TechPowerUp"
+    },
+    {
+     "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
+     "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
+     "source": "ASUS Pressroom"
+    }
+   ]
+  },
+  {
+   "kw": "김종국",
+   "traffic": "200+",
+   "when": "12월 16일 12:30",
+   "news": [
+    {
+     "title": "“이자 내기 싫어서” 62억 집 현금으로 산 김종국…강남 집값 78%는 대출 아닌 ‘자기 돈’",
+     "url": "https://www.sedaily.com/article/20126348",
+     "source": "서울경제"
+    },
+    {
+     "title": "김종국 \"♥9살 연하 아내 믿어…동호회 가입도 허락\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6387990",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "투수",
+   "traffic": "2000+",
    "when": "12월 16일 12:20",
    "news": [
     {
-     "title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
-     "url": "https://www.khan.co.kr/article/202612160734001",
-     "source": "경향신문"
+     "title": "'페덱 떠난' 삼성, 日 경험 160km 괴물 외인이 온다…전격 한국行 \"계약 임박, 메디컬 테스트만 남았다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/15/GY2DGOJXMJTDOZTFGU3WEMBRHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"한국으로 이동, KBO 구단과 계약 확정할 것\" 164km 초특급 강속구 투수 입단 임박",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025380",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "삼전닉스",
+   "traffic": "1000+",
+   "when": "12월 16일 12:20",
+   "news": [
+    {
+     "title": "500대 기업 올해 3분기까지 법인세 71조 납부…삼전닉스가 41조",
+     "url": "https://www.yna.co.kr/view/AKR20261215153600003",
+     "source": "연합뉴스"
     },
     {
      "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
@@ -19,25 +144,8 @@
    ]
   },
   {
-   "kw": "투수",
-   "traffic": "500+",
-   "when": "12월 16일 12:20",
-   "news": [
-    {
-     "title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
-     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714",
-     "source": "오마이스타"
-    }
-   ]
-  },
-  {
    "kw": "종합운동장",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 16일 12:20",
    "news": [
     {
@@ -49,114 +157,6 @@
      "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
      "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028",
      "source": "서울신문"
-    }
-   ]
-  },
-  {
-   "kw": "윤상도",
-   "traffic": "200+",
-   "when": "12월 16일 12:10",
-   "news": [
-    {
-     "title": "윤상도 서울북부지법원장 사의…‘사법 독립’ 적극 목소리 내와",
-     "url": "https://www.donga.com/news/Society/article/all/20261216/135210116/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[속보] 대법원장 탄핵소추 여파…현직 법원장 첫 사의 표명",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261216105604mqp",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "최형우",
-   "traffic": "2000+",
-   "when": "12월 16일 12:00",
-   "news": [
-    {
-     "title": "\"돈은 KIA가 더 많았지만, 조금 서운했다\"...'우승 청부사' 최형우 드디어 밝힌 비화, 왜 삼성 복귀 택했나",
-     "url": "https://www.mt.co.kr/sports/2026/12/16/202612160913772823O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "돈은 KIA가 더 많이 줬다는데…최형우는 왜 삼성을 선택했을까",
-     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41687",
-     "source": "파이트타임즈"
-    }
-   ]
-  },
-  {
-   "kw": "위스키",
-   "traffic": "200+",
-   "when": "12월 16일 12:00",
-   "news": [
-    {
-     "title": "세븐일레븐, 대만·일본 인기 먹거리 출시…홈파티 시즌 겨냥",
-     "url": "https://www.yna.co.kr/view/AKR20261215026500030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "회식·외식 대신 홈파티…편의점 매대에도 소맥 대신 와인·증류주",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911314",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "엔드게임",
-   "traffic": "100+",
-   "when": "12월 16일 12:00",
-   "news": [
-    {
-     "title": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
-     "url": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
-     "source": "NVIDIA"
-    },
-    {
-     "title": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
-     "url": "https://zdnet.co.kr/view/?no=20261214083042",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "전략적 팀 전투",
-   "traffic": "200+",
-   "when": "12월 16일 11:50",
-   "news": []
-  },
-  {
-   "kw": "현대 싼타페",
-   "traffic": "2000+",
-   "when": "12월 16일 11:40",
-   "news": [
-    {
-     "title": "3년 만에 확 바뀐 싼타페… 차세대 하이브리드·AI 탑재",
-     "url": "https://www.chosun.com/economy/auto/2026/12/16/YZXIU6YWGNABBMEDFWO2H3GZYU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[포토] 'H-엣지 라이팅'으로 존재감 UP...현대차 '더 뉴 싼타페' 실물",
-     "url": "https://www.g-enews.com/article/Economy/2026/12/20261216084817399231a5c2dd38_1",
-     "source": "글로벌이코노믹"
-    }
-   ]
-  },
-  {
-   "kw": "ssc 나폴리",
-   "traffic": "200+",
-   "when": "12월 16일 11:40",
-   "news": [
-    {
-     "title": "Napoli vs Fiorentina: Coppa Italia stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cq808n51jpeet",
-     "source": "BBC"
-    },
-    {
-     "title": "Napoli vs Fiorentina: Preview",
-     "url": "https://www.violanation.com/fiorentina-match-coverage/23421/napoli-fiorentina-preview-coppa-italia-lineup-score-prediction",
-     "source": "Viola Nation"
     }
    ]
   }
