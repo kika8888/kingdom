@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-16 21:17",
+ "updated": "2026-12-16 22:23",
  "items": [
   {
+   "kw": "압구정현대3차아파트",
+   "traffic": "500+",
+   "when": "12월 16일 21:20",
+   "news": [
+    {
+     "title": "[단독] 60억 넘던 압구정 현대3차 33평형, 30억원대로 폭락",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121601996.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
+     "url": "https://www.hankyung.com/article/2026121141226",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "금융감독원",
+   "traffic": "200+",
+   "when": "12월 16일 21:00",
+   "news": [
+    {
+     "title": "금감원, AI 해킹 대응할 '디지털금융보안국' 신설",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10001050_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "해킹·민생범죄 겨눈 금감원… 4개 부서 신설하고 100명 증원",
+     "url": "https://www.fnnews.com/news/202612161826189847",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "공공기관",
+   "traffic": "500+",
+   "when": "12월 16일 20:50",
+   "news": [
+    {
+     "title": "정부, 23일 공공기관 2차 지방이전 계획 발표",
+     "url": "https://www.yna.co.kr/view/AKR20261216176200003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘공공기관’ 이르면 다음 주…‘우주항공 특별법’은 연기",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738900",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "부모",
+   "traffic": "200+",
+   "when": "12월 16일 20:40",
+   "news": [
+    {
+     "title": "'부모 신고하라' 부추긴 제미나이‥미국 학부모 구글에 소송 제기",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"엄마가 널 통제하는 거야\"…10대 딸 가출 조장 논란 제미나이 피소",
+     "url": "https://www.newsis.com/view/NISX20261216_0003912216",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "이화영",
+   "traffic": "500+",
+   "when": "12월 16일 20:30",
+   "news": [
+    {
+     "title": "이화영, 성탄절 가석방 제외... \"법무부에 깊은 유감 느껴\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/16/LJOAE5SGJVD4VFVKDRL2PGOSBM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘쌍방울 대북송금’ 이화영, 뇌물·정치자금법 위반 등 혐의도 재심 청구",
+     "url": "https://www.donga.com/news/Society/article/all/20261216/135211289/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "lck 어워즈",
+   "traffic": "100+",
+   "when": "12월 16일 20:30",
+   "news": [
+    {
+     "title": "'쵸비' 정지훈 \"기인·캐니언, 적으로 만나면 까다로울 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216185900017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "LCK '올해의 선수'에 '쵸비' 정지훈…5관왕 등극",
+     "url": "https://stock.mk.co.kr/news/view/1218663",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "서초구",
+   "traffic": "500+",
+   "when": "12월 16일 20:20",
+   "news": [
+    {
+     "title": "전남광주시, 통합 후 첫 청렴도 평가 '낙제점'…대책 시급",
+     "url": "https://www.yna.co.kr/view/AKR20261216136700054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "부산 강서구, 공공기관 종합청렴도 평가 2년 연속 ‘2등급’ 달성",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261216.99099005558",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "스마일게이트",
+   "traffic": "200+",
+   "when": "12월 16일 20:20",
+   "news": [
+    {
+     "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
+     "url": "https://www.yna.co.kr/view/AKR20261216097400017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "스마일게이트, 개인정보 7000여건 유출…이메일 주소·회원번호 유출",
+     "url": "https://www.mt.co.kr/tech/2026/12/16/2026121616222623848",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "하워드 러트닉",
+   "traffic": "200+",
+   "when": "12월 16일 20:20",
+   "news": [
+    {
+     "title": "\"美 러트닉, 작년 정상회담 직전 李대통령에 삼성 지분 15% 요구\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/16/ICMVMUFP5FBRBD43DEWS37J2D4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216163751009",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
    "kw": "mc몽",
-   "traffic": "2000+",
+   "traffic": "10000+",
    "when": "12월 16일 20:10",
    "news": [
+    {
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216094551005",
+     "source": "연합뉴스"
+    },
     {
      "title": "\"힘든 시기 위로\" MC몽 깜짝 결혼 발표…예비 신부 얼굴 비공개",
      "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121619021571067",
      "source": "머니투데이"
-    },
-    {
-     "title": "MC몽, 내년 초 결혼…비연예인 연인과 비공개 예식",
-     "url": "https://www.koreadaily.com/article/20261216015309568",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "대구 벚꽃",
-   "traffic": "100+",
-   "when": "12월 16일 19:40",
-   "news": [
-    {
-     "title": "때아닌 봄꽃 ‘활짝’…한겨울 ‘이상 고온’ 왜?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8734401",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "12월에 벚꽃·개나리...계절 잊은 꽃",
-     "url": "https://news.knn.co.kr/news/article/195813",
-     "source": "부산경남대표방송 KNN 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "india national cricket team vs sri lanka national cricket team",
-   "traffic": "200+",
-   "when": "12월 16일 19:30",
-   "news": [
-    {
-     "title": "India vs Sri Lanka Live Score, 2nd ODI: Rohit Sharma falls for 179 as India pile on runs",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-2nd-odi-2026-match-today-scorecard-virat-kohli-chinnaswamy-stadium-weather-forecast-live-streaming/liveblog/136778355.cms",
-     "source": "The Times of India"
-    },
-    {
-     "title": "Rohit Sharma Creates History, Becomes 1st Opener In The World To...",
-     "url": "https://www.news18.com/cricket/rohit-sharma-becomes-1st-opener-in-the-world-to-hit-600-sixes-ws-l-10469728.html",
-     "source": "News18"
-    }
-   ]
-  },
-  {
-   "kw": "한강 벨트",
-   "traffic": "200+",
-   "when": "12월 16일 19:20",
-   "news": [
-    {
-     "title": "“이젠 정말 버티기 힘들다”…미 금리 인상 충격에 강남·한강벨트 급매물 쏟아지나",
-     "url": "https://www.mk.co.kr/news/realestate/12235694",
-     "source": "매일경제"
-    },
-    {
-     "title": "리츠株, 주가 하락에 재무 부담까지 ‘이중고’",
-     "url": "https://www.kukinews.com/article/view/kuk202612150173",
-     "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스파이더맨",
-   "traffic": "200+",
-   "when": "12월 16일 19:00",
-   "news": [
-    {
-     "title": "[세상읽기] 우리 시대의 스파이더맨은 왜 혼자 싸우지 않는가",
-     "url": "https://www.kyeonggi.com/article/20261215580022",
-     "source": "경기일보"
-    },
-    {
-     "title": "《스파이더맨: 브랜뉴 데이》, 구매 및 대여 가능",
-     "url": "https://www.sortiraparis.com/ko/palieseo-hal-il/yeonghwa-silijeu-chugje/articles/329993-seupaideomaen-beulaendeu-nyu-dei-oneulbuteo-vod-gumae-mich-daeyeo-ganeung",
-     "source": "Sortir à Paris"
-    }
-   ]
-  },
-  {
-   "kw": "신현송",
-   "traffic": "100+",
-   "when": "12월 16일 18:50",
-   "news": [
-    {
-     "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
-     "url": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
-     "url": "https://www.joongang.co.kr/article/25488108",
-     "source": "중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "부산 kcc 대 안양 정관장",
-   "traffic": "2000+",
-   "when": "12월 16일 18:40",
-   "news": [
-    {
-     "title": "‘킹이 펄펄 날았다’ KCC, 정관장 꺾고 전 구단 상대 승리",
-     "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065614426798015",
-     "source": "점프볼"
-    },
-    {
-     "title": "26분 16초 동안 7점, 리드의 공격력도 패인 중 하나였다",
-     "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065614786052234",
-     "source": "바스켓코리아"
-    }
-   ]
-  },
-  {
-   "kw": "배구",
-   "traffic": "5000+",
-   "when": "12월 16일 18:30",
-   "news": [
-    {
-     "title": "배구연맹, KOVO 12세 이하 엘리트 유소년 선수 공개 모집",
-     "url": "https://www.yna.co.kr/view/AKR20261216094000007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[프로배구] KOVO, 초등 배구 꿈나무 찾는다…내년 1월 4일까지 남녀 신입 선수 선발 접수",
-     "url": "https://www.newspim.com/news/view/20261216000748",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "persija jakarta vs madura united",
-   "traffic": "200+",
-   "when": "12월 16일 18:00",
-   "news": [
-    {
-     "title": "Persija Host Madura United in Super League Top-Five Clash",
-     "url": "https://m.dongqiudi.com/en/news/438188",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Persija vs Madura United Odds: 1X2 (1.27 / 5.08 / 7.99), Asian Handicap & Over/Under | Indonesia Liga 1",
-     "url": "https://m.dongqiudi.com/en/odds/54557652",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "강백호",
-   "traffic": "100+",
-   "when": "12월 16일 17:50",
-   "news": [
-    {
-     "title": "\"노시환 삼진 너무 많아\" 강정호 냉정 진단…\"김혜성 송성문도 힘들어 해, 미리 준비해야\"",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025242",
-     "source": "SPOTV NEWS"
-    },
-    {
-     "title": "해외 진출의 문, 계약서가 열어도 되나",
-     "url": "https://siri.or.kr/post.html?id=27754",
-     "source": "스포츠미디어 시리"
     }
    ]
   }
