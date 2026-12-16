@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-17 06:25",
+ "updated": "2026-12-17 06:39",
  "items": [
   {
-   "kw": "오현규",
+   "kw": "미스터트롯4",
    "traffic": "100+",
+   "when": "12월 17일 05:30",
+   "news": [
+    {
+     "title": "[TV조선] ‘미스터트롯 4’ 대장정의 서막",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/ATJRR54FTVEGNNUDWZMYC6R7CQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "안정환·황신혜·최유정·김호영, ‘미스터트롯4’ 심사위원 합류…새로운 트롯 스타 찾는다.",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852137",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "오현규",
+   "traffic": "200+",
    "when": "12월 17일 05:20",
    "news": [
     {
@@ -15,6 +32,23 @@
      "title": "'투입 9분 만에 멀티골' 특급 조커‥\"내가 필요할 땐 나를 불러줘\"",
      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000818_37004.html",
      "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "지로나 대 알라베스",
+   "traffic": "100+",
+   "when": "12월 17일 05:20",
+   "news": [
+    {
+     "title": "Girona vs Alavés: Copa del Rey stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cm4gnv3r5e3yt",
+     "source": "BBC"
+    },
+    {
+     "title": "Girona vs. Alavés - Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50801502/girona-vs-alaves-game-highlights",
+     "source": "ESPN"
     }
    ]
   },
@@ -87,6 +121,23 @@
    ]
   },
   {
+   "kw": "코파 델 레이",
+   "traffic": "200+",
+   "when": "12월 17일 04:20",
+   "news": [
+    {
+     "title": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
+     "url": "https://www.newsis.com/view/NISX20261215_0003910026",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[속보] 이강인, 또 터졌다! '황금 왼발'로 시즌 3호 도움...로메로 선제골 합작",
+     "url": "https://news.tf.co.kr/read/soccer/2402080.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  {
    "kw": "이승기",
    "traffic": "200+",
    "when": "12월 17일 04:10",
@@ -117,57 +168,6 @@
      "title": "한준호, 오늘 취임식…조직 신뢰 확보 메시지 주목",
      "url": "https://www.yna.co.kr/view/AKR20261216186000530",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "psg",
-   "traffic": "100+",
-   "when": "12월 17일 02:10",
-   "news": [
-    {
-     "title": "PSG : Vitinha sacré meilleur joueur de la Coupe Intercontinentale",
-     "url": "https://www.footmercato.net/a6535025471636847432-psg-vitinha-sacre-meilleur-joueur-de-la-coupe-intercontinentale",
-     "source": "Foot Mercato"
-    },
-    {
-     "title": "Quand les stars manquent, l'innovation surgit : comment Luis Enrique a-t-il résolu le casse-tête du PSG de façon magique ?",
-     "url": "https://www.goal.com/fr/news/quand-les-stars-manquent-l-innovation-surgit-comment-luis-enrique-a-t-il-resolu-le-casse-tete-du-psg-de-facon-magique/bltb5b5e38f521d6aa0",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "kw": "psg vs mamelodi sundowns",
-   "traffic": "500+",
-   "when": "12월 17일 00:50",
-   "news": [
-    {
-     "title": "Paris St-Germain 2-0 Mamelodi Sundowns: European champions win Intercontinental Cup",
-     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
-     "source": "BBC"
-    },
-    {
-     "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
-     "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "sk스퀘어",
-   "traffic": "100+",
-   "when": "12월 17일 00:50",
-   "news": [
-    {
-     "title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것”",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/16/GY4NQAUWENE2DMV463QJUUXJNY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "SK스퀘어, 하이닉스 배당금 내년 8.4조원 달해 By 알파경제 alphabiz",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2211071",
-     "source": "Investing.com 한국어"
     }
    ]
   }
