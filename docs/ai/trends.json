@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-16 17:23",
+ "updated": "2026-12-16 18:23",
  "items": [
+  {
+   "kw": "노종면",
+   "traffic": "1000+",
+   "when": "12월 16일 17:20",
+   "news": [
+    {
+     "title": "‘회원 500만’ 국내 최대 여성단체도 나선다... 18일 헌재 앞서 “탄핵기각 촉구”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/16/HWWNTCU2KNEPVB3HMIJDDAFZFQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"曺탄핵 유감\" 판사회의 잇따라…수원·대구·인천서도(종합)",
+     "url": "https://www.newsis.com/view/NISX20261216_0003912092",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "김영옥",
+   "traffic": "500+",
+   "when": "12월 16일 17:10",
+   "news": [
+    {
+     "title": "김영옥, 촬영장 민폐 배우에 일침 \"그만해라, 미친 X야\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003910404",
+     "source": "뉴시스"
+    },
+    {
+     "title": "김나운, 촬영장 민폐 배우 폭로…\"그만해라 미친 X야\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121516534419176",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "외국인",
+   "traffic": "200+",
+   "when": "12월 16일 17:10",
+   "news": [
+    {
+     "title": "김천시·성주군, 경북 외국인정책 평가 최우수",
+     "url": "https://www.imaeil.com/page/view/2026121614523255519",
+     "source": "매일신문"
+    },
+    {
+     "title": "경산시, 연말 시상식 싹쓸이…행정·복지·환경 분야 연말 성과 잇따라",
+     "url": "https://www.kukinews.com/article/view/kuk202612160212",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "india vs sri lanka",
+   "traffic": "2000+",
+   "when": "12월 16일 17:00",
+   "news": [
+    {
+     "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+     "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "자녀",
+   "traffic": "200+",
+   "when": "12월 16일 16:50",
+   "news": [
+    {
+     "title": "12월 31일 전에 챙길 것부터 2027년 달라지는 것까지, 사장님 연말·연초 체크리스트",
+     "url": "https://story.pay.naver.com/content/4209",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978036&pWise=sub&pWiseSub=C2",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
   {
    "kw": "한국은행",
    "traffic": "100+",
@@ -36,6 +121,23 @@
    ]
   },
   {
+   "kw": "밥은영",
+   "traffic": "200+",
+   "when": "12월 16일 15:20",
+   "news": [
+    {
+     "title": "박은영 셰프, 홍콩서 얼마나 벌었나…“1년 반 전 월급카드에 아직도 돈 있어”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261216/135209341/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘의사♥’ 박은영, 2세 태명 공개 “태몽에 나온 수사자라고 불러”(밥은영)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GIZTCNDBGUYTOZDEG42DOZJZGY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "창원시",
    "traffic": "2000+",
    "when": "12월 16일 14:50",
@@ -46,9 +148,9 @@
      "source": "전기신문"
     },
     {
-     "title": "세종시 ‘행정수도 교통허브’ 도약 기대…세종완주 고속도 등 주요사업 반영",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911926",
-     "source": "뉴시스"
+     "title": "\"세종시 접근성 개선\"…세종~완주 고속도 등 국가계획 반영",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216172237CXt",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "[오늘의 게임·콘텐츠 소식] 넥슨, ‘마비노기 모바일’ 시즌3 ‘용의 피’ 17일 업데이트外 : 네이버 블로그",
      "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224517556308&redirect=Dlog",
      "source": "Naver Blog"
-    }
-   ]
-  },
-  {
-   "kw": "임웅순",
-   "traffic": "500+",
-   "when": "12월 16일 14:40",
-   "news": [
-    {
-     "title": "이 대통령, 임웅순·강금실·홍익표 인사청문보고서 송부 요청",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740297",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "李, 임웅순 이르면 내일 임명…강금실·홍익표도 강행 수순",
-     "url": "https://www.donga.com/news/Politics/article/all/20261216/135211886/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅 아임 히어로 더 스타디움",
-   "traffic": "1000+",
-   "when": "12월 16일 14:30",
-   "news": [
-    {
-     "title": "‘임영웅ㅣ아임 히어로 더 스타디움 2’ 16일(수) 14만명 돌파…매출 37억원",
-     "url": "https://www.econovill.com/news/articleView.html?idxno=760980",
-     "source": "ER 이코노믹리뷰"
-    },
-    {
-     "title": "임영웅 공연 영화, TVOD 서비스 시작 D-2",
-     "url": "https://enter.etoday.co.kr/news/view/306628",
-     "source": "비즈엔터"
-    }
-   ]
-  },
-  {
-   "kw": "산타랠리",
-   "traffic": "2000+",
-   "when": "12월 16일 14:30",
-   "news": [
-    {
-     "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+]",
-     "url": "https://www.hankyung.com/article/2026121634626",
-     "source": "한국경제"
-    },
-    {
-     "title": "코스피 '5천피' 지켜‥'삼전·닉스' 1%대 상승",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001049_36932.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "금",
-   "traffic": "10000+",
-   "when": "12월 16일 14:20",
-   "news": [
-    {
-     "title": "“금 한 돈에 58만 원”…내년 금리 인상 전 ‘줍줍’ 기회? [잇슈 머니]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739904",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "‘금테크’ 살까 팔까 고민하는 소비자들",
-     "url": "http://www.joongboo.com/news/articleView.html?idxno=363745501",
-     "source": "중부일보"
-    }
-   ]
-  },
-  {
-   "kw": "직원",
-   "traffic": "500+",
-   "when": "12월 16일 14:20",
-   "news": [
-    {
-     "title": "‘영업 비밀 유출’ 전 삼성바이오로직스 직원, 항소심서 형량 늘어",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740431",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'이직하며 영업비밀 유출' 前삼성바이오 직원, 2심서 형량 늘어(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261216131851065",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이은애",
-   "traffic": "500+",
-   "when": "12월 16일 14:20",
-   "news": [
-    {
-     "title": "민주당 박성준 “전 헌재소장이 조희대 변론, 국민 눈높이 맞지 않아”",
-     "url": "https://www.khan.co.kr/article/202612161510001",
-     "source": "경향신문"
-    },
-    {
-     "title": "헌재, 29일 변론준비기일 통보…내일 전원재판부 평의",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261216163641ruZ",
-     "source": "연합뉴스TV"
     }
    ]
   }
