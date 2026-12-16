@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-17 00:22",
+ "updated": "2026-12-17 01:23",
  "items": [
   {
-   "kw": "정유미",
+   "kw": "psg 대 마멜로디 선다운즈",
+   "traffic": "2000+",
+   "when": "12월 17일 00:10",
+   "news": [
+    {
+     "title": "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌",
+     "url": "https://www.etoday.co.kr/news/view/2661503",
+     "source": "이투데이"
+    },
+    {
+     "title": "마멜로디 선다운스 미겔 카르도소, FIFA 챌린저컵 경기 관전",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780263",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "근로장려금",
    "traffic": "100+",
+   "when": "12월 17일 00:10",
+   "news": [
+    {
+     "title": "근로·자녀장려금 17일 지급... 금액 조회 방법은?",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199975",
+     "source": "금강일보"
+    },
+    {
+     "title": "자녀장려금, 근로장려금과 다른 4가지…소득 정산 구분",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636905",
+     "source": "CBC뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "양현종",
+   "traffic": "100+",
+   "when": "12월 16일 23:50",
+   "news": [
+    {
+     "title": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
+     "url": "https://www.mk.co.kr/news/hot-issues/12234487",
+     "source": "매일경제"
+    },
+    {
+     "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
+     "url": "https://www.etoday.co.kr/news/view/2661844",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대학",
+   "traffic": "1000+",
+   "when": "12월 16일 23:30",
+   "news": [
+    {
+     "title": "34세에 퇴사하고 다시 대학으로…36세에 희망직무 재취업 성공",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909238",
+     "source": "뉴시스"
+    },
+    {
+     "title": "대학일자리플러스센터 수기 공모전 시상…내년 4개 사업 통합",
+     "url": "https://www.news1.kr/economy/employment-labor/6387273",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "진중권",
+   "traffic": "100+",
+   "when": "12월 16일 23:30",
+   "news": [
+    {
+     "title": "진중권 “李정권은 진보 아니고 양아치들”",
+     "url": "https://www.munhwa.com/article/11639028",
+     "source": "문화일보"
+    },
+    {
+     "title": "박상용 \"면직 통지서 수령…검사가 아니더라도 끝까지 싸울 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216099000004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "비야디",
+   "traffic": "200+",
+   "when": "12월 16일 23:20",
+   "news": [
+    {
+     "title": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215146700009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+     "url": "https://news.tf.co.kr/read/economy/2401438.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  {
+   "kw": "정유미",
+   "traffic": "200+",
    "when": "12월 16일 23:10",
    "news": [
     {
@@ -15,6 +117,23 @@
      "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
      "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837",
      "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "이재명",
+   "traffic": "500+",
+   "when": "12월 16일 22:20",
+   "news": [
+    {
+     "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+     "url": "https://www.khan.co.kr/article/202612161755001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+     "url": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/",
+     "source": "조선일보"
     }
    ]
   },
@@ -37,7 +156,7 @@
   },
   {
    "kw": "서유정",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 16일 21:50",
    "news": [
     {
@@ -49,125 +168,6 @@
      "title": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "배두나",
-   "traffic": "200+",
-   "when": "12월 16일 21:50",
-   "news": [
-    {
-     "title": "배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12236090",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "너구리",
-   "traffic": "200+",
-   "when": "12월 16일 21:30",
-   "news": [
-    {
-     "title": "너구리 중성화시키고 유해동물 지정 건의?",
-     "url": "https://edata.ekn.kr/article/view/ekn202612090013",
-     "source": "기후에너지데이터뱅크"
-    },
-    {
-     "title": "‘너구리 비상’ 송도… 공원-아파트 곳곳 출몰",
-     "url": "https://www.donga.com/news/Society/article/all/20261214/135199235/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "정읍시",
-   "traffic": "200+",
-   "when": "12월 16일 21:20",
-   "news": [
-    {
-     "title": "이학수 정읍시장, 민생지원금 지급 등 재정방향 발표",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911406",
-     "source": "뉴시스"
-    },
-    {
-     "title": "정읍시, 전 시민에 민생지원금 30만원 지급",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3458193",
-     "source": "천지일보"
-    }
-   ]
-  },
-  {
-   "kw": "금융감독원",
-   "traffic": "200+",
-   "when": "12월 16일 21:00",
-   "news": [
-    {
-     "title": "금융보안원, 전자금융업체 20여 곳에 '24시간 무료 해킹 감시'",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001026_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "오늘의 인사-문화체육관광부 외",
-     "url": "https://www.khan.co.kr/article/202612161517001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "시흥시",
-   "traffic": "100+",
-   "when": "12월 16일 21:00",
-   "news": [
-    {
-     "title": "전주시·시 주거복지센터, 주거복지대전서 대통령상·장관상",
-     "url": "https://www.yna.co.kr/view/AKR20261216071600055",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "경기도 광명·시흥시, 대한민국 주거복지대전 국무총리·장관상",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725852",
-     "source": "뉴스타운"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "1000+",
-   "when": "12월 16일 20:50",
-   "news": [
-    {
-     "title": "정부, 23일 공공기관 2차 지방이전 계획 발표…1차 이전 완료 7년 만",
-     "url": "https://edata.ekn.kr/article/view/ekn202612160006",
-     "source": "기후에너지데이터뱅크"
-    },
-    {
-     "title": "‘공공기관’ 이르면 다음 주…‘우주항공 특별법’은 연기",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738900",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "부모",
-   "traffic": "500+",
-   "when": "12월 16일 20:40",
-   "news": [
-    {
-     "title": "'부모 신고하라' 부추긴 제미나이‥미국 학부모 구글에 소송 제기",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "자폐 10대에 \"부모의 정서적 고문\"..제미나이 가출 조장 논란",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05129926645679176",
-     "source": "마켓인"
     }
    ]
   }
