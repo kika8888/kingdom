@@ -1,20 +1,123 @@
 {
- "updated": "2026-12-16 08:23",
+ "updated": "2026-12-16 09:23",
  "items": [
   {
+   "kw": "대한민국의 전시작전권 전환",
+   "traffic": "200+",
+   "when": "12월 16일 08:20",
+   "news": []
+  },
+  {
+   "kw": "박기량",
+   "traffic": "100+",
+   "when": "12월 16일 08:20",
+   "news": [
+    {
+     "title": "[사진]문경은 감독, '엄지척'",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/GE3DKN3FMMZDOMZYMVRWINZRGY/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[사진]안영준, '김선형 고생했어요'",
+     "url": "https://www.mt.co.kr/sports/2026/12/15/202612152107774409O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "cgv",
+   "traffic": "500+",
+   "when": "12월 16일 08:10",
+   "news": [
+    {
+     "title": "CGV, 12월 특별관 라인업 공개…'어벤져스: 둠스데이'·'듄3' 상영",
+     "url": "https://www.newspim.com/news/view/20261208000158",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "김준호",
+   "traffic": "500+",
+   "when": "12월 16일 07:50",
+   "news": [
+    {
+     "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
+     "url": "https://www.sedaily.com/article/20126920",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "정성호",
+   "traffic": "200+",
+   "when": "12월 16일 07:50",
+   "news": [
+    {
+     "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215165900061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "경기도 열린도지사실",
+     "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1",
+     "source": "경기도청"
+    }
+   ]
+  },
+  {
+   "kw": "정수빈",
+   "traffic": "100+",
+   "when": "12월 16일 07:40",
+   "news": [
+    {
+     "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
+     "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19",
+     "source": "마니아타임즈"
+    },
+    {
+     "title": "FA 정수빈은 골든글러브 시상식에서 왜 그런말을 했을까…두산 협상 테이블의 온도 차",
+     "url": "https://sports.khan.co.kr/article/202612101532003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "vix",
+   "traffic": "200+",
+   "when": "12월 16일 07:40",
+   "news": [
+    {
+     "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+     "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
+     "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
    "kw": "종합부동산세",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 16일 07:20",
    "news": [
     {
-     "title": "종부세 피하려 친인척에 법인 아파트 명의신탁… 대표 등 2명 송치",
-     "url": "https://www.segye.com/newsView/20261215504185",
-     "source": "세계일보"
+     "title": "‘평당 6.6억’ 24년째 전국에서 가장 비싼 땅은 어디?",
+     "url": "https://story.pay.naver.com/content/4227_3_C1",
+     "source": "네이버페이 머니스토리"
     },
     {
-     "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
-     "url": "https://www.yna.co.kr/view/AKR20261215061700053",
-     "source": "연합뉴스"
+     "title": "이명희 회장 자택 327억… 12년째 최고가",
+     "url": "https://www.mt.co.kr/estate/2026/12/16/2026121519252153531",
+     "source": "머니투데이"
     }
    ]
   },
@@ -24,20 +127,20 @@
    "when": "12월 16일 07:20",
    "news": [
     {
-     "title": "은행·기술주 약세에 뉴욕증시 하락, 금값도 1%대 내려",
-     "url": "https://story.pay.naver.com/content/4221_2_C1",
-     "source": "네이버페이 머니스토리"
+     "title": "뉴욕증시, 긴축 우려에 하락…엔비디아 고점 대비 반토막(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216011251072",
+     "source": "연합뉴스"
     },
     {
-     "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739892",
-     "source": "KBS 뉴스"
+     "title": "AI 수익성 우려·금리 인상 부담에 주가 약세",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01446486645679176",
+     "source": "마켓인"
     }
    ]
   },
   {
    "kw": "관리종목",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 16일 07:10",
    "news": [
     {
@@ -49,125 +152,6 @@
      "title": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
      "url": "https://www.newskr.kr/news/articleView.html?idxno=108828",
      "source": "센트럴경제"
-    }
-   ]
-  },
-  {
-   "kw": "이해욱",
-   "traffic": "500+",
-   "when": "12월 16일 07:10",
-   "news": [
-    {
-     "title": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739801",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "schd",
-   "traffic": "200+",
-   "when": "12월 16일 07:10",
-   "news": [
-    {
-     "title": "Why Selling SCHD Before Year-End Gets Expensive",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-selling-schd-end-gets-132508637.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank.",
-     "url": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/",
-     "source": "24/7 Wall St."
-    }
-   ]
-  },
-  {
-   "kw": "kt",
-   "traffic": "1000+",
-   "when": "12월 16일 07:10",
-   "news": [
-    {
-     "title": "AI Assistant Handles Calls, Chats, TV and Train Bookings",
-     "url": "https://dbr.donga.com/kfocus/view/en/article_no/4162",
-     "source": "동아비즈니스리뷰"
-    },
-    {
-     "title": "Korea’s Everyone’s AI relies on partnerships as costs limit computer use",
-     "url": "https://biz.chosun.com/en/en-it/2026/12/16/GEHLVPMM7VGHNDTUGGHBMZC5II/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "nvda",
-   "traffic": "200+",
-   "when": "12월 16일 07:10",
-   "news": [
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
-     "url": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "kw": "s&p 500",
-   "traffic": "1000+",
-   "when": "12월 16일 07:00",
-   "news": [
-    {
-     "title": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next?",
-     "url": "https://www.fool.com/investing/2026/12/15/vanguard-split-5-of-its-etfs-in-april-will-its-s-and-p-500-fund-be-next/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "US Stocks Seeing Early Losses: Today's 23 Active Names on the Move",
-     "url": "https://news.jkn.co.kr/editions/english/post/1168525",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "skhy",
-   "traffic": "500+",
-   "when": "12월 16일 07:00",
-   "news": [
-    {
-     "title": "SK hynix Wins Asia-Pacific Semiconductor Company Award at GSA Awards",
-     "url": "https://www.mk.co.kr/en/business/12232969",
-     "source": "매일경제"
-    },
-    {
-     "title": "‘AI Memory Leader’ SK hynix Wins at GSA Awards for Second Consecutive Year",
-     "url": "https://en.fnnews.com/news/202612131001232321",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "제네시스 g90",
-   "traffic": "500+",
-   "when": "12월 16일 07:00",
-   "news": [
-    {
-     "title": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개 | 영상미디어 | 현대자동차그룹",
-     "url": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
-     "source": "Hyundai Motor Group"
-    },
-    {
-     "title": "제네시스, ‘G90·GV90’ 플래그십 투톱 가동⋯ 수입차 럭셔리 아성 넘본다",
-     "url": "https://www.viva100.com/article/20261213500442",
-     "source": "브릿지경제"
     }
    ]
   }
