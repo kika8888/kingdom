@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-16 20:23",
+ "updated": "2026-12-16 21:17",
  "items": [
   {
-   "kw": "한강 벨트",
+   "kw": "mc몽",
+   "traffic": "2000+",
+   "when": "12월 16일 20:10",
+   "news": [
+    {
+     "title": "\"힘든 시기 위로\" MC몽 깜짝 결혼 발표…예비 신부 얼굴 비공개",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121619021571067",
+     "source": "머니투데이"
+    },
+    {
+     "title": "MC몽, 내년 초 결혼…비연예인 연인과 비공개 예식",
+     "url": "https://www.koreadaily.com/article/20261216015309568",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "대구 벚꽃",
    "traffic": "100+",
+   "when": "12월 16일 19:40",
+   "news": [
+    {
+     "title": "때아닌 봄꽃 ‘활짝’…한겨울 ‘이상 고온’ 왜?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8734401",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "12월에 벚꽃·개나리...계절 잊은 꽃",
+     "url": "https://news.knn.co.kr/news/article/195813",
+     "source": "부산경남대표방송 KNN 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "india national cricket team vs sri lanka national cricket team",
+   "traffic": "200+",
+   "when": "12월 16일 19:30",
+   "news": [
+    {
+     "title": "India vs Sri Lanka Live Score, 2nd ODI: Rohit Sharma falls for 179 as India pile on runs",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-2nd-odi-2026-match-today-scorecard-virat-kohli-chinnaswamy-stadium-weather-forecast-live-streaming/liveblog/136778355.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Rohit Sharma Creates History, Becomes 1st Opener In The World To...",
+     "url": "https://www.news18.com/cricket/rohit-sharma-becomes-1st-opener-in-the-world-to-hit-600-sixes-ws-l-10469728.html",
+     "source": "News18"
+    }
+   ]
+  },
+  {
+   "kw": "한강 벨트",
+   "traffic": "200+",
    "when": "12월 16일 19:20",
    "news": [
     {
@@ -15,23 +66,6 @@
      "title": "리츠株, 주가 하락에 재무 부담까지 ‘이중고’",
      "url": "https://www.kukinews.com/article/view/kuk202612150173",
      "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "sl vs ind",
-   "traffic": "1000+",
-   "when": "12월 16일 19:10",
-   "news": [
-    {
-     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd ODI",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/ball-by-ball-commentary",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "LIVE – Sri Lanka tour of India 2026 – 2nd ODI - Dialog Play Cricket Chat",
-     "url": "https://www.thepapare.com/live-sri-lanka-tour-of-india-2026-dialog-play-cricket-chat/",
-     "source": "ThePapare"
     }
    ]
   },
@@ -58,37 +92,37 @@
    "when": "12월 16일 18:50",
    "news": [
     {
-     "title": "신현송 \"한국은행, 행정기관 아냐\"‥지방이전 반대",
-     "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10001062_36981.html",
-     "source": "MBC 뉴스"
-    },
-    {
      "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
      "url": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
      "source": "동아일보"
+    },
+    {
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+     "url": "https://www.joongang.co.kr/article/25488108",
+     "source": "중앙일보"
     }
    ]
   },
   {
    "kw": "부산 kcc 대 안양 정관장",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 16일 18:40",
    "news": [
     {
-     "title": "부산 KCC 허훈, 6시즌 만에 라운드 MVP",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121423014923674",
-     "source": "부산일보"
+     "title": "‘킹이 펄펄 날았다’ KCC, 정관장 꺾고 전 구단 상대 승리",
+     "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065614426798015",
+     "source": "점프볼"
     },
     {
-     "title": "[AI프리뷰] 16일 KBL 부산 KCC-정관장전, '수비 불안' KCC, '리그 1위' 정관장 잡을까",
-     "url": "https://www.newspim.com/news/view/20261215001023",
-     "source": "뉴스핌"
+     "title": "26분 16초 동안 7점, 리드의 공격력도 패인 중 하나였다",
+     "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065614786052234",
+     "source": "바스켓코리아"
     }
    ]
   },
   {
    "kw": "배구",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 16일 18:30",
    "news": [
     {
@@ -107,7 +141,18 @@
    "kw": "persija jakarta vs madura united",
    "traffic": "200+",
    "when": "12월 16일 18:00",
-   "news": []
+   "news": [
+    {
+     "title": "Persija Host Madura United in Super League Top-Five Clash",
+     "url": "https://m.dongqiudi.com/en/news/438188",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Persija vs Madura United Odds: 1X2 (1.27 / 5.08 / 7.99), Asian Handicap & Over/Under | Indonesia Liga 1",
+     "url": "https://m.dongqiudi.com/en/odds/54557652",
+     "source": "懂球帝"
+    }
+   ]
   },
   {
    "kw": "강백호",
@@ -123,40 +168,6 @@
      "title": "해외 진출의 문, 계약서가 열어도 되나",
      "url": "https://siri.or.kr/post.html?id=27754",
      "source": "스포츠미디어 시리"
-    }
-   ]
-  },
-  {
-   "kw": "한준호 행정안전부 장관 임명 강행과 여야 대치 상황에 대한 최신 소식을 알려줘",
-   "traffic": "10000+",
-   "when": "12월 16일 17:40",
-   "news": [
-    {
-     "title": "친명도 \"실망을 넘어 절망\"…‘2030 분노’ 파고드는 국힘",
-     "url": "https://news.jtbc.co.kr/article/NB12333157",
-     "source": "JTBC"
-    },
-    {
-     "title": "\"싱가포르인 비하 장관 임명\"…한준호 임명에 외신도 '술렁'",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896043",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "밍크고래",
-   "traffic": "200+",
-   "when": "12월 16일 17:40",
-   "news": [
-    {
-     "title": "포항서 7.5m 밍크고래 1.1억에 위판…인천 바다서 혼획",
-     "url": "https://www.donga.com/news/Society/article/all/20261216/135211299/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "‘진품 상아’ 도장과 증빙 없는 고래고기… 멸종위기종이 팔리는 법",
-     "url": "https://edata.ekn.kr/article/view/ekn202612100011",
-     "source": "기후에너지데이터뱅크"
     }
    ]
   }
