@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-16 09:23",
+ "updated": "2026-12-16 10:02",
  "items": [
+  {
+   "kw": "로스앤젤레스 다저스",
+   "traffic": "100+",
+   "when": "12월 16일 08:40",
+   "news": [
+    {
+     "title": "'슈퍼 유틸리티' 미겔 로하스, 다저스 '슈퍼 특별보좌'로 제2의 야구 인생 시작",
+     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436716",
+     "source": "데일리스포츠한국"
+    },
+    {
+     "title": "\"어디서 뛰든 계속 도울 것\" 다저스 차기 사령탑 후보, 김혜성 사랑 이정도라니 \"KIM 굳게 믿고 있다\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025338",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "규제",
+   "traffic": "500+",
+   "when": "12월 16일 08:30",
+   "news": [
+    {
+     "title": "G20 막판까지 '분열' 얼룩‥잠시 뒤 미중 정상회담",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000863_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "시진핑 \"AI, 부유국 전유물 돼선 안돼…美와 AI 대화채널 구축\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216006951071",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "네이버 버드",
+   "traffic": "100+",
+   "when": "12월 16일 08:30",
+   "news": [
+    {
+     "title": "검색부터 예약·구매까지…네이버, AI에이전트 '버드' 공식 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261216034900017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
+     "url": "https://www.newsis.com/view/NISX20261216_0003910488",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "농산물",
+   "traffic": "200+",
+   "when": "12월 16일 08:30",
+   "news": [
+    {
+     "title": "부여군 ‘농산물 안전 중점관리’로 장관표창...“과학적 분석·현장 중심 관리가 비결”",
+     "url": "http://www.daejeontoday.com/news/articleView.html?idxno=759268",
+     "source": "대전투데이"
+    },
+    {
+     "title": "부여군, 농산물 안전 관리 ‘우수’",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199597",
+     "source": "금강일보"
+    }
+   ]
+  },
   {
    "kw": "대한민국의 전시작전권 전환",
    "traffic": "200+",
@@ -9,7 +77,7 @@
   },
   {
    "kw": "박기량",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 16일 08:20",
    "news": [
     {
@@ -21,6 +89,23 @@
      "title": "[사진]안영준, '김선형 고생했어요'",
      "url": "https://www.mt.co.kr/sports/2026/12/15/202612152107774409O",
      "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "재벌",
+   "traffic": "100+",
+   "when": "12월 16일 08:10",
+   "news": [
+    {
+     "title": "이재용 자녀 이원주, 삼성 아닌 구글 택했다…美 본사 입사",
+     "url": "https://www.sedaily.com/article/20125879",
+     "source": "서울경제"
+    },
+    {
+     "title": "[분석] 이재용·최태원·정의선·구광모 4대 그룹 병역 계보… 2·3세와 확 달라진 4세의 선택 '면제 오명 벗는 재벌가'",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357455",
+     "source": "녹색경제신문"
     }
    ]
   },
@@ -38,13 +123,13 @@
   },
   {
    "kw": "김준호",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 16일 07:50",
    "news": [
     {
-     "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/",
-     "source": "Chosunbiz"
+     "title": "김준호, 내기 골프 논란→‘1박 2일’ 하차 7년 만에 ‘깜짝’ (옥문아)",
+     "url": "https://sports.donga.com/ent/article/all/20261215/135204032/1",
+     "source": "스포츠동아"
     },
     {
      "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
@@ -59,99 +144,14 @@
    "when": "12월 16일 07:50",
    "news": [
     {
-     "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215165900061",
-     "source": "연합뉴스"
+     "title": "양주 장기요양비 부담 가중…국가책임 법제화 요구",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339504",
+     "source": "인천일보"
     },
     {
-     "title": "경기도 열린도지사실",
-     "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1",
-     "source": "경기도청"
-    }
-   ]
-  },
-  {
-   "kw": "정수빈",
-   "traffic": "100+",
-   "when": "12월 16일 07:40",
-   "news": [
-    {
-     "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
-     "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19",
-     "source": "마니아타임즈"
-    },
-    {
-     "title": "FA 정수빈은 골든글러브 시상식에서 왜 그런말을 했을까…두산 협상 테이블의 온도 차",
-     "url": "https://sports.khan.co.kr/article/202612101532003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "vix",
-   "traffic": "200+",
-   "when": "12월 16일 07:40",
-   "news": [
-    {
-     "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-     "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
-     "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "kw": "종합부동산세",
-   "traffic": "2000+",
-   "when": "12월 16일 07:20",
-   "news": [
-    {
-     "title": "‘평당 6.6억’ 24년째 전국에서 가장 비싼 땅은 어디?",
-     "url": "https://story.pay.naver.com/content/4227_3_C1",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "이명희 회장 자택 327억… 12년째 최고가",
-     "url": "https://www.mt.co.kr/estate/2026/12/16/2026121519252153531",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "다우 존스 산업평균지수",
-   "traffic": "200+",
-   "when": "12월 16일 07:20",
-   "news": [
-    {
-     "title": "뉴욕증시, 긴축 우려에 하락…엔비디아 고점 대비 반토막(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261216011251072",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "AI 수익성 우려·금리 인상 부담에 주가 약세",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01446486645679176",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "관리종목",
-   "traffic": "500+",
-   "when": "12월 16일 07:10",
-   "news": [
-    {
-     "title": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
-     "url": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
-     "source": "뉴스웨이"
-    },
-    {
-     "title": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
-     "url": "https://www.newskr.kr/news/articleView.html?idxno=108828",
-     "source": "센트럴경제"
+     "title": "정명근 화성시장 \"장기요양급여 국가 부담 법제화해야\"",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339505",
+     "source": "인천일보"
     }
    ]
   }
