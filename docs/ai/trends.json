@@ -1,26 +1,83 @@
 {
- "updated": "2026-12-16 18:23",
+ "updated": "2026-12-16 19:22",
  "items": [
+  {
+   "kw": "persija jakarta vs madura united",
+   "traffic": "200+",
+   "when": "12월 16일 18:00",
+   "news": []
+  },
+  {
+   "kw": "강백호",
+   "traffic": "100+",
+   "when": "12월 16일 17:50",
+   "news": [
+    {
+     "title": "\"노시환 삼진 너무 많아\" 강정호 냉정 진단…\"김혜성 송성문도 힘들어 해, 미리 준비해야\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025242",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "해외 진출의 문, 계약서가 열어도 되나",
+     "url": "https://siri.or.kr/post.html?id=27754",
+     "source": "스포츠미디어 시리"
+    }
+   ]
+  },
+  {
+   "kw": "한준호 행정안전부 장관 임명 강행과 여야 대치 상황에 대한 최신 소식을 알려줘",
+   "traffic": "10000+",
+   "when": "12월 16일 17:40",
+   "news": [
+    {
+     "title": "친명도 \"실망을 넘어 절망\"…‘2030 분노’ 파고드는 국힘",
+     "url": "https://news.jtbc.co.kr/article/NB12333157",
+     "source": "JTBC"
+    },
+    {
+     "title": "\"싱가포르인 비하 장관 임명\"…한준호 임명에 외신도 '술렁'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896043",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "밍크고래",
+   "traffic": "200+",
+   "when": "12월 16일 17:40",
+   "news": [
+    {
+     "title": "포항서 7.5m 밍크고래 1.1억에 위판…인천 바다서 혼획",
+     "url": "https://www.donga.com/news/Society/article/all/20261216/135211299/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘진품 상아’ 도장과 증빙 없는 고래고기… 멸종위기종이 팔리는 법",
+     "url": "https://edata.ekn.kr/article/view/ekn202612100011",
+     "source": "기후에너지데이터뱅크"
+    }
+   ]
+  },
   {
    "kw": "노종면",
    "traffic": "1000+",
    "when": "12월 16일 17:20",
    "news": [
     {
-     "title": "‘회원 500만’ 국내 최대 여성단체도 나선다... 18일 헌재 앞서 “탄핵기각 촉구”",
-     "url": "https://www.chosun.com/national/national_general/2026/12/16/HWWNTCU2KNEPVB3HMIJDDAFZFQ/",
+     "title": "‘曺 탄핵 찬성’ 대학 시국선언마다 등장하는 이들은 누구?",
+     "url": "https://www.chosun.com/national/national_general/2026/12/16/LNGCKQJGGJHODGLBIY7AGE7Q3I/",
      "source": "조선일보"
     },
     {
-     "title": "\"曺탄핵 유감\" 판사회의 잇따라…수원·대구·인천서도(종합)",
-     "url": "https://www.newsis.com/view/NISX20261216_0003912092",
-     "source": "뉴시스"
+     "title": "판사들 SNS에 검은 리본",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231180",
+     "source": "법률신문"
     }
    ]
   },
   {
    "kw": "김영옥",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 16일 17:10",
    "news": [
     {
@@ -53,6 +110,23 @@
    ]
   },
   {
+   "kw": "경찰",
+   "traffic": "200+",
+   "when": "12월 16일 17:10",
+   "news": [
+    {
+     "title": "'배달 오토바이 출입 거부' 청담동 아파트, 경찰에 '집회 제한' 민원 제기",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001041_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "청담르엘 배달 갈등에 배민도 나섰다…관리사무소에 협조 요청",
+     "url": "https://www.etnews.com/20261216000427",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
    "kw": "india vs sri lanka",
    "traffic": "2000+",
    "when": "12월 16일 17:00",
@@ -81,93 +155,8 @@
     },
     {
      "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978036&pWise=sub&pWiseSub=C2",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978036&pWise=sub&pWiseSub=R1",
      "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "한국은행",
-   "traffic": "100+",
-   "when": "12월 16일 16:10",
-   "news": [
-    {
-     "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
-     "url": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
-     "url": "https://www.joongang.co.kr/article/25488108",
-     "source": "중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "강예원",
-   "traffic": "200+",
-   "when": "12월 16일 16:00",
-   "news": [
-    {
-     "title": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★]",
-     "url": "https://sports.donga.com/ent/article/all/20261216/135210640/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "강예원, 1일1식 하더니 뼈말라됐다..맥주 마셔도 청바지가 헐렁할 지경 [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GUYDAZDFGQ2GEYTEGA4TOZTDHA/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "밥은영",
-   "traffic": "200+",
-   "when": "12월 16일 15:20",
-   "news": [
-    {
-     "title": "박은영 셰프, 홍콩서 얼마나 벌었나…“1년 반 전 월급카드에 아직도 돈 있어”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261216/135209341/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "‘의사♥’ 박은영, 2세 태명 공개 “태몽에 나온 수사자라고 불러”(밥은영)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GIZTCNDBGUYTOZDEG42DOZJZGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "창원시",
-   "traffic": "2000+",
-   "when": "12월 16일 14:50",
-   "news": [
-    {
-     "title": "국가간선도로망 690km 확대…고속도로 신규 사업비 95% 지방권에",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376142",
-     "source": "전기신문"
-    },
-    {
-     "title": "\"세종시 접근성 개선\"…세종~완주 고속도 등 국가계획 반영",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216172237CXt",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "마비노기 모바일",
-   "traffic": "200+",
-   "when": "12월 16일 14:50",
-   "news": [
-    {
-     "title": "'마비노기 모바일' 시즌3, 17일 '용의 피'로 개막...8종 콘텐츠 순차 공개",
-     "url": "https://www.thisisgame.com/articles/434325",
-     "source": "디스이즈게임"
-    },
-    {
-     "title": "[오늘의 게임·콘텐츠 소식] 넥슨, ‘마비노기 모바일’ 시즌3 ‘용의 피’ 17일 업데이트外 : 네이버 블로그",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224517556308&redirect=Dlog",
-     "source": "Naver Blog"
     }
    ]
   }
