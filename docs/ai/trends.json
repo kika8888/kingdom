@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-16 15:23",
+ "updated": "2026-12-16 16:23",
  "items": [
   {
+   "kw": "창원시",
+   "traffic": "1000+",
+   "when": "12월 16일 14:50",
+   "news": [
+    {
+     "title": "동부경남 숙원 ‘비음산터널’ 뚫린다…국토부 종합계획 발표",
+     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557637",
+     "source": "경남신문"
+    },
+    {
+     "title": "대구권 고속도로 3곳 확장 반영…신공항 연결성 기대",
+     "url": "https://www.yna.co.kr/view/AKR20261216141800053",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "마비노기 모바일",
+   "traffic": "100+",
+   "when": "12월 16일 14:50",
+   "news": [
+    {
+     "title": "'마비노기 모바일' 시즌3, 17일 '용의 피'로 개막...8종 콘텐츠 순차 공개",
+     "url": "https://www.thisisgame.com/articles/434325",
+     "source": "디스이즈게임"
+    },
+    {
+     "title": "[오늘의 게임·콘텐츠 소식] 넥슨, ‘마비노기 모바일’ 시즌3 ‘용의 피’ 17일 업데이트外 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224517556308&redirect=Dlog",
+     "source": "Naver Blog"
+    }
+   ]
+  },
+  {
+   "kw": "임웅순",
+   "traffic": "200+",
+   "when": "12월 16일 14:40",
+   "news": [
+    {
+     "title": "이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10000973_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896103",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "임영웅 아임 히어로 더 스타디움",
+   "traffic": "500+",
+   "when": "12월 16일 14:30",
+   "news": [
+    {
+     "title": "‘임영웅ㅣ아임 히어로 더 스타디움 2’ 16일(수) 14만명 돌파…매출 37억원",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=760980",
+     "source": "ER 이코노믹리뷰"
+    },
+    {
+     "title": "임영웅 공연 영화, TVOD 서비스 시작 D-2",
+     "url": "https://enter.etoday.co.kr/news/view/306628",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "kw": "산타랠리",
+   "traffic": "100+",
+   "when": "12월 16일 14:30",
+   "news": [
+    {
+     "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+]",
+     "url": "https://www.hankyung.com/article/2026121634626",
+     "source": "한국경제"
+    },
+    {
+     "title": "코스피, 저가매수에 5000선 지켰다…변동성 장세는 지속",
+     "url": "https://www.mt.co.kr/stock/2026/12/16/2026121615445458227",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "금",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 16일 14:20",
    "news": [
     {
@@ -19,8 +104,25 @@
    ]
   },
   {
+   "kw": "직원",
+   "traffic": "200+",
+   "when": "12월 16일 14:20",
+   "news": [
+    {
+     "title": "계룡시, 직소민원 대응 직원들 공예활동으로 재충전",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199929",
+     "source": "금강일보"
+    },
+    {
+     "title": "계룡시, 직소민원 담당 직원 소통워크숍 개최",
+     "url": "https://nmn.ff.or.kr/20/?idx=177045134&bmode=view",
+     "source": "nmn.ff.or.kr"
+    }
+   ]
+  },
+  {
    "kw": "이은애",
-   "traffic": "1000+",
+   "traffic": "500+",
    "when": "12월 16일 14:20",
    "news": [
     {
@@ -41,14 +143,14 @@
    "when": "12월 16일 13:50",
    "news": [
     {
-     "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
-     "url": "https://www.yna.co.kr/view/AKR20261215171600065",
-     "source": "연합뉴스"
+     "title": "변호사 없이 AI로 '나홀로 소송'‥대형 보험사 상대 1심 승소",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001000_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "[D리포트] AI가 '진짜 변호사' 상대로 '승'…\"돈 아까워서 써본 건데\" 충격",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895475&plink=RSSLINK&cooper=GSTAND",
-     "source": "SBS 뉴스"
+     "title": "변호사 없이 챗GPT로 소송 준비...보험사 상대 승소",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161100542678",
+     "source": "YTN 사이언스"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
      "url": "https://www.sportsworldi.com/newsView/20261216510471",
      "source": "스포츠월드"
-    }
-   ]
-  },
-  {
-   "kw": "평택시",
-   "traffic": "1000+",
-   "when": "12월 16일 13:40",
-   "news": [
-    {
-     "title": "칠곡군, ‘2026 후원자 감사의 날’ 개최…후원자 12명 수상",
-     "url": "https://www.metroseoul.co.kr/article/20261215501216",
-     "source": "메트로신문"
-    },
-    {
-     "title": "평택시 생활폐기물 수집 운반업체 9개사, 사랑의 이웃돕기 성금 전달",
-     "url": "http://www.gnewsbiz.com/news/articleView.html?idxno=64667",
-     "source": "경인경제"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅",
-   "traffic": "200+",
-   "when": "12월 16일 13:40",
-   "news": [
-    {
-     "title": "시흥시 \"별빛웅바라기 영웅시대, 후원금 300만원 기부\"",
-     "url": "https://www.news1.kr/local/gyeonggi/6388767",
-     "source": "뉴스1"
-    },
-    {
-     "title": "임영웅 대구·경북 팬클럽, 미혼 한부모 가정 겨울나기 지원",
-     "url": "https://www.hankookilbo.com/news/article/A2026121510100001225",
-     "source": "한국일보"
-    }
-   ]
-  },
-  {
-   "kw": "최동원",
-   "traffic": "100+",
-   "when": "12월 16일 13:30",
-   "news": [
-    {
-     "title": "AI로 복원한 최동원 “마, 함 해보입시더”",
-     "url": "https://www.donga.com/news/Sports/article/all/20261215/135207378/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "'무쇠팔' 최동원, 대한민국 스포츠영웅 헌액…야구인 최초",
-     "url": "https://www.yna.co.kr/view/MYH20261215024500038",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "노희경",
-   "traffic": "200+",
-   "when": "12월 16일 13:30",
-   "news": [
-    {
-     "title": "천천히 강렬하게 노희경 \"야만과 폭력의 시대? 흥미와 낭만의 시대\"",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911593",
-     "source": "뉴시스"
-    },
-    {
-     "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/ME3GIYJUGM2GKNTEMMYDKOBRGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "랜섬웨어",
-   "traffic": "100+",
-   "when": "12월 16일 13:20",
-   "news": [
-    {
-     "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
-     "url": "https://www.khan.co.kr/article/202612161359001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "아시아나항공",
-   "traffic": "2000+",
-   "when": "12월 16일 13:10",
-   "news": [
-    {
-     "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "대한항공, 통합 항공사 AOC 승인 획득…내일 통합 출범",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03526006645679176",
-     "source": "마켓인"
     }
    ]
   }
