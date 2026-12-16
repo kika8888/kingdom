@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-17 06:39",
+ "updated": "2026-12-17 07:23",
  "items": [
   {
-   "kw": "미스터트롯4",
+   "kw": "산트 안드레우 대 발렌시아",
+   "traffic": "500+",
+   "when": "12월 17일 06:00",
+   "news": [
+    {
+     "title": "Sant Andreu vs Valencia: Copa del Rey stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/ckvg2l8p1q88t",
+     "source": "BBC"
+    },
+    {
+     "title": "Sant Andreu vs Valencia – prediction, preview & betting tips – 16/12/2026",
+     "url": "https://footballwhispers.com/blog/sant-andreu-vs-valencia-prediction-16-12-2026/",
+     "source": "Football Whispers"
+    }
+   ]
+  },
+  {
+   "kw": "맨체스터 유나이티드 fc",
+   "traffic": "200+",
+   "when": "12월 17일 06:00",
+   "news": [
+    {
+     "title": "‘부진의 터널’ 맨유, 90년만에 ‘크리스마스 꼴찌’ 위기",
+     "url": "https://www.donga.com/news/Sports/article/all/20261215/135207370/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"맨유 강등되길 원한다\" 퍼거슨과 유럽 제패한 전설의 폭탄 발언...19위 추락한 친정팀 향한 '극약처방'",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/17/GY4TGNZTMQ4TSMZQG4YDAMZXGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "liverpool vs bournemouth",
+   "traffic": "500+",
+   "when": "12월 17일 05:50",
+   "news": [
+    {
+     "title": "EFL Cup: Liverpool hit four past Bournemouth to reach semi-finals, while Palace win",
+     "url": "https://www.bbc.com/sport/football/live/cmj4r5ex5r2yt",
+     "source": "BBC"
+    },
+    {
+     "title": "'I want to win a trophy with Liverpool, it's a dream' - Giorgi Mamardashvili's Carabao Cup preview",
+     "url": "https://www.liverpoolfc.com/news/giorgi-mamardashvili-previews-liverpool-bournemouth-carabao-cup",
+     "source": "Liverpool FC"
+    }
+   ]
+  },
+  {
+   "kw": "황희찬",
+   "traffic": "500+",
+   "when": "12월 17일 05:50",
+   "news": [
+    {
+     "title": "韓 축구 호재! 이대로면 '국가대표' 황희찬, 1시즌 만에 PL로 복귀한다...울버햄튼, 2위로 떨어졌지만 여전히 승격 가능성 58%",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700867",
+     "source": "인터풋볼"
+    },
+    {
+     "title": "대한민국 국가대표가 어쩌다…황희찬, 샬케 데뷔골 기쁨도 잠시 “당연히 공격진 보강할 것, 그렇게 해야만 한다”",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700829",
+     "source": "인터풋볼"
+    }
+   ]
+  },
+  {
+   "kw": "두산에너빌리티",
+   "traffic": "200+",
+   "when": "12월 17일 05:40",
+   "news": [
+    {
+     "title": "실트론 인수 나선 두산, 에너빌리티 지분 절반 묶인다…주가 급락 탓 물량 불어",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680062.html",
+     "source": "인베스트조선"
+    },
+    {
+     "title": "'1조 담보' 두산 박정원, 반도체 승부수…‘장남 박상수’ 전면 배치",
+     "url": "https://www.asiatime.co.kr/article/20261216500373",
+     "source": "아시아타임즈"
+    }
+   ]
+  },
+  {
+   "kw": "위례신도시",
    "traffic": "100+",
+   "when": "12월 17일 05:40",
+   "news": [
+    {
+     "title": "앞으로 10년, 서울과 수도권 철도 지도 어떻게 바뀔까?",
+     "url": "https://mediahub.seoul.go.kr/archives/2020280",
+     "source": "서울특별시"
+    },
+    {
+     "title": "GTX 빼면 ‘이 노선’이 으뜸 … 5차 철도망 136조 중 진짜 수혜지 따로 있다",
+     "url": "https://www.mk.co.kr/news/realestate/12234793",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "미스터트롯4",
+   "traffic": "200+",
    "when": "12월 17일 05:30",
    "news": [
     {
@@ -66,108 +168,6 @@
      "title": "장바구니 가볍게, 식탁은 풍성하게",
      "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118172",
      "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "lg 트윈스",
-   "traffic": "1000+",
-   "when": "12월 17일 04:40",
-   "news": [
-    {
-     "title": "박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 \"진심을 보는 선수, 금액 낮아도 옮길 수도\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/2026121618114252808",
-     "source": "머니투데이"
-    },
-    {
-     "title": "4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 받고 홀대 받나, 타 구단 제안 받으면 떠날 시나리오",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/17/GFSTEMBYMU2WGZTFMU2TKMLEMQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "reus fcr 대 레알 소시에다드",
-   "traffic": "200+",
-   "when": "12월 17일 04:40",
-   "news": [
-    {
-     "title": "Reddis vs Real Sociedad: Copa del Rey stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cw1l01vz7q4rt",
-     "source": "BBC"
-    },
-    {
-     "title": "Reddis vs. Real Sociedad - Game Highlights",
-     "url": "https://www.espn.com/video/clip/_/id/50801500/reddis-vs-real-sociedad-game-highlights",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "리버풀 대 본머스",
-   "traffic": "2000+",
-   "when": "12월 17일 04:20",
-   "news": [
-    {
-     "title": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가",
-     "url": "https://blog.naver.com/sports_complex/224513084860",
-     "source": "Naver Blog"
-    },
-    {
-     "title": "이라올라: EFL컵 목표는 항상 다음 라운드 진출, 판 다이크와 흐라번베르흐 결장",
-     "url": "https://m.dongqiudi.com/ko/article/100091887",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "코파 델 레이",
-   "traffic": "200+",
-   "when": "12월 17일 04:20",
-   "news": [
-    {
-     "title": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910026",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[속보] 이강인, 또 터졌다! '황금 왼발'로 시즌 3호 도움...로메로 선제골 합작",
-     "url": "https://news.tf.co.kr/read/soccer/2402080.htm",
-     "source": "더팩트"
-    }
-   ]
-  },
-  {
-   "kw": "이승기",
-   "traffic": "200+",
-   "when": "12월 17일 04:10",
-   "news": [
-    {
-     "title": "이승기, 이다인과 결혼 택한 이유 “이미지만 지킬 순 없었다”",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12236067",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"돈·이미지보다 사랑\"…이승기, 이다인 위해 소속사와 결별",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621032037598",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "조국",
-   "traffic": "10000+",
-   "when": "12월 17일 03:40",
-   "news": [
-    {
-     "title": "“조국 땐 분노, 한준호에겐 조롱…韓, 35일 못 버틸 수도”[정치를 부탁해]",
-     "url": "https://www.donga.com/news/Politics/article/all/20261216/135213759/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "한준호, 오늘 취임식…조직 신뢰 확보 메시지 주목",
-     "url": "https://www.yna.co.kr/view/AKR20261216186000530",
-     "source": "연합뉴스"
     }
    ]
   }
