@@ -1,162 +1,162 @@
 {
- "updated": "2026-12-16 12:23",
+ "updated": "2026-12-16 13:22",
  "items": [
   {
-   "kw": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
+   "kw": "삼전닉스",
    "traffic": "500+",
-   "when": "12월 16일 11:20",
-   "news": []
-  },
-  {
-   "kw": "집",
-   "traffic": "1000+",
-   "when": "12월 16일 11:10",
+   "when": "12월 16일 12:20",
    "news": [
     {
-     "title": "20억짜리 집 10년 살고 팔면 세금 얼마 낼까…해외 9개 도시와 비교해보니",
-     "url": "https://www.mk.co.kr/news/realestate/12235388",
-     "source": "매일경제"
+     "title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
+     "url": "https://www.khan.co.kr/article/202612160734001",
+     "source": "경향신문"
     },
     {
-     "title": "서울 집 세금, 해외 9개 도시 절반 수준…20억 주택 45%",
-     "url": "https://www.fnnews.com/news/202612160947228218",
-     "source": "파이낸셜뉴스"
+     "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "싼타페",
-   "traffic": "100+",
-   "when": "12월 16일 11:10",
+   "kw": "투수",
+   "traffic": "500+",
+   "when": "12월 16일 12:20",
    "news": [
     {
-     "title": "3년 만에 확 바뀐 싼타페…차세대 하이브리드·AI 탑재",
+     "title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
+     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714",
+     "source": "오마이스타"
+    }
+   ]
+  },
+  {
+   "kw": "종합운동장",
+   "traffic": "100+",
+   "when": "12월 16일 12:20",
+   "news": [
+    {
+     "title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135205738/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028",
+     "source": "서울신문"
+    }
+   ]
+  },
+  {
+   "kw": "윤상도",
+   "traffic": "200+",
+   "when": "12월 16일 12:10",
+   "news": [
+    {
+     "title": "윤상도 서울북부지법원장 사의…‘사법 독립’ 적극 목소리 내와",
+     "url": "https://www.donga.com/news/Society/article/all/20261216/135210116/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[속보] 대법원장 탄핵소추 여파…현직 법원장 첫 사의 표명",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261216105604mqp",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "최형우",
+   "traffic": "2000+",
+   "when": "12월 16일 12:00",
+   "news": [
+    {
+     "title": "\"돈은 KIA가 더 많았지만, 조금 서운했다\"...'우승 청부사' 최형우 드디어 밝힌 비화, 왜 삼성 복귀 택했나",
+     "url": "https://www.mt.co.kr/sports/2026/12/16/202612160913772823O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "돈은 KIA가 더 많이 줬다는데…최형우는 왜 삼성을 선택했을까",
+     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41687",
+     "source": "파이트타임즈"
+    }
+   ]
+  },
+  {
+   "kw": "위스키",
+   "traffic": "200+",
+   "when": "12월 16일 12:00",
+   "news": [
+    {
+     "title": "세븐일레븐, 대만·일본 인기 먹거리 출시…홈파티 시즌 겨냥",
+     "url": "https://www.yna.co.kr/view/AKR20261215026500030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "회식·외식 대신 홈파티…편의점 매대에도 소맥 대신 와인·증류주",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911314",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "엔드게임",
+   "traffic": "100+",
+   "when": "12월 16일 12:00",
+   "news": [
+    {
+     "title": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
+     "url": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+     "source": "NVIDIA"
+    },
+    {
+     "title": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
+     "url": "https://zdnet.co.kr/view/?no=20261214083042",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "전략적 팀 전투",
+   "traffic": "200+",
+   "when": "12월 16일 11:50",
+   "news": []
+  },
+  {
+   "kw": "현대 싼타페",
+   "traffic": "2000+",
+   "when": "12월 16일 11:40",
+   "news": [
+    {
+     "title": "3년 만에 확 바뀐 싼타페… 차세대 하이브리드·AI 탑재",
      "url": "https://www.chosun.com/economy/auto/2026/12/16/YZXIU6YWGNABBMEDFWO2H3GZYU/",
      "source": "조선일보"
     },
     {
-     "title": "더 똑똑해진 국민 SUV… ‘더 뉴 싼타페’ 공개",
-     "url": "https://www.munhwa.com/article/11639126",
-     "source": "문화일보"
+     "title": "[포토] 'H-엣지 라이팅'으로 존재감 UP...현대차 '더 뉴 싼타페' 실물",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/20261216084817399231a5c2dd38_1",
+     "source": "글로벌이코노믹"
     }
    ]
   },
   {
-   "kw": "한국마사회",
+   "kw": "ssc 나폴리",
    "traffic": "200+",
-   "when": "12월 16일 11:00",
+   "when": "12월 16일 11:40",
    "news": [
     {
-     "title": "마사회, 국민 5106명과 함께 ‘우수 혁신사례’ 선정",
-     "url": "https://m.ekn.kr/view.php?key=20261214022222914",
-     "source": "에너지경제신문"
+     "title": "Napoli vs Fiorentina: Coppa Italia stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cq808n51jpeet",
+     "source": "BBC"
     },
     {
-     "title": "마사회, ‘2026 우수사례(BP) 선발대회’ 열어",
-     "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76154",
-     "source": "농축유통신문"
-    }
-   ]
-  },
-  {
-   "kw": "핫픽스",
-   "traffic": "1000+",
-   "when": "12월 16일 10:40",
-   "news": [
-    {
-     "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
-     "url": "https://www.vice.com/en/article/world-of-warcraft-forever-all-class-and-dungeon-changes-in-december-14-hotfix/",
-     "source": "VICE"
-    },
-    {
-     "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
-     "url": "https://karlobag.eu/en/technology/world-of-warcraft-forever-receives-blizzard-hotfix-to-simplify-reputation-progre-8n44c/",
-     "source": "KarloBag.eu"
-    }
-   ]
-  },
-  {
-   "kw": "무인 자동차",
-   "traffic": "500+",
-   "when": "12월 16일 10:40",
-   "news": [
-    {
-     "title": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740029",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "정의선 회장 '자율주행 늦었다' 인정 후 관심도 2배↑...'인정하다' 평가 6배 '화답'",
-     "url": "https://www.thebigdata.co.kr/view.php?ud=20261215232157283d0a8833aad_23",
-     "source": "빅데이터뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "마크 카니",
-   "traffic": "1000+",
-   "when": "12월 16일 10:20",
-   "news": [
-    {
-     "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043",
-     "source": "정책브리핑"
-    },
-    {
-     "title": "李대통령, 英 버넘 총리와 첫 정상회담…FTA·첨단기술 협력 강화",
-     "url": "https://www.kyeongin.com/article/1776836",
-     "source": "경인일보"
-    }
-   ]
-  },
-  {
-   "kw": "이마트",
-   "traffic": "2000+",
-   "when": "12월 16일 10:10",
-   "news": [
-    {
-     "title": "이마트, 23일까지 창립 33주년 할인…\"방어회 반값 판매\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215168800030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방어회 반값에 생필품 52% 이상 할인…이마트, 창립 33주년 감사제",
-     "url": "https://www.etnews.com/20261216000048",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "이스타항공",
-   "traffic": "100+",
-   "when": "12월 16일 09:50",
-   "news": [
-    {
-     "title": "이스타항공, 20년만에 CI·유니폼 개편…\"내년 승부처는 중국\"",
-     "url": "https://www.yna.co.kr/view/IPT20261215000020365",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"3년 내 항공업계 판가름\"…간판 바꾼 이스타항공, 승부처는 중국",
-     "url": "https://www.mt.co.kr/industry/2026/12/15/2026121511243819242",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "이상민 이혜영",
-   "traffic": "500+",
-   "when": "12월 16일 09:40",
-   "news": [
-    {
-     "title": "이혜영 '40억 대납' 반전?…\"이상민, 13억 빚 떠안고 지분 양도\"",
-     "url": "https://www.mt.co.kr/society/2026/12/16/2026121609050926281",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'이상민 40억 빚 변제 주장' 이혜영, '10억 기부' 재조명 \"돈 꼴 보기 싫어\"",
-     "url": "https://www.newsis.com/view/NISX20261216_0003910596",
-     "source": "뉴시스"
+     "title": "Napoli vs Fiorentina: Preview",
+     "url": "https://www.violanation.com/fiorentina-match-coverage/23421/napoli-fiorentina-preview-coppa-italia-lineup-score-prediction",
+     "source": "Viola Nation"
     }
    ]
   }
