@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16 23:23",
+ "updated": "2026-12-17 00:22",
  "items": [
   {
-   "kw": "이재명",
-   "traffic": "200+",
-   "when": "12월 16일 22:20",
+   "kw": "정유미",
+   "traffic": "100+",
+   "when": "12월 16일 23:10",
    "news": [
     {
-     "title": "정상회의 3세션 및 폐회식 - 사진 | 멀티미디어",
-     "url": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
-     "source": "정책브리핑"
+     "title": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
+     "source": "조선일보"
     },
     {
-     "title": "\"트럼프, 마러라고로 李 초청\"‥안보현안 '급물살' 기대",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001107_37004.html",
-     "source": "MBC 뉴스"
+     "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "압구정 현대 3 차 아파트",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 16일 22:10",
    "news": [
     {
@@ -46,9 +46,9 @@
      "source": "스포츠동아"
     },
     {
-     "title": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
-     "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069",
-     "source": "뉴시스"
+     "title": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -58,9 +58,9 @@
    "when": "12월 16일 21:50",
    "news": [
     {
-     "title": "배두나, 100세 시대에 대해 일갈 \"치아·눈 한 번 더 줘라\"('유퀴즈')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/HAZWEYRZGU3DAOLGGI2TEOJWGQ/",
-     "source": "Chosunbiz"
+     "title": "배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
+     "source": "조선일보"
     },
     {
      "title": "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백",
@@ -88,7 +88,7 @@
   },
   {
    "kw": "정읍시",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 16일 21:20",
    "news": [
     {
@@ -109,14 +109,31 @@
    "when": "12월 16일 21:00",
    "news": [
     {
-     "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
-     "url": "https://www.yna.co.kr/view/AKR20261216099200002",
+     "title": "금융보안원, 전자금융업체 20여 곳에 '24시간 무료 해킹 감시'",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10001026_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "오늘의 인사-문화체육관광부 외",
+     "url": "https://www.khan.co.kr/article/202612161517001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "시흥시",
+   "traffic": "100+",
+   "when": "12월 16일 21:00",
+   "news": [
+    {
+     "title": "전주시·시 주거복지센터, 주거복지대전서 대통령상·장관상",
+     "url": "https://www.yna.co.kr/view/AKR20261216071600055",
      "source": "연합뉴스"
     },
     {
-     "title": "금감원, 여성 부서장 역대 최다 6명 승진",
-     "url": "https://www.sedaily.com/article/20127627",
-     "source": "서울경제"
+     "title": "경기도 광명·시흥시, 대한민국 주거복지대전 국무총리·장관상",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725852",
+     "source": "뉴스타운"
     }
    ]
   },
@@ -139,7 +156,7 @@
   },
   {
    "kw": "부모",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 16일 20:40",
    "news": [
     {
@@ -148,26 +165,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "\"엄마가 널 통제하는 거야\"…10대 딸 가출 조장 논란 제미나이 피소",
-     "url": "https://www.newsis.com/view/NISX20261216_0003912216",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "이화영",
-   "traffic": "500+",
-   "when": "12월 16일 20:30",
-   "news": [
-    {
-     "title": "이화영 측, 수원고법에 '재심 청구 대상 확대·형집행정지' 신청",
-     "url": "https://www.yna.co.kr/view/AKR20261216108900061",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "이화영, 성탄절 가석방 제외... \"법무부에 깊은 유감 느껴\"",
-     "url": "https://www.chosun.com/national/court_law/2026/12/16/LJOAE5SGJVD4VFVKDRL2PGOSBM/",
-     "source": "조선일보"
+     "title": "자폐 10대에 \"부모의 정서적 고문\"..제미나이 가출 조장 논란",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05129926645679176",
+     "source": "마켓인"
     }
    ]
   }
