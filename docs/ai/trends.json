@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-16 14:23",
+ "updated": "2026-12-16 15:23",
  "items": [
+  {
+   "kw": "금",
+   "traffic": "2000+",
+   "when": "12월 16일 14:20",
+   "news": [
+    {
+     "title": "“금 한 돈에 58만 원”…내년 금리 인상 전 ‘줍줍’ 기회? [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739904",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "골드만, 中 금광주 3곳 '매수'...\"금값 2028년 5600달러\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03142246645678520&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "이은애",
+   "traffic": "1000+",
+   "when": "12월 16일 14:20",
+   "news": [
+    {
+     "title": "헌법재판소, 내일 전원재판부 평의‥조희대 탄핵심판 논의",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000926_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "기자회견하는 국민의힘 법사위원들",
+     "url": "https://www.newsis.com/view/NISI20261216_0021570396",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "변호사",
+   "traffic": "200+",
+   "when": "12월 16일 13:50",
+   "news": [
+    {
+     "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
+     "url": "https://www.yna.co.kr/view/AKR20261215171600065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[D리포트] AI가 '진짜 변호사' 상대로 '승'…\"돈 아까워서 써본 건데\" 충격",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895475&plink=RSSLINK&cooper=GSTAND",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "두산 베어스",
+   "traffic": "200+",
+   "when": "12월 16일 13:50",
+   "news": [
+    {
+     "title": "대형 FA 수혈 기회 놓친 두산의 레벨업 위한 선결과제…‘30홈런 거포’ 양석환 부활",
+     "url": "https://sports.donga.com/sports/article/all/20261215/135202884/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
+     "url": "https://www.sportsworldi.com/newsView/20261216510471",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "kw": "평택시",
+   "traffic": "1000+",
+   "when": "12월 16일 13:40",
+   "news": [
+    {
+     "title": "칠곡군, ‘2026 후원자 감사의 날’ 개최…후원자 12명 수상",
+     "url": "https://www.metroseoul.co.kr/article/20261215501216",
+     "source": "메트로신문"
+    },
+    {
+     "title": "평택시 생활폐기물 수집 운반업체 9개사, 사랑의 이웃돕기 성금 전달",
+     "url": "http://www.gnewsbiz.com/news/articleView.html?idxno=64667",
+     "source": "경인경제"
+    }
+   ]
+  },
+  {
+   "kw": "임영웅",
+   "traffic": "200+",
+   "when": "12월 16일 13:40",
+   "news": [
+    {
+     "title": "시흥시 \"별빛웅바라기 영웅시대, 후원금 300만원 기부\"",
+     "url": "https://www.news1.kr/local/gyeonggi/6388767",
+     "source": "뉴스1"
+    },
+    {
+     "title": "임영웅 대구·경북 팬클럽, 미혼 한부모 가정 겨울나기 지원",
+     "url": "https://www.hankookilbo.com/news/article/A2026121510100001225",
+     "source": "한국일보"
+    }
+   ]
+  },
+  {
+   "kw": "최동원",
+   "traffic": "100+",
+   "when": "12월 16일 13:30",
+   "news": [
+    {
+     "title": "AI로 복원한 최동원 “마, 함 해보입시더”",
+     "url": "https://www.donga.com/news/Sports/article/all/20261215/135207378/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "'무쇠팔' 최동원, 대한민국 스포츠영웅 헌액…야구인 최초",
+     "url": "https://www.yna.co.kr/view/MYH20261215024500038",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "노희경",
+   "traffic": "200+",
+   "when": "12월 16일 13:30",
+   "news": [
+    {
+     "title": "천천히 강렬하게 노희경 \"야만과 폭력의 시대? 흥미와 낭만의 시대\"",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911593",
+     "source": "뉴시스"
+    },
+    {
+     "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/ME3GIYJUGM2GKNTEMMYDKOBRGY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "랜섬웨어",
+   "traffic": "100+",
+   "when": "12월 16일 13:20",
+   "news": [
+    {
+     "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
+     "source": "보안뉴스"
+    },
+    {
+     "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
+     "url": "https://www.khan.co.kr/article/202612161359001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "아시아나항공",
    "traffic": "2000+",
@@ -12,151 +165,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "'통합 출범 D-1' 대한항공, 국토부 운항증명 승인",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449900",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국의 합동참모의장",
-   "traffic": "100+",
-   "when": "12월 16일 13:10",
-   "news": []
-  },
-  {
-   "kw": "은마아파트",
-   "traffic": "1000+",
-   "when": "12월 16일 12:50",
-   "news": [
-    {
-     "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
-     "url": "https://www.yna.co.kr/view/AKR20261216024100004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
-     "url": "https://view.asiae.co.kr/article/2026121612403683254",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "버스",
-   "traffic": "500+",
-   "when": "12월 16일 12:50",
-   "news": [
-    {
-     "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "경찰, 영등포 ‘8중 추돌사고’ 버스기사 입건",
-     "url": "https://biz.chosun.com/topics/topics_social/2026/12/16/KBNKL33YDVDJZJY5C52QDOLIRI/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "김민수",
-   "traffic": "500+",
-   "when": "12월 16일 12:30",
-   "news": [
-    {
-     "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909906",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "ces",
-   "traffic": "200+",
-   "when": "12월 16일 12:30",
-   "news": [
-    {
-     "title": "ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027",
-     "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027",
-     "source": "TechPowerUp"
-    },
-    {
-     "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
-     "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
-     "source": "ASUS Pressroom"
-    }
-   ]
-  },
-  {
-   "kw": "김종국",
-   "traffic": "200+",
-   "when": "12월 16일 12:30",
-   "news": [
-    {
-     "title": "“이자 내기 싫어서” 62억 집 현금으로 산 김종국…강남 집값 78%는 대출 아닌 ‘자기 돈’",
-     "url": "https://www.sedaily.com/article/20126348",
-     "source": "서울경제"
-    },
-    {
-     "title": "김종국 \"♥9살 연하 아내 믿어…동호회 가입도 허락\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6387990",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "투수",
-   "traffic": "2000+",
-   "when": "12월 16일 12:20",
-   "news": [
-    {
-     "title": "'페덱 떠난' 삼성, 日 경험 160km 괴물 외인이 온다…전격 한국行 \"계약 임박, 메디컬 테스트만 남았다\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/15/GY2DGOJXMJTDOZTFGU3WEMBRHE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "\"한국으로 이동, KBO 구단과 계약 확정할 것\" 164km 초특급 강속구 투수 입단 임박",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025380",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "삼전닉스",
-   "traffic": "1000+",
-   "when": "12월 16일 12:20",
-   "news": [
-    {
-     "title": "500대 기업 올해 3분기까지 법인세 71조 납부…삼전닉스가 41조",
-     "url": "https://www.yna.co.kr/view/AKR20261215153600003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "종합운동장",
-   "traffic": "200+",
-   "when": "12월 16일 12:20",
-   "news": [
-    {
-     "title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
-     "url": "https://www.donga.com/news/Society/article/all/20261215/135205738/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028",
-     "source": "서울신문"
+     "title": "대한항공, 통합 항공사 AOC 승인 획득…내일 통합 출범",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03526006645679176",
+     "source": "마켓인"
     }
    ]
   }
