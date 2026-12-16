@@ -1,26 +1,60 @@
 {
- "updated": "2026-12-16 16:23",
+ "updated": "2026-12-16 17:23",
  "items": [
   {
+   "kw": "한국은행",
+   "traffic": "100+",
+   "when": "12월 16일 16:10",
+   "news": [
+    {
+     "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
+     "url": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+     "url": "https://www.joongang.co.kr/article/25488108",
+     "source": "중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "강예원",
+   "traffic": "200+",
+   "when": "12월 16일 16:00",
+   "news": [
+    {
+     "title": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★]",
+     "url": "https://sports.donga.com/ent/article/all/20261216/135210640/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "강예원, 1일1식 하더니 뼈말라됐다..맥주 마셔도 청바지가 헐렁할 지경 [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GUYDAZDFGQ2GEYTEGA4TOZTDHA/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
    "kw": "창원시",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 16일 14:50",
    "news": [
     {
-     "title": "동부경남 숙원 ‘비음산터널’ 뚫린다…국토부 종합계획 발표",
-     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557637",
-     "source": "경남신문"
+     "title": "국가간선도로망 690km 확대…고속도로 신규 사업비 95% 지방권에",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376142",
+     "source": "전기신문"
     },
     {
-     "title": "대구권 고속도로 3곳 확장 반영…신공항 연결성 기대",
-     "url": "https://www.yna.co.kr/view/AKR20261216141800053",
-     "source": "연합뉴스"
+     "title": "세종시 ‘행정수도 교통허브’ 도약 기대…세종완주 고속도 등 주요사업 반영",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911926",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "마비노기 모바일",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 16일 14:50",
    "news": [
     {
@@ -37,24 +71,24 @@
   },
   {
    "kw": "임웅순",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 16일 14:40",
    "news": [
     {
-     "title": "이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10000973_36911.html",
-     "source": "MBC 뉴스"
+     "title": "이 대통령, 임웅순·강금실·홍익표 인사청문보고서 송부 요청",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740297",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896103",
-     "source": "SBS 뉴스"
+     "title": "李, 임웅순 이르면 내일 임명…강금실·홍익표도 강행 수순",
+     "url": "https://www.donga.com/news/Politics/article/all/20261216/135211886/1",
+     "source": "동아일보"
     }
    ]
   },
   {
    "kw": "임영웅 아임 히어로 더 스타디움",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 16일 14:30",
    "news": [
     {
@@ -71,7 +105,7 @@
   },
   {
    "kw": "산타랠리",
-   "traffic": "100+",
+   "traffic": "2000+",
    "when": "12월 16일 14:30",
    "news": [
     {
@@ -80,15 +114,15 @@
      "source": "한국경제"
     },
     {
-     "title": "코스피, 저가매수에 5000선 지켰다…변동성 장세는 지속",
-     "url": "https://www.mt.co.kr/stock/2026/12/16/2026121615445458227",
-     "source": "머니투데이"
+     "title": "코스피 '5천피' 지켜‥'삼전·닉스' 1%대 상승",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10001049_36932.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "kw": "금",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 16일 14:20",
    "news": [
     {
@@ -97,26 +131,26 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "골드만, 中 금광주 3곳 '매수'...\"금값 2028년 5600달러\"",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03142246645678520&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "‘금테크’ 살까 팔까 고민하는 소비자들",
+     "url": "http://www.joongboo.com/news/articleView.html?idxno=363745501",
+     "source": "중부일보"
     }
    ]
   },
   {
    "kw": "직원",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 16일 14:20",
    "news": [
     {
-     "title": "계룡시, 직소민원 대응 직원들 공예활동으로 재충전",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199929",
-     "source": "금강일보"
+     "title": "‘영업 비밀 유출’ 전 삼성바이오로직스 직원, 항소심서 형량 늘어",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740431",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "계룡시, 직소민원 담당 직원 소통워크숍 개최",
-     "url": "https://nmn.ff.or.kr/20/?idx=177045134&bmode=view",
-     "source": "nmn.ff.or.kr"
+     "title": "'이직하며 영업비밀 유출' 前삼성바이오 직원, 2심서 형량 늘어(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216131851065",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 16일 14:20",
    "news": [
     {
-     "title": "헌법재판소, 내일 전원재판부 평의‥조희대 탄핵심판 논의",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10000926_36918.html",
-     "source": "MBC 뉴스"
+     "title": "민주당 박성준 “전 헌재소장이 조희대 변론, 국민 눈높이 맞지 않아”",
+     "url": "https://www.khan.co.kr/article/202612161510001",
+     "source": "경향신문"
     },
     {
-     "title": "기자회견하는 국민의힘 법사위원들",
-     "url": "https://www.newsis.com/view/NISI20261216_0021570396",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "변호사",
-   "traffic": "200+",
-   "when": "12월 16일 13:50",
-   "news": [
-    {
-     "title": "변호사 없이 AI로 '나홀로 소송'‥대형 보험사 상대 1심 승소",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001000_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "변호사 없이 챗GPT로 소송 준비...보험사 상대 승소",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161100542678",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "두산 베어스",
-   "traffic": "200+",
-   "when": "12월 16일 13:50",
-   "news": [
-    {
-     "title": "대형 FA 수혈 기회 놓친 두산의 레벨업 위한 선결과제…‘30홈런 거포’ 양석환 부활",
-     "url": "https://sports.donga.com/sports/article/all/20261215/135202884/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
-     "url": "https://www.sportsworldi.com/newsView/20261216510471",
-     "source": "스포츠월드"
+     "title": "헌재, 29일 변론준비기일 통보…내일 전원재판부 평의",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261216163641ruZ",
+     "source": "연합뉴스TV"
     }
    ]
   }
