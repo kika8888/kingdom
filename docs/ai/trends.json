@@ -1,26 +1,117 @@
 {
- "updated": "2026-12-16 11:23",
+ "updated": "2026-12-16 12:23",
  "items": [
   {
-   "kw": "마크 카니",
+   "kw": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
+   "traffic": "500+",
+   "when": "12월 16일 11:20",
+   "news": []
+  },
+  {
+   "kw": "집",
+   "traffic": "1000+",
+   "when": "12월 16일 11:10",
+   "news": [
+    {
+     "title": "20억짜리 집 10년 살고 팔면 세금 얼마 낼까…해외 9개 도시와 비교해보니",
+     "url": "https://www.mk.co.kr/news/realestate/12235388",
+     "source": "매일경제"
+    },
+    {
+     "title": "서울 집 세금, 해외 9개 도시 절반 수준…20억 주택 45%",
+     "url": "https://www.fnnews.com/news/202612160947228218",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "싼타페",
+   "traffic": "100+",
+   "when": "12월 16일 11:10",
+   "news": [
+    {
+     "title": "3년 만에 확 바뀐 싼타페…차세대 하이브리드·AI 탑재",
+     "url": "https://www.chosun.com/economy/auto/2026/12/16/YZXIU6YWGNABBMEDFWO2H3GZYU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "더 똑똑해진 국민 SUV… ‘더 뉴 싼타페’ 공개",
+     "url": "https://www.munhwa.com/article/11639126",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "한국마사회",
    "traffic": "200+",
+   "when": "12월 16일 11:00",
+   "news": [
+    {
+     "title": "마사회, 국민 5106명과 함께 ‘우수 혁신사례’ 선정",
+     "url": "https://m.ekn.kr/view.php?key=20261214022222914",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "마사회, ‘2026 우수사례(BP) 선발대회’ 열어",
+     "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76154",
+     "source": "농축유통신문"
+    }
+   ]
+  },
+  {
+   "kw": "핫픽스",
+   "traffic": "1000+",
+   "when": "12월 16일 10:40",
+   "news": [
+    {
+     "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
+     "url": "https://www.vice.com/en/article/world-of-warcraft-forever-all-class-and-dungeon-changes-in-december-14-hotfix/",
+     "source": "VICE"
+    },
+    {
+     "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
+     "url": "https://karlobag.eu/en/technology/world-of-warcraft-forever-receives-blizzard-hotfix-to-simplify-reputation-progre-8n44c/",
+     "source": "KarloBag.eu"
+    }
+   ]
+  },
+  {
+   "kw": "무인 자동차",
+   "traffic": "500+",
+   "when": "12월 16일 10:40",
+   "news": [
+    {
+     "title": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740029",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "정의선 회장 '자율주행 늦었다' 인정 후 관심도 2배↑...'인정하다' 평가 6배 '화답'",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=20261215232157283d0a8833aad_23",
+     "source": "빅데이터뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "마크 카니",
+   "traffic": "1000+",
    "when": "12월 16일 10:20",
    "news": [
     {
-     "title": "이 대통령, 버넘 영국 총리와 첫 정상회담…FTA·AI·양자 협력 확대",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978064",
+     "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043",
      "source": "정책브리핑"
     },
     {
-     "title": "이 대통령, 캐나다에 한국 철강 추가 관세 면제 확대 요청",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10000854_36911.html",
-     "source": "MBC 뉴스"
+     "title": "李대통령, 英 버넘 총리와 첫 정상회담…FTA·첨단기술 협력 강화",
+     "url": "https://www.kyeongin.com/article/1776836",
+     "source": "경인일보"
     }
    ]
   },
   {
    "kw": "이마트",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 16일 10:10",
    "news": [
     {
@@ -41,9 +132,9 @@
    "when": "12월 16일 09:50",
    "news": [
     {
-     "title": "이스타항공, 20년 만에 승무원 유니폼 교체‥붉은색 대신 하늘색으로",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10000687_36932.html",
-     "source": "MBC 뉴스"
+     "title": "이스타항공, 20년만에 CI·유니폼 개편…\"내년 승부처는 중국\"",
+     "url": "https://www.yna.co.kr/view/IPT20261215000020365",
+     "source": "연합뉴스"
     },
     {
      "title": "\"3년 내 항공업계 판가름\"…간판 바꾼 이스타항공, 승부처는 중국",
@@ -54,7 +145,7 @@
   },
   {
    "kw": "이상민 이혜영",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 16일 09:40",
    "news": [
     {
@@ -66,108 +157,6 @@
      "title": "'이상민 40억 빚 변제 주장' 이혜영, '10억 기부' 재조명 \"돈 꼴 보기 싫어\"",
      "url": "https://www.newsis.com/view/NISX20261216_0003910596",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "김혜경",
-   "traffic": "200+",
-   "when": "12월 16일 09:40",
-   "news": [
-    {
-     "title": "李, ‘金여사 1억원 팔찌’ 논란에 “남대문시장에서 산 것”",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“김혜경 구두는 5만원, 멜라니아 정장은 850만원”…G20 패션에 쏠린 눈 [이윤정 기자의 소소월드]",
-     "url": "https://www.khan.co.kr/article/202612160941001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "저축은행",
-   "traffic": "200+",
-   "when": "12월 16일 09:40",
-   "news": [
-    {
-     "title": "저축은행 레버리지 투자는 조이고‥서민·지역 대출은 푼다",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10000940_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘기업대출 한도’ 늘리고 주식 투자 2배로...저축은행 규제 개편",
-     "url": "https://m.ekn.kr/view.php?key=20261216020513997",
-     "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "10000+",
-   "when": "12월 16일 09:30",
-   "news": [
-    {
-     "title": "서울 아파트 평균 월세 170만원 돌파",
-     "url": "https://www.chosun.com/economy/real_estate/2026/12/16/RMC4BHCHRFCFDIFQC5SV3TUZUY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "서울 매매·전세 식어도 월세는 '뜀박질'…순수 월세가 상승 주도",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449801",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "김영희",
-   "traffic": "500+",
-   "when": "12월 16일 09:30",
-   "news": [
-    {
-     "title": "다른 사람인 줄..‘말자할매’ 김영희, 파리지앵 그 자체 “저때 참 날씬했네”",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GE3TCNDFGI3DENRQGYZTQMZVGA/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "'말자할매' 김영희, '하의실종'으로 뽐낸 늘씬 각선미…\"남친도 없을 때\" [N샷]",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6388474",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "수도권 광역급행철도",
-   "traffic": "200+",
-   "when": "12월 16일 09:30",
-   "news": [
-    {
-     "title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
-     "url": "https://www.yna.co.kr/view/AKR20261215042800062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[원주소식]GTX-D 원주 연결, 수도권 광역철도망 편입 첫발 등",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909460",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "액화천연가스",
-   "traffic": "100+",
-   "when": "12월 16일 09:20",
-   "news": [
-    {
-     "title": "한화오션, 22년 만에 중형 가스운반선 수주… “선종 다변화해 성장 기반 확보”",
-     "url": "https://biz.chosun.com/industry/company/2026/12/16/P6LDCGPFZJCKHFZWE47NIXC5UI/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
-     "url": "https://stock.mk.co.kr/news/view/1218050",
-     "source": "매일경제 마켓"
     }
    ]
   }
