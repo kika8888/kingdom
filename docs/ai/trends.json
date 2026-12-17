@@ -1,20 +1,43 @@
 {
- "updated": "2026-12-17 18:23",
+ "updated": "2026-12-17 18:38",
  "items": [
+  {
+   "kw": "ตรวจหวย",
+   "traffic": "1000+",
+   "when": "12월 17일 17:30",
+   "news": [
+    {
+     "title": "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
+     "url": "https://www.sanook.com/news/9915742/",
+     "source": "Sanook"
+    },
+    {
+     "title": "ถ่ายทอดสดการออกรางวัลสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
+     "url": "https://www.banmuang.co.th/news/economy/501708",
+     "source": "banmuang.co.th"
+    }
+   ]
+  },
+  {
+   "kw": "005930",
+   "traffic": "1000+",
+   "when": "12월 17일 17:30",
+   "news": []
+  },
   {
    "kw": "앤트로픽",
    "traffic": "200+",
    "when": "12월 17일 17:20",
    "news": [
     {
-     "title": "AI 발 '조용한' 고용 충격...미국 기업들, 해고 대신 채용 억제",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171103098940",
-     "source": "YTN 사이언스"
+     "title": "단순 업무엔 '하이쿠', 전략 수립엔 '오퍼스'…클로드가 알아서 고른다",
+     "url": "https://zdnet.co.kr/view/?no=20261216160220",
+     "source": "지디넷코리아"
     },
     {
-     "title": "[기고]청년의 첫 일자리, AI 도입 지원 사업에서 만들자",
-     "url": "https://www.khan.co.kr/article/202612162024015",
-     "source": "경향신문"
+     "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4159",
+     "source": "동아비즈니스리뷰"
     }
    ]
   },
@@ -24,9 +47,9 @@
    "when": "12월 17일 17:10",
    "news": [
     {
-     "title": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001330_36932.html",
-     "source": "MBC 뉴스"
+     "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217141251008",
+     "source": "연합뉴스"
     },
     {
      "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
@@ -41,9 +64,9 @@
    "when": "12월 17일 16:50",
    "news": [
     {
-     "title": "2030 월드컵 6개 개최국 모두 자동 출전…아시아는 8+1장 유지",
-     "url": "https://www.yna.co.kr/view/AKR20261217090100007",
-     "source": "연합뉴스"
+     "title": "2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10001375_36946.html",
+     "source": "MBC 뉴스"
     },
     {
      "title": "2030 월드컵 48개국 그대로…아시아 티켓 ’8+1장’ 유지",
@@ -63,9 +86,9 @@
      "source": "뉴시스"
     },
     {
-     "title": "'차정원♥' 하정우, 다 뚫린 결혼식 나흘만 남긴 7글자..\"할많하않호호호\" 의미심장 [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/GIZWEZJZGFQWEZDFME2TKZRYGY/",
-     "source": "Chosunbiz"
+     "title": "'새신랑' 하정우, 유부초밥 사진으로 '유부남' 인증…턱시도 입고 윙크",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6390598",
+     "source": "뉴스1"
     }
    ]
   },
@@ -75,14 +98,14 @@
    "when": "12월 17일 16:00",
    "news": [
     {
-     "title": "노원구 기원서 ‘지인 살해’ 60대 1심서 징역 17년",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741557",
-     "source": "KBS 뉴스"
+     "title": "은평구시설관리공단, 내년 1월부터 자원순환체험센터·홍보관 운영",
+     "url": "https://www.epnews.net/news/articleView.html?idxno=42092",
+     "source": "은평시민신문"
     },
     {
-     "title": "기원서 음주 도박하다 시비 붙은 지인 살해한 60대 '무기징역'",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001262_36918.html",
-     "source": "MBC 뉴스"
+     "title": "은평구시설관리공단, 친환경 체험공간 운영 본격화",
+     "url": "http://www.swnews.kr/news/articleView.html?idxno=94014",
+     "source": "서울복지신문"
     }
    ]
   },
@@ -114,51 +137,17 @@
      "source": "매일경제"
     },
     {
-     "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
-     "url": "https://www.yna.co.kr/view/AKR20261217172100002",
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://www.yna.co.kr/view/AKR20261217165300011",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "비행기",
-   "traffic": "200+",
-   "when": "12월 17일 15:20",
-   "news": [
-    {
-     "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
-     "url": "https://www.yna.co.kr/view/AKR20261216146900003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "부산시, 거점 항공사 육성 ‘양 날개’ 펼친다",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121618261181928",
-     "source": "부산일보"
     }
    ]
   },
   {
    "kw": "ngân hàng",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 17일 15:20",
    "news": []
-  },
-  {
-   "kw": "전 청조",
-   "traffic": "5000+",
-   "when": "12월 17일 15:10",
-   "news": [
-    {
-     "title": "'남현희 재혼' 얼굴공개 후 실체 드러나도...전청조, 사기 멈추지 않는 이유",
-     "url": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
-     "source": "머니투데이"
-    },
-    {
-     "title": "'재벌가 사칭' 전청조, 알고 보니 父도 30억 사기범...수법도 판박이",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MYYWCYLDGAYGCY3DMRSWGZJWMI/",
-     "source": "조선일보"
-    }
-   ]
   }
  ]
 }
