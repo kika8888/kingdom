@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 04:23",
+ "updated": "2026-12-18 05:22",
  "items": [
   {
    "kw": "토마스 프랑크",
@@ -29,9 +29,9 @@
      "source": "조선일보"
     },
     {
-     "title": "시민단체들, 조희대 탄핵 촉구‥\"무너진 사법 신뢰에 성찰 없어\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001305_36918.html",
-     "source": "MBC 뉴스"
+     "title": "與 청년간부 “대법원장 탄핵 왜 하는지 모르겠단 청년들 많아”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261218/135222607/2",
+     "source": "동아일보"
     }
    ]
   },
@@ -54,18 +54,18 @@
   },
   {
    "kw": "이창용",
-   "traffic": "1000+",
+   "traffic": "500+",
    "when": "12월 18일 00:30",
    "news": [
     {
-     "title": "한은도 지방행? “화폐관리 부담 증가” vs “美연준도 뉴욕 말고 워싱턴에”",
-     "url": "https://www.donga.com/news/Economy/article/all/20261217/135220401/1",
-     "source": "동아일보"
+     "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217062051001",
+     "source": "연합뉴스"
     },
     {
-     "title": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
-     "url": "https://stock.mk.co.kr/news/view/1219509",
-     "source": "매일경제 마켓"
+     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
+     "url": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
+     "source": "동아일보"
     }
    ]
   },
@@ -126,14 +126,31 @@
    "when": "12월 17일 23:10",
    "news": [
     {
-     "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
-     "url": "https://www.yna.co.kr/view/AKR20261217093800017",
+     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261217140100063",
      "source": "연합뉴스"
     },
     {
-     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
-     "url": "https://stock.mk.co.kr/news/view/1219332",
-     "source": "매일경제 마켓"
+     "title": "누리호 야간 발사-백신 원리 규명… 최초-최고 쏟아진 ‘2026 K과학’",
+     "url": "https://www.donga.com/news/It/article/all/20261218/135221573/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "압구정동",
+   "traffic": "500+",
+   "when": "12월 17일 23:00",
+   "news": [
+    {
+     "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
+     "url": "https://www.hankyung.com/article/2026121631496",
+     "source": "한국경제"
+    },
+    {
+     "title": "강남발 집값 하락, 어디까지 이어질까",
+     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
+     "source": "톱클래스"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "외국인 ‘뚱바’ 열풍에 얼음컵까지 불티… CU 매출 50% 껑충",
      "url": "https://biz.chosun.com/distribution/channel/2026/12/17/AUW4GH2FKBD2FBIKLXVUI5YFOE/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "압구정동",
-   "traffic": "2000+",
-   "when": "12월 17일 23:00",
-   "news": [
-    {
-     "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-     "url": "https://www.hankyung.com/article/2026121631496",
-     "source": "한국경제"
-    },
-    {
-     "title": "강남발 집값 하락, 어디까지 이어질까",
-     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
-     "source": "톱클래스"
     }
    ]
   }
