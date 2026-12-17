@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-17 23:23",
+ "updated": "2026-12-18 00:23",
  "items": [
+  {
+   "kw": "연구",
+   "traffic": "200+",
+   "when": "12월 17일 23:10",
+   "news": [
+    {
+     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261217140100063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "누리호 4차 발사부터 항암제 피하주사까지…올해 국가R&D 우수성과 100선",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912880",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "압구정동",
+   "traffic": "500+",
+   "when": "12월 17일 23:00",
+   "news": [
+    {
+     "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+     "url": "https://www.hankyung.com/article/2026121770241",
+     "source": "한국경제"
+    },
+    {
+     "title": "3년 8개월만에 최대 낙폭…광진·중구도 내림세로",
+     "url": "https://www.sedaily.com/article/20128135",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "편의점",
+   "traffic": "100+",
+   "when": "12월 17일 23:00",
+   "news": [
+    {
+     "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
+     "url": "https://www.yna.co.kr/view/AKR20261214047700030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "외국인들 한국 편의점서 뭐 사나 봤더니…'뜻밖의 1위'",
+     "url": "https://www.hankyung.com/article/2026121771461",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "노무현",
+   "traffic": "200+",
+   "when": "12월 17일 22:40",
+   "news": [
+    {
+     "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+     "source": "뉴스토마토"
+    },
+    {
+     "title": "천주교정의평화연대,\"노무현 계승은 오늘의 책임으로 입증해야\"",
+     "url": "http://www.todaysn.com/458319",
+     "source": "뉴스팟"
+    }
+   ]
+  },
+  {
+   "kw": "stray kids skz-replay 2026 pt.2",
+   "traffic": "100+",
+   "when": "12월 17일 22:40",
+   "news": [
+    {
+     "title": "Watch: Stray Kids Show That Some Bonds Are “Irreplaceable” In Heartwarming New MV",
+     "url": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2",
+     "source": "Soompi"
+    },
+    {
+     "title": "Stray Kids — New Digital Album ‘SKZ-REPLAY 2026 Pt.2’ Released Today",
+     "url": "https://en.koreadaily.com/stray-kids-skz-replay-2026-pt2-album/",
+     "source": "The Korea Daily"
+    }
+   ]
+  },
   {
    "kw": "스타필드 빌리지 청주",
    "traffic": "100+",
    "when": "12월 17일 22:00",
    "news": [
     {
-     "title": "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요",
-     "url": "https://www.ekn.kr/web/view.php?key=20261217029494513",
-     "source": "에너지경제신문"
-    },
-    {
      "title": "충청권 첫 스타필드 청주 상륙…5성급 호텔 결합 '차별화'",
      "url": "https://cj.nocutnews.co.kr/news/6623737",
      "source": "청주노컷"
+    },
+    {
+     "title": "충청권 첫 스타필드 오는 18일 개점",
+     "url": "https://biz.chosun.com/distribution/channel/2026/12/17/NF6WS3T4LVAHJI5H7RNAAWM76M/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -37,7 +122,7 @@
   },
   {
    "kw": "수익률",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 17일 21:40",
    "news": [
     {
@@ -46,26 +131,9 @@
      "source": "대한민국 정책브리핑"
     },
     {
-     "title": "201조 미래대응기금 출범…여유자금 65% 국내 투자",
-     "url": "https://www.donga.com/news/Economy/article/all/20261217/135217887/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "소방관",
-   "traffic": "1000+",
-   "when": "12월 17일 21:20",
-   "news": [
-    {
-     "title": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
-     "url": "https://www.news1.kr/local/ulsan/6390797",
-     "source": "뉴스1"
-    },
-    {
-     "title": "퇴근하다 차량화재 목격한 울산 소방관 2명, 2차 사고 막아",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295288",
-     "source": "OhmyNews"
+     "title": "반도체 세수 호황에 201조원 미래대응기금 출범…129조원 금융시장 운용",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852495",
+     "source": "제민일보"
     }
    ]
   },
@@ -87,87 +155,19 @@
    ]
   },
   {
-   "kw": "조혜련",
-   "traffic": "200+",
-   "when": "12월 17일 21:10",
-   "news": [
-    {
-     "title": "강호동, 조혜련 어머니 칠순에 1020만원 쾌척? 알고보니",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121716544787628",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913557",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "모더나",
-   "traffic": "200+",
-   "when": "12월 17일 21:00",
-   "news": [
-    {
-     "title": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
-     "source": "마켓인"
-    },
-    {
-     "title": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2213273",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
-   "kw": "전인화",
-   "traffic": "200+",
-   "when": "12월 17일 20:50",
-   "news": [
-    {
-     "title": "전인화, 30년 넘게 함께 산 시어머니의 유언에 뭉클. 시어머니 레시피로 만드는 [가지찜무침] | KBS 261217 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026227114-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026227114-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑)",
-     "url": "https://sports.donga.com/ent/article/all/20261217/135219221/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "가정폭력",
+   "kw": "소방관",
    "traffic": "2000+",
-   "when": "12월 17일 20:40",
+   "when": "12월 17일 21:20",
    "news": [
     {
-     "title": "19세 결혼, 가정폭력에 막노동하던 女…‘굴욕 방송’으로 인생역전한 사연[아하 중국]",
-     "url": "https://www.munhwa.com/article/11639479",
-     "source": "문화일보"
+     "title": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
+     "url": "https://www.news1.kr/local/ulsan/6390797",
+     "source": "뉴스1"
     },
     {
-     "title": "폭력 남편에 5천만원 주고 이혼하더니…100만 인플루언서 된 여성, 화제",
-     "url": "https://www.mk.co.kr/news/world/12236485",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "xsmb",
-   "traffic": "1000+",
-   "when": "12월 17일 20:40",
-   "news": [
-    {
-     "title": "Phân tích thống kê XSMB Thứ 6 Ngày 18/12/2026 - Chốt Số Vàng May Mắn",
-     "url": "https://homeup.vn/tin-tuc/phan-tich-thong-ke-xsmb-thu-6-ngay-18122026-chot-so-vang-may-man-p7544",
-     "source": "HomeUp"
-    },
-    {
-     "title": "kết quả xổ số miền bắc ngày 14 tháng 8 năm 2024",
-     "url": "http://vannghequandoi.com.vn/diemdanh-20261217/ket-qua-xo-so-mien-bac-ngay-14-thang-8-nam-2024/",
-     "source": "Tạp chí Văn nghệ quân đội"
+     "title": "퇴근하다 차량화재 목격한 울산 소방관 2명, 2차 사고 막아",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295288",
+     "source": "OhmyNews"
     }
    ]
   }
