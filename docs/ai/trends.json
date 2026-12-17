@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 01:28",
+ "updated": "2026-12-18 02:23",
  "items": [
   {
    "kw": "설운도",
@@ -20,7 +20,7 @@
   },
   {
    "kw": "혼인",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 17일 23:40",
    "news": [
     {
@@ -29,9 +29,9 @@
      "source": "경기일보"
     },
     {
-     "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
-     "url": "https://www.yna.co.kr/view/RPR20261216001400353",
-     "source": "연합뉴스"
+     "title": "혼인신고 했더니 부부 통장에 50만원씩…대체 무슨 돈",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03266886645679504&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -70,53 +70,19 @@
    ]
   },
   {
-   "kw": "오라클",
-   "traffic": "500+",
-   "when": "12월 17일 23:20",
-   "news": [
-    {
-     "title": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
-     "url": "https://www.hankyung.com/article/202612176657i",
-     "source": "한국경제"
-    },
-    {
-     "title": "엔비디아, 외상으로 칩 팔고 직접 대출까지",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/18/RHFLBCZ46RD4DHY7E4U5RHSNHU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
    "kw": "연구",
    "traffic": "200+",
    "when": "12월 17일 23:10",
    "news": [
     {
-     "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
-     "url": "https://www.yna.co.kr/view/AKR20261217093800017",
+     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261217140100063",
      "source": "연합뉴스"
     },
     {
-     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
-     "url": "https://stock.mk.co.kr/news/view/1219332",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "압구정동",
-   "traffic": "500+",
-   "when": "12월 17일 23:00",
-   "news": [
-    {
-     "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-     "url": "https://www.hankyung.com/article/2026121631496",
-     "source": "한국경제"
-    },
-    {
-     "title": "강남발 집값 하락, 어디까지 이어질까",
-     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
-     "source": "톱클래스"
+     "title": "누리호 4차 발사부터 항암제 피하주사까지…올해 국가R&D 우수성과 100선",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912880",
+     "source": "뉴시스"
     }
    ]
   },
@@ -134,6 +100,23 @@
      "title": "외국인들 한국 편의점서 뭐 사나 봤더니…'뜻밖의 1위'",
      "url": "https://www.hankyung.com/article/2026121771461",
      "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "압구정동",
+   "traffic": "500+",
+   "when": "12월 17일 23:00",
+   "news": [
+    {
+     "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+     "url": "https://www.hankyung.com/article/2026121770241",
+     "source": "한국경제"
+    },
+    {
+     "title": "서울 아파트값 3주 연속 떨어져… 낙폭도 44개월만에 최대",
+     "url": "https://www.donga.com/news/Economy/article/all/20261217/135221479/2",
+     "source": "동아일보"
     }
    ]
   },
@@ -168,6 +151,23 @@
      "title": "Stray Kids Irreplaceable — Winter Music Video Teaser Released for Upcoming Digital Album",
      "url": "https://en.koreadaily.com/stray-kids-irreplaceable/",
      "source": "The Korea Daily"
+    }
+   ]
+  },
+  {
+   "kw": "스타필드 빌리지 청주",
+   "traffic": "100+",
+   "when": "12월 17일 22:00",
+   "news": [
+    {
+     "title": "충청권 첫 스타필드, 18일 청주 엔포드호텔서 개장",
+     "url": "https://www.newsis.com/view/NISX20261217_0003913500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요",
+     "url": "https://m.ekn.kr/view.php?key=20261217029494513",
+     "source": "에너지경제신문"
     }
    ]
   }
