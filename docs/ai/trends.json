@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 01:23",
+ "updated": "2026-12-18 01:28",
  "items": [
   {
    "kw": "설운도",
@@ -19,23 +19,6 @@
    ]
   },
   {
-   "kw": "모더나 주가",
-   "traffic": "500+",
-   "when": "12월 18일 00:00",
-   "news": [
-    {
-     "title": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
-     "source": "마켓인"
-    },
-    {
-     "title": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2213273",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
    "kw": "혼인",
    "traffic": "100+",
    "when": "12월 17일 23:40",
@@ -46,9 +29,9 @@
      "source": "경기일보"
     },
     {
-     "title": "혼인신고 했더니 부부 통장에 50만원씩…대체 무슨 돈",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03266886645679504&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
+     "url": "https://www.yna.co.kr/view/RPR20261216001400353",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -83,6 +66,23 @@
      "title": "마이크론, 모더나, 머크, 엔비디아,",
      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
      "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "오라클",
+   "traffic": "500+",
+   "when": "12월 17일 23:20",
+   "news": [
+    {
+     "title": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+     "url": "https://www.hankyung.com/article/202612176657i",
+     "source": "한국경제"
+    },
+    {
+     "title": "엔비디아, 외상으로 칩 팔고 직접 대출까지",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/18/RHFLBCZ46RD4DHY7E4U5RHSNHU/",
+     "source": "조선일보"
     }
    ]
   },
@@ -165,8 +165,8 @@
      "source": "Soompi"
     },
     {
-     "title": "Stray Kids — New Digital Album ‘SKZ-REPLAY 2026 Pt.2’ Released Today",
-     "url": "https://en.koreadaily.com/stray-kids-skz-replay-2026-pt2-album/",
+     "title": "Stray Kids Irreplaceable — Winter Music Video Teaser Released for Upcoming Digital Album",
+     "url": "https://en.koreadaily.com/stray-kids-irreplaceable/",
      "source": "The Korea Daily"
     }
    ]
