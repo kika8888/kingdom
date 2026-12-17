@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-17 19:22",
+ "updated": "2026-12-17 20:23",
  "items": [
   {
-   "kw": "india national cricket team vs sri lanka national cricket team",
+   "kw": "두산 베어스",
+   "traffic": "200+",
+   "when": "12월 17일 19:20",
+   "news": [
+    {
+     "title": "NPB 1군 '0경기' 방출→韓 전반기 ERA 8.10→후반기 1.58 '극적 반등'…24세 좌완 반전 스토리, 日 현지도 주목",
+     "url": "https://www.xportsnews.com/article/2229940",
+     "source": "www.xportsnews.com"
+    },
+    {
+     "title": "日매체 \"NPB 1군 등판無→KBO각성 '두산 타카다' 2군코치 조언에 ABS 적응後 대반전…내년 시즌 선발 정조준\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-17/202612170100104010008030",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "england vs south africa",
+   "traffic": "100+",
+   "when": "12월 17일 19:00",
+   "news": [
+    {
+     "title": "South Africa v England: first men’s cricket Test, day one – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+     "source": "The Guardian"
+    },
+    {
+     "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
+     "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "kw": "장윤정",
+   "traffic": "5000+",
+   "when": "12월 17일 18:50",
+   "news": [
+    {
+     "title": "'딸 언급하며 3천만원 사기' 장윤정 모친 항소심 기각",
+     "url": "https://www.yna.co.kr/view/AKR20261217131600004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘투자 사기’ 장윤정 모친, 항소심도 징역 10개월…“가족에 정말 잘못했다”",
+     "url": "https://www.donga.com/news/Society/article/all/20261217/135220148/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "울산 현대모비스 대 원주 db",
    "traffic": "500+",
+   "when": "12월 17일 18:50",
+   "news": [
+    {
+     "title": "◇오늘의 경기(17일)",
+     "url": "https://www.yna.co.kr/view/AKR20261216186200007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[사진] 작전 지시하는 양동근 감독",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/17/GM4DOMZTMUZDQMJQGE3TSN3CGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "배두나",
+   "traffic": "500+",
+   "when": "12월 17일 18:20",
+   "news": [
+    {
+     "title": "배두나, 월드스타 자부심…\"입국심사서 그냥 알아봐\"",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912590",
+     "source": "뉴시스"
+    },
+    {
+     "title": "배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈')",
+     "url": "https://www.koreadaily.com/article/20261216050332733",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "india national cricket team vs sri lanka national cricket team",
+   "traffic": "100+",
    "when": "12월 17일 17:40",
    "news": [
     {
@@ -24,14 +109,14 @@
    "when": "12월 17일 17:30",
    "news": [
     {
+     "title": "LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
+     "url": "https://www.thairath.co.th/lottery/news/2978691",
+     "source": "Thairath.co.th"
+    },
+    {
      "title": "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
      "url": "https://www.sanook.com/news/9915742/",
      "source": "Sanook"
-    },
-    {
-     "title": "LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
-     "url": "https://www.thairath.co.th/lottery/news/2978691",
-     "source": "Thairath"
     }
    ]
   },
@@ -43,24 +128,24 @@
   },
   {
    "kw": "앤트로픽",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 17일 17:20",
    "news": [
     {
-     "title": "단순 업무엔 '하이쿠', 전략 수립엔 '오퍼스'…클로드가 알아서 고른다",
-     "url": "https://zdnet.co.kr/view/?no=20261216160220",
-     "source": "지디넷코리아"
+     "title": "앤스로픽, 매출 45배 폭증에 AI 제품군 확장…목표가 170달러-파이퍼샌들러",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04765846645679176",
+     "source": "마켓인"
     },
     {
-     "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
-     "url": "https://dbr.donga.com/kfocus/view/article_no/4159",
-     "source": "동아비즈니스리뷰"
+     "title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064",
+     "source": "연합인포맥스"
     }
    ]
   },
   {
    "kw": "창",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 17일 17:10",
    "news": [
     {
@@ -69,94 +154,9 @@
      "source": "뉴시스"
     },
     {
-     "title": "신카이 마코토 감독, 5년 만에 돌아온다…신작 ‘창’ 공개",
-     "url": "https://www.mk.co.kr/news/movies/12236662",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "주식시장",
-   "traffic": "200+",
-   "when": "12월 17일 17:10",
-   "news": [
-    {
-     "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217141251008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "잇단 호재에 반도체주 강세…코스피 5,153 마감",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217185148lz2",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "2030 년 fifa 월드컵",
-   "traffic": "1000+",
-   "when": "12월 17일 16:50",
-   "news": [
-    {
-     "title": "2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10001375_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"중국이 월드컵 간다고? 2030년도 불가능!\" FIFA, 다음 월드컵도 48개국 체제 유지…아시아 티켓 8장 확정",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171733776802O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김지민",
-   "traffic": "200+",
-   "when": "12월 17일 16:20",
-   "news": [
-    {
-     "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912778",
-     "source": "뉴시스"
-    },
-    {
-     "title": "김지민, 출산 두 달 전인데도 날씬…\"4개월 차 배 같다더라\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522292187824",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "노원구",
-   "traffic": "200+",
-   "when": "12월 17일 16:00",
-   "news": [
-    {
-     "title": "노원구 기원서 지인 살해한 60대 1심서 징역 17년",
-     "url": "https://www.yna.co.kr/view/AKR20261217080900004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "기원서 음주 도박하다 시비 붙은 지인 살해한 60대 '무기징역'",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001262_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "종정",
-   "traffic": "2000+",
-   "when": "12월 17일 15:40",
-   "news": [
-    {
-     "title": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217097751005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[속보]조계종 제16대 종정 예하 학산 대원대종사...만장일치로 추대",
-     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125480",
-     "source": "BBS불교방송"
+     "title": "신카이 마코토 5년 만의 신작 '창' 공개…이나가키 쿠루미 주연",
+     "url": "https://www.newspim.com/news/view/20261217001290",
+     "source": "뉴스핌"
     }
    ]
   }
