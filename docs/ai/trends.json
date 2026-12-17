@@ -1,37 +1,128 @@
 {
- "updated": "2026-12-17 20:23",
+ "updated": "2026-12-17 21:23",
  "items": [
+  {
+   "kw": "어린이",
+   "traffic": "1000+",
+   "when": "12월 17일 20:20",
+   "news": [
+    {
+     "title": "부산시, 2030년까지 어린이 안심 승하차 구역 20곳 추가 조성",
+     "url": "https://www.yna.co.kr/view/AKR20261217023600051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "부산 어린이 안심 승하차구역 확대",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.22006005957",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "나 혼자 산다",
+   "traffic": "200+",
+   "when": "12월 17일 20:20",
+   "news": [
+    {
+     "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/ME3TAODEGIZDQMBRGI3GIOLEGM/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "'나 혼자 산다' 구성환, 영화 촬영 앞두고 '배우 모드'…\"오전은 가볍게\"",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528434",
+     "source": "iMBC 연예"
+    }
+   ]
+  },
+  {
+   "kw": "sxmb",
+   "traffic": "200+",
+   "when": "12월 17일 20:20",
+   "news": []
+  },
+  {
+   "kw": "교통망",
+   "traffic": "200+",
+   "when": "12월 17일 19:50",
+   "news": [
+    {
+     "title": "고흥~광주, 대전~제천… 고속道 23개 새로 뚫는다",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/17/CJE3FJZ54JEONDGYUNJBLFXHRE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "국가간선도로망 7736km→8426km…지방권 중심으로 확대",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978129",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
+  {
+   "kw": "한파",
+   "traffic": "500+",
+   "when": "12월 17일 19:40",
+   "news": [
+    {
+     "title": "전주시, 한파 대비 '취약계층 방문 건강관리' 강화한다",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912814",
+     "source": "뉴시스"
+    },
+    {
+     "title": "겨울철 건강 안전망 강화...인천 검단구 한파 대응 체계 구축",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044538",
+     "source": "기호일보"
+    }
+   ]
+  },
   {
    "kw": "두산 베어스",
    "traffic": "200+",
    "when": "12월 17일 19:20",
    "news": [
     {
-     "title": "NPB 1군 '0경기' 방출→韓 전반기 ERA 8.10→후반기 1.58 '극적 반등'…24세 좌완 반전 스토리, 日 현지도 주목",
-     "url": "https://www.xportsnews.com/article/2229940",
-     "source": "www.xportsnews.com"
+     "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
+     "url": "https://www.sportsworldi.com/newsView/20261216510471",
+     "source": "스포츠월드"
     },
     {
-     "title": "日매체 \"NPB 1군 등판無→KBO각성 '두산 타카다' 2군코치 조언에 ABS 적응後 대반전…내년 시즌 선발 정조준\"",
-     "url": "https://www.sportschosun.com/baseball/2026-12-17/202612170100104010008030",
-     "source": "스포츠조선"
+     "title": "'홍창기 보니, 구자욱이 싸게 느껴진다' 308억, 100억 연속 대충격...그런데 두산이 성적 내버리면",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/17/GY4DANRZME3WGODBMM4GENDCGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "윤석민",
+   "traffic": "200+",
+   "when": "12월 17일 19:20",
+   "news": [
+    {
+     "title": "류현진, LA 다저스 계약 비화…“마감 20초 전 600만 달러 더 올렸다”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135217118/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"FA? 무조건 돈 많이 주는 곳\"…김구라, 양현종에 야구 조언",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121707074780975",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "england vs south africa",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 17일 19:00",
    "news": [
     {
      "title": "South Africa v England: first men’s cricket Test, day one – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23cf668f08de297189ee48",
      "source": "The Guardian"
     },
     {
-     "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
-     "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
-     "source": "BBC"
+     "title": "SA vs ENG 2026/27, SA vs ENG 1st Test Match Report, December 17 - 21, 2026 - Openers hand England dominant start",
+     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report",
+     "source": "Cricinfo"
     }
    ]
   },
@@ -46,15 +137,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "‘투자 사기’ 장윤정 모친, 항소심도 징역 10개월…“가족에 정말 잘못했다”",
-     "url": "https://www.donga.com/news/Society/article/all/20261217/135220148/2",
-     "source": "동아일보"
+     "title": "장윤정 이용해 '3100만원대 사기' 친모, 2심도 실형…징역 10개월",
+     "url": "https://www.newsis.com/view/NISX20261217_0003913495",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "울산 현대모비스 대 원주 db",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 17일 18:50",
    "news": [
     {
@@ -63,100 +154,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[사진] 작전 지시하는 양동근 감독",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/17/GM4DOMZTMUZDQMJQGE3TSN3CGU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "배두나",
-   "traffic": "500+",
-   "when": "12월 17일 18:20",
-   "news": [
-    {
-     "title": "배두나, 월드스타 자부심…\"입국심사서 그냥 알아봐\"",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912590",
-     "source": "뉴시스"
-    },
-    {
-     "title": "배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈')",
-     "url": "https://www.koreadaily.com/article/20261216050332733",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "india national cricket team vs sri lanka national cricket team",
-   "traffic": "100+",
-   "when": "12월 17일 17:40",
-   "news": [
-    {
-     "title": "'Enjoying since I lost my captaincy': Rohit Sharma after his 179-run innings against Sri Lanka",
-     "url": "https://sports.yahoo.com/cricket/articles/enjoying-since-lost-captaincy-rohit-082000916.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Rohit Sharma rewrites the script as India complete a century of ODI wins over Sri Lanka",
-     "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-rewrites-script-india-093300808.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "ตรวจหวย",
-   "traffic": "1000+",
-   "when": "12월 17일 17:30",
-   "news": [
-    {
-     "title": "LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
-     "url": "https://www.thairath.co.th/lottery/news/2978691",
-     "source": "Thairath.co.th"
-    },
-    {
-     "title": "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
-     "url": "https://www.sanook.com/news/9915742/",
-     "source": "Sanook"
-    }
-   ]
-  },
-  {
-   "kw": "005930",
-   "traffic": "1000+",
-   "when": "12월 17일 17:30",
-   "news": []
-  },
-  {
-   "kw": "앤트로픽",
-   "traffic": "1000+",
-   "when": "12월 17일 17:20",
-   "news": [
-    {
-     "title": "앤스로픽, 매출 45배 폭증에 AI 제품군 확장…목표가 170달러-파이퍼샌들러",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04765846645679176",
-     "source": "마켓인"
-    },
-    {
-     "title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "창",
-   "traffic": "200+",
-   "when": "12월 17일 17:10",
-   "news": [
-    {
-     "title": "'스즈메의 문단속' 신카이 마코토 5년 만에 '창' 들고 온다",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913468",
-     "source": "뉴시스"
-    },
-    {
-     "title": "신카이 마코토 5년 만의 신작 '창' 공개…이나가키 쿠루미 주연",
-     "url": "https://www.newspim.com/news/view/20261217001290",
-     "source": "뉴스핌"
+     "title": "[사진] 김승우, 이어지는 3점슛",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/17/GZSGKYZZGVSDOZLEGMYDSOJWMI/",
+     "source": "Chosunbiz"
     }
    ]
   }
