@@ -1,9 +1,134 @@
 {
- "updated": "2026-12-17 12:23",
+ "updated": "2026-12-17 13:23",
  "items": [
   {
-   "kw": "남편",
+   "kw": "부부",
    "traffic": "5000+",
+   "when": "12월 17일 12:10",
+   "news": [
+    {
+     "title": "아내 폭행 부인하더니…\"여자 때리는 쓰레기 아냐, 멱살은 잡았다\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121709451783420",
+     "source": "머니투데이"
+    },
+    {
+     "title": "폭행 부인하던 남편, 결국 멱살 잡은 사실 인정 (이혼숙려캠프)",
+     "url": "https://sports.donga.com/ent/article/all/20261217/135215897/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "lg그룹",
+   "traffic": "200+",
+   "when": "12월 17일 12:10",
+   "news": [
+    {
+     "title": "NVIDIA, 한국 대표 3개 컨소시엄과 협력해 전 국민 AI 서비스 ‘모두의 AI’ 혁신 가속",
+     "url": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/",
+     "source": "NVIDIA"
+    },
+    {
+     "title": "2500억 투입하는 ‘모두의 AI’… 출시 첫날부터 피클과 연동 모색",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/17/B4XUGSHFHFBGTKLO2RPZEBSXLA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "자화전자",
+   "traffic": "100+",
+   "when": "12월 17일 12:10",
+   "news": [
+    {
+     "title": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
+     "url": "https://stock.mk.co.kr/news/view/1218926",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "주가 80% 폭락하더니…하루 만에 17% 급등 '반전' [종목+]",
+     "url": "https://www.hankyung.com/article/2026121755136",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "신진서",
+   "traffic": "500+",
+   "when": "12월 17일 12:00",
+   "news": [
+    {
+     "title": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
+     "url": "https://www.hankookilbo.com/news/article/A2026121404310005163",
+     "source": "한국일보"
+    },
+    {
+     "title": "15년 만에 명인전 2연패한 신진서, 통산 5회 우승에 도전",
+     "url": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
+     "source": "사이버오로"
+    }
+   ]
+  },
+  {
+   "kw": "실종자",
+   "traffic": "200+",
+   "when": "12월 17일 11:50",
+   "news": [
+    {
+     "title": "제주 우도서 실종 50대 여성, 사흘만에 숨진채 발견",
+     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603983",
+     "source": "헤드라인제주"
+    },
+    {
+     "title": "제주 우도서 실종된 50대, 수색 사흘째 숨진 채 발견",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509356",
+     "source": "제주의소리"
+    }
+   ]
+  },
+  {
+   "kw": "듄: 파트 3",
+   "traffic": "2000+",
+   "when": "12월 17일 11:50",
+   "news": [
+    {
+     "title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+     "url": "https://www.khan.co.kr/article/202612170600091",
+     "source": "경향신문"
+    },
+    {
+     "title": "'듄스데이' 개막…연말 겨냥 수작들도 개봉",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897578",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "산타",
+   "traffic": "100+",
+   "when": "12월 17일 11:40",
+   "news": [
+    {
+     "title": "“엄마, 산타 없는 거 다 알아”…친구들이 다 알려준다, 언제?",
+     "url": "https://www.kyeonggi.com/article/20261217580032",
+     "source": "경기일보"
+    },
+    {
+     "title": "학부모 10명 중 7명 \"산타클로스 비밀 해제는 초등 3학년\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217091722GRs",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "유엔 결의",
+   "traffic": "200+",
+   "when": "12월 17일 11:30",
+   "news": []
+  },
+  {
+   "kw": "남편",
+   "traffic": "10000+",
    "when": "12월 17일 11:20",
    "news": [
     {
@@ -19,155 +144,19 @@
    ]
   },
   {
-   "kw": "김",
-   "traffic": "200+",
-   "when": "12월 17일 11:10",
-   "news": [
-    {
-     "title": "\"김밥, 진작 이렇게 쌀걸\"... 너무 쉬운데 '이 방법' 쓰고 나서 터지는 일이 사라졌습니다",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22988",
-     "source": "아던트뉴스"
-    },
-    {
-     "title": "마틴 김씨, OC베이스볼클럽 사장 선임",
-     "url": "https://www.koreadaily.com/article/20261215190025426",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "건설업",
-   "traffic": "100+",
-   "when": "12월 17일 11:10",
-   "news": [
-    {
-     "title": "좁아진 취업문…신규채용 일자리 3년 새 70만개 줄었다",
-     "url": "https://www.yna.co.kr/view/AKR20261216186100002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "작년 건설업 매출 10% 감소⋯1999년 이후 최대폭",
-     "url": "https://www.etoday.co.kr/news/view/2662101",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "보스턴다이내믹스",
-   "traffic": "100+",
-   "when": "12월 17일 11:10",
-   "news": [
-    {
-     "title": "아틀라스, 부품 작업 98% 해냈지만…20분에 한 번은 ‘사람 도움’",
-     "url": "https://www.khan.co.kr/article/202612170859001",
-     "source": "경향신문"
-    },
-    {
-     "title": "'이 정도면 사람 아니야?'…현대차 로봇의 놀라운 진화 [영상]",
-     "url": "https://www.hankyung.com/article/202612175424g",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "안랩",
-   "traffic": "100+",
-   "when": "12월 17일 11:00",
-   "news": [
-    {
-     "title": "'안철수 재산 어마어마하네'…1년 새 4200억 늘었다는데 [종목+]",
-     "url": "https://www.hankyung.com/article/2026121754466",
-     "source": "한국경제"
-    },
-    {
-     "title": "안랩, 보안 수요 확대 기대에 13%대 급등",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912719",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "패스 오브 엑자일 2",
-   "traffic": "200+",
-   "when": "12월 17일 10:50",
-   "news": [
-    {
-     "title": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
-     "url": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
-     "source": "NVIDIA"
-    },
-    {
-     "title": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
-     "url": "https://zdnet.co.kr/view/?no=20261214083042",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관 지방이전",
+   "kw": "공장",
    "traffic": "1000+",
-   "when": "12월 17일 10:50",
+   "when": "12월 17일 11:20",
    "news": [
     {
-     "title": "정부, 23일 ‘지방 이전’ 공공기관 발표...한은-금감원 등 포함 여부 주목",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/LOAO2SX4JJALBPW3LAB4LNWL5A/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "홍지선 국토장관, 공공기관 이전 명단 확산에 “수사 의뢰 검토”",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02630566645679504",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "대동",
-   "traffic": "500+",
-   "when": "12월 17일 10:50",
-   "news": [
-    {
-     "title": "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진",
-     "url": "https://dealsite.co.kr/articles/174810",
-     "source": "딜사이트"
-    },
-    {
-     "title": "잘나가던 '농슬라' 대동은 어쩌다…TYM·두산밥캣과 달랐던 이유",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449601",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "펄어비스",
-   "traffic": "200+",
-   "when": "12월 17일 10:50",
-   "news": [
-    {
-     "title": "펄어비스 도깨비, ‘2026 게임플레이’ 영상 공개",
-     "url": "https://www.pearlabyss.com/Board/Detail?_boardNo=15401",
-     "source": "펄어비스 공식 홈페이지"
-    },
-    {
-     "title": "[ET특징주] 펄어비스, 차기작 '도깨비' 플레이 영상 공개에도… 주가 14% 급락",
-     "url": "https://www.etnews.com/20261217000219",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "텍사스",
-   "traffic": "100+",
-   "when": "12월 17일 10:40",
-   "news": [
-    {
-     "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
-     "url": "https://zdnet.co.kr/view/?no=20261217022111",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
-     "url": "https://www.yna.co.kr/view/AKR20261217086000003?section=industry/electronics",
+     "title": "北, 5개 지역서 지방공장 동시 준공…김정은표 정책 성과 강조(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217037551504",
      "source": "연합뉴스"
+    },
+    {
+     "title": "김정은, 이번엔 군수공장 현지지도‥국방력 강화 의지",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001217_36911.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
