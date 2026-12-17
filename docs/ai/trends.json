@@ -1,9 +1,83 @@
 {
- "updated": "2026-12-17 09:23",
+ "updated": "2026-12-17 10:23",
  "items": [
   {
-   "kw": "윤성한",
+   "kw": "한국경제",
    "traffic": "200+",
+   "when": "12월 17일 09:10",
+   "news": [
+    {
+     "title": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2211120",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "미 재무, 저사양 반도체 중국 판매에 긍정적…“재투자하면 좋은 일”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741197",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "채무",
+   "traffic": "500+",
+   "when": "12월 17일 09:10",
+   "news": [
+    {
+     "title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912480",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "정청래",
+   "traffic": "200+",
+   "when": "12월 17일 09:10",
+   "news": [
+    {
+     "title": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
+     "url": "https://www.yna.co.kr/view/AKR20261217049600001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "인벤",
+   "traffic": "100+",
+   "when": "12월 17일 08:50",
+   "news": []
+  },
+  {
+   "kw": "카트라이더 cbt",
+   "traffic": "100+",
+   "when": "12월 17일 08:40",
+   "news": [
+    {
+     "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
+     "url": "https://www.yna.co.kr/view/AKR20261215056700017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "넥슨 ‘카트라이더’, 17일부터 CBT 모집…스피드 엔진 5종 재편",
+     "url": "https://zdnet.co.kr/view/?no=20261215160433",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "윤성한",
+   "traffic": "500+",
    "when": "12월 17일 08:10",
    "news": [
     {
@@ -12,15 +86,15 @@
      "source": "머니투데이"
     },
     {
-     "title": "“갖고 있었으면 30억”…윤성한, 250억 단타 매매에 1억 넘게 날렸다",
-     "url": "https://www.mk.co.kr/news/hot-issues/12236288",
-     "source": "매일경제"
+     "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
+     "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "스페이스 엑스 스타링크",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 17일 08:00",
    "news": [
     {
@@ -53,23 +127,6 @@
    ]
   },
   {
-   "kw": "시사",
-   "traffic": "100+",
-   "when": "12월 17일 08:00",
-   "news": [
-    {
-     "title": "[시사금융용어] GPU 담보금융(GPU-backed Financing)",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449986",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "\"AI 붐에 자산가치 급증, 서브프라임 때와 판박이\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215132800009",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
    "kw": "이혼",
    "traffic": "100+",
    "when": "12월 17일 07:50",
@@ -80,9 +137,9 @@
      "source": "뉴시스"
     },
     {
-     "title": "황재균, 체지방 3.9%까지 뺐다가…\"보디프로필 절대 반대, 몸 이상해졌다\" ('라스')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MM2DQZRSMNSDIYJQMJQTSOBZMY/",
-     "source": "Chosunbiz"
+     "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
+     "source": "머니투데이"
     }
    ]
   },
@@ -92,71 +149,14 @@
    "when": "12월 17일 07:50",
    "news": [
     {
-     "title": "한화오션, 중형 가스운반선 시장 22년 만에 재진입",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740896&ref=A",
-     "source": "KBS 뉴스"
+     "title": "한화오션, 중형 가스운반선 시장 22년만에 재진입…2척 수주",
+     "url": "https://www.yna.co.kr/view/AKR20261216038500003",
+     "source": "연합뉴스"
     },
     {
      "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
      "url": "https://stock.mk.co.kr/news/view/1218050",
      "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "이현중",
-   "traffic": "100+",
-   "when": "12월 17일 07:50",
-   "news": [
-    {
-     "title": "[스포츠 영상] 오늘도 13득점‥이현중 '쇼케이스 기대하세요'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001126_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "日도 감탄한 이현중의 한 마디 \"모든 일에는 이유가 있다\"→단단한 멘탈 집중 조명",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/2026121621114876854",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "수성구",
-   "traffic": "500+",
-   "when": "12월 17일 07:40",
-   "news": [
-    {
-     "title": "고산·욱수농악 한곳서 배운다…수성구 전수교육관 건립",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909864",
-     "source": "뉴시스"
-    },
-    {
-     "title": "대구 수성구 농악전수관 공모에 '하나의 마당, 세 개의 문' 선정",
-     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387882",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "비용",
-   "traffic": "100+",
-   "when": "12월 17일 07:40",
-   "news": []
-  },
-  {
-   "kw": "제야의 종",
-   "traffic": "100+",
-   "when": "12월 17일 07:40",
-   "news": [
-    {
-     "title": "양산시, ‘제야의 종’ 올해부터 안 울린다",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121610062382140",
-     "source": "부산일보"
-    },
-    {
-     "title": "천성산 해맞이공원 갈등, 새해 행사로 번져",
-     "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129493",
-     "source": "양산신문"
     }
    ]
   }
