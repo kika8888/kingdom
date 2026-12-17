@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-18 05:22",
+ "updated": "2026-12-18 06:08",
  "items": [
+  {
+   "kw": "copa del rey",
+   "traffic": "100+",
+   "when": "12월 18일 05:00",
+   "news": [
+    {
+     "title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
+     "url": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html",
+     "source": "EL PAÍS"
+    },
+    {
+     "title": "Los no convocados para Ávila se entrenan en Valdebebas junto a un grupo de canteranos",
+     "url": "https://holanews.com/los-no-convocados-para-avila-se-entrenan-en-valdebebas-junto-a-un-grupo-de-canteranos/",
+     "source": "HolaNews"
+    }
+   ]
+  },
+  {
+   "kw": "앤트로픽 주가",
+   "traffic": "200+",
+   "when": "12월 18일 04:50",
+   "news": [
+    {
+     "title": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+     "url": "https://www.hankyung.com/article/202612176657i",
+     "source": "한국경제"
+    },
+    {
+     "title": "앤스로픽, 암홀딩스, 마이크로소프트",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "플리트우드 대 에버턴",
+   "traffic": "500+",
+   "when": "12월 18일 04:30",
+   "news": [
+    {
+     "title": "Nhận định Fleetwood Town vs Everton: Thắng để đi tiếp",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-fleetwood-town-vs-everton-thang-de-di-tiep",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "플리트우드 대 에버튼 경기 예측, 12월 18일: 4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을까?",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-fleetwood-vs-everton-ngay-18-12-doi-hang-tu-lai-tao-dia-chan",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "토마스 프랑크",
    "traffic": "2000+",
@@ -24,9 +75,9 @@
    "when": "12월 18일 01:40",
    "news": [
     {
-     "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-     "source": "조선일보"
+     "title": "시민단체들, 조희대 탄핵 촉구‥\"무너진 사법 신뢰에 성찰 없어\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001305_36918.html",
+     "source": "MBC 뉴스"
     },
     {
      "title": "與 청년간부 “대법원장 탄핵 왜 하는지 모르겠단 청년들 많아”",
@@ -53,19 +104,19 @@
    ]
   },
   {
-   "kw": "이창용",
-   "traffic": "500+",
-   "when": "12월 18일 00:30",
+   "kw": "설운도",
+   "traffic": "2000+",
+   "when": "12월 18일 00:00",
    "news": [
     {
-     "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217062051001",
-     "source": "연합뉴스"
+     "title": "제2의 임영웅 찾기 다시 시작…'미스터트롯4' 론칭에 트롯계 촉각",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
-     "url": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
-     "source": "동아일보"
+     "title": "‘미스터트롯4’ 오늘 밤 출격…리치·한경일·이성진·김경록, 트로트 왕좌 도전",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852505",
+     "source": "제민일보"
     }
    ]
   },
@@ -87,6 +138,12 @@
    ]
   },
   {
+   "kw": "연합뉴스",
+   "traffic": "100+",
+   "when": "12월 17일 23:30",
+   "news": []
+  },
+  {
    "kw": "김우석",
    "traffic": "200+",
    "when": "12월 17일 23:30",
@@ -100,74 +157,6 @@
      "title": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061",
      "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "마이크론 실적발표",
-   "traffic": "200+",
-   "when": "12월 17일 23:20",
-   "news": [
-    {
-     "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-     "source": "제민일보"
-    },
-    {
-     "title": "마이크론, 모더나, 머크, 엔비디아,",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "연구",
-   "traffic": "200+",
-   "when": "12월 17일 23:10",
-   "news": [
-    {
-     "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
-     "url": "https://www.yna.co.kr/view/AKR20261217140100063",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "누리호 야간 발사-백신 원리 규명… 최초-최고 쏟아진 ‘2026 K과학’",
-     "url": "https://www.donga.com/news/It/article/all/20261218/135221573/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "압구정동",
-   "traffic": "500+",
-   "when": "12월 17일 23:00",
-   "news": [
-    {
-     "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-     "url": "https://www.hankyung.com/article/2026121631496",
-     "source": "한국경제"
-    },
-    {
-     "title": "강남발 집값 하락, 어디까지 이어질까",
-     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
-     "source": "톱클래스"
-    }
-   ]
-  },
-  {
-   "kw": "편의점",
-   "traffic": "200+",
-   "when": "12월 17일 23:00",
-   "news": [
-    {
-     "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
-     "url": "https://www.yna.co.kr/view/AKR20261214047700030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "외국인 ‘뚱바’ 열풍에 얼음컵까지 불티… CU 매출 50% 껑충",
-     "url": "https://biz.chosun.com/distribution/channel/2026/12/17/AUW4GH2FKBD2FBIKLXVUI5YFOE/",
-     "source": "Chosunbiz"
     }
    ]
   }
