@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-17 10:23",
+ "updated": "2026-12-17 11:16",
  "items": [
   {
-   "kw": "한국경제",
+   "kw": "제네시스 g80",
+   "traffic": "100+",
+   "when": "12월 17일 10:10",
+   "news": [
+    {
+     "title": "“주유 한 번에 1029㎞” 제네시스, ‘G80 하이브리드’ 출시…연비 34% 개선, 가격은 6880만원",
+     "url": "https://www.khan.co.kr/article/202612170916011",
+     "source": "경향신문"
+    },
+    {
+     "title": "제네시스 G80 하이브리드 출시…한번 주유로 1천29㎞ 주행",
+     "url": "https://www.yna.co.kr/view/AKR20261217046300003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "포항시",
+   "traffic": "100+",
+   "when": "12월 17일 10:10",
+   "news": [
+    {
+     "title": "[화성소식] 한국지방자치경쟁력지수 평가서 10년 연속 '전국 1위'",
+     "url": "https://www.yna.co.kr/view/AKR20261217055800061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "화성시, 10년 연속 '전국 1강'…226개 시·군 자치경쟁력",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912343",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "한국은행",
    "traffic": "200+",
+   "when": "12월 17일 10:00",
+   "news": [
+    {
+     "title": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "한은 지방 이전 막아라…'경제학자' 신현송 정치력 시험대",
+     "url": "https://www.yna.co.kr/view/AKR20261217059400002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "순찰",
+   "traffic": "500+",
+   "when": "12월 17일 09:50",
+   "news": [
+    {
+     "title": "474억 투입해 민간순찰대 운영…현장선 \"경찰 인력부터 늘려라\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01200486645679504&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "정부 '초안전사회 대책' 후속 첫 TF 회의…안심순찰대 등 과제 중점 관리",
+     "url": "https://www.newsis.com/view/NISX20261216_0003912004",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "교직원공제회",
+   "traffic": "100+",
+   "when": "12월 17일 09:50",
+   "news": [
+    {
+     "title": "aT, 내부감사 최우수상…자체감사 A등급·종합청렴도 2등급 달성",
+     "url": "https://www.newspim.com/news/view/20261216001144",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "한전KDN, 사회적가치·ESG경영 성과 잇따라 인정받아",
+     "url": "https://m.ekn.kr/view.php?key=20261215025573323",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "한웨",
+   "traffic": "200+",
+   "when": "12월 17일 09:40",
+   "news": [
+    {
+     "title": "“안세영 못 따라간다고? 할 수 없는 부분 있어” 상대 전적 2승 11패 ‘세계 3위 출신’ 中 한웨, 27세에 은퇴설 급부상",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025522",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "'안세영과 올림픽 대결 포기합니다'…中 AG 金메달리스트 대표팀 '충격 은퇴'→AN 맞대결 2승11패 \"마귀와 싸우는 것\" 혹평까지 들었다",
+     "url": "https://m.news.nate.com/view/20261216n23532",
+     "source": "네이트"
+    }
+   ]
+  },
+  {
+   "kw": "한국경제",
+   "traffic": "500+",
    "when": "12월 17일 09:10",
    "news": [
     {
@@ -12,26 +114,43 @@
      "source": "Investing.com 한국어"
     },
     {
-     "title": "미 재무, 저사양 반도체 중국 판매에 긍정적…“재투자하면 좋은 일”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741197",
+     "title": "트럼프 “시진핑과 ‘북한’ 짧게 논의…첨단 칩 아니면 협력 의향”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741127",
      "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "채무",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 17일 09:10",
    "news": [
     {
-     "title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
-     "source": "머니투데이"
+     "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12236040",
+     "source": "매일경제"
     },
     {
-     "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912480",
-     "source": "뉴시스"
+     "title": "이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217100955MyG",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "나는솔로 35기",
+   "traffic": "100+",
+   "when": "12월 17일 09:10",
+   "news": [
+    {
+     "title": "남자들의 첫인상 선택! 몰표를 받은 인기녀는? #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
+     "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641345",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "‘나는 솔로’ 35기, 첫날부터 혼돈⋯‘몰표녀’ 정숙도 마음 바뀌었다",
+     "url": "https://www.etoday.co.kr/news/view/2661955",
+     "source": "이투데이"
     }
    ]
   },
@@ -41,122 +160,14 @@
    "when": "12월 17일 09:10",
    "news": [
     {
+     "title": "정청래 ‘탄핵 발언’ 일파만파...野 “단합 필요하면 워크숍 갈 것이지”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/17/ZUB5BIOASZDYRGJCZMRTKTI3ZQ/",
+     "source": "조선일보"
+    },
+    {
      "title": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
      "url": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
      "source": "동아일보"
-    },
-    {
-     "title": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
-     "url": "https://www.yna.co.kr/view/AKR20261217049600001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "인벤",
-   "traffic": "100+",
-   "when": "12월 17일 08:50",
-   "news": []
-  },
-  {
-   "kw": "카트라이더 cbt",
-   "traffic": "100+",
-   "when": "12월 17일 08:40",
-   "news": [
-    {
-     "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
-     "url": "https://www.yna.co.kr/view/AKR20261215056700017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "넥슨 ‘카트라이더’, 17일부터 CBT 모집…스피드 엔진 5종 재편",
-     "url": "https://zdnet.co.kr/view/?no=20261215160433",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "윤성한",
-   "traffic": "500+",
-   "when": "12월 17일 08:10",
-   "news": [
-    {
-     "title": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121705530811264",
-     "source": "머니투데이"
-    },
-    {
-     "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
-     "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "스페이스 엑스 스타링크",
-   "traffic": "500+",
-   "when": "12월 17일 08:00",
-   "news": [
-    {
-     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-     "url": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-     "url": "https://zdnet.co.kr/view/?no=20261215153758",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "제32보병사단",
-   "traffic": "200+",
-   "when": "12월 17일 08:00",
-   "news": [
-    {
-     "title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911762",
-     "source": "뉴시스"
-    },
-    {
-     "title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-     "url": "https://www.pressian.com/pages/articles/2026121614432103490",
-     "source": "프레시안"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "traffic": "100+",
-   "when": "12월 17일 07:50",
-   "news": [
-    {
-     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912292",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "lng선",
-   "traffic": "100+",
-   "when": "12월 17일 07:50",
-   "news": [
-    {
-     "title": "한화오션, 중형 가스운반선 시장 22년만에 재진입…2척 수주",
-     "url": "https://www.yna.co.kr/view/AKR20261216038500003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
-     "url": "https://stock.mk.co.kr/news/view/1218050",
-     "source": "매일경제 마켓"
     }
    ]
   }
