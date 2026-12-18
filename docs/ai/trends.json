@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 02:23",
+ "updated": "2026-12-19 03:23",
  "items": [
   {
    "kw": "황인범",
@@ -37,7 +37,7 @@
   },
   {
    "kw": "아들",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 19일 00:20",
    "news": [
     {
@@ -64,14 +64,14 @@
    "when": "12월 18일 23:30",
    "news": [
     {
-     "title": "New GTA 6 Money Glitch Is the Easiest One Yet",
-     "url": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
-     "source": "VICE"
+     "title": "GTA VI Ultimate Edition for Xbox Series X|S - $99.99",
+     "url": "https://theinventory.com/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-digital-1a1ba42f",
+     "source": "The Inventory"
     },
     {
-     "title": "GTA 6 Has a New Infinite Money Glitch That’s the Easiest Yet – Here’s How You Do It",
-     "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/",
-     "source": "ComicBook.com"
+     "title": "'Break from everything': GTA gives Iranian gamers respite from war",
+     "url": "https://www.france24.com/en/live-news/20261218-break-from-everything-gta-gives-iranian-gamers-respite-from-war",
+     "source": "France 24"
     }
    ]
   },
@@ -110,6 +110,23 @@
    ]
   },
   {
+   "kw": "일본 지진",
+   "traffic": "500+",
+   "when": "12월 18일 22:50",
+   "news": [
+    {
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령",
+     "url": "https://www.donga.com/news/Inter/article/all/20261218/135229017/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
    "kw": "해병대 교육훈련단",
    "traffic": "200+",
    "when": "12월 18일 22:50",
@@ -123,23 +140,6 @@
      "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "일본 지진",
-   "traffic": "500+",
-   "when": "12월 18일 22:50",
-   "news": [
-    {
-     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
-     "source": "연합뉴스TV"
     }
    ]
   },
