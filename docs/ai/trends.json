@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-19 05:23",
+ "updated": "2026-12-19 06:23",
  "items": [
+  {
+   "kw": "마우리시오 포체티노",
+   "traffic": "100+",
+   "when": "12월 19일 04:50",
+   "news": [
+    {
+     "title": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"맨유의 가치는 돈으로 못 매겨\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612182318777188O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"제발 우리 강등당하자\" 맨유 현지팬들 입에서 나온 충격 발언...'19위 추락' 맨유, 52년 만에 강등 위기→구단주 퇴진이 먼저다",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/18/HBTGCZRWMIYTONRZMI2TEODDGI/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "트럼프",
    "traffic": "500+",
@@ -12,15 +29,15 @@
      "source": "동아일보"
     },
     {
-     "title": "한국·일본 연합, 독일보다 크다 [4강의 시선]",
-     "url": "https://www.hankookilbo.com/news/article/A2026121714040004502",
-     "source": "한국일보"
+     "title": "잠시 뒤 네 번째 한미 정상회담...안보·조선 협력 의제",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612190501241301",
+     "source": "YTN"
     }
    ]
   },
   {
    "kw": "바이에른 대 베르더",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 19일 03:40",
    "news": [
     {
@@ -37,18 +54,18 @@
   },
   {
    "kw": "프로시노네 대 라치오",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 19일 03:20",
    "news": [
     {
-     "title": "Frosinone vs Lazio: Italian Serie A stats & head-to-head",
+     "title": "Serie A leaders Lazio hit six past Frosinone",
      "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t",
      "source": "BBC"
     },
     {
-     "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
-     "source": "Sports Mole"
+     "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+     "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+     "source": "The Guardian"
     }
    ]
   },
@@ -58,14 +75,14 @@
    "when": "12월 19일 03:20",
    "news": [
     {
+     "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
+     "source": "제민일보"
+    },
+    {
      "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
      "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the",
      "source": "Vietnam.vn"
-    },
-    {
-     "title": "라치오, 프로시노네에 6-2 대승…리그 선두 질주",
-     "url": "https://news.jkn.co.kr/post/1177333",
-     "source": "재경일보"
     }
    ]
   },
@@ -92,14 +109,14 @@
    "when": "12월 19일 00:40",
    "news": [
     {
-     "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04523126645679832",
-     "source": "마켓인"
+     "title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853075",
+     "source": "제민일보"
     },
     {
-     "title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064",
-     "source": "연합인포맥스"
+     "title": "Anthropic 주가, 오늘 왜 급등했나?",
+     "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2214776",
+     "source": "Investing.com 한국어"
     }
    ]
   },
@@ -109,14 +126,14 @@
    "when": "12월 19일 00:20",
    "news": [
     {
-     "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12237420",
-     "source": "매일경제"
+     "title": "'아빠는 슈퍼맨' 놀라운 순간…위에서 어린아이가 '뚝'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898701",
+     "source": "SBS 뉴스"
     },
     {
-     "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
-     "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2",
-     "source": "동아일보"
+     "title": "[포착] 2층서 떨어지는 13개월 아들…땅에 닿기 직전 받아낸 네팔 아빠",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261218601004",
+     "source": "나우뉴스"
     }
    ]
   },
@@ -124,7 +141,18 @@
    "kw": "김포시",
    "traffic": "200+",
    "when": "12월 19일 00:10",
-   "news": []
+   "news": [
+    {
+     "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "4억 쓰려다 41억?…김포 아파트 경매서 ‘0’ 하나에 3천만원 날릴 위기",
+     "url": "https://www.kyeonggi.com/article/20261218580339",
+     "source": "경기일보"
+    }
+   ]
   },
   {
    "kw": "gta",
@@ -132,31 +160,14 @@
    "when": "12월 18일 23:30",
    "news": [
     {
-     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-     "url": "https://lifehacker.com/entertainment/how-to-uncover-gta-6s-weirdest-paranormal-mysteries",
-     "source": "Lifehacker"
+     "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+     "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+     "source": "Smithsonian Magazine"
     },
     {
-     "title": "50 Things You Didn’t Know In Grand Theft Auto 6",
-     "url": "https://www.gamespot.com/videos/50-things-you-didnt-know-in-grand-theft-auto-6/",
-     "source": "GameSpot"
-    }
-   ]
-  },
-  {
-   "kw": "roblox replay",
-   "traffic": "100+",
-   "when": "12월 18일 23:00",
-   "news": [
-    {
-     "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
-     "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
-     "source": "Roblox"
-    },
-    {
-     "title": "Roblox plans a global Build AI tool and ad tests for 2027",
-     "url": "https://qz.com/roblox-plans-for-2027-as-the-company-laid-them-out-in-its-year-end",
-     "source": "qz.com"
+     "title": "GTA VI Ad at France’s National Library and BnF Archive",
+     "url": "https://www.neoteo.com/en/gta-vi-ad-covers-four-towers-at-frances-national-library",
+     "source": "NeoTeo"
     }
    ]
   }
