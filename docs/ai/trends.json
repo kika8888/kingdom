@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-19 04:41",
+ "updated": "2026-12-19 05:23",
  "items": [
+  {
+   "kw": "트럼프",
+   "traffic": "500+",
+   "when": "12월 19일 04:00",
+   "news": [
+    {
+     "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261218/135228866/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "한국·일본 연합, 독일보다 크다 [4강의 시선]",
+     "url": "https://www.hankookilbo.com/news/article/A2026121714040004502",
+     "source": "한국일보"
+    }
+   ]
+  },
+  {
+   "kw": "바이에른 대 베르더",
+   "traffic": "2000+",
+   "when": "12월 19일 03:40",
+   "news": [
+    {
+     "title": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발",
+     "url": "https://www.news1.kr/sports/overseas-soccer/6390741",
+     "source": "뉴스1"
+    },
+    {
+     "title": "김민재와 뮌헨의 ‘둠스데이’가 될 것인가? 내일 새벽 이기지 못하면 ‘나락행 급행열차’",
+     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218061",
+     "source": "풋볼리스트"
+    }
+   ]
+  },
   {
    "kw": "프로시노네 대 라치오",
    "traffic": "100+",
@@ -19,6 +53,23 @@
    ]
   },
   {
+   "kw": "라치오",
+   "traffic": "100+",
+   "when": "12월 19일 03:20",
+   "news": [
+    {
+     "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "라치오, 프로시노네에 6-2 대승…리그 선두 질주",
+     "url": "https://news.jkn.co.kr/post/1177333",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
    "kw": "황인범",
    "traffic": "200+",
    "when": "12월 19일 00:50",
@@ -29,9 +80,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "황인범, 50일 만의 선발서 2도움…FC포르투 포르투갈컵 8강 이끌었다",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853050",
-     "source": "제민일보"
+     "title": "황인범, 50일만에 선발출전 ‘풀타임 2도움’…포르투 8강행 견인",
+     "url": "https://www.donga.com/news/Sports/article/all/20261218/135223937/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -106,57 +157,6 @@
      "title": "Roblox plans a global Build AI tool and ad tests for 2027",
      "url": "https://qz.com/roblox-plans-for-2027-as-the-company-laid-them-out-in-its-year-end",
      "source": "qz.com"
-    }
-   ]
-  },
-  {
-   "kw": "해병대 교육훈련단",
-   "traffic": "200+",
-   "when": "12월 18일 22:50",
-   "news": [
-    {
-     "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
-     "url": "https://www.kbmaeil.com/article/20261216500492",
-     "source": "경북매일"
-    },
-    {
-     "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
-     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "일본 지진",
-   "traffic": "500+",
-   "when": "12월 18일 22:50",
-   "news": [
-    {
-     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령",
-     "url": "https://www.donga.com/news/Inter/article/all/20261218/135229017/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "이하늬",
-   "traffic": "200+",
-   "when": "12월 18일 22:50",
-   "news": [
-    {
-     "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
-     "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
-     "source": "조선일보"
     }
    ]
   }
