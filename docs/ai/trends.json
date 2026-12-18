@@ -1,26 +1,145 @@
 {
- "updated": "2026-12-18 13:23",
+ "updated": "2026-12-18 14:22",
  "items": [
   {
-   "kw": "정은채",
+   "kw": "이재명",
+   "traffic": "500+",
+   "when": "12월 18일 13:10",
+   "news": [
+    {
+     "title": "이 대통령 지지율 31%, 3주새 10%P 하락…총선 야당 당선 기대 54%[한국갤럽]",
+     "url": "https://www.khan.co.kr/article/202612181032001",
+     "source": "경향신문"
+    },
+    {
+     "title": "李대통령 부정평가 61%…민주당, 국힘에 정부 출범 후 처음으로 지지율 역전당해",
+     "url": "https://www.mk.co.kr/news/politics/12237644",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "kbo",
+   "traffic": "200+",
+   "when": "12월 18일 13:00",
+   "news": [
+    {
+     "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
+     "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html",
+     "source": "MLB Trade Rumors"
+    },
+    {
+     "title": "MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel",
+     "url": "https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "차정원",
+   "traffic": "2000+",
+   "when": "12월 18일 13:00",
+   "news": [
+    {
+     "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
+     "url": "https://sports.donga.com/ent/article/all/20261218/135223653/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "인천광역시",
    "traffic": "100+",
+   "when": "12월 18일 13:00",
+   "news": [
+    {
+     "title": "인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726106",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "인천시, 스마트빌리지 성과 공유…시민 체감형 스마트도시 조성 박차",
+     "url": "http://www.inews24.com/view/2038907",
+     "source": "아이뉴스24"
+    }
+   ]
+  },
+  {
+   "kw": "lg전자",
+   "traffic": "100+",
+   "when": "12월 18일 13:00",
+   "news": [
+    {
+     "title": "LG전자, 서울대와 피지컬AI 공동연구센터 설립",
+     "url": "https://www.yna.co.kr/view/AKR20261218031100003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "LG전자, 서울대 손잡고 피지컬 AI 기술 선점 나선다…로봇 사업화 속도",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=852761",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "해든이",
+   "traffic": "200+",
+   "when": "12월 18일 12:30",
+   "news": [
+    {
+     "title": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
+     "url": "https://www.news1.kr/society/court-prosecution/6391323",
+     "source": "뉴스1"
+    },
+    {
+     "title": "[속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612181043263981_005.html",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "이삭토스트",
+   "traffic": "200+",
+   "when": "12월 18일 12:30",
+   "news": [
+    {
+     "title": "’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218091035dCU",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "\"토스트 굽는 성실한 청춘에 박수를\"…'이순채 신드롬' 열광의 이유",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914517",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "정은채",
+   "traffic": "200+",
    "when": "12월 18일 12:20",
    "news": [
     {
-     "title": "석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811035859377",
-     "source": "머니투데이"
+     "title": "정은채·김충재 열애 3년 만에 결별…\"서로 응원하기로\"",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914826",
+     "source": "뉴시스"
     },
     {
-     "title": "[공식] 정은채·김충재 결별…공개 열애 2년 9개월 만",
-     "url": "https://sports.donga.com/ent/article/all/20261218/135223917/1",
-     "source": "스포츠동아"
+     "title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218134039SqA",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "kw": "nepal vs namibia",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 18일 12:10",
    "news": [
     {
@@ -37,128 +156,9 @@
   },
   {
    "kw": "제주특별자치도",
-   "traffic": "500+",
+   "traffic": "100+",
    "when": "12월 18일 12:10",
    "news": []
-  },
-  {
-   "kw": "이준호",
-   "traffic": "2000+",
-   "when": "12월 18일 12:00",
-   "news": [
-    {
-     "title": "'고 강수연 소유' 175억 압구정 빌딩, 이준호가 허물고 신축…옆엔 비 건물",
-     "url": "https://www.news1.kr/realestate/general/6390990",
-     "source": "뉴스1"
-    },
-    {
-     "title": "월세 2000만원 나왔는데…이준호, 175억 강남 빌딩 허문다 [집코노미-핫!부동산]",
-     "url": "https://www.hankyung.com/article/2026121878167",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "홍창기 보상 선수",
-   "traffic": "1000+",
-   "when": "12월 18일 12:00",
-   "news": [
-    {
-     "title": "'LG 보상의 날' 1군 활용 가능 자원이 풀렸다…KIA 100억타자 영입 지략 대결, 결과 나온다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/18/ME4WKYTBG5RWMMRTGA4WMOLFHA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "홍창기 떠나보낸 LG, 보상선수로 함덕주 빈자리 메울까",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02607606645678848&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "한우",
-   "traffic": "1000+",
-   "when": "12월 18일 12:00",
-   "news": [
-    {
-     "title": "가족 4명이 집에서 한우 먹어도 21만원? '진짜 무서운 건…' [프라이스&]",
-     "url": "https://www.hankyung.com/article/202612164837i",
-     "source": "한국경제"
-    },
-    {
-     "title": "[단독] 이미 4월부터 수입…‘미국산 소 가공육’ 시장마저 열렸다",
-     "url": "https://www.nongmin.com/article/20261216500794",
-     "source": "농민신문"
-    }
-   ]
-  },
-  {
-   "kw": "선수",
-   "traffic": "200+",
-   "when": "12월 18일 12:00",
-   "news": [
-    {
-     "title": "올해 540억원 번 '여제' 윌리엄스, 7년 만에 여자 선수 수입 1위",
-     "url": "https://www.yna.co.kr/view/AKR20261218053800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'테니스 전설' 윌리엄스, 올해 수입 540억 원…7년 만에 여자 선수 1위",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899174",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 대통령",
-   "traffic": "100+",
-   "when": "12월 18일 12:00",
-   "news": [
-    {
-     "title": "[인문자 칼럼 | 대한민국 대통령들은 왜 같은 길을 가는가 | 인간·문화·자연] 권력의 오만과 독선, 그리고 대한민국 정치의 정신적 혁명",
-     "url": "https://www.ajunews.com/view/20261217132648047",
-     "source": "아주경제"
-    },
-    {
-     "title": "프리즘｜오만은 언제나 자기 이름을 잊는다",
-     "url": "https://www.theonetv.kr/news/articleView.html?idxno=257784",
-     "source": "OBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "현대 싼타페",
-   "traffic": "5000+",
-   "when": "12월 18일 11:40",
-   "news": [
-    {
-     "title": "현대자동차, 더 뉴 싼타페 계약 개시 | 뉴스 | 현대자동차그룹",
-     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-new-santa-fe-pre-orders-begin",
-     "source": "Hyundai Motor Group"
-    },
-    {
-     "title": "현대차 '더 뉴 싼타페' 가솔린 3856만원·하이브리드 4314만원부터",
-     "url": "https://www.etnews.com/20261218000092",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "모로코",
-   "traffic": "1000+",
-   "when": "12월 18일 11:40",
-   "news": [
-    {
-     "title": "모하메드 6세 모로코 국왕 한 달 만에 한국행…국내 조선·방산·통상 협력 물꼬 트나",
-     "url": "https://www.theguru.co.kr/news/article.html?no=111178",
-     "source": "더구루"
-    },
-    {
-     "title": "너무 크다던 한국 잠수함…모로코 국왕 방한에 다시 주목받는 이유 [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261217601017",
-     "source": "나우뉴스"
-    }
-   ]
   }
  ]
 }
