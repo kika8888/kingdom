@@ -1,20 +1,122 @@
 {
- "updated": "2026-12-18 21:23",
+ "updated": "2026-12-18 22:23",
  "items": [
   {
-   "kw": "평창군",
+   "kw": "포항시",
+   "traffic": "100+",
+   "when": "12월 18일 21:20",
+   "news": [
+    {
+     "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
+     "source": "스트레이트뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "시장",
    "traffic": "200+",
+   "when": "12월 18일 21:10",
+   "news": [
+    {
+     "title": "이용료 천원! 서울광장 스케이트장, 행사부터 꿀팁까지",
+     "url": "https://mediahub.seoul.go.kr/archives/2020384",
+     "source": "서울특별시"
+    },
+    {
+     "title": "[동정] 오세훈 서울시장, 서울광장 스케이트장 개장식 참석",
+     "url": "https://www.yna.co.kr/view/AKR20261218169300004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "도박",
+   "traffic": "200+",
+   "when": "12월 18일 21:00",
+   "news": [
+    {
+     "title": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
+     "url": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"AI 챗봇 '그록'이 도박 부추겨\"‥이용자 사망에 머스크 피소",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10001503_36925.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "스테파니",
+   "traffic": "100+",
+   "when": "12월 18일 21:00",
+   "news": [
+    {
+     "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
+     "source": "머니투데이"
+    },
+    {
+     "title": "애정 이상 無…스테파니, 23세 연상 ♥브래디 앤더슨 최초 공개 (미우새)",
+     "url": "https://sports.donga.com/ent/article/all/20261218/135224844/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "베스티",
+   "traffic": "200+",
+   "when": "12월 18일 21:00",
+   "news": [
+    {
+     "title": "베스티, 역주행 돌풍에 13년 만에 TV 음악 방송 첫 1위",
+     "url": "https://www.yna.co.kr/view/AKR20261218174600005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "베스티, 13년 만에 '가요대축제' 섰다..강동원 아닌 전현무 깜짝 등장",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MIZDENJWGA3TAYJWHAYWCMBQGQ/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "xsmb",
+   "traffic": "500+",
+   "when": "12월 18일 20:30",
+   "news": [
+    {
+     "title": "Phân tích thống kê XSMB Thứ 7 Ngày 19/12/2026 - Chốt Số Vàng May Mắn",
+     "url": "https://homeup.vn/tin-tuc/phan-tich-thong-ke-xsmb-thu-7-ngay-19122026-chot-so-vang-may-man-p7548",
+     "source": "HomeUp"
+    },
+    {
+     "title": "kết quả xổ số miền bắc ngày 21 tháng 8",
+     "url": "http://vannghequandoi.com.vn/diemdanh-20261218/ket-qua-xo-so-mien-bac-ngay-21-thang-8/",
+     "source": "Tạp chí Văn nghệ quân đội"
+    }
+   ]
+  },
+  {
+   "kw": "평창군",
+   "traffic": "500+",
    "when": "12월 18일 20:20",
    "news": [
     {
-     "title": "평창군 농업인단체, 이웃돕기 성금 200만 원 기탁…각각 100만 원씩",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786599",
-     "source": "국제뉴스"
+     "title": "'눈꽃 명소' 찾았다가‥폭설·강풍에 고립 속출",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001674_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "평창 한농연·한여농, 불우이웃돕기 성금 200만원 기탁",
-     "url": "https://www.ajunews.com/view/20261218165927451",
-     "source": "아주경제"
+     "title": "아름다운 설경 뒤엔...끔찍한 사고 속출 [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612181806418330",
+     "source": "YTN"
     }
    ]
   },
@@ -53,14 +155,8 @@
    ]
   },
   {
-   "kw": "치지직",
-   "traffic": "2000+",
-   "when": "12월 18일 19:50",
-   "news": []
-  },
-  {
    "kw": "설현",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 18일 19:50",
    "news": [
     {
@@ -69,72 +165,9 @@
      "source": "동아일보"
     },
     {
-     "title": "김설현 \"송혜교·공유와 '언니오빠' 호칭…두 번째 만남에 말 놔\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6391544",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "사업",
-   "traffic": "1000+",
-   "when": "12월 18일 19:30",
-   "news": [
-    {
-     "title": "고양시, 산황동 골프장 증설 주민 토론회 개최…연내 사업기간 연장 여부 결정",
-     "url": "https://www.metroseoul.co.kr/article/20261218500505",
-     "source": "메트로신문"
-    },
-    {
-     "title": "'주체는 빼고 왜 해'...고양시, 사업자 배제 산황동 골프장 증설 찬·반 토론회 논란",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786220",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "배우자",
-   "traffic": "500+",
-   "when": "12월 18일 19:30",
-   "news": [
-    {
-     "title": "키? 재산? 나이?…’희망 배우자 스펙’ 1순위 물어보니",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218165751FbJ",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "“연봉 8천·자산 4억은 있어야”…요즘 남녀 결혼 조건 봤더니 [잇슈#태그]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741555",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "로벤",
-   "traffic": "500+",
-   "when": "12월 18일 19:30",
-   "news": []
-  },
-  {
-   "kw": "kbs",
-   "traffic": "200+",
-   "when": "12월 18일 19:00",
-   "news": []
-  },
-  {
-   "kw": "박동원",
-   "traffic": "2000+",
-   "when": "12월 18일 18:50",
-   "news": [
-    {
-     "title": "'아무리 GG 포수 있다지만' FA 최재훈, 장기전 불가피? 한화도 베테랑은 필요한데",
-     "url": "https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 \"진심을 보는 선수, 금액 낮아도 옮길 수도\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/2026121618114252808",
-     "source": "머니투데이"
+     "title": "송혜교 대본 너덜너덜한데…‘연기 논란’ 설현, 백지상태 대본 “표시 많이 안해”",
+     "url": "https://biz.heraldcorp.com/article/10973767",
+     "source": "헤럴드경제"
     }
    ]
   }
