@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-19 07:23",
+ "updated": "2026-12-19 08:23",
  "items": [
   {
-   "kw": "임찬규",
+   "kw": "개",
    "traffic": "200+",
-   "when": "12월 19일 06:20",
+   "when": "12월 19일 07:20",
    "news": [
     {
-     "title": "임찬규♥손새은, 5년 열애 끝 19일 결혼…손나은 제부 된다",
-     "url": "https://www.mk.co.kr/news/hot-issues/12236432",
-     "source": "매일경제"
+     "title": "올 겨울 휴장 하는, 휴장 없는 골프장은 어디?",
+     "url": "https://www.chosun.com/sports/golf/2026/12/17/MNRGKMRYGYYGGYTEGRSGGMLBME/",
+     "source": "조선일보"
     },
     {
-     "title": "손나은이 시집 가는 줄..임찬규♥손새은 웨딩화보, 얼굴 똑같은 손자매",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MFRGGNTBMFTGMMLCGU4TKNTEHA/",
+     "title": "사상 유례없는 겨울 이상고온에도…전국 57개 골프장 ‘동계 휴장’ 돌입",
+     "url": "https://www.kmib.co.kr/article/20261216500168",
+     "source": "국민일보"
+    }
+   ]
+  },
+  {
+   "kw": "ionq",
+   "traffic": "100+",
+   "when": "12월 19일 07:10",
+   "news": [
+    {
+     "title": "This Quantum Computing Stock Looks Too Cheap to Ignore",
+     "url": "https://www.fool.com/investing/2026/12/16/this-quantum-computing-stock-looks-too-cheap-to-ignore/",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "BofA Stays Bullish on IonQ (IONQ) and Quantinuum (QNT) Heading into 2027",
+     "url": "https://www.tipranks.com/news/bofa-stays-bullish-on-ionq-ionq-and-quantinuum-qnt-heading-into-2027",
+     "source": "TipRanks"
+    }
+   ]
+  },
+  {
+   "kw": "tqqq",
+   "traffic": "200+",
+   "when": "12월 19일 07:10",
+   "news": [
+    {
+     "title": "TQQQ: 3x The Nasdaq, Minus A Lot",
+     "url": "https://seekingalpha.com/article/4978930-tqqq-3x-the-nasdaq-minus-a-lot",
+     "source": "Seeking Alpha"
+    },
+    {
+     "title": "Invesco QQQ ETF Rises 1.05% as Consumer Sentiment Improves and Big Tech Offsets Micron Drop. Here’s Why.",
+     "url": "https://www.tipranks.com/news/invesco-qqq-etf-rises-1-05-as-consumer-sentiment-improves-and-big-tech-offsets-micron-drop-heres-why",
+     "source": "TipRanks"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 지수",
+   "traffic": "200+",
+   "when": "12월 19일 07:00",
+   "news": [
+    {
+     "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "나스닥 1.9%↑…마이크론 급락에도 모든 업종 상승",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645680160",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "사직야구장",
+   "traffic": "100+",
+   "when": "12월 19일 07:00",
+   "news": [
+    {
+     "title": "동래구 사직야구장 재건축 추진협의체, 시민 서명부 국회로 전달",
+     "url": "https://mobile.busan.com/view/bstoday/view.php?code=2026121817024250686",
+     "source": "부산일보"
+    },
+    {
+     "title": "사직야구장 재건축 추진협, 서지영 의원에 7만7106명 서명부 전달",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6392044",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "골프",
+   "traffic": "1000+",
+   "when": "12월 19일 06:50",
+   "news": [
+    {
+     "title": "한미 정상회담 시작…이 대통령 “경제 안보 분야 논의”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743177",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "李 \"모든 국가, 자기 국방 책임져야\", 트럼프 \"주한미군 대가 받겠다\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/19/FBYB34JMMBEU5G5QDEFLXQU5BM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "하정우",
+   "traffic": "2000+",
+   "when": "12월 19일 06:40",
+   "news": [
+    {
+     "title": "차정원, 하정우와 결혼 후 뒤늦은 인사…\"속상하고 아쉬웠다\"",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612180937342730",
+     "source": "YTN"
+    },
+    {
+     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연예계 웨딩데이 (종합)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GJRDQNLDGY3TGZJQGIZDKN3BGA/",
      "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "메이저 리그 사커",
-   "traffic": "200+",
-   "when": "12월 19일 06:10",
+   "kw": "김하성",
+   "traffic": "500+",
+   "when": "12월 19일 06:40",
    "news": [
     {
-     "title": "바이에른 뮌헨 대반전, 김민재 '월드클래스' 동료 맞이하나...레반도프스키 '오피셜' 폭탄 발언, \"필요하다면 기꺼이 갈 것\"",
-     "url": "https://www.sportschosun.com/football/2026-12-17/202612170100105830008144",
+     "title": "\"걱정된다, 걱정된다\"하면서도…DET전문 기자 또 김하성 분석→\"사실, 3년간 오프시즌마다 '어썸킴'에게 관심보였었다\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-17/202612170100101300007798",
      "source": "스포츠조선"
     },
     {
-     "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485",
-     "source": "포포투"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국의 국회의원",
-   "traffic": "100+",
-   "when": "12월 19일 06:10",
-   "news": [
-    {
-     "title": "여야 국회의원 11명, '전작권 환수 의원 연대' 제안",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295279",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "윤종오 의원, 전작권 환수는 군사주권 회복으로 여야 초당적 참여 호소",
-     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075509",
-     "source": "경상일보"
-    }
-   ]
-  },
-  {
-   "kw": "정기예금",
-   "traffic": "500+",
-   "when": "12월 19일 06:00",
-   "news": [
-    {
-     "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
-     "url": "https://www.yna.co.kr/view/AKR20261218052900002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "주식 주춤하자…'최고 연 4%' 특판 예금 인기",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898688",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "한파",
-   "traffic": "100+",
-   "when": "12월 19일 05:30",
-   "news": [
-    {
-     "title": "따뜻한 겨울 한파쉼터 '개점휴업'…이용객 발길 뜸해",
-     "url": "https://www.news1.kr/local/sejong-chungbuk/6391557",
-     "source": "뉴스1"
-    },
-    {
-     "title": "한랭질환자 57% 고령층… 진도군, 쉼터 점검",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3458414",
-     "source": "천지일보"
-    }
-   ]
-  },
-  {
-   "kw": "마우리시오 포체티노",
-   "traffic": "200+",
-   "when": "12월 19일 04:50",
-   "news": [
-    {
-     "title": "‘148년 사상 첫 여성 코치’ 맨유, 스포츠과학 박사 투야 비냐스 합류",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853002",
-     "source": "제민일보"
-    },
-    {
-     "title": "'19위 추락' 맨유의 구세주는 여성 박사?...포체티노가 애타게 기다리는 그녀, 구단 최초 역사 쓴다",
-     "url": "https://www.mt.co.kr/sports/2026/12/18/202612181831773992O",
+     "title": "그때 66억 쓰지 그랬어…타율 1할1푼6리 김하성 품은 디트로이트, 필라델피아 매체의 뒤늦은 아쉬움 “탁월한 수비력”",
+     "url": "https://www.mt.co.kr/sports/2026/12/13/202612131104773196O",
      "source": "머니투데이"
     }
    ]
   },
   {
-   "kw": "트럼프",
-   "traffic": "500+",
-   "when": "12월 19일 04:00",
-   "news": [
-    {
-     "title": "이 대통령 “2028년 의장국으로 혁신·성장 선순환 주도”",
-     "url": "https://gonggam.korea.kr/newsContentView.es?mid=a12501000000&section_id=NCCD_POLICY_TOTAL&news_id=7750f3d7-31fe-4ea5-bc62-758d673838a9&pWise=main&pWiseMain=I1",
-     "source": "K-공감"
-    },
-    {
-     "title": "[속보]트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261219/135229322/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "바이에른 대 베르더",
+   "kw": "현대 싼타페",
    "traffic": "5000+",
-   "when": "12월 19일 03:40",
+   "when": "12월 19일 06:40",
    "news": [
     {
-     "title": "‘김민재 선발 복귀’ 뮌헨, 브레멘 2-0 제압…공식전 2연패 탈출",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853102",
-     "source": "제민일보"
+     "title": "현대차 싼타페 ‘신차급 변신’… 판매 부진 뚫는다",
+     "url": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/",
+     "source": "조선일보"
     },
     {
-     "title": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발",
-     "url": "https://www.news1.kr/sports/overseas-soccer/6390741",
-     "source": "뉴스1"
+     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+     "url": "https://auto.danawa.com/news/6089464",
+     "source": "다나와 자동차"
     }
    ]
   },
   {
-   "kw": "프로시노네 대 라치오",
+   "kw": "두산에너빌리티",
    "traffic": "200+",
-   "when": "12월 19일 03:20",
+   "when": "12월 19일 06:30",
    "news": [
     {
-     "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "source": "제민일보"
+     "title": "두산에너빌리티 | 가스터빈 2031년 출하 물량 확보, 미국 원전 발주가 추가 성장의 핵심",
+     "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261218164244427to",
+     "source": "네이버 프리미엄콘텐츠"
     },
     {
-     "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "황인범",
-   "traffic": "500+",
-   "when": "12월 19일 00:50",
-   "news": [
-    {
-     "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "황인범, 50일만에 선발출전 ‘풀타임 2도움’…포르투 8강행 견인",
-     "url": "https://www.donga.com/news/Sports/article/all/20261218/135223937/1",
-     "source": "동아일보"
+     "title": "“두산에너빌리티, 내년 영업익 1.5조 전망…원전 수주 확대 기대”",
+     "url": "https://www.etoday.co.kr/news/view/2662589",
+     "source": "이투데이"
     }
    ]
   }
