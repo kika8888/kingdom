@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-18 17:03",
+ "updated": "2026-12-18 18:23",
  "items": [
+  {
+   "kw": "설날",
+   "traffic": "100+",
+   "when": "12월 18일 17:10",
+   "news": [
+    {
+     "title": "사람과 가축에 대한 혹한 피해를 예방하고 완화하기 위한 사전 조치.",
+     "url": "https://www.vietnam.vn/ko/chu-dong-phong-chong-ret-dam-ret-hai-cho-nguoi-dan-va-vat-nuoi",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "설 연휴 기간 동안 축산 생산성을 지원하기 위해 소통을 강화하고 축산 관련 기술 자문을 제공합니다.",
+     "url": "https://www.vietnam.vn/ko/tang-cuong-truyen-thong-tu-van-ky-thuat-chan-nuoi-phuc-vu-san-xuat-dip-tet",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "이청아",
+   "traffic": "200+",
+   "when": "12월 18일 17:00",
+   "news": [
+    {
+     "title": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121809260318235",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이청아, 허리부상 후 근황… \"좌절과 슬픔 많았던 한 해\"",
+     "url": "https://www.hankookilbo.com/news/article/A2026121810370004097",
+     "source": "한국일보"
+    }
+   ]
+  },
+  {
+   "kw": "여론",
+   "traffic": "500+",
+   "when": "12월 18일 17:00",
+   "news": [
+    {
+     "title": "이 대통령 지지율 31%로 최저치‥3주 사이 10%p 하락 [한국갤럽]",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001531_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "“이대로 가면 李지지율 10%대”…출구 못 찾는 민주당",
+     "url": "https://www.ekn.kr/web/view.php?key=20261218028015323",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "방시혁",
+   "traffic": "100+",
+   "when": "12월 18일 17:00",
+   "news": [
+    {
+     "title": "[단독] 공소청, 방시혁 하이브 의장 곧 소환…최종 처분 해 넘길 듯",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742637",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "공소청, ‘하이브 부정 거래’ 방시혁 하이브 의장 이달 말 소환",
+     "url": "https://www.chosun.com/national/national_general/2026/12/18/KIOXUR4E4VG5LJQNBZFT72I3XI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "세리나 윌리엄스",
+   "traffic": "100+",
+   "when": "12월 18일 16:50",
+   "news": [
+    {
+     "title": "‘코트 복귀’ 윌리엄스, 7년 만에 女선수 수입 1위 탈환…유해란 25위",
+     "url": "https://www.donga.com/news/Sports/article/all/20261218/135224942/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'테니스 전설' 윌리엄스, 올해 수입 540억 원…7년 만에 여자 선수 1위",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899174",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "국가장학금",
+   "traffic": "200+",
+   "when": "12월 18일 16:40",
+   "news": [
+    {
+     "title": "학비·생활비 벌면서 직무 경험까지··· 2027년 1학기 국가근로장학금 1차 신청 안내 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224520501465&redirect=Dlog",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "국가장학금 1차 신청 1월 7일 마감, 10구간→5구간…'가' 구간 연 600만원, 지방 국립대 신입생은 등록금 전액",
+     "url": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2272",
+     "source": "경제시그널"
+    }
+   ]
+  },
+  {
+   "kw": "골 때리는 그녀들",
+   "traffic": "500+",
+   "when": "12월 18일 16:20",
+   "news": [
+    {
+     "title": "‘골때녀’, 3년 만에 NEW 팀 전격 공개..양지은X전유진X마이진X김태연",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GUZTGMTFGAYGMYJTMU2TAZJXGY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "진도의 두 스타, '골때녀'서 뭉쳤다…최진철 감독·마이진 주장 출격",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751176",
+     "source": "폴리뉴스 Polinews"
+    }
+   ]
+  },
+  {
+   "kw": "논현동빌딩",
+   "traffic": "1000+",
+   "when": "12월 18일 16:10",
+   "news": [
+    {
+     "title": "배우 김지원이 63억원에 산 논현동 빌딩, 현 시세는 얼마?",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121800955.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "김지원, 논현동 빌딩 63억원에 매입…현재 가치 72억~78억원",
+     "url": "https://news.jkn.co.kr/post/1176672",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "uganda vs uae",
+   "traffic": "100+",
+   "when": "12월 18일 16:00",
+   "news": [
+    {
+     "title": "Short, Rauf set up Adelaide Strikers' narrow win",
+     "url": "https://www.cricbuzz.com/cricket-news/141318/matthew-short-haris-rauf-set-up-adelaide-strikers-narrow-win-over-sydney-thunder-cricbuzzcom",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifiers Playoff: Uganda vs UAE",
+     "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-uganda-vs-uae--pxinr",
+     "source": "Decrypt"
+    }
+   ]
+  },
   {
    "kw": "허가",
    "traffic": "1000+",
    "when": "12월 18일 15:50",
    "news": [
     {
-     "title": "서울 전역·경기 12곳 또 묶였다…토지거래허가구역 6개월 연장",
-     "url": "https://news.jtbc.co.kr/article/NB12333670",
-     "source": "JTBC"
-    },
-    {
      "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
      "url": "https://imnews.imbc.com/news/2026/econo/article/10001587_36932.html",
      "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대만",
-   "traffic": "500+",
-   "when": "12월 18일 15:40",
-   "news": [
+    },
     {
-     "title": "대만, '트럼프, 대만 지도자 지지 안해' 中발표에 \"사실 왜곡\"",
-     "url": "https://www.yna.co.kr/view/AKR20261217097200083",
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://www.yna.co.kr/view/AKR20261218152300011",
      "source": "연합뉴스"
-    },
-    {
-     "title": "中 \"트럼프도 대만 지도부 반대\" 주장에 美 반박…\"부정확한 인용\"",
-     "url": "https://www.mt.co.kr/world/2026/12/18/2026121813540279761",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "강릉아산병원",
-   "traffic": "500+",
-   "when": "12월 18일 15:40",
-   "news": [
-    {
-     "title": "강원 상급종합병원 소요 병상 감축 추진…\"철회하라\" 반발 확산",
-     "url": "https://www.yna.co.kr/view/AKR20261218062700062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"강릉아산병원 상급종합병원 탈락 위기\"…강릉시의회, 병상 감축 반발",
-     "url": "https://www.news1.kr/local/kangwon/6391599",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "경기도교육청",
-   "traffic": "200+",
-   "when": "12월 18일 15:30",
-   "news": [
-    {
-     "title": "안민석 교육감, 남이섬과 손잡고 생태·문화예술 체험학습 확대",
-     "url": "https://www.ajunews.com/view/20261218155138303",
-     "source": "아주경제"
-    },
-    {
-     "title": "경기도교육청, 남이섬과 현장체험학습 활성화 업무협약",
-     "url": "https://news.tf.co.kr/read/national/2403059.htm",
-     "source": "더팩트"
-    }
-   ]
-  },
-  {
-   "kw": "전용기",
-   "traffic": "500+",
-   "when": "12월 18일 15:00",
-   "news": [
-    {
-     "title": "與 만난 대학생들 '탄핵' 성토‥\"기각되면 어떤 책임 질 것인가\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001586_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "불교계도 \"조희대 탄핵 반대\"... 시국선언, 종교계까지 들불처럼 번지나",
-     "url": "https://www.fnnews.com/news/202612181631154845",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "골프",
-   "traffic": "500+",
-   "when": "12월 18일 15:00",
-   "news": [
-    {
-     "title": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=148102",
-     "source": "보안뉴스"
-    },
-    {
-     "title": "\"내 골프 일정 어디까지 노출됐나\"…골프존클라우드·카운티, 정보 유출 가능성",
-     "url": "https://www.news1.kr/industry/sb-founded/6391178",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "류이서",
-   "traffic": "2000+",
-   "when": "12월 18일 14:50",
-   "news": [
-    {
-     "title": "아시아나 고별 비행 보며 \"푸바오 환송회냐\"…통합 대한항공, 시작부터 '삐걱'",
-     "url": "https://www.fnnews.com/news/202612171642425428",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "[자막뉴스] \"망시가 찐댄인 척? 역겹다\"…대한항공 내부서 '순수 혈통' 논란",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898990",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이화여대",
-   "traffic": "100+",
-   "when": "12월 18일 14:40",
-   "news": [
-    {
-     "title": "이화여대 오세은 교수팀, 사이버보안 학술대회 우수논문상 수상",
-     "url": "https://www.newsis.com/view/NISX20261218_0003914562",
-     "source": "뉴시스"
-    },
-    {
-     "title": "최재천 이화여대 명예교수, 경기도 인권아카데미서 ‘양심·다양성·공정’ 강연",
-     "url": "https://www.lecturernews.com/news/articleView.html?idxno=215608",
-     "source": "한국강사신문"
-    }
-   ]
-  },
-  {
-   "kw": "괴물 컵",
-   "traffic": "2000+",
-   "when": "12월 18일 14:30",
-   "news": []
-  },
-  {
-   "kw": "고속도로",
-   "traffic": "1000+",
-   "when": "12월 18일 14:20",
-   "news": [
-    {
-     "title": "포천·가평 숙원 도로망 5개 사업, 정부 국가건설계획 최종 반영",
-     "url": "https://www.kgnews.co.kr/news/article.html?no=924140",
-     "source": "경기신문"
-    },
-    {
-     "title": "연천군 숙원 ‘양주~연천 고속도로’ 국가계획 반영",
-     "url": "https://www.kyeonggi.com/article/20261218580129",
-     "source": "경기일보"
     }
    ]
   }
