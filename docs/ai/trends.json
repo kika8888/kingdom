@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-18 23:56",
+ "updated": "2026-12-19 00:23",
  "items": [
   {
-   "kw": "일본 지진",
-   "traffic": "200+",
-   "when": "12월 18일 22:50",
+   "kw": "roblox replay",
+   "traffic": "100+",
+   "when": "12월 18일 23:00",
    "news": [
     {
-     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
-     "source": "연합뉴스"
+     "title": "Roblox sees rapid growth in adult users, making up one-third",
+     "url": "https://www.gamemeca.com/en/view.php?gid=1785732",
+     "source": "게임메카"
     },
     {
-     "title": "일본 홋카이도 아사히카와시 동쪽 372km 해역 규모 7.2 지진",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743092",
-     "source": "KBS 뉴스"
+     "title": "Roblox’s 2026 Replay: Brookhaven RP leads playtime, ‘shawarma’ searches hit 56 million",
+     "url": "https://astig.ph/roblox-2026-replay-brookhaven-rp-shawarma-56-million/",
+     "source": "astig.ph"
     }
    ]
   },
@@ -32,6 +32,40 @@
      "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
      "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "일본 지진",
+   "traffic": "200+",
+   "when": "12월 18일 22:50",
+   "news": [
+    {
+     "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+     "url": "https://www.hankyung.com/article/2026121897947",
+     "source": "한국경제"
+    },
+    {
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "이하늬",
+   "traffic": "100+",
+   "when": "12월 18일 22:50",
+   "news": [
+    {
+     "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
+     "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
+     "source": "조선일보"
     }
    ]
   },
@@ -63,9 +97,9 @@
      "source": "Vogue korea"
     },
     {
-     "title": "10년 뒤에도 멋있을 코트를 찾고 있다면",
-     "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/",
-     "source": "W Korea"
+     "title": "롱 코트 입는 날엔 ‘이 청바지’가 예쁩니다",
+     "url": "https://www.vogue.co.kr/2026/12/18/%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%9E%85%EB%8A%94-%EB%82%A0%EC%97%94-%EC%9D%B4-%EC%B2%AD%EB%B0%94%EC%A7%80%EA%B0%80-%EC%98%88%EC%81%A9%EB%8B%88%EB%8B%A4/",
+     "source": "Vogue korea"
     }
    ]
   },
@@ -75,14 +109,14 @@
    "when": "12월 18일 22:10",
    "news": [
     {
-     "title": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-     "source": "연합뉴스TV"
+     "title": "배우 나영희 모친상…향년 90세",
+     "url": "https://www.newspim.com/news/view/20261216000081",
+     "source": "뉴스핌"
     },
     {
-     "title": "\"이걸 왜 올리나\"…나영희 빈소 사진 공개한 선배 배우에 '눈살'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121706462323341",
-     "source": "머니투데이"
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…“물의 일으켜 죄송”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261217/135217413/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -134,40 +168,6 @@
      "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
      "source": "스트레이트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "시장",
-   "traffic": "1000+",
-   "when": "12월 18일 21:10",
-   "news": [
-    {
-     "title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001632_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
-     "url": "https://www.yna.co.kr/view/AKR20261218176200002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "도박",
-   "traffic": "200+",
-   "when": "12월 18일 21:00",
-   "news": [
-    {
-     "title": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
-     "url": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "\"AI 챗봇 '그록'이 도박 부추겨\"‥이용자 사망에 머스크 피소",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001503_36925.html",
-     "source": "MBC 뉴스"
     }
    ]
   }
