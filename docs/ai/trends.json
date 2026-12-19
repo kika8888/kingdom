@@ -1,13 +1,42 @@
 {
- "updated": "2026-12-20 02:23",
+ "updated": "2026-12-20 03:23",
  "items": [
+  {
+   "kw": "티비",
+   "traffic": "100+",
+   "when": "12월 20일 02:10",
+   "news": [
+    {
+     "title": "2026년형 가성비 TV 추천: 가격별 최적의 선택지 가이드",
+     "url": "https://news.jkn.co.kr/post/1179324",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "리버풀 대 토트넘",
+   "traffic": "10000+",
+   "when": "12월 20일 01:30",
+   "news": [
+    {
+     "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853358",
+     "source": "제민일보"
+    },
+    {
+     "title": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513",
+     "source": "포포투"
+    }
+   ]
+  },
   {
    "kw": "레버쿠젠 대 아인트라흐트",
    "traffic": "200+",
    "when": "12월 20일 00:10",
    "news": [
     {
-     "title": "European football: Afonso Moreira sends Bayer Leverkusen top – for now",
+     "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
      "source": "The Guardian"
     },
@@ -29,8 +58,8 @@
      "source": "TV조선뉴스"
     },
     {
-     "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590",
+     "title": "\"돈은 떳떳하게 벌어야\"...수십억 사기범 전청조 의혹 재조명 [앵커리포트]",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612181708191865",
      "source": "YTN"
     }
    ]
@@ -53,19 +82,36 @@
    ]
   },
   {
+   "kw": "리즈 유나이티드 대 풀럼",
+   "traffic": "1000+",
+   "when": "12월 19일 23:20",
+   "news": [
+    {
+     "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "레알 마드리드 망치더니…프리미어리그서도 맨유급 강등권, 부임 5개월 만에 ‘경질 직전’",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102501",
+     "source": "포포투"
+    }
+   ]
+  },
+  {
    "kw": "노리치 시티 대 울브스",
    "traffic": "1000+",
    "when": "12월 19일 23:20",
    "news": [
     {
-     "title": "Norwich City v Wolverhampton Wanderers: Championship stats & head-to-head",
+     "title": "Norwich City 3-1 Wolves: Nine-man Canaries win in support of Clement",
      "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt",
      "source": "BBC"
     },
     {
-     "title": "Preview: Norwich City vs Wolverhampton Wanderers - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html",
-     "source": "Sports Mole"
+     "title": "Nine-man Norwich show solidarity with Clement to shock Wolves",
+     "url": "https://sports.yahoo.com/general/articles/nine-man-norwich-show-solidarity-173053389.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
@@ -109,65 +155,14 @@
    "when": "12월 19일 23:10",
    "news": [
     {
-     "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
+     "title": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead",
+     "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
      "source": "BBC"
     },
     {
-     "title": "Haaland becomes joint-fastest to 150 Premier League goal involvements",
-     "url": "https://onefootball.com/en/news/haaland-becomes-joint-fastest-to-150-premier-league-goal-involvements-43991809",
-     "source": "OneFootball"
-    }
-   ]
-  },
-  {
-   "kw": "아우크스부르크 대 파더보른",
-   "traffic": "200+",
-   "when": "12월 19일 23:10",
-   "news": [
-    {
-     "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Augsburg vs SC Paderborn - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-sc-paderborn-prediction-team-news-lineups_611420.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "kw": "국가교육위원회",
-   "traffic": "200+",
-   "when": "12월 19일 22:30",
-   "news": [
-    {
-     "title": "국교위 '교원 정치기본권 제외'에 13개 단체 \"'입틀막' 교육은 허구\"",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295576",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "국교위, 국가교육발전계획 시안서 '한자 병기' 배제 가닥",
-     "url": "https://www.yna.co.kr/view/AKR20261217178500530",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "아옳이",
-   "traffic": "5000+",
-   "when": "12월 19일 22:20",
-   "news": [
-    {
-     "title": "아옳이, 백화점 브랜드 90% 할인 내걸었다가 ‘역풍’…“본인들도 안 입을 옷 팔지 마세요”",
-     "url": "https://sports.khan.co.kr/article/202612191351003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "아옳이, 의류 택갈이 의혹·가격 품질 논란에 입 열었다 \"나도 너무 당혹\" [스타이슈]",
-     "url": "https://www.starnewskorea.com/star/2026/12/19/2026121923212825926",
-     "source": "스타뉴스"
+     "title": "Manchester City vs Hull Confirmed Lineups",
+     "url": "https://www.whoscored.com/news/P84SPDGfnU6pSOw3GlxZCg/show/cng112-20261219-manchester-city-vs-hull-confirmed-lineup-1797688285",
+     "source": "WhoScored.com"
     }
    ]
   }
