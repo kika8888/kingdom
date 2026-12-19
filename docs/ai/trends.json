@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-19 15:23",
+ "updated": "2026-12-19 16:23",
  "items": [
+  {
+   "kw": "홍창기 응원가",
+   "traffic": "100+",
+   "when": "12월 19일 15:20",
+   "news": [
+    {
+     "title": "‘홍창기 응원가’도 KIA로 가져간다고, LG 팬들이 찬성할까...원작자 답하다 “팬들 생각이 중요하다”",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612182030771703O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'역대급 명곡' 홍창기 응원가는 어떻게 되나? 원곡자 \"팬분들 생각이 중요\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-18/202612180100106990008204",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "정년",
+   "traffic": "2000+",
+   "when": "12월 19일 14:50",
+   "news": [
+    {
+     "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607",
+     "source": "부산일보"
+    },
+    {
+     "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
+     "url": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "kbl",
+   "traffic": "100+",
+   "when": "12월 19일 14:50",
+   "news": []
+  },
+  {
+   "kw": "헌법재판소",
+   "traffic": "200+",
+   "when": "12월 19일 14:40",
+   "news": [
+    {
+     "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+     "url": "https://www.khan.co.kr/article/202612191410001",
+     "source": "경향신문"
+    },
+    {
+     "title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743252",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "양산 도시철도",
+   "traffic": "100+",
+   "when": "12월 19일 14:40",
+   "news": [
+    {
+     "title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
+     "url": "https://www.yna.co.kr/view/AKR20261218100700052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "양산선 개통 맞춰 사송 버스 5개 노선 개편…순환버스 운행 중단",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006192",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "두산 베어스",
+   "traffic": "500+",
+   "when": "12월 19일 14:30",
+   "news": [
+    {
+     "title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742703",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA2TMYRVMIYDOMRVHEYTGYRXMY/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "오은영",
    "traffic": "1000+",
@@ -24,14 +115,14 @@
    "when": "12월 19일 13:50",
    "news": [
     {
-     "title": "[사진] 이우석, 우리 잘 하고 있어",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/19/HA2DGYZXGUYTONRQGNQWGMZUMM/",
-     "source": "Chosunbiz"
+     "title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
+     "url": "https://www.yna.co.kr/view/AKR20261219048200007",
+     "source": "연합뉴스"
     },
     {
-     "title": "[AI프리뷰] 19일 KBL KCC-현대모비스전, 베즐리 합류 모비스와 롱·킹의 KCC 화력전",
-     "url": "https://www.newspim.com/news/view/20261218001077",
-     "source": "뉴스핌"
+     "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215211617aYW",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -53,121 +144,19 @@
    ]
   },
   {
-   "kw": "donald trump",
+   "kw": "부고",
    "traffic": "100+",
    "when": "12월 19일 13:50",
    "news": [
     {
-     "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-     "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-     "source": "BBC"
-    },
-    {
-     "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "kw": "칼 루이스",
-   "traffic": "500+",
-   "when": "12월 19일 13:40",
-   "news": [
-    {
-     "title": "금메달 9개 딴 칼 루이스 “올림픽 상금 안 주는 건 한심하고 시대착오적”",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "'육상 전설' 칼 루이스 \"IOC의 무상금 원칙, 시대착오적\"",
-     "url": "https://www.yna.co.kr/view/AKR20261219026700007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅",
-   "traffic": "500+",
-   "when": "12월 19일 13:40",
-   "news": [
-    {
-     "title": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
-     "url": "https://www.etnews.com/20261219000010",
+     "title": "[부음]김기원(HLB오션테크 대표이사)씨 부친상",
+     "url": "https://www.etnews.com/20261219000045",
      "source": "전자신문"
     },
     {
-     "title": "임영웅, 남친룩 입고 '사랑은 늘 도망가' 열창...'킬링보이스' 역대급 귀호강",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/GUYTEY3CGY4TOYLDGA4TQYTFMU/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "테라 노스",
-   "traffic": "500+",
-   "when": "12월 19일 13:40",
-   "news": [
-    {
-     "title": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
-     "url": "https://www.yna.co.kr/view/AKR20261219013100075",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "다큐로 돌아온 '피 몇 방울' 사기극...왜 속았을까?",
-     "url": "https://www.ytn.co.kr/_ln/0105_202612191312118611",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "이언주",
-   "traffic": "100+",
-   "when": "12월 19일 13:40",
-   "news": [
-    {
-     "title": "김민석 \"대표는 모든 일에 책임‥문제점 바로잡으란 요구 높아져\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001617_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "정성호, '曺탄핵 기각시 김민석 거취' 질문에 \"정치적 책임 당연\"",
-     "url": "https://www.yna.co.kr/view/AKR20261218057000001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "포로",
-   "traffic": "200+",
-   "when": "12월 19일 13:30",
-   "news": [
-    {
-     "title": "젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 \"터무니없다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261218033600009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "러 \"임시 휴전, 흑해에도 적용…위반시 즉각 대응\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218060538Yxm",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "경기남부",
-   "traffic": "200+",
-   "when": "12월 19일 13:30",
-   "news": [
-    {
-     "title": "서울보다 오른 경기남부, 집값 급등 후유증 없을까[손바닥부동산]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01466166645680160&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "10·15 대책 후 1년, 서울 규제 묶이자 서울 사람들이 선택한 '서울 턱밑' 아파트는?",
-     "url": "https://story.pay.naver.com/content/4184",
-     "source": "네이버페이 머니스토리"
+     "title": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "url": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
+     "source": "머니투데이"
     }
    ]
   }
