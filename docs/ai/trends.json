@@ -1,11 +1,39 @@
 {
- "updated": "2026-12-20 00:23",
+ "updated": "2026-12-20 00:50",
  "items": [
   {
-   "kw": "이영애",
-   "traffic": "1000+",
-   "when": "12월 19일 23:20",
-   "news": []
+   "kw": "엄지성",
+   "traffic": "200+",
+   "when": "12월 19일 23:30",
+   "news": [
+    {
+     "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+     "url": "https://www.yna.co.kr/view/AKR20261219061800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "완전 물오른 엄지성, 연속골 작렬! ‘공격포인트 10개’ 6골 4도움 도달",
+     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218093",
+     "source": "풋볼리스트"
+    }
+   ]
+  },
+  {
+   "kw": "남현희",
+   "traffic": "100+",
+   "when": "12월 19일 23:30",
+   "news": [
+    {
+     "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html",
+     "source": "TV조선뉴스"
+    },
+    {
+     "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590",
+     "source": "YTN"
+    }
+   ]
   },
   {
    "kw": "노리치 시티 대 울브스",
@@ -18,9 +46,26 @@
      "source": "BBC"
     },
     {
-     "title": "Djiga | 'We have to make a difference in this game' | Men's First-Team | Latest News",
-     "url": "https://www.wolves.co.uk/news/mens-first-team/20261218-djiga-we-have-to-make-a-difference-in-this-game/",
-     "source": "Wolverhampton Wanderers FC"
+     "title": "Norwich vs. Wolves Lineups, Live Streaming, How & Where to Watch EFL Championship on TV",
+     "url": "https://athlonsports.com/soccer/norwich-vs-wolves-lineups-live-streaming-how-where-watch-efl-championship",
+     "source": "Athlon Sports"
+    }
+   ]
+  },
+  {
+   "kw": "이영애",
+   "traffic": "1000+",
+   "when": "12월 19일 23:20",
+   "news": [
+    {
+     "title": "구찌, 배우 이영애 브랜드 앰버서더로 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261218164000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "구찌, ‘한류 아이콘’ 이영애 앰버서더 발탁",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04201686645679832&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -43,11 +88,11 @@
   },
   {
    "kw": "맨 시티 대 헐 시티",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 19일 23:10",
    "news": [
     {
-     "title": "Premier League: Man City host Hull plus two more matches - after Newcastle thrash Brentford",
+     "title": "Premier League: Haaland heads Man City ahead against Hull plus two more matches",
      "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
      "source": "BBC"
     },
@@ -123,40 +168,6 @@
      "title": "[용인소식] 22일까지 시정 '올해의 뉴스' 시민 투표",
      "url": "https://www.yna.co.kr/view/AKR20261217052800061",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "เบรนต์ฟอร์ด พบ นิวคาสเซิล",
-   "traffic": "100+",
-   "when": "12월 19일 22:10",
-   "news": [
-    {
-     "title": "เบรนท์ฟอร์ด vs นิวคาสเซิล – 11 ตัวจริงทางการ | All Football",
-     "url": "https://m.dongqiudi.com/th/live/4558664",
-     "source": "懂球帝"
-    },
-    {
-     "title": "นิวคาสเซิล บุกถล่ม เบรนท์ฟอร์ด ที่เหลือ 10 คน คาบ้าน 4-1 รั้งอันดับ 6",
-     "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6019953",
-     "source": "มติชนออนไลน์"
-    }
-   ]
-  },
-  {
-   "kw": "원빈",
-   "traffic": "1000+",
-   "when": "12월 19일 22:00",
-   "news": [
-    {
-     "title": "16년째 안 보이던 원빈…알고 보니 빌딩 두 채만 500억",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02132006645680160&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "'이나영♥' 원빈 '16년 공백' 미스터리 풀렸다..\"8년 사이 3배 시세 차익\" [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/HAZTMMJXGUZDMMZTMQ4TCZBUGI/",
-     "source": "Chosunbiz"
     }
    ]
   }
