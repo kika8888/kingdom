@@ -1,20 +1,54 @@
 {
- "updated": "2026-12-19 13:23",
+ "updated": "2026-12-19 13:57",
  "items": [
   {
+   "kw": "수원발 ktx",
+   "traffic": "200+",
+   "when": "12월 19일 12:50",
+   "news": [
+    {
+     "title": "'14만 인구' 영종구 대중교통체계 전면 개선한다",
+     "url": "https://www.yna.co.kr/view/AKR20261218109300065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천발 KTX 인천공항 연장 신규사업→초지역서 환승 없이 공항까지 (초지역 KTX 개통은 2027년 상반기로, 신길2 공공분양 84㎡ 0.36대 1 미달)",
+     "url": "https://contents.premium.naver.com/plaform/bg/contents/261218235906661ps",
+     "source": "네이버 프리미엄콘텐츠"
+    }
+   ]
+  },
+  {
+   "kw": "멤피스 대 휴스턴",
+   "traffic": "100+",
+   "when": "12월 19일 12:30",
+   "news": [
+    {
+     "title": "[NBA] ‘듀랜트 21점’ 휴스턴, 밀워키 122-111 제압…시즌 20승 달성",
+     "url": "https://www.newsflix.co.kr/news/articleView.html?idxno=33753",
+     "source": "뉴스플릭스"
+    },
+    {
+     "title": "휴스턴, 멤피스에 131-104 승리…센군 25점 7도움 활약",
+     "url": "https://news.jkn.co.kr/post/1178287",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
    "kw": "화재",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 19일 12:10",
    "news": [
     {
-     "title": "[속보]대전 숙박시설 화재로 1명 심정지·5명 중상",
-     "url": "https://www.khan.co.kr/article/202612191047001",
-     "source": "경향신문"
+     "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261219027752063",
+     "source": "연합뉴스"
     },
     {
-     "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
-     "url": "https://stock.mk.co.kr/news/view/1220543",
-     "source": "매일경제 마켓"
+     "title": "한 총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001754_36911.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
@@ -53,6 +87,23 @@
    ]
   },
   {
+   "kw": "1기 신도시",
+   "traffic": "100+",
+   "when": "12월 19일 12:00",
+   "news": [
+    {
+     "title": "[1기 신도시, 다시 뛴다 | 중동] 부천시, 1기 新 첫 마스터플랜 수립해 가이드라인 제시",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=70894",
+     "source": "한국주택경제신문"
+    },
+    {
+     "title": "중동신도시 은하마을, 19일 전체회의 열고 시공자 입찰 준비",
+     "url": "https://news.jkn.co.kr/post/1177748",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
    "kw": "딸기",
    "traffic": "2000+",
    "when": "12월 19일 11:50",
@@ -71,7 +122,7 @@
   },
   {
    "kw": "경산시",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 19일 11:30",
    "news": [
     {
@@ -88,7 +139,7 @@
   },
   {
    "kw": "공무원",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 19일 11:20",
    "news": [
     {
@@ -97,9 +148,9 @@
      "source": "한국경제"
     },
     {
-     "title": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450456",
-     "source": "연합인포맥스"
+     "title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
+     "url": "https://zdnet.co.kr/view/?no=20261218145022",
+     "source": "지디넷코리아"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "[패트롤]경주시-경산시-청도군-영남이공대-대구남구-대구보건대",
      "url": "https://m.ekn.kr/view.php?key=20261218022245413",
      "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "south korea",
-   "traffic": "100+",
-   "when": "12월 19일 11:20",
-   "news": [
-    {
-     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Trump Avoids Direct Answer on S. Korea Nuclear Submarines, Says 'We Are Doing a Lot of Things'",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900631",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "강민호",
-   "traffic": "1000+",
-   "when": "12월 19일 11:10",
-   "news": [
-    {
-     "title": "강민호 마침내 은퇴 고민 털어놨다…\"계약 연장해야 할지 고민, 삼성의 미래도 생각해야 한다\"",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025841",
-     "source": "SPOTV NEWS"
-    },
-    {
-     "title": "최형우, 15년 만에 밝힌 이대호와의 신경전…“홈런 치면 째려보고 견제했다”",
-     "url": "https://www.sportsseoul.com/news/read/1657576",
-     "source": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "kw": "cj제일제당",
-   "traffic": "100+",
-   "when": "12월 19일 11:10",
-   "news": [
-    {
-     "title": "캐리어 펴고 양손 가득…'완판' 컬리푸드페스타, 신제품 검증 무대 등극",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450363",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "햇반 생일파티에 파스타 시식까지…CJ제일제당·대상, 컬리푸드페스타 참가",
-     "url": "https://www.etnews.com/20261218000109",
-     "source": "전자신문"
     }
    ]
   }
