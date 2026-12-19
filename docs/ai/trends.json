@@ -1,151 +1,162 @@
 {
- "updated": "2026-12-19 10:23",
+ "updated": "2026-12-19 11:23",
  "items": [
   {
-   "kw": "조갑제",
+   "kw": "정하원",
    "traffic": "500+",
+   "when": "12월 19일 10:20",
+   "news": [
+    {
+     "title": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915702",
+     "source": "뉴시스"
+    },
+    {
+     "title": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+     "url": "https://www.chosun.com/sports/football/2026/12/18/MU4TANZYGMZTSY3FHBRTOYLGGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "주한 미군",
+   "traffic": "5000+",
+   "when": "12월 19일 10:20",
+   "news": [
+    {
+     "title": "이 대통령, 트럼프 면전서 \"국방비 증액 중‥우리 스스로 방어\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001741_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "미 언론 “1기 때보다 노골적인 주한미군 철수 위협···북·미 회담 협상 카드 될 수도”",
+     "url": "https://www.khan.co.kr/article/202612191100011",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "도널드 j. 트럼프",
+   "traffic": "200+",
+   "when": "12월 19일 10:00",
+   "news": [
+    {
+     "title": "백악관에 '마가 여전사' 영입…트럼프 충성파 보강",
+     "url": "https://www.yna.co.kr/view/AKR20261218039300009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"트럼프 위해 깨진유리도 걸을 사람\"…백악관, 충성파 참모 보강",
+     "url": "https://www.news1.kr/world/usa-canada/6391420",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "영일만",
+   "traffic": "100+",
+   "when": "12월 19일 10:00",
+   "news": [
+    {
+     "title": "시민은 없었다… 18년 기다린 ‘영일만대교’, 지자체·정치권 합의로 ‘반쪽’ 결론",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318042",
+     "source": "스트레이트뉴스"
+    },
+    {
+     "title": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+     "url": "https://www.kbmaeil.com/article/20261217500003",
+     "source": "경북매일"
+    }
+   ]
+  },
+  {
+   "kw": "굿파트너",
+   "traffic": "2000+",
+   "when": "12월 19일 09:50",
+   "news": [
+    {
+     "title": "볼보자동차코리아, ‘굿파트너2’에 XC90·EX30 크로스컨트리 지원",
+     "url": "https://www.donga.com/news/article/all/20261218/135228578/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라, 친부는 누구?",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900422",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "울산광역시",
+   "traffic": "1000+",
+   "when": "12월 19일 09:40",
+   "news": []
+  },
+  {
+   "kw": "김영란",
+   "traffic": "200+",
+   "when": "12월 19일 09:40",
+   "news": [
+    {
+     "title": "“재수 없다” 김영란, 男배우 실명 거론… “좋아하는 여자들 있던데” 질색 발언",
+     "url": "https://www.twig24.com/news/entertainments/2026/12/17/20261217500184",
+     "source": "TWIG"
+    },
+    {
+     "title": "김영란, 男배우 실명 저격 \"매력無, 재수없어..너무 싫다\" 험담 '갑론을박'[핫피플]",
+     "url": "https://www.koreadaily.com/article/20261216014320332",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "오타니 쇼헤이",
+   "traffic": "100+",
+   "when": "12월 19일 09:30",
+   "news": [
+    {
+     "title": "“오타니가 日에서 뛴다? 보험도 안 들고 다친다면…” 다저스 슈퍼스타, 락아웃에 오히려 푹 쉬고 재정비",
+     "url": "https://www.mydaily.co.kr/page/view/2026121910184552488",
+     "source": "마이데일리"
+    },
+    {
+     "title": "“슈퍼스타에게 말 거는 사람 없었다”…116타석 침묵한 오타니에게 다가간 베츠",
+     "url": "https://www.sportsseoul.com/news/read/1657563",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
+   "kw": "강성형",
+   "traffic": "100+",
+   "when": "12월 19일 09:30",
+   "news": [
+    {
+     "title": "IBK기업은행 잘 나가는데…1라운드 MVP 최정민에겐 무슨 일이? [발리볼 비키니]",
+     "url": "https://www.donga.com/news/Sports/article/all/20261219/135229296/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘빅토리아 16점·오드리 박 6득점’ IBK기업은행, 현대건설 3-0 완파…3연승·2위 도약",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852978",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "조갑제",
+   "traffic": "2000+",
    "when": "12월 19일 09:20",
    "news": [
     {
-     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
-     "source": "KBS 뉴스"
+     "title": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
+     "url": "https://www.khan.co.kr/article/202612182117001",
+     "source": "경향신문"
     },
     {
-     "title": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
-     "url": "https://www.munhwa.com/article/11639868",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "설인아",
-   "traffic": "100+",
-   "when": "12월 19일 09:10",
-   "news": [
-    {
-     "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
-     "url": "https://www.viva100.com/article/20261218500315",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "'무쇠소녀단3' 설인아→연우, 독한 훈련에 첫 쇼트트랙 계주 완주…시청률 자체 최저 2.3% [종합]",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121808417243411",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "전북특별자치도교육청",
-   "traffic": "200+",
-   "when": "12월 19일 09:00",
-   "news": [
-    {
-     "title": "[인사] 대구시교육청",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168",
-     "source": "서울신문"
-    },
-    {
-     "title": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
-     "url": "https://www.yna.co.kr/view/AKR20261217134000062",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박기량",
-   "traffic": "200+",
-   "when": "12월 19일 08:50",
-   "news": [
-    {
-     "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
-     "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "함양울산고속도로",
-   "traffic": "200+",
-   "when": "12월 19일 08:20",
-   "news": [
-    {
-     "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
-     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915",
-     "source": "대한경제"
-    },
-    {
-     "title": "KCC건설, 함양울산道 지선 2공구 수주 유력… 코오롱글로벌 제쳐",
-     "url": "https://news.mtn.co.kr/article/2026121813290246009",
-     "source": "MTN 머니투데이방송"
-    }
-   ]
-  },
-  {
-   "kw": "대구광역시",
-   "traffic": "200+",
-   "when": "12월 19일 08:20",
-   "news": []
-  },
-  {
-   "kw": "버스",
-   "traffic": "500+",
-   "when": "12월 19일 08:20",
-   "news": [
-    {
-     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
-     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
-     "source": "뉴데일리 대구경북"
-    },
-    {
-     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "kt",
-   "traffic": "100+",
-   "when": "12월 19일 08:00",
-   "news": []
-  },
-  {
-   "kw": "2025 kbs 연예대상",
-   "traffic": "1000+",
-   "when": "12월 19일 07:50",
-   "news": [
-    {
-     "title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12237447",
-     "source": "매일경제"
-    },
-    {
-     "title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "이현중",
-   "traffic": "500+",
-   "when": "12월 19일 07:50",
-   "news": [
-    {
-     "title": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853119",
-     "source": "제민일보"
-    },
-    {
-     "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"... 오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908353738443",
-     "source": "머니투데이"
+     "title": "\"운명을 만나는 자리를 광장이라 합시다\"… 어른들 울린 고대생들의 9시간",
+     "url": "https://www.chosun.com/national/court_law/2026/12/19/VQZJIBZR3JEKFAZI4Z5IEQXLJI/",
+     "source": "조선일보"
     }
    ]
   }
