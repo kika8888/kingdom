@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-19 20:23",
+ "updated": "2026-12-19 21:24",
  "items": [
+  {
+   "kw": "대한민국 행정안전부 장관",
+   "traffic": "500+",
+   "when": "12월 19일 20:00",
+   "news": [
+    {
+     "title": "겨울철 재난안전 현장 점검",
+     "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74814",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "한준호 장관, 도로 살얼음 방지 대책 점검",
+     "url": "https://www.yna.co.kr/view/PYH20261216166700062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "모스탄",
+   "traffic": "100+",
+   "when": "12월 19일 20:00",
+   "news": [
+    {
+     "title": "‘이재명 명예훼손’ 출국정지 모스 탄 질문에…트럼프 “무슨 말?”",
+     "url": "https://www.hani.co.kr/arti/international/america/1292722.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "한미 회담서 언급된 모스 탄 前대사 문제… 루비오 \"적절한 시점에 논의\"",
+     "url": "https://www.chosun.com/international/us/2026/12/19/VEXWRSJ5IVEE7CTQAHCCZIJVUM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "권오을",
+   "traffic": "1000+",
+   "when": "12월 19일 19:50",
+   "news": [
+    {
+     "title": "'히어로즈패밀리' 성과공유회 인사말 하는 권오을 장관",
+     "url": "https://www.news1.kr/photos/8271967",
+     "source": "뉴스1"
+    },
+    {
+     "title": "“순직 영웅 유가족과 함께하는 따뜻한 연말”…보훈부, 19일 ‘히어로즈 패밀리 성과공유회’",
+     "url": "https://www.munhwa.com/article/11639597",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "로이킴",
+   "traffic": "100+",
+   "when": "12월 19일 19:40",
+   "news": [
+    {
+     "title": "‘놀면 뭐하니’ 로이킴, 95 서울가요제 대상 영예…김민석 금상·미나미 인기상",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853310",
+     "source": "제민일보"
+    },
+    {
+     "title": "로이킴, 강산에 비주얼까지 완벽 재현…깊은 울림 선사",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6392510",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "김민석",
+   "traffic": "200+",
+   "when": "12월 19일 19:30",
+   "news": [
+    {
+     "title": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001794_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "박지원 “고대생들 감동적 토론…당에서는 정신 나간 소리”",
+     "url": "https://www.kmib.co.kr/article/20261218500262",
+     "source": "국민일보"
+    }
+   ]
+  },
   {
    "kw": "이선민",
    "traffic": "200+",
@@ -70,23 +155,6 @@
    ]
   },
   {
-   "kw": "민혜연",
-   "traffic": "100+",
-   "when": "12월 19일 17:10",
-   "news": [
-    {
-     "title": "주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MYZTENBRGIZWEMJXGA4TSZBWMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "주진모♥민혜연, 결혼 7년 만 자연 임신…삿포로 여행 중 찾아온 2세",
-     "url": "https://isplus.com/article/view/isp202612180093",
-     "source": "일간스포츠"
-    }
-   ]
-  },
-  {
    "kw": "sri lanka national cricket team vs india national cricket team match scorecard",
    "traffic": "500+",
    "when": "12월 19일 17:10",
@@ -100,74 +168,6 @@
      "title": "Rohit’s blistering 179 is a testament to years of mastery: Manoj Tiwary",
      "url": "https://www.cricbuzz.com/cricket-videos/224413/rohit%E2%80%99s-blistering-179-is-a-testament-to-years-of-mastery-manoj-tiwary",
      "source": "Cricbuzz"
-    }
-   ]
-  },
-  {
-   "kw": "sri lanka vs india",
-   "traffic": "2000+",
-   "when": "12월 19일 17:00",
-   "news": [
-    {
-     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd ODI",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/ball-by-ball-commentary",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
-     "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "kw": "리센느",
-   "traffic": "1000+",
-   "when": "12월 19일 16:50",
-   "news": [
-    {
-     "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261219/135230284/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "리센느 원이, 건강 이상으로 팬사인회 불참",
-     "url": "https://www.newsis.com/view/NISX20261219_0003915973",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "수원 kt 대 창원 lg",
-   "traffic": "1000+",
-   "when": "12월 19일 16:30",
-   "news": [
-    {
-     "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853217",
-     "source": "제민일보"
-    },
-    {
-     "title": "17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612191818772133O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "메르스",
-   "traffic": "100+",
-   "when": "12월 19일 16:10",
-   "news": [
-    {
-     "title": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160",
-     "source": "마켓인"
     }
    ]
   }
