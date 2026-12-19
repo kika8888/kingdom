@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-19 19:40",
+ "updated": "2026-12-19 20:23",
  "items": [
+  {
+   "kw": "이선민",
+   "traffic": "200+",
+   "when": "12월 19일 19:10",
+   "news": [
+    {
+     "title": "이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을”",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=791064",
+     "source": "싱글리스트"
+    },
+    {
+     "title": "거짓말 못하는 이선민 모친, 김희선 울린 아들 두고 “김민석 도훈 유노윤호 무대 감동”(놀뭐)",
+     "url": "https://www.newsen.com/news_view.php?uid=202612191937316110&code=100100",
+     "source": "뉴스엔"
+    }
+   ]
+  },
+  {
+   "kw": "장재인",
+   "traffic": "100+",
+   "when": "12월 19일 18:50",
+   "news": [
+    {
+     "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "장재인, '사랑이 온다' OST 가창..오늘(19일) '눈빛' 발매",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GNQWIYLGG4YWKYLDGE4TQM3DMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "김정현 아나운서",
+   "traffic": "100+",
+   "when": "12월 19일 18:40",
+   "news": [
+    {
+     "title": "\"당연한 얘기를 MBC는 못하나\"…소신 발언한 김정현 MBC 아나운서",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/19/SBUVPGK635EVTI4JOI5JH6KPF4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "고려대 학생들 질문 전한 SBS…김정현 MBC 아나운서 \"우린 왜 못하나\" 작심 발언",
+     "url": "https://news.nate.com/view/20261219n02423",
+     "source": "네이트"
+    }
+   ]
+  },
   {
    "kw": "구성환",
    "traffic": "100+",
@@ -58,20 +109,20 @@
    "when": "12월 19일 17:00",
    "news": [
     {
-     "title": "Cricbuzz Live: India opt to bowl in series decider | IND v SL, 3rd ODI",
-     "url": "https://www.cricbuzz.com/cricket-videos/225036/cricbuzz-live-india-opt-to-bowl-in-series-decider-ind-v-sl-3rd-odi",
-     "source": "Cricbuzz"
+     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd ODI",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/ball-by-ball-commentary",
+     "source": "Cricinfo"
     },
     {
-     "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-     "source": "Cricinfo"
+     "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
+     "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
    "kw": "리센느",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 19일 16:50",
    "news": [
     {
@@ -92,14 +143,14 @@
    "when": "12월 19일 16:30",
    "news": [
     {
-     "title": "17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612191818772133O",
-     "source": "머니투데이"
-    },
-    {
      "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
      "url": "https://www.jemin.com/news/articleView.html?idxno=853217",
      "source": "제민일보"
+    },
+    {
+     "title": "17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612191818772133O",
+     "source": "머니투데이"
     }
    ]
   },
@@ -114,60 +165,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "중국서 11년 만에 메르스 확진자 3명 발생…여성 1명 사망",
-     "url": "https://www.mt.co.kr/world/2026/12/19/2026121917353118569",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "대구 도시철도 1호선",
-   "traffic": "200+",
-   "when": "12월 19일 16:10",
-   "news": [
-    {
-     "title": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?",
-     "url": "https://andongmbc.co.kr/main/news/news_view.php?num=86300",
-     "source": "안동MBC"
-    },
-    {
-     "title": "영천 연장 노선, 예타안에 가깝게 조정…사업비 분담도 진전",
-     "url": "https://www.tbc.co.kr/news/view?pno=20261218175011AE00392&id=214745",
-     "source": "Tbc.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "태양광 발전",
-   "traffic": "100+",
-   "when": "12월 19일 16:00",
-   "news": [
-    {
-     "title": "\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218110255qvq",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "충남도, 도유지에 태양광 발전단지…20년간 360억원 수입 기대",
-     "url": "https://www.yna.co.kr/view/AKR20261218076100063",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "치지직",
-   "traffic": "10000+",
-   "when": "12월 19일 15:50",
-   "news": [
-    {
-     "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
-     "url": "https://www.etnews.com/20261217000197",
-     "source": "전자신문"
-    },
-    {
-     "title": "4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 받고 홀대 받나, 타 구단 제안 받으면 떠날 시나리오",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/17/GFSTEMBYMU2WGZTFMU2TKMLEMQ/",
-     "source": "조선일보"
+     "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160",
+     "source": "마켓인"
     }
    ]
   }
