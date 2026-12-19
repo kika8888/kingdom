@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-19 16:23",
+ "updated": "2026-12-19 17:23",
  "items": [
+  {
+   "kw": "태양광 발전",
+   "traffic": "100+",
+   "when": "12월 19일 16:00",
+   "news": [
+    {
+     "title": "농사 지으며 태양광 발전으로 추가 소득…최대 23년 간 가능",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "해남 간척지 대규모 영농형태양광 집적화 단지 지분 갈등",
+     "url": "https://www.yna.co.kr/view/AKR20261218112200054",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "치지직",
+   "traffic": "5000+",
+   "when": "12월 19일 15:50",
+   "news": [
+    {
+     "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
+     "url": "https://www.etnews.com/20261217000197",
+     "source": "전자신문"
+    },
+    {
+     "title": "[현장] \"3천명 모험가와 즐기는 겨울 축제\"…스마일게이트, '로스트아크 2026 윈터 쇼케이스' 개최",
+     "url": "https://www.youthdaily.co.kr/mobile/article.html?no=231285",
+     "source": "청년일보"
+    }
+   ]
+  },
+  {
+   "kw": "방어진",
+   "traffic": "500+",
+   "when": "12월 19일 15:40",
+   "news": [
+    {
+     "title": "울산 방어진 앞바다서 북한 추정 목선 발견",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742872",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "울산 앞바다서 북한 선박 추정 목선 발견…대공용의점 낮아",
+     "url": "https://www.news1.kr/local/ulsan/6391191",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "서든어택",
+   "traffic": "200+",
+   "when": "12월 19일 15:40",
+   "news": [
+    {
+     "title": "상금 4000만 원 걸린 마지막 승부…‘서든어택’ 최강팀 가린다[오늘의 게임 업데이트]",
+     "url": "https://www.sedaily.com/article/20128635",
+     "source": "서울경제"
+    },
+    {
+     "title": "넥슨, '서든어택' 챔피언십 시즌2 결승·쇼케이스 19일 개최",
+     "url": "https://zdnet.co.kr/view/?no=20261218171641",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "테니스 선수",
+   "traffic": "100+",
+   "when": "12월 19일 15:30",
+   "news": [
+    {
+     "title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "테니스 승부 조작으로 중징계",
+     "url": "https://ko.laodong.vn/tennis/an-phat-nang-vi-dan-xep-ti-so-trong-quan-vot-1819469.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
   {
    "kw": "홍창기 응원가",
    "traffic": "100+",
@@ -20,30 +105,24 @@
   },
   {
    "kw": "정년",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 19일 14:50",
    "news": [
-    {
-     "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607",
-     "source": "부산일보"
-    },
     {
      "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
      "url": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570",
      "source": "머니투데이"
+    },
+    {
+     "title": "김영훈 노동 장관 “정년연장 안 하면 결국 미래세대 부담”",
+     "url": "https://www.segye.com/newsView/20261217506053",
+     "source": "세계일보"
     }
    ]
   },
   {
-   "kw": "kbl",
-   "traffic": "100+",
-   "when": "12월 19일 14:50",
-   "news": []
-  },
-  {
    "kw": "헌법재판소",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 19일 14:40",
    "news": [
     {
@@ -52,9 +131,9 @@
      "source": "경향신문"
     },
     {
-     "title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743252",
-     "source": "KBS 뉴스"
+     "title": "'탄핵소추' 질문에 말 아낀 김상환...답변서 제출 임박",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612191658139101",
+     "source": "YTN"
     }
    ]
   },
@@ -77,7 +156,7 @@
   },
   {
    "kw": "두산 베어스",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 19일 14:30",
    "news": [
     {
@@ -89,74 +168,6 @@
      "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
      "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA2TMYRVMIYDOMRVHEYTGYRXMY/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "오은영",
-   "traffic": "1000+",
-   "when": "12월 19일 14:10",
-   "news": [
-    {
-     "title": "오은영, 19㎏ 감량 성공…운동 싫어하는 그가 바꾼 식습관은?[셀럽웰빙]",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578",
-     "source": "머니투데이"
-    },
-    {
-     "title": "오은영 맞아? 19kg 빼고 확 달라졌다…\"부한 옷 입었는데도 확 날씬\"",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100109430008404",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "부산 kcc 대 울산 현대모비스",
-   "traffic": "1000+",
-   "when": "12월 19일 13:50",
-   "news": [
-    {
-     "title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
-     "url": "https://www.yna.co.kr/view/AKR20261219048200007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215211617aYW",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "다크 웹",
-   "traffic": "100+",
-   "when": "12월 19일 13:50",
-   "news": [
-    {
-     "title": "‘통신3사 정보 유출’ KBS 보도에…과기부 “주의 당부”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742756",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
-     "source": "데일리시큐"
-    }
-   ]
-  },
-  {
-   "kw": "부고",
-   "traffic": "100+",
-   "when": "12월 19일 13:50",
-   "news": [
-    {
-     "title": "[부음]김기원(HLB오션테크 대표이사)씨 부친상",
-     "url": "https://www.etnews.com/20261219000045",
-     "source": "전자신문"
-    },
-    {
-     "title": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
-     "url": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
-     "source": "머니투데이"
     }
    ]
   }
