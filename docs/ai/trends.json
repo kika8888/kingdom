@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-20 01:23",
+ "updated": "2026-12-20 02:23",
  "items": [
+  {
+   "kw": "레버쿠젠 대 아인트라흐트",
+   "traffic": "200+",
+   "when": "12월 20일 00:10",
+   "news": [
+    {
+     "title": "European football: Afonso Moreira sends Bayer Leverkusen top – for now",
+     "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Bayer Leverkusen moves atop the Bundesliga",
+     "url": "https://www.wral.com/news/ap/ceaf1-bayer-leverkusen-moves-atop-the-bundesliga/",
+     "source": "WRAL"
+    }
+   ]
+  },
+  {
+   "kw": "남현희",
+   "traffic": "200+",
+   "when": "12월 19일 23:30",
+   "news": [
+    {
+     "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html",
+     "source": "TV조선뉴스"
+    },
+    {
+     "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590",
+     "source": "YTN"
+    }
+   ]
+  },
   {
    "kw": "엄지성",
    "traffic": "200+",
@@ -19,23 +53,6 @@
    ]
   },
   {
-   "kw": "남현희",
-   "traffic": "100+",
-   "when": "12월 19일 23:30",
-   "news": [
-    {
-     "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html",
-     "source": "TV조선뉴스"
-    },
-    {
-     "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
    "kw": "노리치 시티 대 울브스",
    "traffic": "1000+",
    "when": "12월 19일 23:20",
@@ -46,9 +63,9 @@
      "source": "BBC"
     },
     {
-     "title": "Norwich vs. Wolves Lineups, Live Streaming, How & Where to Watch EFL Championship on TV",
-     "url": "https://athlonsports.com/soccer/norwich-vs-wolves-lineups-live-streaming-how-where-watch-efl-championship",
-     "source": "Athlon Sports"
+     "title": "Preview: Norwich City vs Wolverhampton Wanderers - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html",
+     "source": "Sports Mole"
     }
    ]
   },
@@ -58,14 +75,14 @@
    "when": "12월 19일 23:20",
    "news": [
     {
-     "title": "구찌, 배우 이영애 브랜드 앰버서더로 선정",
-     "url": "https://www.yna.co.kr/view/AKR20261218164000030",
-     "source": "연합뉴스"
+     "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "구찌, ‘한류 아이콘’ 이영애 앰버서더 발탁",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04201686645679832&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -92,14 +109,14 @@
    "when": "12월 19일 23:10",
    "news": [
     {
-     "title": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead",
-     "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+     "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
      "source": "BBC"
     },
     {
-     "title": "Manchester City vs Hull Confirmed Lineups",
-     "url": "https://www.whoscored.com/news/P84SPDGfnU6pSOw3GlxZCg/show/cng112-20261219-manchester-city-vs-hull-confirmed-lineup-1797688285",
-     "source": "WhoScored.com"
+     "title": "Haaland becomes joint-fastest to 150 Premier League goal involvements",
+     "url": "https://onefootball.com/en/news/haaland-becomes-joint-fastest-to-150-premier-league-goal-involvements-43991809",
+     "source": "OneFootball"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "아옳이, 의류 택갈이 의혹·가격 품질 논란에 입 열었다 \"나도 너무 당혹\" [스타이슈]",
      "url": "https://www.starnewskorea.com/star/2026/12/19/2026121923212825926",
      "source": "스타뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "의왕시장",
-   "traffic": "100+",
-   "when": "12월 19일 22:20",
-   "news": [
-    {
-     "title": "[예산소식]온 국민 대상 올해 빛낸 10대 예산뉴스 선정 등",
-     "url": "https://www.newsis.com/view/NISX20261218_0003915606",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[용인소식] 22일까지 시정 '올해의 뉴스' 시민 투표",
-     "url": "https://www.yna.co.kr/view/AKR20261217052800061",
-     "source": "연합뉴스"
     }
    ]
   }
