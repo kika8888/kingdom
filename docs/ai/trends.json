@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-20 10:49",
+ "updated": "2026-12-20 11:23",
  "items": [
   {
-   "kw": "김예건",
+   "kw": "중간고사",
    "traffic": "1000+",
+   "when": "12월 20일 10:10",
+   "news": [
+    {
+     "title": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
+     "url": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
+     "url": "https://www.mk.co.kr/news/society/12238495",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "산타랠리",
+   "traffic": "200+",
+   "when": "12월 20일 10:10",
+   "news": [
+    {
+     "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261220005900009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
+     "url": "https://www.ekn.kr/web/view.php?key=20261219027145669",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "스포츠조선",
+   "traffic": "200+",
+   "when": "12월 20일 10:00",
+   "news": [
+    {
+     "title": "'결혼' 맹승지♥︎피부과 의사, 남매처럼 닮았네 \"많이 들어\"..하관운명설",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "의사♥40세 개그우먼, 결혼한다..'하관운명설' 반응 폭발 \"닮았나요?\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109810008429",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "kw": "김예건",
+   "traffic": "2000+",
    "when": "12월 20일 09:30",
    "news": [
     {
@@ -15,6 +66,23 @@
      "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
      "url": "https://www.xportsnews.com/article/2230425",
      "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "박지성",
+   "traffic": "100+",
+   "when": "12월 20일 09:20",
+   "news": [
+    {
+     "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853135",
+     "source": "제민일보"
     }
    ]
   },
@@ -41,14 +109,14 @@
    "when": "12월 20일 09:00",
    "news": [
     {
-     "title": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
-     "url": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
-     "source": "스포츠조선"
-    },
-    {
      "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
      "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
      "source": "조선일보"
+    },
+    {
+     "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
+     "source": "머니투데이"
     }
    ]
   },
@@ -58,9 +126,9 @@
    "when": "12월 20일 08:50",
    "news": [
     {
-     "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
-     "url": "https://www.yna.co.kr/view/AKR20261220019300007",
-     "source": "연합뉴스"
+     "title": "55억원에 응원가까지…FA 시장 외면했던 키움, 김호령 간절히 원했",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01384166645680488&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
      "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
@@ -71,7 +139,7 @@
   },
   {
    "kw": "lg에너지솔루션",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 20일 08:50",
    "news": [
     {
@@ -97,77 +165,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853398",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "경마",
-   "traffic": "500+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "한국마사회, 경마공원 이전 논의 가속…경기도와 협력 방안 모색",
-     "url": "https://www.newspim.com/news/view/20261219000095",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "제주도 마사회 유치 총력, 레저세 감면·복지 지원 제안",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852844",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "도경완",
-   "traffic": "200+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "도경완, 318만 원 시계 구매 후 쏟아진 반응에… \"형편 맞게 구매\"",
-     "url": "https://www.hankookilbo.com/news/article/A2026121915410004683",
-     "source": "한국일보"
-    },
-    {
-     "title": "'가난 코스프레 뭇매' 도경완, 얼굴 바뀌었다 \"징그러워 가까이 못 가\"...\"형편에 맞게\" 해명",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GMZGGNLBHAYGKNZVMFSTOMBXME/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "nfl",
-   "traffic": "200+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "Seahawks Recall Smith-Njigba and Love's Breakout Against Eagles",
-     "url": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
-     "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "편의점",
-   "traffic": "200+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
-     "url": "https://www.mk.co.kr/news/business/12237906",
-     "source": "매일경제"
-    },
-    {
-     "title": "CU 올해 외국인 매출 50% 늘어 역대 최대…비수도권 63% 증가",
-     "url": "https://www.yna.co.kr/view/AKR20261217035200030",
-     "source": "연합뉴스"
+     "title": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
+     "source": "기호일보"
     }
    ]
   }
