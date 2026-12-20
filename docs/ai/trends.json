@@ -1,20 +1,128 @@
 {
- "updated": "2026-12-20 12:23",
+ "updated": "2026-12-20 13:23",
  "items": [
+  {
+   "kw": "탄핵",
+   "traffic": "2000+",
+   "when": "12월 20일 12:20",
+   "news": [
+    {
+     "title": "[속보]‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+     "url": "https://www.munhwa.com/article/11639961",
+     "source": "문화일보"
+    },
+    {
+     "title": "與 김의겸 \"조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아\"",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/WRMTUTXHLJHNZONMPMTR46VONY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "버츄얼 유 튜버",
+   "traffic": "200+",
+   "when": "12월 20일 12:10",
+   "news": [
+    {
+     "title": "I Talked to an AI Streamer Before Her History-Making Concert. It Got Deep, Then Weird",
+     "url": "https://www.pcmag.com/articles/i-talked-to-ai-vtuber-neuro-vedal-before-history-making-live-concert",
+     "source": "PCMag"
+    },
+    {
+     "title": "AI VTuber Neuro-Sama Had Some Questions For GameSpot",
+     "url": "https://www.gamespot.com/videos/ai-vtuber-neuro-sama-had-some-questions-for-gamespot/",
+     "source": "GameSpot"
+    }
+   ]
+  },
+  {
+   "kw": "부산 눈",
+   "traffic": "200+",
+   "when": "12월 20일 12:10",
+   "news": [
+    {
+     "title": "부산 모레까지 눈·비…강풍·높은 파도 ‘주의’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743347",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "부산·울산·경남 대체로 흐림…낮 최고 7∼10도",
+     "url": "https://www.yna.co.kr/view/AKR20261219008500051",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "병역",
+   "traffic": "200+",
+   "when": "12월 20일 11:40",
+   "news": [
+    {
+     "title": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
+     "url": "https://www.yna.co.kr/view/AKR20261218177100504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
+     "url": "https://www.newsis.com/view/NISX20261219_0003916013",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "매일경제",
+   "traffic": "500+",
+   "when": "12월 20일 11:30",
+   "news": []
+  },
+  {
+   "kw": "백종원",
+   "traffic": "100+",
+   "when": "12월 20일 11:10",
+   "news": [
+    {
+     "title": "백종원, 미국서 전한 근황…피자 푸드트럭 운영",
+     "url": "https://www.newsis.com/view/NISX20261219_0003916111",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
+     "url": "https://www.mk.co.kr/news/society/12238386",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "청담르엘",
+   "traffic": "100+",
+   "when": "12월 20일 11:00",
+   "news": [
+    {
+     "title": "배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나",
+     "url": "https://www.hani.co.kr/arti/society/labor/1292709.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "‘배달 오토바이 금지’ 아파트 갈등…국토부·플랫폼업계 해법 찾는다",
+     "url": "https://www.mk.co.kr/news/realestate/12238525",
+     "source": "매일경제"
+    }
+   ]
+  },
   {
    "kw": "한국은행",
    "traffic": "100+",
    "when": "12월 20일 10:40",
    "news": [
     {
+     "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001861_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
      "title": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
      "url": "https://www.khan.co.kr/article/202612200800021",
      "source": "경향신문"
-    },
-    {
-     "title": "이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743478",
-     "source": "KBS 뉴스"
     }
    ]
   },
@@ -49,125 +157,6 @@
      "title": "Automatic draft registration is set to begin Friday. The rollout remains unclear.",
      "url": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
      "source": "Military Times"
-    }
-   ]
-  },
-  {
-   "kw": "중간고사",
-   "traffic": "2000+",
-   "when": "12월 20일 10:10",
-   "news": [
-    {
-     "title": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-     "url": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
-     "url": "https://www.mk.co.kr/news/society/12238495",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "산타랠리",
-   "traffic": "200+",
-   "when": "12월 20일 10:10",
-   "news": [
-    {
-     "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-     "url": "https://www.yna.co.kr/view/AKR20261220005900009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "스포츠조선",
-   "traffic": "500+",
-   "when": "12월 20일 10:00",
-   "news": [
-    {
-     "title": "'결혼' 맹승지♥︎피부과 의사, 남매처럼 닮았네 \"많이 들어\"..하관운명설",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "의사♥40세 개그우먼, 결혼한다..'하관운명설' 반응 폭발 \"닮았나요?\"",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109810008429",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "김윤식",
-   "traffic": "100+",
-   "when": "12월 20일 09:50",
-   "news": [
-    {
-     "title": "배우 김윤식 팬미팅서 난투극 벌어져…객석 ‘아수라장’",
-     "url": "https://sports.khan.co.kr/article/202612200730003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916310",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "김예건",
-   "traffic": "2000+",
-   "when": "12월 20일 09:30",
-   "news": [
-    {
-     "title": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
-     "url": "https://www.etoday.co.kr/news/view/2662603",
-     "source": "이투데이"
-    },
-    {
-     "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
-     "url": "https://www.xportsnews.com/article/2230425",
-     "source": "엑스포츠뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "핑계고",
-   "traffic": "100+",
-   "when": "12월 20일 09:30",
-   "news": [
-    {
-     "title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853497",
-     "source": "제민일보"
-    },
-    {
-     "title": "송혜교, '핑계고' 신인상 수상 \"이 영광을 공유에게…데뷔 30주년에 신인상 받았다\"",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/20/GY3WCNRYMI3GCNBXME4WMMZQMI/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "박지성",
-   "traffic": "100+",
-   "when": "12월 20일 09:20",
-   "news": [
-    {
-     "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853135",
-     "source": "제민일보"
     }
    ]
   }
