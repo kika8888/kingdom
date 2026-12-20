@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-20 11:23",
+ "updated": "2026-12-20 12:23",
  "items": [
   {
+   "kw": "한국은행",
+   "traffic": "100+",
+   "when": "12월 20일 10:40",
+   "news": [
+    {
+     "title": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
+     "url": "https://www.khan.co.kr/article/202612200800021",
+     "source": "경향신문"
+    },
+    {
+     "title": "이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743478",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "에너지",
+   "traffic": "200+",
+   "when": "12월 20일 10:30",
+   "news": [
+    {
+     "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
+     "url": "https://www.yna.co.kr/view/AKR20261217000500002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
+     "url": "https://stock.mk.co.kr/news/view/1220641",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "conscription in the united states",
+   "traffic": "100+",
+   "when": "12월 20일 10:20",
+   "news": [
+    {
+     "title": "What to know about the automatic draft",
+     "url": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
+     "source": "The Hill"
+    },
+    {
+     "title": "Automatic draft registration is set to begin Friday. The rollout remains unclear.",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
+     "source": "Military Times"
+    }
+   ]
+  },
+  {
    "kw": "중간고사",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 20일 10:10",
    "news": [
     {
@@ -29,15 +80,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
-     "url": "https://www.ekn.kr/web/view.php?key=20261219027145669",
-     "source": "에너지경제신문"
+     "title": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
+     "source": "마켓인"
     }
    ]
   },
   {
    "kw": "스포츠조선",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 20일 10:00",
    "news": [
     {
@@ -53,19 +104,53 @@
    ]
   },
   {
+   "kw": "김윤식",
+   "traffic": "100+",
+   "when": "12월 20일 09:50",
+   "news": [
+    {
+     "title": "배우 김윤식 팬미팅서 난투극 벌어져…객석 ‘아수라장’",
+     "url": "https://sports.khan.co.kr/article/202612200730003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916310",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "김예건",
    "traffic": "2000+",
    "when": "12월 20일 09:30",
    "news": [
     {
-     "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
-     "url": "https://www.newspim.com/news/view/20261218000183",
-     "source": "뉴스핌"
+     "title": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
+     "url": "https://www.etoday.co.kr/news/view/2662603",
+     "source": "이투데이"
     },
     {
      "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
      "url": "https://www.xportsnews.com/article/2230425",
      "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "핑계고",
+   "traffic": "100+",
+   "when": "12월 20일 09:30",
+   "news": [
+    {
+     "title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853497",
+     "source": "제민일보"
+    },
+    {
+     "title": "송혜교, '핑계고' 신인상 수상 \"이 영광을 공유에게…데뷔 30주년에 신인상 받았다\"",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/20/GY3WCNRYMI3GCNBXME4WMMZQMI/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -83,91 +168,6 @@
      "title": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
      "url": "https://www.jemin.com/news/articleView.html?idxno=853135",
      "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "윤석화",
-   "traffic": "200+",
-   "when": "12월 20일 09:10",
-   "news": [
-    {
-     "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
-     "url": "https://www.newsis.com/view/NISX20261219_0003915811",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6392255",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "아틀레티코 마드리드",
-   "traffic": "500+",
-   "when": "12월 20일 09:00",
-   "news": [
-    {
-     "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "키움 히어로즈",
-   "traffic": "5000+",
-   "when": "12월 20일 08:50",
-   "news": [
-    {
-     "title": "55억원에 응원가까지…FA 시장 외면했던 키움, 김호령 간절히 원했",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01384166645680488&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "lg에너지솔루션",
-   "traffic": "200+",
-   "when": "12월 20일 08:50",
-   "news": [
-    {
-     "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
-     "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
-     "url": "http://www.inews24.com/view/2039107",
-     "source": "아이뉴스24"
-    }
-   ]
-  },
-  {
-   "kw": "김길리",
-   "traffic": "100+",
-   "when": "12월 20일 08:40",
-   "news": [
-    {
-     "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
-     "url": "https://www.yna.co.kr/view/AKR20261219057800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
-     "source": "기호일보"
     }
    ]
   }
