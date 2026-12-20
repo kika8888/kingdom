@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-20 10:23",
+ "updated": "2026-12-20 10:49",
  "items": [
   {
+   "kw": "김예건",
+   "traffic": "1000+",
+   "when": "12월 20일 09:30",
+   "news": [
+    {
+     "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
+     "url": "https://www.newspim.com/news/view/20261218000183",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
+     "url": "https://www.xportsnews.com/article/2230425",
+     "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  {
    "kw": "윤석화",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 20일 09:10",
    "news": [
     {
@@ -24,31 +41,31 @@
    "when": "12월 20일 09:00",
    "news": [
     {
+     "title": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
+     "url": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
+     "source": "스포츠조선"
+    },
+    {
      "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
      "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
      "source": "조선일보"
-    },
-    {
-     "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
-     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "키움 히어로즈",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 20일 08:50",
    "news": [
     {
-     "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
-     "url": "https://www.yna.co.kr/view/MYH20261219011500038",
+     "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+     "url": "https://www.yna.co.kr/view/AKR20261220019300007",
      "source": "연합뉴스"
     },
     {
-     "title": "[오피셜] '초대박' 드디어 떴다! 키움, FA 외야수 김호령과 4년 총액 55억원에 전격 계약 \"외야 수비 대폭 강화\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122009505235234",
-     "source": "머니투데이"
+     "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
+     "source": "조선일보"
     }
    ]
   },
@@ -88,7 +105,7 @@
   },
   {
    "kw": "경마",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 20일 08:30",
    "news": [
     {
@@ -121,6 +138,23 @@
    ]
   },
   {
+   "kw": "nfl",
+   "traffic": "200+",
+   "when": "12월 20일 08:30",
+   "news": [
+    {
+     "title": "Seahawks Recall Smith-Njigba and Love's Breakout Against Eagles",
+     "url": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+     "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
    "kw": "편의점",
    "traffic": "200+",
    "when": "12월 20일 08:30",
@@ -131,43 +165,9 @@
      "source": "매일경제"
     },
     {
-     "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
-     "url": "https://www.sedaily.com/article/20128477",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "nfl",
-   "traffic": "100+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "Check Out Video of Snow Before Josh Allen's Bills vs. Caleb Williams' Bears, Latest Weather Forecast",
-     "url": "https://bleacherreport.com/articles/25547102-check-out-video-snow-josh-allens-bills-vs-caleb-williams-bears-latest-weather-forecast",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "NFL Scumbag Bets, Week 15: A Bears win in Buffalo and Malik Willis' respect game",
-     "url": "https://ftw.usatoday.com/story/sports/nfl/2026/12/19/best-nfl-bets-week-15-bears-in-buffalo-malik-willis-packers-dolphins/93267870007/",
-     "source": "USA Today"
-    }
-   ]
-  },
-  {
-   "kw": "수도권 광역급행철도",
-   "traffic": "100+",
-   "when": "12월 20일 08:30",
-   "news": [
-    {
-     "title": "국민의힘 인천시당 \"GTX-B 청학역 국비 투입\" 주장 두고 '무리수'",
-     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328029",
-     "source": "인천투데이"
-    },
-    {
-     "title": "[사설] GTX 청학역 인천이 전액 부담, 너무 과하다",
-     "url": "https://www.kyeonggi.com/article/20261216580660",
-     "source": "경기일보"
+     "title": "CU 올해 외국인 매출 50% 늘어 역대 최대…비수도권 63% 증가",
+     "url": "https://www.yna.co.kr/view/AKR20261217035200030",
+     "source": "연합뉴스"
     }
    ]
   }
