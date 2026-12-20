@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 08:23",
+ "updated": "2026-12-21 08:25",
  "items": [
   {
    "kw": "뉴스",
@@ -7,14 +7,14 @@
    "when": "12월 21일 07:20",
    "news": [
     {
-     "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\"",
-     "url": "https://www.chosun.com/international/international_general/2026/12/21/HOKTNEU2DRF6XLZ32BG63YC3IM/",
-     "source": "조선일보"
+     "title": "고려대 뉴스 공유 뒤…“MBC는 왜 못하나” 저격한 자사 아나운서",
+     "url": "https://www.koreadaily.com/article/20261219004205250",
+     "source": "미주중앙일보"
     },
     {
-     "title": "'부정선거' 선동에 불타는 도로‥쫓겨난 총리 뒤끝에 이스라엘 대혼란",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001882_36925.html",
-     "source": "MBC 뉴스"
+     "title": "“당연한 얘기를 MBC는 못하나요?”…자사 비판한 아나운서",
+     "url": "https://www.munhwa.com/article/11640059",
+     "source": "문화일보"
     }
    ]
   },
@@ -53,23 +53,6 @@
    ]
   },
   {
-   "kw": "강진광주고속도로",
-   "traffic": "100+",
-   "when": "12월 21일 07:20",
-   "news": [
-    {
-     "title": "광주∼강진 고속도로 24일 개통…나들목마다 남도 관광지",
-     "url": "https://www.yna.co.kr/view/AKR20261218103400054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "강진군, 이동노동자 안전 및 인식개선 캠페인 진행",
-     "url": "https://www.jgynews.com/news/articleView.html?idxno=47120",
-     "source": "장강뉴스"
-    }
-   ]
-  },
-  {
    "kw": "아시아나항공",
    "traffic": "200+",
    "when": "12월 21일 07:20",
@@ -87,8 +70,25 @@
    ]
   },
   {
+   "kw": "강진광주고속도로",
+   "traffic": "100+",
+   "when": "12월 21일 07:20",
+   "news": [
+    {
+     "title": "광주∼강진 고속도로 24일 개통…나들목마다 남도 관광지",
+     "url": "https://www.yna.co.kr/view/AKR20261218103400054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "강진군, 이동노동자 안전 및 인식개선 캠페인 진행",
+     "url": "https://www.jgynews.com/news/articleView.html?idxno=47120",
+     "source": "장강뉴스"
+    }
+   ]
+  },
+  {
    "kw": "골프",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 21일 07:10",
    "news": [
     {
@@ -105,7 +105,7 @@
   },
   {
    "kw": "뇌물",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 21일 07:10",
    "news": [
     {
@@ -138,6 +138,23 @@
    ]
   },
   {
+   "kw": "최홍림",
+   "traffic": "100+",
+   "when": "12월 21일 07:10",
+   "news": [
+    {
+     "title": "주식으로 수억 날린 최홍림, 여자 문제까지…아내 \"이혼 원해\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122017412898178",
+     "source": "머니투데이"
+    },
+    {
+     "title": "최홍림 아내 도경민, “80억 빚도 참았는데 300만원에 이혼 결심” ('동치미')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MRQWMMBWGYYGEYJXMFRTAYJYHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
    "kw": "치어리더",
    "traffic": "1000+",
    "when": "12월 21일 07:00",
@@ -151,23 +168,6 @@
      "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
      "url": "https://www.news1.kr/entertain/celebrity-topic/6392757",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "유튜버",
-   "traffic": "200+",
-   "when": "12월 21일 07:00",
-   "news": [
-    {
-     "title": "게임 펀딩으로 5,000만 엔 모은 日 유튜버, 개발 중단",
-     "url": "https://www.gamemeca.com/view.php?gid=1786032",
-     "source": "게임메카"
-    },
-    {
-     "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
-     "url": "https://www.yna.co.kr/view/AKR20261219038900004",
-     "source": "연합뉴스"
     }
    ]
   }
