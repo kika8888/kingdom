@@ -1,20 +1,122 @@
 {
- "updated": "2026-12-21 02:23",
+ "updated": "2026-12-21 03:23",
  "items": [
+  {
+   "kw": "pl",
+   "traffic": "100+",
+   "when": "12월 21일 02:20",
+   "news": [
+    {
+     "title": "Polacy nie jeżdżą już na święta w góry. Wybierają zaskakujący kierunek",
+     "url": "https://halotu.polsat.pl/styl-zycia/news-polacy-coraz-chetniej-wyjezdzaja-na-swieta-kroluje-nieoczywi,nId,23590848",
+     "source": "halo tu polsat"
+    },
+    {
+     "title": "\"Koniec z garami i jeżdżeniem po rodzinie\". Polacy tak spędzają święta",
+     "url": "https://www.fakt.pl/pieniadze/swieta-za-granica-zamiast-przy-stole-polacy-coraz-czesciej-wybieraja-slonce/f9j1q8e",
+     "source": "Fakt"
+    }
+   ]
+  },
+  {
+   "kw": "맨유",
+   "traffic": "1000+",
+   "when": "12월 21일 02:10",
+   "news": [
+    {
+     "title": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087",
+     "source": "인터풋볼"
+    },
+    {
+     "title": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
+     "source": "포포투"
+    }
+   ]
+  },
+  {
+   "kw": "숲",
+   "traffic": "500+",
+   "when": "12월 21일 01:50",
+   "news": [
+    {
+     "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=426630",
+     "source": "비건뉴스"
+    },
+    {
+     "title": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=420211",
+     "source": "비건뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "arsenal đấu với man utd",
+   "traffic": "200+",
+   "when": "12월 21일 01:40",
+   "news": [
+    {
+     "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+     "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
+     "source": "yeuthethao.net.vn"
+    },
+    {
+     "title": "Trực tiếp Arsenal vs Manchester United: Hết hiệp 1, Arsenal dẫn 2-1",
+     "url": "https://baolamdong.vn/truc-tiep-arsenal-vs-manchester-united-het-hiep-1-arsenal-dan-2-1-480577.html",
+     "source": "Báo Lâm Đồng"
+    }
+   ]
+  },
+  {
+   "kw": "อาร์เซนอล พบ แมนยู",
+   "traffic": "200+",
+   "when": "12월 21일 01:40",
+   "news": [
+    {
+     "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+     "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
+     "source": "Thairath.co.th"
+    },
+    {
+     "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+     "url": "https://siamrath.co.th/sports/342828",
+     "source": "สยามรัฐ"
+    }
+   ]
+  },
+  {
+   "kw": "우니온 베를린 대 호펜하임",
+   "traffic": "200+",
+   "when": "12월 21일 01:30",
+   "news": [
+    {
+     "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+     "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+     "source": "ESPN"
+    },
+    {
+     "title": "Game Recap: Spurs 117, Cavaliers 113 (Dec. 15)",
+     "url": "https://www.nba.com/watch/video/game-recap-spurs-117-cavaliers-113-dec-15",
+     "source": "NBA.com"
+    }
+   ]
+  },
   {
    "kw": "celta vs atlético",
    "traffic": "100+",
    "when": "12월 21일 01:00",
    "news": [
     {
-     "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en Premier League",
-     "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
-     "source": "ESPN Deportes"
+     "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
+     "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "Previa | El Celta busca alivio antes de las vacaciones",
-     "url": "https://onefootball.com/es/noticias/previa-el-celta-busca-alivio-antes-de-las-vacaciones-43995626",
-     "source": "OneFootball"
+     "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
+     "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+     "source": "ESPN Deportes"
     }
    ]
   },
@@ -54,120 +156,18 @@
   },
   {
    "kw": "알나스르 대 알콜루드 클럽",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 21일 00:40",
    "news": [
     {
-     "title": "Licensable picture: French Foreign Minister Jean-Noel Barrot visits the Church of Nativity in Bethlehem",
-     "url": "https://www.reutersconnect.com/item/french-foreign-minister-jean-noel-barrot-visits-the-church-of-nativity-in-bethlehem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEE2NEM4Mw",
-     "source": "Reuters Connect"
+     "title": "Al-Nassr 2-0 Al-Kholood, Goals and Highlights in Saudi Super Cup",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
+     "source": "VAVEL.com"
     },
     {
-     "title": "A jogger runs with a stroller past Starship 43 atop Super Heavy v3 Booster 23 at launch pad 2 before its 16th test flight",
-     "url": "https://www.reutersconnect.com/item/a-jogger-runs-with-a-stroller-past-starship-43-atop-super-heavy-v3-booster-23-at-launch-pad-2-before-its-16th-test-flight/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJCUEFNT0dBRw",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "아스널 대 맨유",
-   "traffic": "10000+",
-   "when": "12월 21일 00:30",
-   "news": [
-    {
-     "title": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[오피셜]맨체스터 유나이티드 공식발표! 포체티노 결국 '강등 타개' 특단 조치…하루 두 차례 훈련 강행",
-     "url": "https://www.sportschosun.com/football/2026-12-20/202612200100118520009074",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "sc 프라이부르크 대 슈투트가르트",
-   "traffic": "100+",
-   "when": "12월 21일 00:20",
-   "news": [
-    {
-     "title": "Freiburg vs Stuttgart: German Bundesliga stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ckjwjeyvz462t",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Freiburg vs Stuttgart - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-stuttgart-prediction-team-news-lineups_611503.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "kw": "베식타시 대 리제스포르",
-   "traffic": "1000+",
-   "when": "12월 21일 00:10",
-   "news": [
-    {
-     "title": "Licensable picture: Besiktas v Caykur Rizespor - Turkish Super Lig",
-     "url": "https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIU1dK",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Licensable picture: Santa Claus run in Madrid",
-     "url": "https://www.reutersconnect.com/item/santa-claus-run-in-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIUkY1",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "셀타 비고 대 아틀레티코",
-   "traffic": "10000+",
-   "when": "12월 20일 23:20",
-   "news": [
-    {
-     "title": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853571",
-     "source": "제민일보"
-    },
-    {
-     "title": "[오피셜]충격 '공식발표' 절대 없다! 아틀레티코 마드리드 '에이스' 이강인 선발 출격, 셀타 비고전 스타팅 명단 발표",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/21/GBRTKZTGMMZDAOJXMQYWIN3EHA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "이병태",
-   "traffic": "2000+",
-   "when": "12월 20일 23:00",
-   "news": [
-    {
-     "title": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
-     "url": "https://www.munhwa.com/article/11639903",
-     "source": "문화일보"
-    },
-    {
-     "title": "김웅 “김어준, 돈 많이 벌었으니 은퇴해도 돼···뛰어넘는 경쟁자들 속속 등장”",
-     "url": "https://weekly.khan.co.kr/article/202612192132001",
-     "source": "주간경향"
-    }
-   ]
-  },
-  {
-   "kw": "피의자",
-   "traffic": "1000+",
-   "when": "12월 20일 23:00",
-   "news": [
-    {
-     "title": "특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피의자 조사",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
-     "url": "https://www.yna.co.kr/view/AKR20261218157551004",
-     "source": "연합뉴스"
+     "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+     "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767",
+     "source": "Goal.com"
     }
    ]
   }
