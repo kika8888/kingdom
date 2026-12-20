@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-20 16:56",
+ "updated": "2026-12-20 17:23",
  "items": [
   {
+   "kw": "비트코인",
+   "traffic": "1000+",
+   "when": "12월 20일 16:10",
+   "news": [
+    {
+     "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
+     "url": "https://www.munhwa.com/article/11639873",
+     "source": "문화일보"
+    },
+    {
+     "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
+     "url": "https://www.sedaily.com/article/20128852",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "추방",
+   "traffic": "500+",
+   "when": "12월 20일 16:00",
+   "news": [
+    {
+     "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261220035800009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "kbo 리그",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 20일 15:50",
    "news": [
     {
@@ -37,18 +71,18 @@
   },
   {
    "kw": "포항시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 20일 15:20",
    "news": [
-    {
-     "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
-     "url": "https://www.etoday.co.kr/news/view/2663061",
-     "source": "이투데이"
-    },
     {
      "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
      "url": "https://www.newsis.com/view/NISX20261220_0003916391",
      "source": "뉴시스"
+    },
+    {
+     "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+     "url": "https://www.etoday.co.kr/news/view/2663061",
+     "source": "이투데이"
     }
    ]
   },
@@ -58,14 +92,14 @@
    "when": "12월 20일 15:00",
    "news": [
     {
-     "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
-     "source": "SBS 뉴스"
+     "title": "휴식기에도 이웃 사랑 잊지 않았다... 강원FC, 연탄 5000장 기부→김병지 대표 구슬땀, 최효진 코치는 온 가족과 봉사",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122009540595532",
+     "source": "머니투데이"
     },
     {
-     "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950",
-     "source": "머니투데이"
+     "title": "강원FC·하이원리조트, 영월에 연탄 5천 장 나눔",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218152407XBk",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -75,14 +109,14 @@
    "when": "12월 20일 14:50",
    "news": [
     {
-     "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
-     "source": "동아일보"
-    },
-    {
      "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
      "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
      "source": "YTN"
+    },
+    {
+     "title": "장동혁 “생수 부족하다고 흙탕물 섞나”…한동훈 복당 재차 일축",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135233095/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 20일 14:40",
    "news": [
     {
-     "title": "대구경북기자협회 2026년 올해의 기자상 시상식",
-     "url": "https://www.kbmaeil.com/article/20261220500530",
-     "source": "경북매일"
+     "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001861_36911.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "매일신문 `대구고립보고서`, 대구경북기자협회 올해의 기자상 장려상",
-     "url": "https://www.imaeil.com/page/view/2026121416351817198",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "정호연",
-   "traffic": "100+",
-   "when": "12월 20일 14:30",
-   "news": [
-    {
-     "title": "한국영화제작가협회상...'암살자(들)' 작품상, '가능한 사랑' 감독상",
-     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417228",
-     "source": "KBS연예"
-    },
-    {
-     "title": "이창동 ’가능한 사랑’, 한국영화제작가협회상 4관왕",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218143312PRx",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "강주은",
-   "traffic": "100+",
-   "when": "12월 20일 14:30",
-   "news": [
-    {
-     "title": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853233",
-     "source": "제민일보"
-    },
-    {
-     "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
-     "source": "머니투데이"
+     "title": "\"한국은행 본점 이전 결사반대\"",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261220_0021574486&pID=1&cID=&sID=1&type=photoMain&idx=2",
+     "source": "뉴시스"
     }
    ]
   }
