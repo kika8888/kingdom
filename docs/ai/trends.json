@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-20 16:23",
+ "updated": "2026-12-20 16:56",
  "items": [
+  {
+   "kw": "kbo 리그",
+   "traffic": "2000+",
+   "when": "12월 20일 15:50",
+   "news": [
+    {
+     "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
+     "url": "https://www.kyeonggi.com/article/20261220580120",
+     "source": "경기일보"
+    },
+    {
+     "title": "2027 KBO 정규시즌, 역대 가장 이른 3월 20일 개막…잠실 주경기장 첫 경기는 한화-LG전",
+     "url": "https://sports.donga.com/sports/article/all/20261220/135232744/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "실업",
+   "traffic": "500+",
+   "when": "12월 20일 15:40",
+   "news": [
+    {
+     "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+     "url": "https://www.yna.co.kr/view/AKR20261219052600002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
+     "source": "국제신문"
+    }
+   ]
+  },
   {
    "kw": "포항시",
    "traffic": "200+",
@@ -29,15 +63,15 @@
      "source": "SBS 뉴스"
     },
     {
-     "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
-     "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/",
-     "source": "조선일보"
+     "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "kw": "황우여",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 20일 14:50",
    "news": [
     {
@@ -88,18 +122,35 @@
   },
   {
    "kw": "경북매일신문",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 20일 14:40",
    "news": [
     {
-     "title": "안철수 \"曺 탄핵 대리인단, 헌정사 대역죄인…이름 낱낱이 박제해야\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220121314Oiv",
-     "source": "연합뉴스TV"
+     "title": "대구경북기자협회 2026년 올해의 기자상 시상식",
+     "url": "https://www.kbmaeil.com/article/20261220500530",
+     "source": "경북매일"
     },
     {
-     "title": "안철수 \"李대통령, 공소취소해도 다음 대통령이 감옥 보낼 것\"",
-     "url": "https://www.newsis.com/view/NISX20261218_0003914398",
-     "source": "뉴시스"
+     "title": "매일신문 `대구고립보고서`, 대구경북기자협회 올해의 기자상 장려상",
+     "url": "https://www.imaeil.com/page/view/2026121416351817198",
+     "source": "매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "정호연",
+   "traffic": "100+",
+   "when": "12월 20일 14:30",
+   "news": [
+    {
+     "title": "한국영화제작가협회상...'암살자(들)' 작품상, '가능한 사랑' 감독상",
+     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417228",
+     "source": "KBS연예"
+    },
+    {
+     "title": "이창동 ’가능한 사랑’, 한국영화제작가협회상 4관왕",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218143312PRx",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
      "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "파산",
-   "traffic": "500+",
-   "when": "12월 20일 14:10",
-   "news": [
-    {
-     "title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
-     "url": "https://www.yna.co.kr/view/AKR20261219037600002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "발언하는 노경필 법원행정처장",
-     "url": "https://www.newsis.com/view/NISI20261218_0021573282",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "안양 정관장 대 대구 한국가스공사",
-   "traffic": "1000+",
-   "when": "12월 20일 13:50",
-   "news": [
-    {
-     "title": "[Photo] KOGAS Coach Kang Hyuk Directs Players Against Anyang in KBL Game",
-     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122014125345270",
-     "source": "스타뉴스"
-    },
-    {
-     "title": "[Photo] Anyang's Thomas Gets Past Daegu's Ra Gun-a for Shot in KBL Game",
-     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122015080325501",
-     "source": "스타뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이하늘",
-   "traffic": "100+",
-   "when": "12월 20일 13:40",
-   "news": [
-    {
-     "title": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
-     "url": "https://www.munhwa.com/article/11639935",
-     "source": "문화일보"
-    },
-    {
-     "title": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
-     "url": "https://weekly.khan.co.kr/article/202612200847001",
-     "source": "주간경향"
     }
    ]
   }
