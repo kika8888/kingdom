@@ -1,37 +1,20 @@
 {
- "updated": "2026-12-21 03:23",
+ "updated": "2026-12-21 04:15",
  "items": [
   {
    "kw": "pl",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 21일 02:20",
    "news": [
     {
-     "title": "Polacy nie jeżdżą już na święta w góry. Wybierają zaskakujący kierunek",
-     "url": "https://halotu.polsat.pl/styl-zycia/news-polacy-coraz-chetniej-wyjezdzaja-na-swieta-kroluje-nieoczywi,nId,23590848",
-     "source": "halo tu polsat"
+     "title": "Leśnicy alarmują, może dojść do tragedii. Polacy podchodzą za blisko",
+     "url": "https://zielona.interia.pl/program-czysta-polska/video-lesnicy-alarmuja-moze-dojsc-do-tragedii-polacy-podchodza-za,nId,23590904",
+     "source": "Zielona Interia"
     },
     {
-     "title": "\"Koniec z garami i jeżdżeniem po rodzinie\". Polacy tak spędzają święta",
-     "url": "https://www.fakt.pl/pieniadze/swieta-za-granica-zamiast-przy-stole-polacy-coraz-czesciej-wybieraja-slonce/f9j1q8e",
-     "source": "Fakt"
-    }
-   ]
-  },
-  {
-   "kw": "맨유",
-   "traffic": "1000+",
-   "when": "12월 21일 02:10",
-   "news": [
-    {
-     "title": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087",
-     "source": "인터풋볼"
-    },
-    {
-     "title": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
-     "source": "포포투"
+     "title": "Radosław Sikorski na Bliskim Wschodzie. \"Historyczny moment\" po 14 latach",
+     "url": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-na-bliskim-wschodzie-historyczny-moment-po-14-latach/3fnwqge",
+     "source": "Wiadomości Onet"
     }
    ]
   },
@@ -53,23 +36,6 @@
    ]
   },
   {
-   "kw": "arsenal đấu với man utd",
-   "traffic": "200+",
-   "when": "12월 21일 01:40",
-   "news": [
-    {
-     "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
-     "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
-     "source": "yeuthethao.net.vn"
-    },
-    {
-     "title": "Trực tiếp Arsenal vs Manchester United: Hết hiệp 1, Arsenal dẫn 2-1",
-     "url": "https://baolamdong.vn/truc-tiep-arsenal-vs-manchester-united-het-hiep-1-arsenal-dan-2-1-480577.html",
-     "source": "Báo Lâm Đồng"
-    }
-   ]
-  },
-  {
    "kw": "อาร์เซนอล พบ แมนยู",
    "traffic": "200+",
    "when": "12월 21일 01:40",
@@ -80,26 +46,60 @@
      "source": "Thairath.co.th"
     },
     {
-     "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-     "url": "https://siamrath.co.th/sports/342828",
-     "source": "สยามรัฐ"
+     "title": "ปืนหืดจับ! ทุบผี3-2ส่งร่วงบ๊วยพรีเมียร์ลีก",
+     "url": "https://www.naewna.com/n/sports/281014/",
+     "source": "แนวหน้า"
+    }
+   ]
+  },
+  {
+   "kw": "arsenal đấu với man utd",
+   "traffic": "200+",
+   "when": "12월 21일 01:40",
+   "news": [
+    {
+     "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+     "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
+     "source": "yeuthethao.net.vn"
+    },
+    {
+     "title": "Erling Haaland bức xúc lên tiếng về tranh cãi trận Arsenal vs MU",
+     "url": "https://thethao247.vn/461-erling-haaland-buc-xuc-len-tieng-ve-tranh-cai-tran-arsenal-vs-mu-c2-d452477.html",
+     "source": "Thể Thao 247"
+    }
+   ]
+  },
+  {
+   "kw": "al-nassr vs al kholood",
+   "traffic": "200+",
+   "when": "12월 21일 01:40",
+   "news": [
+    {
+     "title": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
+     "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxRlNHNjM",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Licensable picture: Ministry of Health issues a sanitary alert for Chile's Santiago Metropolitan Regio",
+     "url": "https://www.reutersconnect.com/item/ministry-of-health-issues-a-sanitary-alert-for-chiles-santiago-metropolitan-regio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEE4WlUwUw",
+     "source": "Reuters Connect"
     }
    ]
   },
   {
    "kw": "우니온 베를린 대 호펜하임",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 21일 01:30",
    "news": [
     {
-     "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
-     "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
-     "source": "ESPN"
+     "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
+     "url": "https://news.jkn.co.kr/post/1181671",
+     "source": "재경일보"
     },
     {
-     "title": "Game Recap: Spurs 117, Cavaliers 113 (Dec. 15)",
-     "url": "https://www.nba.com/watch/video/game-recap-spurs-117-cavaliers-113-dec-15",
-     "source": "NBA.com"
+     "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
+     "url": "https://news.jkn.co.kr/post/1181674",
+     "source": "재경일보"
     }
    ]
   },
@@ -109,14 +109,14 @@
    "when": "12월 21일 01:00",
    "news": [
     {
+     "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
+     "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html",
+     "source": "Clarin.com"
+    },
+    {
      "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
      "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff",
      "source": "Tu Futbolero"
-    },
-    {
-     "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
-     "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
-     "source": "ESPN Deportes"
     }
    ]
   },
@@ -160,14 +160,14 @@
    "when": "12월 21일 00:40",
    "news": [
     {
-     "title": "Al-Nassr 2-0 Al-Kholood, Goals and Highlights in Saudi Super Cup",
-     "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
-     "source": "VAVEL.com"
+     "title": "Licensable picture: Besiktas v Caykur Rizespor - Turkish Super Lig",
+     "url": "https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
-     "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767",
-     "source": "Goal.com"
+     "title": "Turkish President Recep Tayyip Erdogan",
+     "url": "https://www.reutersconnect.com/item/turkish-president-recep-tayyip-erdogan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVExJ",
+     "source": "Reuters Connect"
     }
    ]
   }
