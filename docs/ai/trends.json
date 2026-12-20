@@ -1,15 +1,66 @@
 {
- "updated": "2026-12-20 17:23",
+ "updated": "2026-12-20 18:23",
  "items": [
   {
+   "kw": "배두나",
+   "traffic": "100+",
+   "when": "12월 20일 17:20",
+   "news": [
+    {
+     "title": "[금주 OTT 신작] '가족계획2', '미스터트롯4', '레이 건 '등 공개",
+     "url": "https://www.newspim.com/news/view/20261217001243",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "배두나, '가족계획' 시즌2 공개…밀도 높은 감정 연기",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6392402",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "공공기관",
+   "traffic": "200+",
+   "when": "12월 20일 17:00",
+   "news": [
+    {
+     "title": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135233333/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[제물포럼] 오만과 편견 그리고 불통",
+     "url": "http://incheonilbo.com/news/articleView.html?idxno=1339822",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "고양 소노 대 서울 sk",
+   "traffic": "500+",
+   "when": "12월 20일 16:30",
+   "news": [
+    {
+     "title": "[포토] '올루조비 돌파하는' 힉스",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122017491797495",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[포토] '슈팅훈련하는' 소노 오브라이언트",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015102073204",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
    "kw": "비트코인",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 20일 16:10",
    "news": [
     {
-     "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
-     "url": "https://www.munhwa.com/article/11639873",
-     "source": "문화일보"
+     "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/",
+     "source": "조선일보"
     },
     {
      "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
@@ -41,20 +92,20 @@
    "when": "12월 20일 15:50",
    "news": [
     {
+     "title": "내년 프로야구 3월 20일 개막…“역대 가장 이른 시작”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743028",
+     "source": "KBS 뉴스"
+    },
+    {
      "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
      "url": "https://www.kyeonggi.com/article/20261220580120",
      "source": "경기일보"
-    },
-    {
-     "title": "2027 KBO 정규시즌, 역대 가장 이른 3월 20일 개막…잠실 주경기장 첫 경기는 한화-LG전",
-     "url": "https://sports.donga.com/sports/article/all/20261220/135232744/1",
-     "source": "스포츠동아"
     }
    ]
   },
   {
    "kw": "실업",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 20일 15:40",
    "news": [
     {
@@ -63,9 +114,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
-     "source": "국제신문"
+     "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916529",
+     "source": "뉴시스"
     }
    ]
   },
@@ -75,14 +126,14 @@
    "when": "12월 20일 15:20",
    "news": [
     {
-     "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916391",
-     "source": "뉴시스"
-    },
-    {
      "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
      "url": "https://www.etoday.co.kr/news/view/2663061",
      "source": "이투데이"
+    },
+    {
+     "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916391",
+     "source": "뉴시스"
     }
    ]
   },
@@ -92,14 +143,14 @@
    "when": "12월 20일 15:00",
    "news": [
     {
-     "title": "휴식기에도 이웃 사랑 잊지 않았다... 강원FC, 연탄 5000장 기부→김병지 대표 구슬땀, 최효진 코치는 온 가족과 봉사",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122009540595532",
-     "source": "머니투데이"
+     "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
+     "source": "SBS 뉴스"
     },
     {
-     "title": "강원FC·하이원리조트, 영월에 연탄 5천 장 나눔",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218152407XBk",
-     "source": "연합뉴스TV"
+     "title": "[프로축구] 강원, 최효진 수석코치 선임...오범석 김경중도 합류",
+     "url": "https://www.newspim.com/news/view/20261220000124",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -109,65 +160,14 @@
    "when": "12월 20일 14:50",
    "news": [
     {
-     "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
-     "source": "YTN"
-    },
-    {
-     "title": "장동혁 “생수 부족하다고 흙탕물 섞나”…한동훈 복당 재차 일축",
-     "url": "https://www.donga.com/news/Politics/article/all/20261220/135233095/1",
+     "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
      "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "규제 완화",
-   "traffic": "200+",
-   "when": "12월 20일 14:50",
-   "news": [
-    {
-     "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
-     "url": "https://stock.mk.co.kr/news/view/1220715",
-     "source": "매일경제 마켓"
     },
     {
-     "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
-     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881",
-     "source": "대한경제"
-    }
-   ]
-  },
-  {
-   "kw": "jersey vs italy",
-   "traffic": "100+",
-   "when": "12월 20일 14:50",
-   "news": [
-    {
-     "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
-     "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114",
-     "source": "NDTV Sports"
-    },
-    {
-     "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
-     "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
-     "source": "Cricketnmore"
-    }
-   ]
-  },
-  {
-   "kw": "경북매일신문",
-   "traffic": "2000+",
-   "when": "12월 20일 14:40",
-   "news": [
-    {
-     "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001861_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"한국은행 본점 이전 결사반대\"",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261220_0021574486&pID=1&cID=&sID=1&type=photoMain&idx=2",
-     "source": "뉴시스"
+     "title": "탄핵 반대도 따로따로 … 갈라진 野에 원로들 쓴소리",
+     "url": "https://www.mk.co.kr/news/society/12238768",
+     "source": "매일경제"
     }
    ]
   }
