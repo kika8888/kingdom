@@ -1,26 +1,111 @@
 {
- "updated": "2026-12-20 21:23",
+ "updated": "2026-12-20 22:23",
  "items": [
   {
-   "kw": "hd현대중공업",
+   "kw": "상자",
+   "traffic": "2000+",
+   "when": "12월 20일 20:50",
+   "news": [
+    {
+     "title": "이사 상자 재사용부터 재활용까지…미시간 켄트 카운티 안내",
+     "url": "https://www.vegannews.co.kr/mobile/article.html?no=426325",
+     "source": "비건뉴스"
+    },
+    {
+     "title": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
+     "url": "https://www.yna.co.kr/view/AKR20261220017500030",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "금정산",
+   "traffic": "1000+",
+   "when": "12월 20일 20:50",
+   "news": [
+    {
+     "title": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
+     "url": "https://www.yna.co.kr/view/AKR20261220040800051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "부산에 올겨울 첫눈 내렸다",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122016170508031",
+     "source": "부산일보"
+    }
+   ]
+  },
+  {
+   "kw": "박보검",
+   "traffic": "100+",
+   "when": "12월 20일 20:50",
+   "news": [
+    {
+     "title": "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GI2DOMDBG44TKMJUMVSTIYZZHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "박보검, 이상이와 다정한 거울 셀카 공개…훈훈한 형제케미 [N샷]",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6392951",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "딸기시루",
    "traffic": "500+",
+   "when": "12월 20일 20:30",
+   "news": [
+    {
+     "title": "딸기시루 4만9000원인데 '구매대행 20만원'…성심당 결국 긴급 공지",
+     "url": "https://www.news1.kr/society/general-society/6392678",
+     "source": "뉴스1"
+    },
+    {
+     "title": "4만 원대 딸기시루 “구매 대행 15만 원”",
+     "url": "https://ichannela.com/news/detail/000000565392.do",
+     "source": "채널A"
+    }
+   ]
+  },
+  {
+   "kw": "국적",
+   "traffic": "200+",
+   "when": "12월 20일 20:30",
+   "news": [
+    {
+     "title": "父 신청해 미국 시민권 받은 자녀…법원 \"한국 국적 유지 못해\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01252966645680488&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "부모가 신청해 외국 시민권 땄어도 한국 국적 상실",
+     "url": "https://www.khan.co.kr/article/202612202137005",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "hd현대중공업",
+   "traffic": "2000+",
    "when": "12월 20일 20:10",
    "news": [
     {
-     "title": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
-     "url": "https://www.munhwa.com/article/11640001",
-     "source": "문화일보"
+     "title": "한-페루 정상회담 결과, 국민께 보고드립니다 - 전체 | 카드/한컷 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978361&pWise=sub&pWiseSub=R2",
+     "source": "대한민국 정책브리핑"
     },
     {
-     "title": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
-     "url": "https://www.dt.co.kr/article/12101541",
-     "source": "www.dt.co.kr"
+     "title": "이 대통령 “페루, K-방산 핵심 파트너”…핵심광물 공급망 협력",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743115",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "프로 골퍼",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 20일 20:10",
    "news": [
     {
@@ -54,7 +139,7 @@
   },
   {
    "kw": "트레킹",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 20일 19:50",
    "news": [
     {
@@ -74,80 +159,6 @@
    "traffic": "100+",
    "when": "12월 20일 19:30",
    "news": []
-  },
-  {
-   "kw": "산불",
-   "traffic": "100+",
-   "when": "12월 20일 19:20",
-   "news": [
-    {
-     "title": "경남도, 산림청 2026 산불 예방·대응 평가서 최우수",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916567",
-     "source": "뉴시스"
-    },
-    {
-     "title": "경남도, 산불 예방·대응 평가 전국 최우수…도민 홍보 강화 성과",
-     "url": "https://www.newspim.com/news/view/20261220000120",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "국민연금공단",
-   "traffic": "2000+",
-   "when": "12월 20일 19:10",
-   "news": [
-    {
-     "title": "\"서울 떠나면 경쟁력 하락?\"…김성주 이사장, 금융권 지방이전 반대론 직격",
-     "url": "https://busan.fnnews.com/news/202612201927340161",
-     "source": "부산파이낸셜뉴스"
-    },
-    {
-     "title": "김성주 이사장 \"공공기관, 서울 떠나면 경쟁력 하락 논리는 과장·억지 가까워\"",
-     "url": "https://www.pressian.com/pages/articles/2026122017423451400",
-     "source": "프레시안"
-    }
-   ]
-  },
-  {
-   "kw": "조정석",
-   "traffic": "200+",
-   "when": "12월 20일 19:10",
-   "news": [
-    {
-     "title": "조정석, '워킹맘' ♥거미 위해 특급 외조..일일 매니저에 이벤트까지 \"아내, 슈퍼히어로 같아\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MM3TEOLCGA2GKYTEMJQWMYTFGE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "‘조정석♥’ 거미, ‘건강이상설’ 나올 수밖에..두 딸 육아·일 병행에 “몸이 점점 축나”",
-     "url": "https://www.koreadaily.com/article/20261218033410420",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "치지직",
-   "traffic": "5000+",
-   "when": "12월 20일 18:50",
-   "news": []
-  },
-  {
-   "kw": "갬빗",
-   "traffic": "100+",
-   "when": "12월 20일 18:10",
-   "news": [
-    {
-     "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
-     "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
-     "source": "IMDb"
-    },
-    {
-     "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
-     "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
-     "source": "Peradaban.id"
-    }
-   ]
   }
  ]
 }
