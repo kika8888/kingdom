@@ -1,157 +1,173 @@
 {
- "updated": "2026-12-21 07:23",
+ "updated": "2026-12-21 08:23",
  "items": [
   {
-   "kw": "배당",
+   "kw": "뉴스",
    "traffic": "5000+",
-   "when": "12월 21일 06:20",
+   "when": "12월 21일 07:20",
    "news": [
     {
-     "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
-     "url": "https://www.mk.co.kr/news/stock/12238646",
-     "source": "매일경제"
+     "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/21/HOKTNEU2DRF6XLZ32BG63YC3IM/",
+     "source": "조선일보"
     },
     {
-     "title": "늘어난 실적에 배당도 커진다...연말 배당투자 기대감 '솔솔'",
-     "url": "https://www.mt.co.kr/stock/2026/12/20/2026122011381416603",
-     "source": "머니투데이"
+     "title": "'부정선거' 선동에 불타는 도로‥쫓겨난 총리 뒤끝에 이스라엘 대혼란",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10001882_36925.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
-   "kw": "klasemen arsenal vs manchester united f.c.",
-   "traffic": "100+",
-   "when": "12월 21일 06:20",
-   "news": []
-  },
-  {
-   "kw": "사랑이 온다",
+   "kw": "권소현",
    "traffic": "200+",
-   "when": "12월 21일 06:20",
+   "when": "12월 21일 07:20",
    "news": [
     {
-     "title": "장재인, '사랑이 온다' OST 신곡 '눈빛' 발매…작사에도 참여",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853383",
-     "source": "제민일보"
+     "title": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777",
+     "source": "머니투데이"
     },
     {
-     "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
+     "title": "권소현, 활동할 때는 부모님께 돈 다 드렸는데..“이젠 그럴 상황 아냐, 기대고 싶다”",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRRGKNRRMU3TONJTMRSWKYRRMU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "박지성",
+   "traffic": "200+",
+   "when": "12월 21일 07:20",
+   "news": [
+    {
+     "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "박지성, 21일 '테베스 은퇴전'서 메시와 한 팀으로 출격",
+     "url": "https://www.newspim.com/news/view/20261220000004",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "강진광주고속도로",
+   "traffic": "100+",
+   "when": "12월 21일 07:20",
+   "news": [
+    {
+     "title": "광주∼강진 고속도로 24일 개통…나들목마다 남도 관광지",
+     "url": "https://www.yna.co.kr/view/AKR20261218103400054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "강진군, 이동노동자 안전 및 인식개선 캠페인 진행",
+     "url": "https://www.jgynews.com/news/articleView.html?idxno=47120",
+     "source": "장강뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "아시아나항공",
+   "traffic": "200+",
+   "when": "12월 21일 07:20",
+   "news": [
+    {
+     "title": "대한항공 열어보니 '어라?'...아시아나 품고 달라진 풍경 [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612200941278714",
+     "source": "YTN"
+    },
+    {
+     "title": "후쿠시마 원전 폭발 40분 전 극적 이륙···“정말 감사했습니다” HL 안양, 아시아나에 특별한 작별 인사",
+     "url": "https://www.khan.co.kr/article/202612191628001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "골프",
+   "traffic": "500+",
+   "when": "12월 21일 07:10",
+   "news": [
+    {
+     "title": "인조 잔디 위 6.7m 버디 퍼트… 홍현지, 우승 상금 10억원 획득",
+     "url": "https://www.chosun.com/international/international_general/2026/12/21/623XRG3CSJB2LMNX4EX6PZ7GZQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "홍현지, '골프존 차이나 오픈' 우승…상금 10억 원 거머쥐어",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901959",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "뇌물",
+   "traffic": "200+",
+   "when": "12월 21일 07:10",
+   "news": [
+    {
+     "title": "‘뇌물’ 퇴역군인, 출소하자마자 불법 취업…육군은 ‘묵인’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743584",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "매달 신고 370건인데…국방 비위면직자 적발 5년간 10건",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743597",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "테니스",
+   "traffic": "200+",
+   "when": "12월 21일 07:10",
+   "news": [
+    {
+     "title": "목표가 있기에 뛴다… 76세 성기춘 KATA 회장, 오픈부 정상으로 시즌 마침표",
+     "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54521",
+     "source": "테니스코리아"
+    },
+    {
+     "title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257",
      "source": "이데일리"
     }
    ]
   },
   {
-   "kw": "팬",
-   "traffic": "200+",
-   "when": "12월 21일 06:20",
+   "kw": "치어리더",
+   "traffic": "1000+",
+   "when": "12월 21일 07:00",
    "news": [
     {
-     "title": "김윤식 팬미팅서 팬들 간 난투극…객석 아수라장 됐다",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916257",
+     "title": "야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애",
+     "url": "https://www.newsis.com/view/NISX20261219_0003916023",
      "source": "뉴시스"
     },
     {
-     "title": "배우 김윤식 팬미팅서 팬들끼리 몸싸움…'CP팬'이 뭐길래?",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122011022757190",
-     "source": "머니투데이"
+     "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6392757",
+     "source": "뉴스1"
     }
    ]
   },
   {
-   "kw": "자산",
-   "traffic": "100+",
-   "when": "12월 21일 06:10",
-   "news": [
-    {
-     "title": "프랑스 하원, 2027년 예산안서 가상자산 과세안 제외…스테이블코인 전환·10만유로 자기보관 신고 빠졌다",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853487",
-     "source": "제민일보"
-    },
-    {
-     "title": "프랑스, 진통 끝 내년 예산안 확정…정부불신임안 4건 부결",
-     "url": "https://www.yna.co.kr/view/AKR20261219018600009",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "로베르트 레반도프스키",
+   "kw": "유튜버",
    "traffic": "200+",
-   "when": "12월 21일 05:50",
+   "when": "12월 21일 07:00",
    "news": [
     {
-     "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
-     "url": "https://sports.khan.co.kr/article/202612191141003",
-     "source": "스포츠경향"
+     "title": "게임 펀딩으로 5,000만 엔 모은 日 유튜버, 개발 중단",
+     "url": "https://www.gamemeca.com/view.php?gid=1786032",
+     "source": "게임메카"
     },
     {
-     "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485",
-     "source": "포포투"
-    }
-   ]
-  },
-  {
-   "kw": "레알마드리드",
-   "traffic": "100+",
-   "when": "12월 21일 05:40",
-   "news": [
-    {
-     "title": "두바이 최초 자선 갈라 디너 개최… 레알 마드리드 재단 후원 위해 스타·레전드 한자리에",
-     "url": "https://www.newswire.co.kr/newsRead.php?no=1049965",
-     "source": "뉴스와이어"
-    },
-    {
-     "title": "“모리뉴는 훌륭하지만 난 떠나고 싶다”···브라질 신성 엔드릭의 공개 이적 요구 ‘레알과 갈등 고조’",
-     "url": "https://sports.khan.co.kr/article/202612190855003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "알라베스 대 엘체",
-   "traffic": "100+",
-   "when": "12월 21일 05:30",
-   "news": [
-    {
-     "title": "알라베스, 엘체 2-0 제압…9경기 연속 무패",
-     "url": "https://news.jkn.co.kr/post/1181694",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "deportivo vs real madrid",
-   "traffic": "1000+",
-   "when": "12월 21일 05:10",
-   "news": [
-    {
-     "title": "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo",
-     "url": "https://madridistahoy.com/2026/12/20/mourinho-vuelve-a-la-delantera-de-gala-vinicius-es-suplente-el-once-del-real-madrid-ante-el-rc-deportivo/",
-     "source": "madridistahoy.com"
-    },
-    {
-     "title": "EN VIVO: Real Madrid le gana a Deportivo 1 a 0",
-     "url": "https://www.directvsports.com/futbol/en-vivo-real-madrid-le-gana-a-deportivo-1-a-0-20261217-0019.html",
-     "source": "DSports"
-    }
-   ]
-  },
-  {
-   "kw": "아탈란타 대 나폴리",
-   "traffic": "1000+",
-   "when": "12월 21일 05:00",
-   "news": [
-    {
-     "title": "호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부",
-     "url": "https://news.jkn.co.kr/post/1181787",
-     "source": "재경일보"
-    },
-    {
-     "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
-     "url": "https://news.jkn.co.kr/post/1181674",
-     "source": "재경일보"
+     "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219038900004",
+     "source": "연합뉴스"
     }
    ]
   }
