@@ -1,9 +1,83 @@
 {
- "updated": "2026-12-20 14:23",
+ "updated": "2026-12-20 15:23",
  "items": [
   {
-   "kw": "경기장",
+   "kw": "파산",
+   "traffic": "200+",
+   "when": "12월 20일 14:10",
+   "news": [
+    {
+     "title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
+     "url": "https://www.yna.co.kr/view/AKR20261219037600002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "발언하는 노경필 법원행정처장",
+     "url": "https://www.newsis.com/view/NISI20261218_0021573282",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "안양 정관장 대 대구 한국가스공사",
+   "traffic": "500+",
+   "when": "12월 20일 13:50",
+   "news": []
+  },
+  {
+   "kw": "경기도교육감",
    "traffic": "100+",
+   "when": "12월 20일 13:40",
+   "news": [
+    {
+     "title": "교육부 교권보호 전담과 신설…경기 교권보호단 현장 대응에도 힘 실리나",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339781",
+     "source": "인천일보"
+    },
+    {
+     "title": "안민석 경기도교육감, 교권 침해 초기 대응 강조…교사 보호에 교육청 책임",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726178",
+     "source": "뉴스타운"
+    }
+   ]
+  },
+  {
+   "kw": "nuggets vs lakers",
+   "traffic": "100+",
+   "when": "12월 20일 13:40",
+   "news": [
+    {
+     "title": "Recap: Shorthanded Lakers End Road Trip With Impressive Win Over Nuggets",
+     "url": "https://lakersnation.com/recap-shorthanded-lakers-end-road-trip-with-impressive-win-over-nuggets/",
+     "source": "Lakers Nation"
+    },
+    {
+     "title": "Austin Reaves leaves no doubt on star status after another win without Luka Doncic",
+     "url": "https://lakeshowlife.com/los-angeles-lakers-austin-reaves-leaves-no-doubt-star-status-after-win-without-luka-doncic-nuggets",
+     "source": "Lake Show Life"
+    }
+   ]
+  },
+  {
+   "kw": "박정훈",
+   "traffic": "100+",
+   "when": "12월 20일 13:30",
+   "news": [
+    {
+     "title": "채상병 관련 '박정훈 전 수사단장 허위영장' 군검사들 무죄 확정",
+     "url": "https://m.joseilbo.com/news/view.htm?newsid=582164",
+     "source": "조세일보"
+    },
+    {
+     "title": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "경기장",
+   "traffic": "200+",
    "when": "12월 20일 13:20",
    "news": [
     {
@@ -29,8 +103,8 @@
      "source": "경향신문"
     },
     {
-     "title": "\"'거래적 동맹' 노골화‥북미 회담도 불투명\"",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10001869_36967.html",
+     "title": "국힘 \"한미 정상회담, 안보 불안만 남아‥마러라고 참사\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001879_36911.html",
      "source": "MBC 뉴스"
     }
    ]
@@ -41,14 +115,14 @@
    "when": "12월 20일 13:00",
    "news": [
     {
-     "title": "서산서 제10회 북한이탈주민 명랑운동, 화합과 희망 나누며 이웃의 정 나눠",
-     "url": "https://www.joongdo.co.kr/web/view.php?key=20261220010006807",
-     "source": "중도일보"
+     "title": "전용기 의원 '2026 국정감사 우수의원' 선정",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
+     "source": "인천일보"
     },
     {
-     "title": "러시아 앞바다에서 생존한 탈북민… 북한 인권 산증인 되다[주성하의 북에서 온 이웃]",
-     "url": "https://www.donga.com/news/Politics/article/all/20261215/135170861/1",
-     "source": "동아일보"
+     "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
+     "url": "https://www.kyeonggi.com/article/20261220580090",
+     "source": "경기일보"
     }
    ]
   },
@@ -58,9 +132,9 @@
    "when": "12월 20일 13:00",
    "news": [
     {
-     "title": "Idder:\"Une grande fierté de faire mes débuts avec le PSG\"",
-     "url": "https://canal-supporters.com/idder-une-grande-fierte-de-faire-mes-debuts-avec-le-psg/",
-     "source": "Canal Supporters PSG 24-7"
+     "title": "PSG : Premier match premier but, la belle histoire de Younes Idder",
+     "url": "https://www.foot01.com/paris/psg-premier-match-premier-but-la-belle-histoire-de-younes-idder",
+     "source": "Foot01"
     },
     {
      "title": "La Totale : le résumé de ce samedi 19 décembre",
@@ -75,99 +149,14 @@
    "when": "12월 20일 12:50",
    "news": [
     {
-     "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
-     "url": "https://stock.mk.co.kr/news/view/1220693",
-     "source": "매일경제 마켓"
+     "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
+     "url": "https://www.mk.co.kr/news/stock/12238539",
+     "source": "매일경제"
     },
     {
-     "title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/G4YGCYJUMZQTEM3FHAZTQMBXHE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "대게",
-   "traffic": "2000+",
-   "when": "12월 20일 12:50",
-   "news": [
-    {
-     "title": "영덕군 정승식품, 영덕의 맛 일본 식탁에 오르다…‘영덕대게라면’ 연간 114억 원 수출 기대",
-     "url": "https://www.metroseoul.co.kr/article/20261220500198",
-     "source": "메트로신문"
-    },
-    {
-     "title": "비싸서 먹기 망설였는데…광어보다도 싸진 '겨울 별미' [프라이스&]",
-     "url": "https://www.hankyung.com/article/202612125748i",
+     "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
+     "url": "https://www.hankyung.com/article/2026121892196",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "제주특별자치도교육청",
-   "traffic": "200+",
-   "when": "12월 20일 12:50",
-   "news": [
-    {
-     "title": "제주도교육청 222명 정기인사, 임희숙 3급 부이사관 승진",
-     "url": "https://www.jejusori.net/news/articleView.html?idxno=509459",
-     "source": "제주의소리"
-    },
-    {
-     "title": "제주도교육청 지방공무원 222명 정기인사 단행",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852845",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "송혜교",
-   "traffic": "5000+",
-   "when": "12월 20일 12:40",
-   "news": [
-    {
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "url": "https://www.yna.co.kr/view/AKR20261219055800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "송혜교, 파트2서 더 뜨거워졌다…승부사 '민자'로 강렬한 연기 변신 ('천천히 강렬하게')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GU2DSMTCMY4WKYTFMNRWINZVG4/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "주진우",
-   "traffic": "200+",
-   "when": "12월 20일 12:30",
-   "news": [
-    {
-     "title": "오세훈 \"사법부 무너지면 일권국가\"…李 대통령에 3대 요구",
-     "url": "https://www.yna.co.kr/view/AKR20261220025200004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
-     "url": "https://www.khan.co.kr/article/202612201134001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "탄핵",
-   "traffic": "5000+",
-   "when": "12월 20일 12:20",
-   "news": [
-    {
-     "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743458",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'조희대 탄핵 심판' 국회 대리인단 구성...국힘, 오후 장외투쟁",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612201348180629",
-     "source": "YTN"
     }
    ]
   }
