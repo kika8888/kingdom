@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-20 19:23",
+ "updated": "2026-12-20 20:23",
  "items": [
+  {
+   "kw": "산불",
+   "traffic": "100+",
+   "when": "12월 20일 19:20",
+   "news": [
+    {
+     "title": "[쇼츠] 산불 막은 배우 김민…강원도 SNS 영상 화제",
+     "url": "https://www.yna.co.kr/view/AKR20261220039700704",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "배우 김민, 외투 불타도 산불 막았다…조회수 폭발",
+     "url": "https://www.hankyung.com/article/2026122009167",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "국민연금공단",
+   "traffic": "2000+",
+   "when": "12월 20일 19:10",
+   "news": [
+    {
+     "title": "전업주부도 국민연금 가입 추진…보험료 더 걷겠다는 걸까[연금술사]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01125046645680488&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
+     "url": "https://www.hankyung.com/article/2026121767486",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "조정석",
+   "traffic": "200+",
+   "when": "12월 20일 19:10",
+   "news": [
+    {
+     "title": "조정석, '워킹맘' ♥거미 위해 특급 외조..일일 매니저에 이벤트까지 “아내, 슈퍼히어로 같아”",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MM3TEOLCGA2GKYTEMJQWMYTFGE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘조정석♥’ 거미, ‘건강이상설’ 나올 수밖에..두 딸 육아·일 병행에 “몸이 점점 축나”",
+     "url": "https://www.koreadaily.com/article/20261218033410420",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "치지직",
+   "traffic": "2000+",
+   "when": "12월 20일 18:50",
+   "news": [
+    {
+     "title": "LG팬 희소식 들려오나, ‘박동원은 남는다?’…LG와 협상 진척 “선수가 만나자고 연락 왔다”",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/20/HA3DINZZGNSDEOJXGM2DCZDDHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "키움, FA 김호령과 4년 55억 원 계약",
+     "url": "https://www.sisamagazine.co.kr/hot/b85b96ff-4ac3-42b5-8659-f4a0138c2c17",
+     "source": "시사매거진"
+    }
+   ]
+  },
+  {
+   "kw": "프로골퍼",
+   "traffic": "200+",
+   "when": "12월 20일 18:40",
+   "news": [
+    {
+     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿' 창단",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "김다나, 정희원, 양수진, 백규정, 김시원, 김송연 6명...엘스피릿 클럽 1+ 골프팀 창단",
+     "url": "http://www.golfbiz.co.kr/news/articleView.html?idxno=28968",
+     "source": "골프경제신문"
+    }
+   ]
+  },
   {
    "kw": "갬빗",
    "traffic": "100+",
@@ -46,9 +131,9 @@
      "source": "머니투데이"
     },
     {
-     "title": "[일요와이드] 트럼프 ’주한미군 철수’ 압박…’북미 회담’ 또 꺼내",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220174524CCA",
-     "source": "연합뉴스TV"
+     "title": "미군철수 압박·홀대로 李 빈손외교 논란…野 “마러라고 참사”(종합)",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261221.22005006632",
+     "source": "국제신문"
     }
    ]
   },
@@ -58,14 +143,14 @@
    "when": "12월 20일 17:50",
    "news": [
     {
-     "title": "Licensable picture: FIS Alpine Ski World Cup - Men's Giant Slalom",
-     "url": "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-giant-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0swUkcySVk",
-     "source": "Reuters Connect"
+     "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
+     "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+     "source": "BBC"
     },
     {
-     "title": "Licensable picture: Christmas costume contest for pets, in Hong Kong",
-     "url": "https://www.reutersconnect.com/item/christmas-costume-contest-for-pets-in-hong-kong/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktCUEFXMjJNQQ",
-     "source": "Reuters Connect"
+     "title": "England back in control of first test against South Africa after dangerous Ackerman falls for 124",
+     "url": "https://www.wral.com/news/ap/683c3-england-back-in-control-of-first-test-against-south-africa-after-dangerous-ackerman-falls-for-124/",
+     "source": "WRAL"
     }
    ]
   },
@@ -80,94 +165,9 @@
      "source": "SPOTV NEWS"
     },
     {
-     "title": "“마음은 20대인데 몸은 40대더라” 3년 3개월 공백 딛고 돌아온 함서희의 무한도전 [MK현장]",
-     "url": "https://www.mk.co.kr/news/sports/12237288",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "arema fc vs persib bandung",
-   "traffic": "500+",
-   "when": "12월 20일 17:30",
-   "news": [
-    {
-     "title": "Line Up Arema vs Persib Hari Ini: Maung Full Attack! Main 3-4-3 Haye dan Klok Isi Pos Gelandang, Peralta-Balsa-Menalo Starter!",
-     "url": "https://afu.id/olahraga/line-up-arema-vs-persib-hari-ini-maung-full-attack-main-343-haye-dan-klok-isi-pos-gelandang-peraltabalsamenalo-starter",
-     "source": "AFU.id"
-    },
-    {
-     "title": "Peralta dan Sandy Walsh Kembali Jadi Starter, Persib Turun dengan Mode Full Team",
-     "url": "https://jabar.tribunnews.com/superball/1193112/peralta-dan-sandy-walsh-kembali-jadi-starter-persib-turun-dengan-mode-full-team",
-     "source": "Tribunjabar.id"
-    }
-   ]
-  },
-  {
-   "kw": "pga 투어",
-   "traffic": "100+",
-   "when": "12월 20일 17:20",
-   "news": [
-    {
-     "title": "‘이글 1·버디 12’ 듀발 부자, 58타…PNC 챔피언십 단독 선두",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853455",
-     "source": "제민일보"
-    },
-    {
-     "title": "켑카, LIV 탈퇴후 찾은 초심…\"골프와 다시 사랑에 빠졌죠\"",
-     "url": "https://www.hankyung.com/article/2026122012681",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "배두나",
-   "traffic": "100+",
-   "when": "12월 20일 17:20",
-   "news": [
-    {
-     "title": "[금주 OTT 신작] '가족계획2', '미스터트롯4', '레이 건 '등 공개",
-     "url": "https://www.newspim.com/news/view/20261217001243",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "배두나, '가족계획' 시즌2 공개…밀도 높은 감정 연기",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6392402",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "500+",
-   "when": "12월 20일 17:00",
-   "news": [
-    {
-     "title": "이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743478",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "이 대통령 “청와대·국회도 세종으로…’전라도 퍼주기’ 아니라 공평하게“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612201845357LT",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "고양 소노 대 서울 sk",
-   "traffic": "500+",
-   "when": "12월 20일 16:30",
-   "news": [
-    {
-     "title": "[포토] '3점슛이 필요해' 이정현",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122018491955352",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[포토] 승리 이끌고 경기 막판 코트에 쓰러진 SK 오재현",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122018542951403",
-     "source": "머니투데이"
+     "title": "함서희 3년 3개월 만에 복귀전… 케이트 로터스와 격돌",
+     "url": "https://news.jkn.co.kr/post/1181109",
+     "source": "재경일보"
     }
    ]
   }
