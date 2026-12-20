@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-20 13:23",
+ "updated": "2026-12-20 14:23",
  "items": [
   {
-   "kw": "탄핵",
-   "traffic": "2000+",
-   "when": "12월 20일 12:20",
-   "news": [
-    {
-     "title": "[속보]‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
-     "url": "https://www.munhwa.com/article/11639961",
-     "source": "문화일보"
-    },
-    {
-     "title": "與 김의겸 \"조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/20/WRMTUTXHLJHNZONMPMTR46VONY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "버츄얼 유 튜버",
-   "traffic": "200+",
-   "when": "12월 20일 12:10",
-   "news": [
-    {
-     "title": "I Talked to an AI Streamer Before Her History-Making Concert. It Got Deep, Then Weird",
-     "url": "https://www.pcmag.com/articles/i-talked-to-ai-vtuber-neuro-vedal-before-history-making-live-concert",
-     "source": "PCMag"
-    },
-    {
-     "title": "AI VTuber Neuro-Sama Had Some Questions For GameSpot",
-     "url": "https://www.gamespot.com/videos/ai-vtuber-neuro-sama-had-some-questions-for-gamespot/",
-     "source": "GameSpot"
-    }
-   ]
-  },
-  {
-   "kw": "부산 눈",
-   "traffic": "200+",
-   "when": "12월 20일 12:10",
-   "news": [
-    {
-     "title": "부산 모레까지 눈·비…강풍·높은 파도 ‘주의’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743347",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "부산·울산·경남 대체로 흐림…낮 최고 7∼10도",
-     "url": "https://www.yna.co.kr/view/AKR20261219008500051",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "병역",
-   "traffic": "200+",
-   "when": "12월 20일 11:40",
-   "news": [
-    {
-     "title": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
-     "url": "https://www.yna.co.kr/view/AKR20261218177100504",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
-     "url": "https://www.newsis.com/view/NISX20261219_0003916013",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "매일경제",
-   "traffic": "500+",
-   "when": "12월 20일 11:30",
-   "news": []
-  },
-  {
-   "kw": "백종원",
+   "kw": "경기장",
    "traffic": "100+",
-   "when": "12월 20일 11:10",
+   "when": "12월 20일 13:20",
    "news": [
     {
-     "title": "백종원, 미국서 전한 근황…피자 푸드트럭 운영",
-     "url": "https://www.newsis.com/view/NISX20261219_0003916111",
-     "source": "뉴시스"
+     "title": "공 맞으면 색깔 바뀌는 경기장 바닥…“선 넘었나” 다툼 끝낼까",
+     "url": "https://www.khan.co.kr/article/202612200900021",
+     "source": "경향신문"
     },
     {
-     "title": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
-     "url": "https://www.mk.co.kr/news/society/12238386",
-     "source": "매일경제"
+     "title": "공 맞으면 색깔 바뀐다…스포츠 오심 없앨 신소재 나왔다",
+     "url": "https://view.asiae.co.kr/article/2026122013440827488",
+     "source": "아시아경제"
     }
    ]
   },
   {
-   "kw": "청담르엘",
+   "kw": "도널드 j. 트럼프",
    "traffic": "100+",
-   "when": "12월 20일 11:00",
+   "when": "12월 20일 13:20",
    "news": [
     {
-     "title": "배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나",
-     "url": "https://www.hani.co.kr/arti/society/labor/1292709.html",
-     "source": "한겨레"
+     "title": "1년 전보다 노골화한 트럼프의 철수 위협···미 전문가 “대미 투자·국방비 늘려도 압박 계속될 수도”",
+     "url": "https://www.khan.co.kr/article/202612201029001",
+     "source": "경향신문"
     },
     {
-     "title": "‘배달 오토바이 금지’ 아파트 갈등…국토부·플랫폼업계 해법 찾는다",
-     "url": "https://www.mk.co.kr/news/realestate/12238525",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "한국은행",
-   "traffic": "100+",
-   "when": "12월 20일 10:40",
-   "news": [
-    {
-     "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001861_36911.html",
+     "title": "\"'거래적 동맹' 노골화‥북미 회담도 불투명\"",
+     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10001869_36967.html",
      "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "북한이탈주민",
+   "traffic": "2000+",
+   "when": "12월 20일 13:00",
+   "news": [
+    {
+     "title": "서산서 제10회 북한이탈주민 명랑운동, 화합과 희망 나누며 이웃의 정 나눠",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20261220010006807",
+     "source": "중도일보"
     },
     {
-     "title": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
-     "url": "https://www.khan.co.kr/article/202612200800021",
+     "title": "러시아 앞바다에서 생존한 탈북민… 북한 인권 산증인 되다[주성하의 북에서 온 이웃]",
+     "url": "https://www.donga.com/news/Politics/article/all/20261215/135170861/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "psg",
+   "traffic": "100+",
+   "when": "12월 20일 13:00",
+   "news": [
+    {
+     "title": "Idder:\"Une grande fierté de faire mes débuts avec le PSG\"",
+     "url": "https://canal-supporters.com/idder-une-grande-fierte-de-faire-mes-debuts-avec-le-psg/",
+     "source": "Canal Supporters PSG 24-7"
+    },
+    {
+     "title": "La Totale : le résumé de ce samedi 19 décembre",
+     "url": "https://onefootball.com/fr/news/la-totale-le-resume-de-ce-samedi-19-decembre-43991968",
+     "source": "OneFootball"
+    }
+   ]
+  },
+  {
+   "kw": "주식",
+   "traffic": "10000+",
+   "when": "12월 20일 12:50",
+   "news": [
+    {
+     "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+     "url": "https://stock.mk.co.kr/news/view/1220693",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/G4YGCYJUMZQTEM3FHAZTQMBXHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "대게",
+   "traffic": "2000+",
+   "when": "12월 20일 12:50",
+   "news": [
+    {
+     "title": "영덕군 정승식품, 영덕의 맛 일본 식탁에 오르다…‘영덕대게라면’ 연간 114억 원 수출 기대",
+     "url": "https://www.metroseoul.co.kr/article/20261220500198",
+     "source": "메트로신문"
+    },
+    {
+     "title": "비싸서 먹기 망설였는데…광어보다도 싸진 '겨울 별미' [프라이스&]",
+     "url": "https://www.hankyung.com/article/202612125748i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "제주특별자치도교육청",
+   "traffic": "200+",
+   "when": "12월 20일 12:50",
+   "news": [
+    {
+     "title": "제주도교육청 222명 정기인사, 임희숙 3급 부이사관 승진",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509459",
+     "source": "제주의소리"
+    },
+    {
+     "title": "제주도교육청 지방공무원 222명 정기인사 단행",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852845",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "송혜교",
+   "traffic": "5000+",
+   "when": "12월 20일 12:40",
+   "news": [
+    {
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "url": "https://www.yna.co.kr/view/AKR20261219055800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "송혜교, 파트2서 더 뜨거워졌다…승부사 '민자'로 강렬한 연기 변신 ('천천히 강렬하게')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GU2DSMTCMY4WKYTFMNRWINZVG4/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "주진우",
+   "traffic": "200+",
+   "when": "12월 20일 12:30",
+   "news": [
+    {
+     "title": "오세훈 \"사법부 무너지면 일권국가\"…李 대통령에 3대 요구",
+     "url": "https://www.yna.co.kr/view/AKR20261220025200004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
+     "url": "https://www.khan.co.kr/article/202612201134001",
      "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "에너지",
-   "traffic": "200+",
-   "when": "12월 20일 10:30",
+   "kw": "탄핵",
+   "traffic": "5000+",
+   "when": "12월 20일 12:20",
    "news": [
     {
-     "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
-     "url": "https://www.yna.co.kr/view/AKR20261217000500002",
-     "source": "연합뉴스"
+     "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743458",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
-     "url": "https://stock.mk.co.kr/news/view/1220641",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "conscription in the united states",
-   "traffic": "100+",
-   "when": "12월 20일 10:20",
-   "news": [
-    {
-     "title": "What to know about the automatic draft",
-     "url": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
-     "source": "The Hill"
-    },
-    {
-     "title": "Automatic draft registration is set to begin Friday. The rollout remains unclear.",
-     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
-     "source": "Military Times"
+     "title": "'조희대 탄핵 심판' 국회 대리인단 구성...국힘, 오후 장외투쟁",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612201348180629",
+     "source": "YTN"
     }
    ]
   }
