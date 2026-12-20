@@ -1,78 +1,27 @@
 {
- "updated": "2026-12-20 20:23",
+ "updated": "2026-12-20 21:23",
  "items": [
   {
-   "kw": "산불",
-   "traffic": "100+",
-   "when": "12월 20일 19:20",
+   "kw": "hd현대중공업",
+   "traffic": "500+",
+   "when": "12월 20일 20:10",
    "news": [
     {
-     "title": "[쇼츠] 산불 막은 배우 김민…강원도 SNS 영상 화제",
-     "url": "https://www.yna.co.kr/view/AKR20261220039700704",
-     "source": "연합뉴스"
+     "title": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
+     "url": "https://www.munhwa.com/article/11640001",
+     "source": "문화일보"
     },
     {
-     "title": "배우 김민, 외투 불타도 산불 막았다…조회수 폭발",
-     "url": "https://www.hankyung.com/article/2026122009167",
-     "source": "한국경제"
+     "title": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
+     "url": "https://www.dt.co.kr/article/12101541",
+     "source": "www.dt.co.kr"
     }
    ]
   },
   {
-   "kw": "국민연금공단",
-   "traffic": "2000+",
-   "when": "12월 20일 19:10",
-   "news": [
-    {
-     "title": "전업주부도 국민연금 가입 추진…보험료 더 걷겠다는 걸까[연금술사]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01125046645680488&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
-     "url": "https://www.hankyung.com/article/2026121767486",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "조정석",
-   "traffic": "200+",
-   "when": "12월 20일 19:10",
-   "news": [
-    {
-     "title": "조정석, '워킹맘' ♥거미 위해 특급 외조..일일 매니저에 이벤트까지 “아내, 슈퍼히어로 같아”",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MM3TEOLCGA2GKYTEMJQWMYTFGE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "‘조정석♥’ 거미, ‘건강이상설’ 나올 수밖에..두 딸 육아·일 병행에 “몸이 점점 축나”",
-     "url": "https://www.koreadaily.com/article/20261218033410420",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "치지직",
-   "traffic": "2000+",
-   "when": "12월 20일 18:50",
-   "news": [
-    {
-     "title": "LG팬 희소식 들려오나, ‘박동원은 남는다?’…LG와 협상 진척 “선수가 만나자고 연락 왔다”",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/20/HA3DINZZGNSDEOJXGM2DCZDDHA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "키움, FA 김호령과 4년 55억 원 계약",
-     "url": "https://www.sisamagazine.co.kr/hot/b85b96ff-4ac3-42b5-8659-f4a0138c2c17",
-     "source": "시사매거진"
-    }
-   ]
-  },
-  {
-   "kw": "프로골퍼",
-   "traffic": "200+",
-   "when": "12월 20일 18:40",
+   "kw": "프로 골퍼",
+   "traffic": "500+",
+   "when": "12월 20일 20:10",
    "news": [
     {
      "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿' 창단",
@@ -85,6 +34,103 @@
      "source": "골프경제신문"
     }
    ]
+  },
+  {
+   "kw": "나이키",
+   "traffic": "100+",
+   "when": "12월 20일 20:10",
+   "news": [
+    {
+     "title": "나이키 주가가 하루에 20% 빠졌을 때, 무엇을 확인해야 했을까?",
+     "url": "https://contents.premium.naver.com/onedollardive/corporation/contents/261220070538635cf",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "나이키, 중장기 수익성 회복 기대...매수 유지 - BTIG",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02250086645680160",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "트레킹",
+   "traffic": "1000+",
+   "when": "12월 20일 19:50",
+   "news": [
+    {
+     "title": "\"유리 바닥 아래 파도가?\"… 2030 친구들 주말 코스로 '대박' 난 출렁다리",
+     "url": "https://www.tourtoctoc.com/news/articleView.html?idxno=13576",
+     "source": "여행톡톡"
+    },
+    {
+     "title": "\"배 타야 볼 수 있던 풍경, 이제 걸어서 본다\"… 기암괴석 이어지는 겨울 트레킹 명소",
+     "url": "https://www.balpumnews.com/travel/samcheok-coastal-trail",
+     "source": "발품뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "고윤",
+   "traffic": "100+",
+   "when": "12월 20일 19:30",
+   "news": []
+  },
+  {
+   "kw": "산불",
+   "traffic": "100+",
+   "when": "12월 20일 19:20",
+   "news": [
+    {
+     "title": "경남도, 산림청 2026 산불 예방·대응 평가서 최우수",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916567",
+     "source": "뉴시스"
+    },
+    {
+     "title": "경남도, 산불 예방·대응 평가 전국 최우수…도민 홍보 강화 성과",
+     "url": "https://www.newspim.com/news/view/20261220000120",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "국민연금공단",
+   "traffic": "2000+",
+   "when": "12월 20일 19:10",
+   "news": [
+    {
+     "title": "\"서울 떠나면 경쟁력 하락?\"…김성주 이사장, 금융권 지방이전 반대론 직격",
+     "url": "https://busan.fnnews.com/news/202612201927340161",
+     "source": "부산파이낸셜뉴스"
+    },
+    {
+     "title": "김성주 이사장 \"공공기관, 서울 떠나면 경쟁력 하락 논리는 과장·억지 가까워\"",
+     "url": "https://www.pressian.com/pages/articles/2026122017423451400",
+     "source": "프레시안"
+    }
+   ]
+  },
+  {
+   "kw": "조정석",
+   "traffic": "200+",
+   "when": "12월 20일 19:10",
+   "news": [
+    {
+     "title": "조정석, '워킹맘' ♥거미 위해 특급 외조..일일 매니저에 이벤트까지 \"아내, 슈퍼히어로 같아\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MM3TEOLCGA2GKYTEMJQWMYTFGE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘조정석♥’ 거미, ‘건강이상설’ 나올 수밖에..두 딸 육아·일 병행에 “몸이 점점 축나”",
+     "url": "https://www.koreadaily.com/article/20261218033410420",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "치지직",
+   "traffic": "5000+",
+   "when": "12월 20일 18:50",
+   "news": []
   },
   {
    "kw": "갬빗",
@@ -100,74 +146,6 @@
      "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
      "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
      "source": "Peradaban.id"
-    }
-   ]
-  },
-  {
-   "kw": "sydney sweeney",
-   "traffic": "200+",
-   "when": "12월 20일 18:00",
-   "news": [
-    {
-     "title": "Novig CEO EXPLAINS the Sydney Sweeney Ad",
-     "url": "https://sports.yahoo.com/general/videos/novig-ceo-explains-sydney-sweeney-183254715.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Genie Bouchard looks back at the Sydney Sweeney Novig ad backlash—and leaves the door open for her own",
-     "url": "https://www.foxnews.com/outkick-sports/genie-bouchard-looks-back-sydney-sweeney-novig-ad-backlash-leaves-door-open-own",
-     "source": "Fox News"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 국회",
-   "traffic": "200+",
-   "when": "12월 20일 17:50",
-   "news": [
-    {
-     "title": "\"삼성 투자 입장료 냈더니 무역적자 청구서 받아\"…韓·美 향후 과제는",
-     "url": "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
-     "source": "머니투데이"
-    },
-    {
-     "title": "미군철수 압박·홀대로 李 빈손외교 논란…野 “마러라고 참사”(종합)",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261221.22005006632",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "england vs south africa",
-   "traffic": "100+",
-   "when": "12월 20일 17:50",
-   "news": [
-    {
-     "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
-     "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
-     "source": "BBC"
-    },
-    {
-     "title": "England back in control of first test against South Africa after dangerous Ackerman falls for 124",
-     "url": "https://www.wral.com/news/ap/683c3-england-back-in-control-of-first-test-against-south-africa-after-dangerous-ackerman-falls-for-124/",
-     "source": "WRAL"
-    }
-   ]
-  },
-  {
-   "kw": "함서희",
-   "traffic": "200+",
-   "when": "12월 20일 17:40",
-   "news": [
-    {
-     "title": "\"한국인이 미안합니다\" 정찬성 대회서 눈물 쏟은 日 미녀 파이터, 오히려 한국 팬들이 반했다! 함서희 판정승에 갑론을박→SNS 관심 폭발",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025929",
-     "source": "SPOTV NEWS"
-    },
-    {
-     "title": "함서희 3년 3개월 만에 복귀전… 케이트 로터스와 격돌",
-     "url": "https://news.jkn.co.kr/post/1181109",
-     "source": "재경일보"
     }
    ]
   }
