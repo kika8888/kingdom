@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-20 18:23",
+ "updated": "2026-12-20 19:23",
  "items": [
+  {
+   "kw": "갬빗",
+   "traffic": "100+",
+   "when": "12월 20일 18:10",
+   "news": [
+    {
+     "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
+     "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
+     "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
+     "source": "Peradaban.id"
+    }
+   ]
+  },
+  {
+   "kw": "sydney sweeney",
+   "traffic": "200+",
+   "when": "12월 20일 18:00",
+   "news": [
+    {
+     "title": "Novig CEO EXPLAINS the Sydney Sweeney Ad",
+     "url": "https://sports.yahoo.com/general/videos/novig-ceo-explains-sydney-sweeney-183254715.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Genie Bouchard looks back at the Sydney Sweeney Novig ad backlash—and leaves the door open for her own",
+     "url": "https://www.foxnews.com/outkick-sports/genie-bouchard-looks-back-sydney-sweeney-novig-ad-backlash-leaves-door-open-own",
+     "source": "Fox News"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국 국회",
+   "traffic": "200+",
+   "when": "12월 20일 17:50",
+   "news": [
+    {
+     "title": "\"삼성 투자 입장료 냈더니 무역적자 청구서 받아\"…韓·美 향후 과제는",
+     "url": "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[일요와이드] 트럼프 ’주한미군 철수’ 압박…’북미 회담’ 또 꺼내",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220174524CCA",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "england vs south africa",
+   "traffic": "100+",
+   "when": "12월 20일 17:50",
+   "news": [
+    {
+     "title": "Licensable picture: FIS Alpine Ski World Cup - Men's Giant Slalom",
+     "url": "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-giant-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0swUkcySVk",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Licensable picture: Christmas costume contest for pets, in Hong Kong",
+     "url": "https://www.reutersconnect.com/item/christmas-costume-contest-for-pets-in-hong-kong/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktCUEFXMjJNQQ",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "kw": "함서희",
+   "traffic": "200+",
+   "when": "12월 20일 17:40",
+   "news": [
+    {
+     "title": "\"한국인이 미안합니다\" 정찬성 대회서 눈물 쏟은 日 미녀 파이터, 오히려 한국 팬들이 반했다! 함서희 판정승에 갑론을박→SNS 관심 폭발",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025929",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "“마음은 20대인데 몸은 40대더라” 3년 3개월 공백 딛고 돌아온 함서희의 무한도전 [MK현장]",
+     "url": "https://www.mk.co.kr/news/sports/12237288",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "arema fc vs persib bandung",
+   "traffic": "500+",
+   "when": "12월 20일 17:30",
+   "news": [
+    {
+     "title": "Line Up Arema vs Persib Hari Ini: Maung Full Attack! Main 3-4-3 Haye dan Klok Isi Pos Gelandang, Peralta-Balsa-Menalo Starter!",
+     "url": "https://afu.id/olahraga/line-up-arema-vs-persib-hari-ini-maung-full-attack-main-343-haye-dan-klok-isi-pos-gelandang-peraltabalsamenalo-starter",
+     "source": "AFU.id"
+    },
+    {
+     "title": "Peralta dan Sandy Walsh Kembali Jadi Starter, Persib Turun dengan Mode Full Team",
+     "url": "https://jabar.tribunnews.com/superball/1193112/peralta-dan-sandy-walsh-kembali-jadi-starter-persib-turun-dengan-mode-full-team",
+     "source": "Tribunjabar.id"
+    }
+   ]
+  },
+  {
+   "kw": "pga 투어",
+   "traffic": "100+",
+   "when": "12월 20일 17:20",
+   "news": [
+    {
+     "title": "‘이글 1·버디 12’ 듀발 부자, 58타…PNC 챔피언십 단독 선두",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853455",
+     "source": "제민일보"
+    },
+    {
+     "title": "켑카, LIV 탈퇴후 찾은 초심…\"골프와 다시 사랑에 빠졌죠\"",
+     "url": "https://www.hankyung.com/article/2026122012681",
+     "source": "한국경제"
+    }
+   ]
+  },
   {
    "kw": "배두나",
    "traffic": "100+",
@@ -20,18 +139,18 @@
   },
   {
    "kw": "공공기관",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 20일 17:00",
    "news": [
     {
-     "title": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261220/135233333/1",
-     "source": "동아일보"
+     "title": "이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743478",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[제물포럼] 오만과 편견 그리고 불통",
-     "url": "http://incheonilbo.com/news/articleView.html?idxno=1339822",
-     "source": "인천일보"
+     "title": "이 대통령 “청와대·국회도 세종으로…’전라도 퍼주기’ 아니라 공평하게“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612201845357LT",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -41,133 +160,14 @@
    "when": "12월 20일 16:30",
    "news": [
     {
-     "title": "[포토] '올루조비 돌파하는' 힉스",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122017491797495",
+     "title": "[포토] '3점슛이 필요해' 이정현",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122018491955352",
      "source": "머니투데이"
     },
     {
-     "title": "[포토] '슈팅훈련하는' 소노 오브라이언트",
-     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015102073204",
+     "title": "[포토] 승리 이끌고 경기 막판 코트에 쓰러진 SK 오재현",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122018542951403",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "비트코인",
-   "traffic": "2000+",
-   "when": "12월 20일 16:10",
-   "news": [
-    {
-     "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
-     "url": "https://www.sedaily.com/article/20128852",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "추방",
-   "traffic": "500+",
-   "when": "12월 20일 16:00",
-   "news": [
-    {
-     "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261220035800009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "kbo 리그",
-   "traffic": "5000+",
-   "when": "12월 20일 15:50",
-   "news": [
-    {
-     "title": "내년 프로야구 3월 20일 개막…“역대 가장 이른 시작”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743028",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
-     "url": "https://www.kyeonggi.com/article/20261220580120",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "실업",
-   "traffic": "1000+",
-   "when": "12월 20일 15:40",
-   "news": [
-    {
-     "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
-     "url": "https://www.yna.co.kr/view/AKR20261219052600002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916529",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "포항시",
-   "traffic": "500+",
-   "when": "12월 20일 15:20",
-   "news": [
-    {
-     "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
-     "url": "https://www.etoday.co.kr/news/view/2663061",
-     "source": "이투데이"
-    },
-    {
-     "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916391",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "강원 fc",
-   "traffic": "200+",
-   "when": "12월 20일 15:00",
-   "news": [
-    {
-     "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "[프로축구] 강원, 최효진 수석코치 선임...오범석 김경중도 합류",
-     "url": "https://www.newspim.com/news/view/20261220000124",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "황우여",
-   "traffic": "2000+",
-   "when": "12월 20일 14:50",
-   "news": [
-    {
-     "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "탄핵 반대도 따로따로 … 갈라진 野에 원로들 쓴소리",
-     "url": "https://www.mk.co.kr/news/society/12238768",
-     "source": "매일경제"
     }
    ]
   }
