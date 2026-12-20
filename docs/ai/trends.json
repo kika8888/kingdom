@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-20 15:23",
+ "updated": "2026-12-20 16:23",
  "items": [
   {
-   "kw": "파산",
+   "kw": "포항시",
    "traffic": "200+",
+   "when": "12월 20일 15:20",
+   "news": [
+    {
+     "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+     "url": "https://www.etoday.co.kr/news/view/2663061",
+     "source": "이투데이"
+    },
+    {
+     "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916391",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "강원 fc",
+   "traffic": "200+",
+   "when": "12월 20일 15:00",
+   "news": [
+    {
+     "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
+     "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "황우여",
+   "traffic": "1000+",
+   "when": "12월 20일 14:50",
+   "news": [
+    {
+     "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "규제 완화",
+   "traffic": "200+",
+   "when": "12월 20일 14:50",
+   "news": [
+    {
+     "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+     "url": "https://stock.mk.co.kr/news/view/1220715",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881",
+     "source": "대한경제"
+    }
+   ]
+  },
+  {
+   "kw": "jersey vs italy",
+   "traffic": "100+",
+   "when": "12월 20일 14:50",
+   "news": [
+    {
+     "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
+     "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114",
+     "source": "NDTV Sports"
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+     "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
+     "source": "Cricketnmore"
+    }
+   ]
+  },
+  {
+   "kw": "경북매일신문",
+   "traffic": "1000+",
+   "when": "12월 20일 14:40",
+   "news": [
+    {
+     "title": "안철수 \"曺 탄핵 대리인단, 헌정사 대역죄인…이름 낱낱이 박제해야\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220121314Oiv",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "안철수 \"李대통령, 공소취소해도 다음 대통령이 감옥 보낼 것\"",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914398",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "강주은",
+   "traffic": "100+",
+   "when": "12월 20일 14:30",
+   "news": [
+    {
+     "title": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=853233",
+     "source": "제민일보"
+    },
+    {
+     "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "파산",
+   "traffic": "500+",
    "when": "12월 20일 14:10",
    "news": [
     {
@@ -20,143 +139,35 @@
   },
   {
    "kw": "안양 정관장 대 대구 한국가스공사",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 20일 13:50",
-   "news": []
+   "news": [
+    {
+     "title": "[Photo] KOGAS Coach Kang Hyuk Directs Players Against Anyang in KBL Game",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122014125345270",
+     "source": "스타뉴스"
+    },
+    {
+     "title": "[Photo] Anyang's Thomas Gets Past Daegu's Ra Gun-a for Shot in KBL Game",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122015080325501",
+     "source": "스타뉴스"
+    }
+   ]
   },
   {
-   "kw": "경기도교육감",
+   "kw": "이하늘",
    "traffic": "100+",
    "when": "12월 20일 13:40",
    "news": [
     {
-     "title": "교육부 교권보호 전담과 신설…경기 교권보호단 현장 대응에도 힘 실리나",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339781",
-     "source": "인천일보"
+     "title": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
+     "url": "https://www.munhwa.com/article/11639935",
+     "source": "문화일보"
     },
     {
-     "title": "안민석 경기도교육감, 교권 침해 초기 대응 강조…교사 보호에 교육청 책임",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726178",
-     "source": "뉴스타운"
-    }
-   ]
-  },
-  {
-   "kw": "nuggets vs lakers",
-   "traffic": "100+",
-   "when": "12월 20일 13:40",
-   "news": [
-    {
-     "title": "Recap: Shorthanded Lakers End Road Trip With Impressive Win Over Nuggets",
-     "url": "https://lakersnation.com/recap-shorthanded-lakers-end-road-trip-with-impressive-win-over-nuggets/",
-     "source": "Lakers Nation"
-    },
-    {
-     "title": "Austin Reaves leaves no doubt on star status after another win without Luka Doncic",
-     "url": "https://lakeshowlife.com/los-angeles-lakers-austin-reaves-leaves-no-doubt-star-status-after-win-without-luka-doncic-nuggets",
-     "source": "Lake Show Life"
-    }
-   ]
-  },
-  {
-   "kw": "박정훈",
-   "traffic": "100+",
-   "when": "12월 20일 13:30",
-   "news": [
-    {
-     "title": "채상병 관련 '박정훈 전 수사단장 허위영장' 군검사들 무죄 확정",
-     "url": "https://m.joseilbo.com/news/view.htm?newsid=582164",
-     "source": "조세일보"
-    },
-    {
-     "title": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "경기장",
-   "traffic": "200+",
-   "when": "12월 20일 13:20",
-   "news": [
-    {
-     "title": "공 맞으면 색깔 바뀌는 경기장 바닥…“선 넘었나” 다툼 끝낼까",
-     "url": "https://www.khan.co.kr/article/202612200900021",
-     "source": "경향신문"
-    },
-    {
-     "title": "공 맞으면 색깔 바뀐다…스포츠 오심 없앨 신소재 나왔다",
-     "url": "https://view.asiae.co.kr/article/2026122013440827488",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "도널드 j. 트럼프",
-   "traffic": "100+",
-   "when": "12월 20일 13:20",
-   "news": [
-    {
-     "title": "1년 전보다 노골화한 트럼프의 철수 위협···미 전문가 “대미 투자·국방비 늘려도 압박 계속될 수도”",
-     "url": "https://www.khan.co.kr/article/202612201029001",
-     "source": "경향신문"
-    },
-    {
-     "title": "국힘 \"한미 정상회담, 안보 불안만 남아‥마러라고 참사\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001879_36911.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "북한이탈주민",
-   "traffic": "2000+",
-   "when": "12월 20일 13:00",
-   "news": [
-    {
-     "title": "전용기 의원 '2026 국정감사 우수의원' 선정",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-     "source": "인천일보"
-    },
-    {
-     "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
-     "url": "https://www.kyeonggi.com/article/20261220580090",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "psg",
-   "traffic": "100+",
-   "when": "12월 20일 13:00",
-   "news": [
-    {
-     "title": "PSG : Premier match premier but, la belle histoire de Younes Idder",
-     "url": "https://www.foot01.com/paris/psg-premier-match-premier-but-la-belle-histoire-de-younes-idder",
-     "source": "Foot01"
-    },
-    {
-     "title": "La Totale : le résumé de ce samedi 19 décembre",
-     "url": "https://onefootball.com/fr/news/la-totale-le-resume-de-ce-samedi-19-decembre-43991968",
-     "source": "OneFootball"
-    }
-   ]
-  },
-  {
-   "kw": "주식",
-   "traffic": "10000+",
-   "when": "12월 20일 12:50",
-   "news": [
-    {
-     "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
-     "url": "https://www.mk.co.kr/news/stock/12238539",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
-     "url": "https://www.hankyung.com/article/2026121892196",
-     "source": "한국경제"
+     "title": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
+     "url": "https://weekly.khan.co.kr/article/202612200847001",
+     "source": "주간경향"
     }
    ]
   }
