@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-21 12:23",
+ "updated": "2026-12-21 13:23",
  "items": [
   {
-   "kw": "손주",
+   "kw": "미국 증권거래위원회",
+   "traffic": "100+",
+   "when": "12월 21일 12:20",
+   "news": [
+    {
+     "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01912246645680160&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853187",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "nep vs kuw",
+   "traffic": "2000+",
+   "when": "12월 21일 11:50",
+   "news": [
+    {
+     "title": "Cricket match predictions: Nepal vs Kuwait and Canada vs Uganda – ICC World Cup Qualifier Playoff 2026",
+     "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-27th-28th-match-nepal-vs-kuwait-canada-vs-uganda-21st-december-2026/114918.htm",
+     "source": "Cricket World"
+    },
+    {
+     "title": "Nepal Faces Kuwait in Cricket World Cup Qualifier Play-Off",
+     "url": "https://cwibc.co.id/en/nepal-faces-kuwait-in-cricket-world-cup-qualifier-play-off",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "kw": "베트남",
    "traffic": "1000+",
+   "when": "12월 21일 11:50",
+   "news": [
+    {
+     "title": "“연차 딱 이틀 썼을 뿐인데 9일 쉰다”…2027년 황금연휴는 바로 ‘이때’",
+     "url": "https://www.sedaily.com/article/20129180",
+     "source": "서울경제"
+    },
+    {
+     "title": "웹투어, 설 연휴 앞두고 '2027 설 연휴 기획전'... 자유여행 눈길",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612201848347936cf2d78c68_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  {
+   "kw": "배정대",
+   "traffic": "2000+",
+   "when": "12월 21일 11:40",
+   "news": [
+    {
+     "title": "배정대, KT와 3년 최대 14억원 계약 뒤 두산행",
+     "url": "https://www.hani.co.kr/arti/sports/baseball/1292909.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "프로야구 FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행",
+     "url": "https://www.yna.co.kr/view/AKR20261221075800007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김소유",
+   "traffic": "2000+",
+   "when": "12월 21일 11:40",
+   "news": [
+    {
+     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221039900005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’미스트롯’ 출신 김소유 결혼…절친 송가인·박구윤 축가",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221111128wcU",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "한지민",
+   "traffic": "500+",
+   "when": "12월 21일 11:40",
+   "news": [
+    {
+     "title": "한지민, 블랙 드레스로 뽐낸 ‘우아美’..시상식 사로잡은 미모",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GZSDIMRUGQ3DAMBRGUYGCYZTHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "한지민부터 박보영까지…다들 늙지를 않네",
+     "url": "https://www.newsis.com/view/NISX20261221_0003916995",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "박동원",
+   "traffic": "5000+",
+   "when": "12월 21일 11:30",
+   "news": [
+    {
+     "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
+     "url": "https://www.yna.co.kr/view/AKR20261220030400007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김상수·배정대 외에 아직 4명 남았다… kt 집토끼 4인방 거취는 언제쯤?",
+     "url": "https://www.kyeongin.com/article/1777217",
+     "source": "경인일보"
+    }
+   ]
+  },
+  {
+   "kw": "손주",
+   "traffic": "2000+",
    "when": "12월 21일 11:10",
    "news": [
     {
@@ -12,32 +131,15 @@
      "source": "매일경제"
     },
     {
-     "title": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "한국여자프로골프협회",
-   "traffic": "500+",
-   "when": "12월 21일 11:00",
-   "news": [
-    {
-     "title": "박결, 여자골프 역대 최다인 9번째…임희정·박현경은 8년 연속 [KLPGA 홍보모델]",
-     "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022891",
-     "source": "골프한국"
-    },
-    {
-     "title": "KLPGA, ‘2027 제19대 홍보모델’ 12명 발표… 사상 첫 외국인 선수 발탁",
-     "url": "https://www.golftimes.co.kr/news/articleView.html?idxno=201520",
-     "source": "레저신문"
+     "title": "외손주 15만엔, 친손주 3000엔…손주 용돈 차이가 부른 거리두기",
+     "url": "https://news.jkn.co.kr/post/1182675",
+     "source": "재경일보"
     }
    ]
   },
   {
    "kw": "중앙일보",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 21일 11:00",
    "news": [
     {
@@ -53,121 +155,19 @@
    ]
   },
   {
-   "kw": "스타필드 빌리지 청주",
-   "traffic": "200+",
+   "kw": "한국여자프로골프협회",
+   "traffic": "1000+",
    "when": "12월 21일 11:00",
    "news": [
     {
-     "title": "스타필드 빌리지 청주 첫 주말 ‘인산인해’ 지역민 관심 폭발",
-     "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457604",
-     "source": "충청일보"
+     "title": "박결, 여자골프 역대 최다인 9번째…임희정·박현경은 8년 연속 [KLPGA 홍보모델]",
+     "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022891",
+     "source": "골프한국"
     },
     {
-     "title": "충청권 첫 스타필드, 18일 청주 엔포드호텔서 개장",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913500",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "구축함",
-   "traffic": "200+",
-   "when": "12월 21일 11:00",
-   "news": [
-    {
-     "title": "75조원 차세대 구축함 사업… 加, HD현대重에 참여 요청",
-     "url": "https://www.donga.com/news/Economy/article/all/20261220/135234167/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "[단독] 차세대 구축함 급한 加 …'신속건조' K조선과 협업 판 키운다",
-     "url": "https://www.mk.co.kr/news/business/12238715",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "행정",
-   "traffic": "100+",
-   "when": "12월 21일 11:00",
-   "news": [
-    {
-     "title": "홍성군, 충남 ‘적극행정 우수기관’ 선정…군 단위 유일",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358044",
-     "source": "녹색경제신문"
-    },
-    {
-     "title": "당진시, 2026년 충청남도 적극행정 우수기관 선정",
-     "url": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1079323",
-     "source": "내외뉴스통신"
-    }
-   ]
-  },
-  {
-   "kw": "안랩 주가",
-   "traffic": "200+",
-   "when": "12월 21일 11:00",
-   "news": [
-    {
-     "title": "특징주, 안랩-정보보안 테마 상승세에 9.6% ↑",
-     "url": "https://stock.mk.co.kr/news/view/1220890",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
-     "url": "https://www.hankyung.com/article/2026122119586",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "국민명령서",
-   "traffic": "500+",
-   "when": "12월 21일 10:50",
-   "news": [
-    {
-     "title": "\"생방송으로 연결하라\"…서강대교 도로 표지판서 고공 시위",
-     "url": "https://news.jtbc.co.kr/article/NB12333994",
-     "source": "JTBC"
-    },
-    {
-     "title": "국회 앞 시설물에 올라가 시위...서강대교 북단 전면 통제",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612211054219526_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "한양증권",
-   "traffic": "200+",
-   "when": "12월 21일 10:50",
-   "news": [
-    {
-     "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
-     "url": "https://www.etnews.com/20261221000041",
-     "source": "전자신문"
-    },
-    {
-     "title": "한양증권, 연금저축 절세법 쉽게 푼 '한양증권 LAB' 공개",
-     "url": "https://www.etoday.co.kr/news/view/2663318",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "게임",
-   "traffic": "2000+",
-   "when": "12월 21일 10:40",
-   "news": [
-    {
-     "title": "Warren says Steelers lacking game plan, culture after tie against Ravens",
-     "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-     "source": "ESPN"
-    },
-    {
-     "title": "Steelers HC Mike McCarthy Acknowledges Need To ‘Be Better Quickly’",
-     "url": "https://www.profootballrumors.com/2026/12/steelers-hc-mike-mccarthy-acknowledges-need-to-be-better-quickly",
-     "source": "NFL Rumors - ProFootballRumors.com"
+     "title": "KLPGA, ‘2027 제19대 홍보모델’ 12명 발표… 사상 첫 외국인 선수 발탁",
+     "url": "https://www.golftimes.co.kr/news/articleView.html?idxno=201520",
+     "source": "레저신문"
     }
    ]
   }
