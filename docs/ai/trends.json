@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 02:23",
+ "updated": "2026-12-22 03:23",
  "items": [
   {
    "kw": "대진연",
@@ -12,9 +12,9 @@
      "source": "경향신문"
     },
     {
-     "title": "정치인도 유튜버도 사절...대학생들 단호하게 선 그었다 [Y녹취록]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612211657192408",
-     "source": "YTN"
+     "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219038900004",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -36,23 +36,6 @@
    ]
   },
   {
-   "kw": "대한민국",
-   "traffic": "200+",
-   "when": "12월 21일 23:20",
-   "news": [
-    {
-     "title": "[알파고의 지식램프] [16] ‘국뽕’과 ‘헬조선’의 기묘한 악순환",
-     "url": "https://www.chosun.com/opinion/specialist_column/2026/12/17/TIDROHVL3BHDNJMKR4DKWDHHC4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[2026년의 대한민국 성적표] 세계 속 한국은 몇 등인가?",
-     "url": "https://www.gangneungnews.kr/news/articleView.html?idxno=71230",
-     "source": "강릉뉴스"
-    }
-   ]
-  },
-  {
    "kw": "버거킹",
    "traffic": "500+",
    "when": "12월 21일 23:10",
@@ -70,6 +53,23 @@
    ]
   },
   {
+   "kw": "엘리자베스 올슨",
+   "traffic": "200+",
+   "when": "12월 21일 23:10",
+   "news": [
+    {
+     "title": "In Just 1 Day, Elizabeth Olsen's 2-Season Drama Is 1 of the Most-Watched Shows on Streaming",
+     "url": "https://www.cbr.com/sorry-for-your-loss-netflix-streaming-december-2026/",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/",
+     "source": "Forbes"
+    }
+   ]
+  },
+  {
    "kw": "해커",
    "traffic": "100+",
    "when": "12월 21일 23:10",
@@ -80,9 +80,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "靑, ’해커 무력화 협의체’ 발족…해킹 위협 범정부 대응",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH2026122123022738h",
-     "source": "연합뉴스TV"
+     "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148138",
+     "source": "보안뉴스"
     }
    ]
   },
@@ -97,7 +97,7 @@
      "source": "Investing.com 한국어"
     },
     {
-     "title": "삼성전자 로봇손, CES에서 빛 보나",
+     "title": "[단독] 삼성전자 로봇손, CES 2027 최고혁신상",
      "url": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
      "source": "이데일리"
     }
@@ -122,7 +122,7 @@
   },
   {
    "kw": "오영준",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 21일 22:40",
    "news": [
     {
@@ -131,8 +131,8 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
-     "url": "https://news.jtbc.co.kr/article/NB12334064",
+     "title": "이 대통령 모교 중앙대, 2384명 정족수 모여 학생총회 개회",
+     "url": "https://news.jtbc.co.kr/article/NB12334140",
      "source": "JTBC"
     }
    ]
