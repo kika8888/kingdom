@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-21 18:23",
+ "updated": "2026-12-21 19:23",
  "items": [
+  {
+   "kw": "앤트로픽",
+   "traffic": "5000+",
+   "when": "12월 21일 18:20",
+   "news": [
+    {
+     "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
+     "url": "https://www.yna.co.kr/view/AKR20261221113700009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+     "source": "AI타임스"
+    }
+   ]
+  },
+  {
+   "kw": "천대엽",
+   "traffic": "1000+",
+   "when": "12월 21일 17:50",
+   "news": [
+    {
+     "title": "[속보] 천대엽 대법원장 권한대행 \"선고 여부는 사건 시급성·필요성 고려해 판단\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261221165758gPI",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "대법 \"전합 심리·선고 사건 결정 예정‥법원장 인사는 보류\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002132_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "진중권",
+   "traffic": "200+",
+   "when": "12월 21일 17:50",
+   "news": [
+    {
+     "title": "“지금은 너희들이 전두환” 진중권, 고대생 비판 진보 인사 직격",
+     "url": "https://www.munhwa.com/article/11639938",
+     "source": "문화일보"
+    },
+    {
+     "title": "고려대 시국선언에 딱지 붙이기 바빴던 ‘운동권 문법’…골동품 이념과 선진국 청년의 현주소 [이슈픽]",
+     "url": "https://www.seoul.co.kr/news/society/accident/2026/12/20/20261220500055",
+     "source": "서울신문"
+    }
+   ]
+  },
+  {
+   "kw": "염경엽",
+   "traffic": "200+",
+   "when": "12월 21일 17:40",
+   "news": []
+  },
+  {
+   "kw": "이종섭",
+   "traffic": "200+",
+   "when": "12월 21일 17:30",
+   "news": [
+    {
+     "title": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612211445330220_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "'이종섭 호주도피' 尹에 항소심서 징역 5년 구형…1심은 무죄",
+     "url": "https://www.yna.co.kr/view/AKR20261221110900004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "최민희",
+   "traffic": "200+",
+   "when": "12월 21일 17:20",
+   "news": [
+    {
+     "title": "[속보] 최민희 당원권 정지 2년 확정‥민주 윤리심판원, 재심신청 기각",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10002135_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "최민희 당원권 정지 2년 확정…2028년 총선 민주당 후보로 출마 불가",
+     "url": "https://news.jtbc.co.kr/article/NB12334129",
+     "source": "JTBC"
+    }
+   ]
+  },
   {
    "kw": "new zealand vs australia",
    "traffic": "100+",
@@ -12,21 +103,21 @@
      "source": "Cricinfo"
     },
     {
-     "title": "Live: New Zealand claims famous win after dramatic Australian collapse",
-     "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "New Zealand beat Australia in thrilling second Test in Adelaide",
+     "url": "https://www.bbc.com/sport/cricket/articles/cmpqqjwe7918o",
+     "source": "BBC"
     }
    ]
   },
   {
    "kw": "kt wiz",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 21일 17:00",
    "news": [
     {
-     "title": "Doosan weighs Park Dong-won pursuit after trading away backup catcher",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/21/AAKCVAKKNRGVJKC2VLWULKJEEY/",
-     "source": "Chosunbiz"
+     "title": "Outfielder Bae Jung-dae joins Bears in sign-and-trade",
+     "url": "https://en.yna.co.kr/view/AEN20261221004000315",
+     "source": "Yonhap News Agency"
     },
     {
      "title": "Bae Jung-dae Leaves KT for Doosan via Sign-and-Trade",
@@ -63,111 +154,9 @@
      "source": "이데일리"
     },
     {
-     "title": "일산에만 3.1만가구…1.5만가구 받은 분당 “너무 적다” 불만",
-     "url": "https://www.sedaily.com/article/20129396",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "파주시",
-   "traffic": "200+",
-   "when": "12월 21일 16:30",
-   "news": [
-    {
-     "title": "파주시, 2027년 도시발전 전략 가동… 평화경제도시 도약에 속도",
-     "url": "https://www.viva100.com/article/20261221500734",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "파주시, 평화경제특구 유치·종합병원 건립 추진 속도 낸다",
-     "url": "https://www.kyeonggi.com/article/20261221580131",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "가수",
-   "traffic": "100+",
-   "when": "12월 21일 16:20",
-   "news": [
-    {
-     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
-     "url": "https://www.yna.co.kr/view/AKR20261221143300005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "BTS·임영웅 ’올해의 가수 1위’…’거제 야호’ 리센느, 첫 10위권",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221163301bs7",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "장동주",
-   "traffic": "1000+",
-   "when": "12월 21일 16:10",
-   "news": [
-    {
-     "title": "'해킹 피해 40억 빚' 장동주, 건설 현장서 포착…\"스스로 갚겠다\"",
-     "url": "https://www.newsis.com/view/NISX20261221_0003917439",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'40억 빚' 장동주, 공사장서 막노동 근황…\"남은 채무 갚기 위해\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122110333098181",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "수사",
-   "traffic": "200+",
-   "when": "12월 21일 16:10",
-   "news": [
-    {
-     "title": "1년반 특검 7곳에 1000억원 쓰인다…역대 13개 특검 쓴 돈 2배",
-     "url": "https://www.mt.co.kr/society/2026/12/21/2026121713442099810",
-     "source": "머니투데이"
-    },
-    {
-     "title": "‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑱ 덮고 덮고, 또 덮었다",
-     "url": "https://newstapa.org/article/bd4Vq",
-     "source": "뉴스타파"
-    }
-   ]
-  },
-  {
-   "kw": "권력 남용",
-   "traffic": "1000+",
-   "when": "12월 21일 15:40",
-   "news": [
-    {
-     "title": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "법사위, ‘국감 증인 선서 거부’ 조희대 고발 의결",
-     "url": "https://www.hani.co.kr/arti/politics/politics_general/1293005.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "퇴직금",
-   "traffic": "200+",
-   "when": "12월 21일 15:20",
-   "news": [
-    {
-     "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
-     "url": "https://www.hankyung.com/article/202612212737i",
-     "source": "한국경제"
-    },
-    {
-     "title": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
-     "url": "https://www.hani.co.kr/arti/society/labor/1292917.html",
-     "source": "한겨레"
+     "title": "1기 신도시 내년 특별정비구역 물량 9.9만 가구로 확대",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10002137_36932.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
