@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-22 04:23",
+ "updated": "2026-12-22 05:23",
  "items": [
+  {
+   "kw": "첼시 대 애스턴 빌라",
+   "traffic": "1000+",
+   "when": "12월 22일 04:10",
+   "news": [
+    {
+     "title": "‘승점 1점 차’ 첼시·애스턴 빌라, 22일 새벽 스탬퍼드 브리지 격돌",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854081",
+     "source": "제민일보"
+    },
+    {
+     "title": "첼시 vs 아스톤 빌라 예측: 골 잔치",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "대진연",
    "traffic": "500+",
@@ -20,18 +37,18 @@
   },
   {
    "kw": "시장",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 21일 23:40",
    "news": [
     {
-     "title": "추경호 대구시장 \"돔구장 유치 마지막까지 최선을 다해달라\"",
-     "url": "https://www.yna.co.kr/view/AKR20261221123200053",
-     "source": "연합뉴스"
+     "title": "李 \"법 고쳐 지방 이전\"… 오세훈 \"중앙은행 빼고 무슨 경제수도인가\"",
+     "url": "https://www.chosun.com/national/national_general/2026/12/21/P55AUGD7CJFG3D2VTKK76HH374/",
+     "source": "조선일보"
     },
     {
-     "title": "부산시, '북항 돔 아레나' 정부 현장실사 준비에 총력",
-     "url": "https://stock.mk.co.kr/news/view/1221179",
-     "source": "매일경제 마켓"
+     "title": "[지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나",
+     "url": "https://www.kyeonggi.com/article/20261221580356",
+     "source": "경기일보"
     }
    ]
   },
@@ -92,14 +109,14 @@
    "when": "12월 21일 23:10",
    "news": [
     {
-     "title": "﻿[Tech&]26년간 쌓아온 업계 1위 보안 전문성과 데이터가 AI 자산으로… SK쉴더스, ‘시큐디움’ 중심 AI 통합 보안 서비스 강화",
-     "url": "https://www.donga.com/news/Economy/article/all/20261221/135196892/1",
-     "source": "동아일보"
+     "title": "해커, 투자자 노트북 장악해 가상자산 매도…OKX, 출금 차단",
+     "url": "https://bloomingbit.io/feed/news/127051",
+     "source": "블루밍비트"
     },
     {
-     "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
-     "url": "https://www.boannews.com/news/articleView.html?idxno=148113",
-     "source": "보안뉴스"
+     "title": "AI 사이버 공격 넉 달 새 91배로...공포에 빠진 글로벌 CEO들",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211101242238",
+     "source": "YTN 사이언스"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야” (‘솔로라서2’)",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/GNRGMOLEGA2WGNRYGRSTMYRYGY/",
      "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "오영준",
-   "traffic": "500+",
-   "when": "12월 21일 22:40",
-   "news": [
-    {
-     "title": "조희대 측 \"재판 불만 탄핵, 각하돼야\"‥소추인단 \"터무니없어\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002155_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"정치적 목적 위한 탄핵소추는 위헌… 직무정지 효력 정지를\"",
-     "url": "https://www.mt.co.kr/society/2026/12/22/2026122119470056088",
-     "source": "머니투데이"
     }
    ]
   }
