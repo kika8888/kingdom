@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-22 05:23",
+ "updated": "2026-12-22 06:23",
  "items": [
   {
-   "kw": "첼시 대 애스턴 빌라",
+   "kw": "서장훈",
+   "traffic": "200+",
+   "when": "12월 22일 05:20",
+   "news": [
+    {
+     "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억",
+     "url": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "서장훈, 450억 양재역 빌딩 이어 홍대 건물도 200억에 내놨다",
+     "url": "https://www.mk.co.kr/news/realestate/12239483",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "chelsea vs aston villa",
+   "traffic": "200+",
+   "when": "12월 22일 05:10",
+   "news": [
+    {
+     "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+     "source": "BBC"
+    },
+    {
+     "title": "Chelsea vs Aston Villa Prediction: Premier League Preview",
+     "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
+     "source": "Opta Analyst"
+    }
+   ]
+  },
+  {
+   "kw": "경마장",
+   "traffic": "500+",
+   "when": "12월 22일 05:00",
+   "news": [
+    {
+     "title": "[사설] 공공기관 제주 이전, 끝까지 사활 걸어야",
+     "url": "https://app.ihalla.com/article.php?aid=1797865200794247043",
+     "source": "한라일보"
+    },
+    {
+     "title": "[단독] 마사회 이전 법리 검토…2차 공공이전 본격화",
+     "url": "https://www.fnnews.com/news/202612201817021096",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "traffic": "500+",
+   "when": "12월 22일 04:40",
+   "news": [
+    {
+     "title": "폐업 위기 반찬가게서 매주 50만원어치 산 유재석, 그 많은 반찬은 어디로?",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60952",
+     "source": "주간조선"
+    },
+    {
+     "title": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122117085257059",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "레알 마드리드 cf",
    "traffic": "1000+",
+   "when": "12월 22일 04:40",
+   "news": [
+    {
+     "title": "'음바페 생일 멀티골·1도움' 레알 마드리드, 데포르티보 3-0 완파…라리가 2위·바르셀로나와 8점 차",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853826",
+     "source": "제민일보"
+    },
+    {
+     "title": "18경기 17골, 그런데 7골 차 득점 2위… 음바페는 하피냐가 밉다",
+     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218118",
+     "source": "풋볼리스트"
+    }
+   ]
+  },
+  {
+   "kw": "opus 5.6",
+   "traffic": "200+",
+   "when": "12월 22일 04:20",
+   "news": [
+    {
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "Anthropic"
+    },
+    {
+     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "source": "Interconnects AI"
+    }
+   ]
+  },
+  {
+   "kw": "첼시 대 애스턴 빌라",
+   "traffic": "2000+",
    "when": "12월 22일 04:10",
    "news": [
     {
@@ -15,6 +117,40 @@
      "title": "첼시 vs 아스톤 빌라 예측: 골 잔치",
      "url": "https://www.vietnam.vn/ko/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
      "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "억만장자",
+   "traffic": "200+",
+   "when": "12월 22일 03:00",
+   "news": [
+    {
+     "title": "32세에 숨진 ‘1조4700억 자산가’…유언장 한 장 없이 떠나자 벌어진 일",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02168086645680816&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "32세에 숨진 美 코인 갑부…1조4700억 유산이 골칫거리 된 이유",
+     "url": "https://www.newsis.com/view/NISX20261221_0003918048",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "광화문 마켓",
+   "traffic": "100+",
+   "when": "12월 22일 02:10",
+   "news": [
+    {
+     "title": "퇴근했더니 회사 앞이 산타마을…외국인 직장인 둘의 광화문 크리스마스",
+     "url": "https://www.wikitree.co.kr/articles/1185077",
+     "source": "위키트리"
+    },
+    {
+     "title": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…",
+     "url": "https://bizhankook.com/articles/gwanghwamun-year-end-atmosphere.html",
+     "source": "비즈한국"
     }
    ]
   },
@@ -32,142 +168,6 @@
      "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
      "url": "https://www.yna.co.kr/view/AKR20261219038900004",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "시장",
-   "traffic": "200+",
-   "when": "12월 21일 23:40",
-   "news": [
-    {
-     "title": "李 \"법 고쳐 지방 이전\"… 오세훈 \"중앙은행 빼고 무슨 경제수도인가\"",
-     "url": "https://www.chosun.com/national/national_general/2026/12/21/P55AUGD7CJFG3D2VTKK76HH374/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나",
-     "url": "https://www.kyeonggi.com/article/20261221580356",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국",
-   "traffic": "200+",
-   "when": "12월 21일 23:20",
-   "news": [
-    {
-     "title": "\"박수 넘어 합당한 보상으로\"...과학자 예우 강화",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612211102314873",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "심흥선·김동욱·심재윤·강기석 교수, 2026년 대한민국 과학상·공학상 수상",
-     "url": "https://www.etnews.com/20261221000153",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "버거킹",
-   "traffic": "1000+",
-   "when": "12월 21일 23:10",
-   "news": [
-    {
-     "title": "버거킹, 연말 맞아 대표 메뉴 6개 부문 선정한 ‘2026 버거킹 어워즈’ 진행",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612210915145094204ead0791_12",
-     "source": "로이슈"
-    },
-    {
-     "title": "\"대상은 와퍼\" 2026년 '버거킹 어워즈' 최대 40% 할인",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150071.html",
-     "source": "뉴데일리 경제"
-    }
-   ]
-  },
-  {
-   "kw": "엘리자베스 올슨",
-   "traffic": "200+",
-   "when": "12월 21일 23:10",
-   "news": [
-    {
-     "title": "In Just 1 Day, Elizabeth Olsen's 2-Season Drama Is 1 of the Most-Watched Shows on Streaming",
-     "url": "https://www.cbr.com/sorry-for-your-loss-netflix-streaming-december-2026/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/",
-     "source": "Forbes"
-    }
-   ]
-  },
-  {
-   "kw": "해커",
-   "traffic": "100+",
-   "when": "12월 21일 23:10",
-   "news": [
-    {
-     "title": "해커, 투자자 노트북 장악해 가상자산 매도…OKX, 출금 차단",
-     "url": "https://bloomingbit.io/feed/news/127051",
-     "source": "블루밍비트"
-    },
-    {
-     "title": "AI 사이버 공격 넉 달 새 91배로...공포에 빠진 글로벌 CEO들",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211101242238",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "골드만삭스",
-   "traffic": "1000+",
-   "when": "12월 21일 22:50",
-   "news": [
-    {
-     "title": "[단독] 삼성전자 로봇손, CES 2027 최고혁신상",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "골드만삭스가 꼽은 국내 로봇주 최선호 종목",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2215469",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
-   "kw": "김연아",
-   "traffic": "100+",
-   "when": "12월 21일 22:50",
-   "news": [
-    {
-     "title": "“댄스 챌린지 하고 오면 애잔한 눈빛”…고우림, ♥김연아 반응 공개 (불후)",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12238290",
-     "source": "매일경제"
-    },
-    {
-     "title": "듀에토 유슬기, 母 암수술 앞두고 우승…무릎 꿇고 오열 (불후)",
-     "url": "https://sports.donga.com/ent/article/all/20261220/135233917/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "이시아",
-   "traffic": "100+",
-   "when": "12월 21일 22:50",
-   "news": [
-    {
-     "title": "고라니 괴성 지르는 여배우ㅋㅋㅋㅋ 고해형은 굿즈도 직접 배송갑니다 | #솔로라서2 EP.03 SBS Plus 매주 (월) 밤 8시 40분",
-     "url": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000641513",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야” (‘솔로라서2’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/GNRGMOLEGA2WGNRYGRSTMYRYGY/",
-     "source": "Chosunbiz"
     }
    ]
   }
