@@ -1,162 +1,173 @@
 {
- "updated": "2026-12-21 15:23",
+ "updated": "2026-12-21 16:23",
  "items": [
   {
-   "kw": "이찬원",
-   "traffic": "200+",
-   "when": "12월 21일 14:20",
+   "kw": "이더 리움",
+   "traffic": "500+",
+   "when": "12월 21일 15:20",
    "news": [
     {
-     "title": "이찬원, 그가 롱런하는 이유",
-     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37216",
-     "source": "톱클래스"
+     "title": "코인 3배 상품, 나스닥 규칙 발효에도 거래는 막혔다",
+     "url": "https://www.coinreaders.com/279896",
+     "source": "코인리더스"
     },
     {
-     "title": "이찬원, 트로트부터 팝·국악까지…230분 꽉 채운 연말 콘서트",
-     "url": "https://sports.donga.com/ent/article/all/20261221/135235818/1",
-     "source": "스포츠동아"
+     "title": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
+     "url": "https://www.wikitree.co.kr/articles/1183896",
+     "source": "위키트리"
     }
    ]
   },
   {
-   "kw": "이삭토스트",
+   "kw": "퇴직금",
    "traffic": "200+",
-   "when": "12월 21일 14:20",
+   "when": "12월 21일 15:20",
    "news": [
     {
-     "title": "이순채 열풍에 뜻밖의 ‘피해자’…“팀장님이 이순채처럼 일하래요”",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60934",
-     "source": "주간조선"
+     "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
+     "url": "https://www.hankyung.com/article/202612212737i",
+     "source": "한국경제"
     },
     {
-     "title": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
-     "url": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
-     "source": "머니투데이"
+     "title": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
+     "url": "https://www.hani.co.kr/arti/society/labor/1292917.html",
+     "source": "한겨레"
     }
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "태양광 발전",
+   "traffic": "200+",
+   "when": "12월 21일 15:10",
+   "news": [
+    {
+     "title": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376327",
+     "source": "전기신문"
+    },
+    {
+     "title": "한국남동발전, 국내 최대 해남 태양광 발전사업 금융약정 체결",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006804",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "일론 머스크",
+   "traffic": "100+",
+   "when": "12월 21일 15:10",
+   "news": [
+    {
+     "title": "스페이스X, 세계 첫 '더블 캐치' 도전 연기‥\"21일 발사\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "핵연료",
    "traffic": "1000+",
-   "when": "12월 21일 14:10",
+   "when": "12월 21일 15:00",
    "news": [
     {
-     "title": "허경환, 결혼·임신 동시 발표…“결혼 준비 중, 새 생명 찾아와”",
-     "url": "https://www.mk.co.kr/news/culture/12239202",
+     "title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+     "url": "https://www.khan.co.kr/article/202612202225005",
+     "source": "경향신문"
+    },
+    {
+     "title": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+     "url": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "도미닉 솔란케",
+   "traffic": "200+",
+   "when": "12월 21일 15:00",
+   "news": [
+    {
+     "title": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+     "source": "머니투데이"
+    },
+    {
+     "title": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916373",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "스토킹",
+   "traffic": "10000+",
+   "when": "12월 21일 14:50",
+   "news": [
+    {
+     "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+     "url": "https://www.yna.co.kr/view/AKR20261221085800060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "공연 마친 트로트 가수 쫓아가…경찰 다리 친 50대 여성",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902824",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "lck 어워드",
+   "traffic": "200+",
+   "when": "12월 21일 14:50",
+   "news": [
+    {
+     "title": "LCK Awards 2026 reveal nominees across all six player categories",
+     "url": "https://www.sheepesports.com/en/articles/lck-awards-2026-reveal-nominees-across-all-six-player-categories/en",
+     "source": "Sheep Esports"
+    },
+    {
+     "title": "Five Positional Award Winners: \"We'll Aim Even Higher Next Year\"",
+     "url": "https://www.invenglobal.com/articles/30075/five-positional-award-winners-well-aim-even-higher-next-year",
+     "source": "Inven Global"
+    }
+   ]
+  },
+  {
+   "kw": "연금",
+   "traffic": "10000+",
+   "when": "12월 21일 14:30",
+   "news": [
+    {
+     "title": "주택연금 들자 월수입 187만→263만원…41% 껑충",
+     "url": "https://www.mk.co.kr/news/economy/12239172",
      "source": "매일경제"
     },
     {
-     "title": "\"허경환 아빠 된다\" 결혼·혼전임신 '깜짝 발표'...신부는 누구?",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122114165066846",
-     "source": "머니투데이"
+     "title": "55세 이상 집 있는 국민 5명 중 1명만 \"노후자금 준비 충분\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612211434124XR",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
-   "kw": "ces",
-   "traffic": "200+",
-   "when": "12월 21일 14:00",
-   "news": [
-    {
-     "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
-     "url": "https://www.prnewswire.com/in/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-302972533.html",
-     "source": "PR Newswire"
-    },
-    {
-     "title": "Taiwan’s Foxconn to make Consumer Electronics Show debut in Las Vegas",
-     "url": "https://www.taiwannews.com.tw/en/news/6491135",
-     "source": "Taiwan News"
-    }
-   ]
-  },
-  {
-   "kw": "35기 광수",
+   "kw": "냉장고를 부탁해",
    "traffic": "100+",
-   "when": "12월 21일 14:00",
-   "news": []
-  },
-  {
-   "kw": "이더리움",
-   "traffic": "500+",
-   "when": "12월 21일 13:40",
+   "when": "12월 21일 14:30",
    "news": [
     {
-     "title": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853914",
-     "source": "제민일보"
+     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
+     "url": "https://www.yna.co.kr/view/AKR20261221069300005",
+     "source": "연합뉴스"
     },
     {
-     "title": "지수 제자리여도 5%대 손실…이더리움 3배 ETF",
-     "url": "https://www.coinreaders.com/280183",
-     "source": "코인리더스"
-    }
-   ]
-  },
-  {
-   "kw": "한미정상회담",
-   "traffic": "500+",
-   "when": "12월 21일 13:40",
-   "news": [
-    {
-     "title": "선물 주고 청구서 받은 ‘마러라고 회담’",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "한국은 앞줄, 일본은 제외...트럼프의 냉정한 셈법 [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612211313080790",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "충청타임즈",
-   "traffic": "200+",
-   "when": "12월 21일 13:40",
-   "news": [
-    {
-     "title": "박수현 \"지난 6개월간 역동적인 시간 보내고 있다\"",
-     "url": "https://www.newsis.com/view/NISX20261221_0003917680",
-     "source": "뉴시스"
-    },
-    {
-     "title": "민선 9기 원년, 충남의 미래 바꾼다.",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118913",
-     "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "대우건설",
-   "traffic": "500+",
-   "when": "12월 21일 13:20",
-   "news": [
-    {
-     "title": "목동·여의도 이어 금정역까지…대우건설 도시정비 수주 8조 원 ‘역대 최대’",
-     "url": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "대우건설, 올해 도시정비 수주액 8조 돌파…창사 이래 최대",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450635",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "포스코퓨처엠",
-   "traffic": "500+",
-   "when": "12월 21일 13:20",
-   "news": [
-    {
-     "title": "포스코퓨처엠, 배터리 음극재 사업 강자로 ‘우뚝’",
-     "url": "https://www.sedaily.com/article/20128958",
-     "source": "서울경제"
-    },
-    {
-     "title": "포스코퓨처엠, 고객수요 변화에 조기 대응…양극재 계약을 음극재로 변경",
-     "url": "https://www.imaeil.com/page/view/2026122111133390640",
-     "source": "매일신문"
+     "title": "아이유·페이커 무슨 인연?…'냉부해' 새해 첫 동반 게스트 \"1월 3·10일 방송\"[공식]",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026050",
+     "source": "SPOTV NEWS"
     }
    ]
   }
