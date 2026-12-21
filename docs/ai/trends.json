@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-21 23:57",
+ "updated": "2026-12-22 00:23",
  "items": [
   {
-   "kw": "골드만삭스",
+   "kw": "버거킹",
    "traffic": "200+",
+   "when": "12월 21일 23:10",
+   "news": [
+    {
+     "title": "\"대상은 와퍼\" 2026년 '버거킹 어워즈' 최대 40% 할인",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150071.html",
+     "source": "뉴데일리 경제"
+    },
+    {
+     "title": "버거킹, 연말 맞아 대표 메뉴 6개 부문 선정한 ‘2026 버거킹 어워즈’ 진행",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612210915145094204ead0791_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  {
+   "kw": "골드만삭스",
+   "traffic": "500+",
    "when": "12월 21일 22:50",
    "news": [
     {
@@ -19,6 +36,40 @@
    ]
   },
   {
+   "kw": "김연아",
+   "traffic": "100+",
+   "when": "12월 21일 22:50",
+   "news": [
+    {
+     "title": "“댄스 챌린지 하고 오면 애잔한 눈빛”…고우림, ♥김연아 반응 공개 (불후)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12238290",
+     "source": "매일경제"
+    },
+    {
+     "title": "듀에토 유슬기, 母 암수술 앞두고 우승…무릎 꿇고 오열 (불후)",
+     "url": "https://sports.donga.com/ent/article/all/20261220/135233917/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "이시아",
+   "traffic": "100+",
+   "when": "12월 21일 22:50",
+   "news": [
+    {
+     "title": "고라니 괴성 지르는 여배우ㅋㅋㅋㅋ 고해형은 굿즈도 직접 배송갑니다 | #솔로라서2 EP.03 SBS Plus 매주 (월) 밤 8시 40분",
+     "url": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000641513",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야” (‘솔로라서2’)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/GNRGMOLEGA2WGNRYGRSTMYRYGY/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
    "kw": "오영준",
    "traffic": "100+",
    "when": "12월 21일 22:40",
@@ -29,9 +80,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "야근 들어간 헌재 “집중 심리”…曺 측 “이번주 기피 신청”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744713",
-     "source": "KBS 뉴스"
+     "title": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334064",
+     "source": "JTBC"
     }
    ]
   },
@@ -114,60 +165,9 @@
      "source": "동아일보"
     },
     {
-     "title": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903576",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전지",
-   "traffic": "500+",
-   "when": "12월 21일 21:10",
-   "news": [
-    {
-     "title": "전고체전지 '누르는 힘' 5분의 1로 줄여도 충·방전 안정적",
-     "url": "https://www.dongascience.com/ko/news/81508",
-     "source": "DongA Science"
-    },
-    {
-     "title": "UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발",
-     "url": "https://www.newsis.com/view/NISX20261221_0003916929",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "병사",
-   "traffic": "2000+",
-   "when": "12월 21일 21:00",
-   "news": [
-    {
-     "title": "“60만원 하루 이자 22만원”···휴가 첫날 숨진 육군 병사, 불법 채권추심 시달린 정황",
-     "url": "https://www.khan.co.kr/article/202612211415001",
-     "source": "경향신문"
-    },
-    {
-     "title": "60만원 빌렸는데 하루 이자 22만원…휴가 첫날 숨진 군인",
-     "url": "https://news.jtbc.co.kr/article/NB12334013",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "의정부",
-   "traffic": "100+",
-   "when": "12월 21일 20:30",
-   "news": [
-    {
-     "title": "의정부시, 강남행 직행 광역버스 신설·경전철 순환선 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261221111400060",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "의정부역 복합환승센터·광역버스 신설·도로망 확충 등 ‘교통혁신 4대전략’ 발표",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339877",
-     "source": "인천일보"
+     "title": "‘델라로사 데뷔전 12점’ 신한은행, 하나은행 72-47 완파…단독 선두 탈환",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854071",
+     "source": "제민일보"
     }
    ]
   }
