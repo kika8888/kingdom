@@ -1,175 +1,164 @@
 {
- "updated": "2026-12-23 07:23",
+ "updated": "2026-12-23 08:23",
  "items": [
   {
-   "kw": "inter vs lazio",
+   "kw": "nvda",
    "traffic": "200+",
-   "when": "12월 23일 06:20",
+   "when": "12월 23일 07:20",
    "news": [
     {
-     "title": "Inter vs Lazio: Federico Dimarco suffers left thigh problem, Chivu replaces him with Diouf at half-time",
-     "url": "https://www.goal.com/en-in/news/inter-vs-lazio-federico-dimarco-suffers-left-thigh-problem-chivu-replaces-him-with-diouf-at-half-time/bltcee0d8e267c58fd0",
-     "source": "Goal.com"
+     "title": "🔎Nvidia’s Margins Look Remarkably Smooth",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-nvidia-s-margins-look-remarkably-smooth-CGozLRyNkHc1oJrgLRWL",
+     "source": "WSJ"
     },
     {
-     "title": "Federico Dimarco off at half-time with thigh discomfort",
-     "url": "https://www.tufutbolero.com/en/news/federico-dimarco-off-at-half-time-with-thigh-discomfort-939f49",
-     "source": "Tu Futbolero"
+     "title": "Is Nvidia Stock A Buy Right Now?",
+     "url": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22",
+     "source": "Trefis"
     }
    ]
   },
   {
-   "kw": "연금",
-   "traffic": "2000+",
-   "when": "12월 23일 06:10",
+   "kw": "오픈ai",
+   "traffic": "500+",
+   "when": "12월 23일 07:10",
    "news": [
     {
-     "title": "중소기업 퇴직연금 '푸른씨앗' 적립금 4년만에 2조원 돌파",
-     "url": "https://www.yna.co.kr/view/AKR20261222043900530",
+     "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+     "url": "https://www.mk.co.kr/news/world/12240736",
+     "source": "매일경제"
+    },
+    {
+     "title": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "환태평양 조산대",
+   "traffic": "500+",
+   "when": "12월 23일 07:10",
+   "news": [
+    {
+     "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "url": "https://www.khan.co.kr/article/202612211501011",
+     "source": "경향신문"
+    },
+    {
+     "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+     "url": "https://www.mk.co.kr/news/world/12240835",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 100",
+   "traffic": "200+",
+   "when": "12월 23일 07:10",
+   "news": [
+    {
+     "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "한국은행",
+   "traffic": "5000+",
+   "when": "12월 23일 07:10",
+   "news": [
+    {
+     "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+     "url": "https://www.yna.co.kr/view/AKR20261222168000002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "traffic": "500+",
+   "when": "12월 23일 07:00",
+   "news": [
+    {
+     "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/",
+     "source": "조선일보"
+    },
+    {
+     "title": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "농협",
+   "traffic": "100+",
+   "when": "12월 23일 06:50",
+   "news": [
+    {
+     "title": "농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘연임 기류’",
+     "url": "https://edata.ekn.kr/article/view/ekn202612220034",
+     "source": "기후에너지데이터뱅크"
+    },
+    {
+     "title": "[길진홍의 See그널] 금융관료와 ‘낙하산을 기다리는 사람들’",
+     "url": "https://v.daum.net/v/H3DqSgNdgE",
+     "source": "Daum"
+    }
+   ]
+  },
+  {
+   "kw": "디지털타임스",
+   "traffic": "2000+",
+   "when": "12월 23일 06:50",
+   "news": [
+    {
+     "title": "李 “외교에 갈등-긴장은 언제나 있기 마련… ‘왜 부당요구 당했나’ 공격, 국익 부합 안돼”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261223/135251239/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[사설]민심 돌아서는데 성찰 없는 이 대통령 귀국 일성, 우려스럽다",
+     "url": "https://www.khan.co.kr/article/202612221904001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "추미애",
+   "traffic": "200+",
+   "when": "12월 23일 06:50",
+   "news": [
+    {
+     "title": "경기도 내년 예산 42.2조원…민생사업 등 617억원 증액",
+     "url": "https://www.yna.co.kr/view/AKR20261223003000061",
      "source": "연합뉴스"
     },
     {
-     "title": "중소기업 노동자 22만 명의 노후를 함께 준비하는 '푸른씨앗 ' 적립금 2조원 돌파, 2027년 더 큰 도약 시작...",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=463649",
-     "source": "서울Pn"
+     "title": "재정난에 처리 지연…경기도 42조원 새해 예산안 확정",
+     "url": "https://www.newsis.com/view/NISX20261222_0003920137",
+     "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "돼지",
+   "kw": "대구광역시",
    "traffic": "100+",
-   "when": "12월 23일 05:30",
-   "news": [
-    {
-     "title": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
-     "url": "https://www.pigpeople.net/news/article.html?no=20542",
-     "source": "돼지와사람"
-    },
-    {
-     "title": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-     "url": "https://www.hani.co.kr/arti/area/honam/1293210.html",
-     "source": "한겨레"
-    }
-   ]
-  },
-  {
-   "kw": "스페이스x 주가",
-   "traffic": "200+",
-   "when": "12월 23일 05:20",
-   "news": [
-    {
-     "title": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "머스크, 美아동 920만명에 스페이스X 2주씩 선물",
-     "url": "https://www.donga.com/news/People/article/all/20261223/135251042/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "중앙일보",
-   "traffic": "100+",
-   "when": "12월 23일 05:10",
-   "news": [
-    {
-     "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
-     "url": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "[M&A 캘린더][12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 : 네이버 블로그",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224526246491&redirect=Dlog",
-     "source": "Naver Blog"
-    }
-   ]
-  },
-  {
-   "kw": "인테르 대 라치오",
-   "traffic": "1000+",
-   "when": "12월 23일 05:00",
-   "news": [
-    {
-     "title": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
-     "url": "https://sports.khan.co.kr/article/202612211604003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "황성빈",
-   "traffic": "1000+",
-   "when": "12월 23일 04:50",
-   "news": [
-    {
-     "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
-     "source": "국제신문"
-    },
-    {
-     "title": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
-     "url": "https://isplus.com/article/view/isp202612220057",
-     "source": "일간스포츠"
-    }
-   ]
-  },
-  {
-   "kw": "x",
-   "traffic": "200+",
-   "when": "12월 23일 04:30",
-   "news": [
-    {
-     "title": "X Is Down for Everyone",
-     "url": "https://lifehacker.com/tech/x-is-down-for-everyone",
-     "source": "Lifehacker"
-    },
-    {
-     "title": "Is X Down? Outage Reports Briefly Surge Tuesday",
-     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
-     "source": "Forbes"
-    }
-   ]
-  },
-  {
-   "kw": "정청래",
-   "traffic": "500+",
-   "when": "12월 23일 04:20",
-   "news": [
-    {
-     "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
-     "url": "https://www.hani.co.kr/arti/politics/politics_general/1293228.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
-     "url": "https://www.newspim.com/news/view/20261222000979",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "서영교",
-   "traffic": "100+",
-   "when": "12월 23일 02:40",
-   "news": [
-    {
-     "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
-     "url": "https://news.jtbc.co.kr/article/NB12334289",
-     "source": "JTBC"
-    },
-    {
-     "title": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002512_37012.html",
-     "source": "MBC 뉴스"
-    }
-   ]
+   "when": "12월 23일 06:40",
+   "news": []
   }
  ]
 }
