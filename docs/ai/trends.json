@@ -1,9 +1,117 @@
 {
- "updated": "2026-12-22 08:23",
+ "updated": "2026-12-22 09:23",
  "items": [
   {
-   "kw": "자산",
+   "kw": "국가유공자",
    "traffic": "200+",
+   "when": "12월 22일 08:20",
+   "news": [
+    {
+     "title": "[패트롤] 신안군-장흥군-화순군",
+     "url": "https://m.ekn.kr/view.php?key=20261221027586349",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "신안군, 국가유공자 보훈수당 3배 올린다···배우자수당도 월 15만원 지급",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=358141",
+     "source": "녹색경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "백정현",
+   "traffic": "100+",
+   "when": "12월 22일 08:20",
+   "news": [
+    {
+     "title": "‘백쇼’ 백정현, 삼성 마운드와 작별…19시즌 원클럽맨의 마지막 인사",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853933",
+     "source": "제민일보"
+    },
+    {
+     "title": "[프로야구] '삼성 원클럽맨' 백정현, 20년 선수 생활 마침표...\"고민 끝에 코치 맡기로\"",
+     "url": "https://www.newspim.com/news/view/20261221001123",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "제주항공",
+   "traffic": "100+",
+   "when": "12월 22일 08:20",
+   "news": [
+    {
+     "title": "여객기 참사 2년 만에 돌아온 유해…눈물 속 세 번째 장례",
+     "url": "https://www.yna.co.kr/view/AKR20261221090100054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "제주항공 참사 2년, 뒤늦게 돌아온 유해···희생자 26명 ‘세 번째 장례’",
+     "url": "https://www.khan.co.kr/article/202612211730001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "김민재",
+   "traffic": "1000+",
+   "when": "12월 22일 08:10",
+   "news": [
+    {
+     "title": "\"미쳤다!\" '괴물 수비수' 김민재 EPL 입성 가능성 제기, 아스널→맨유 관심 폭발…바이에른 뮌헨은 '재계약' 검토",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/21/MUZGKN3GGVSDIYZWGQ3TKNRSGU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "잇단 이적설로 주목받는 김민재…새로운 프리미어리거 나오나",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008167",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "손새은",
+   "traffic": "500+",
+   "when": "12월 22일 07:40",
+   "news": []
+  },
+  {
+   "kw": "마이너스 통장",
+   "traffic": "200+",
+   "when": "12월 22일 07:30",
+   "news": [
+    {
+     "title": "믿었던 비상금마저 초비상…'이 통장' 가진 직장인들 난리",
+     "url": "https://www.hankyung.com/article/2026122135761",
+     "source": "한국경제"
+    },
+    {
+     "title": "“영끌족 비명, 이제 시작일 뿐”…경매 넘어간 서울 집 두 달 새 57% 폭증",
+     "url": "https://www.mk.co.kr/news/realestate/12239415",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "오픈ai",
+   "traffic": "200+",
+   "when": "12월 22일 07:30",
+   "news": [
+    {
+     "title": "차세대 게임 개발",
+     "url": "https://openai.com/ko-KR/index/next-generation-game-development/",
+     "source": "OpenAI"
+    },
+    {
+     "title": "오픈AI, 차세대 AI '에이다' 공개…반도체 설계·GPU 최적화",
+     "url": "https://www.etnews.com/20261222000001",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "자산",
+   "traffic": "500+",
    "when": "12월 22일 07:20",
    "news": [
     {
@@ -20,18 +128,18 @@
   },
   {
    "kw": "투수",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 22일 07:20",
    "news": [
-    {
-     "title": "'삼성 1차 지명·AG 금메달'에서 방출까지… 최충연, 파란만장 11년 접고 지도자로 새 출발",
-     "url": "https://www.fnnews.com/news/202612201731231872",
-     "source": "파이낸셜뉴스"
-    },
     {
      "title": "롯데서 방출된 투수 최충연, 은퇴 후 지도자로 새출발",
      "url": "https://www.newsis.com/view/NISX20261220_0003916406",
      "source": "뉴시스"
+    },
+    {
+     "title": "'삼성 1차 지명·AG 금메달'에서 방출까지… 최충연, 파란만장 11년 접고 지도자로 새 출발",
+     "url": "https://www.fnnews.com/news/202612201731231872",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
@@ -41,133 +149,14 @@
    "when": "12월 22일 07:10",
    "news": [
     {
+     "title": "Wall Street Rises for 4th Consecutive Day on Tech Strength; Is a 'Santa Rally' Coming?",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903902",
+     "source": "news.sbs.co.kr"
+    },
+    {
      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6%",
      "url": "https://www.chosun.com/english/market-money-en/2026/12/22/EMKM7VC6IRDAPCG33S4DRWOYMI/",
      "source": "조선일보"
-    },
-    {
-     "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
-     "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-     "source": "CNBC"
-    }
-   ]
-  },
-  {
-   "kw": "오현규",
-   "traffic": "5000+",
-   "when": "12월 22일 06:50",
-   "news": [
-    {
-     "title": "'손흥민 옛 동료' 히샬리송, 토트넘 떠나 트라브존스포르행 합의…이적료 최대 1200만 유로",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854091",
-     "source": "제민일보"
-    },
-    {
-     "title": "'토트넘 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…'히샬리송 매각' 결정적 영향 미칠까",
-     "url": "https://www.sportschosun.com/football/2026-12-21/202612220100125270009440",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "중견수",
-   "traffic": "200+",
-   "when": "12월 22일 06:50",
-   "news": [
-    {
-     "title": "102순위 꼴찌 외야를 ‘호령’하다",
-     "url": "https://www.donga.com/news/Sports/article/all/20261221/135234958/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH202612211321075Ul",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 국회 법제사법위원회",
-   "traffic": "2000+",
-   "when": "12월 22일 06:40",
-   "news": [
-    {
-     "title": "\"계엄날 썼다던 성명서 내라\"…\"직권남용\" 맞서자 ‘발칵’",
-     "url": "https://news.jtbc.co.kr/article/NB12334116",
-     "source": "JTBC"
-    },
-    {
-     "title": "민주당-대법원 충돌…“조희대는 범죄자”, “직권 남용”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744818",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "로보택시",
-   "traffic": "200+",
-   "when": "12월 22일 06:40",
-   "news": [
-    {
-     "title": "자율주행차가 3000대나 달린다고?! - 전체 | 카드/한컷 | 멀티미디어",
-     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978375",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211102010109",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "chelsea đấu với aston villa",
-   "traffic": "200+",
-   "when": "12월 22일 06:30",
-   "news": [
-    {
-     "title": "Kết quả bóng đá Chelsea - Aston Villa: \"Song tấu\" đáng sợ (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-chelsea-aston-villa-song-tau-dang-so-ngoai-hang-anh-c48a1821098.html",
-     "source": "Tin tức 24h"
-    },
-    {
-     "title": "ΖΩΝΤΑΝΑ Τσέλσι εναντίον Άστον Βίλα: Ο αγώνας βρίσκεται σε εξέλιξη",
-     "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-chelsea-vs-aston-villa-tran-dau-dang-dien-ra",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "พยากรณ์อากาศ",
-   "traffic": "100+",
-   "when": "12월 22일 06:30",
-   "news": [
-    {
-     "title": "สภาพอากาศวันนี้ -27 ธ.ค.เหนือ อีสาน อุณหภูมิลดลง ยอดดอยหนาวจัด -ใต้ฝนฟ้าคะนอง",
-     "url": "https://www.thansettakij.com/general-news/676325",
-     "source": "thansettakij"
-    },
-    {
-     "title": "THE STANDARD. . ลมหนาวมาแล้ว แต่จะหนาวถึงเมื่อไหร่? #TheStandardNewsDigest",
-     "url": "https://www.facebook.com/thestandardth/videos/%E0%B8%A5%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%A1%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%88%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88-thestandardnewsdigest/1529276802642023/",
-     "source": "Facebook"
-    }
-   ]
-  },
-  {
-   "kw": "엔비디아 주가",
-   "traffic": "100+",
-   "when": "12월 22일 06:20",
-   "news": [
-    {
-     "title": "칩 위치도 추적한다… 美 ‘中 AI 고사 작전’",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/22/VKOUSR7PEFHODJCGL2BYLZFBM4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향?",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744822",
-     "source": "KBS 뉴스"
     }
    ]
   }
