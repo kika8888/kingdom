@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-22 18:23",
+ "updated": "2026-12-22 19:23",
  "items": [
+  {
+   "kw": "실종자",
+   "traffic": "2000+",
+   "when": "12월 22일 18:00",
+   "news": [
+    {
+     "title": "2022년 ‘잠옷 실종’ 10대女, 46개월 만에 찾았다…타인 명의로 생활",
+     "url": "https://www.donga.com/news/Society/article/all/20261222/135248351/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
+     "url": "https://www.yna.co.kr/view/AKR20261222118400060",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "국민은행",
+   "traffic": "500+",
+   "when": "12월 22일 18:00",
+   "news": [
+    {
+     "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
+     "url": "https://www.yna.co.kr/view/AKR20261222149200002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국민은행, 직원 업무상 배임으로 36억 금융사고…형사고소 예정",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450869",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "lig 디펜스 & 에어로 스페이스",
+   "traffic": "200+",
+   "when": "12월 22일 17:40",
+   "news": [
+    {
+     "title": "LIG D&A 내부 감사조직… 감사위 직속 독립성 강화",
+     "url": "https://www.donga.com/news/Economy/article/all/20261221/135240655/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "LIG D&A, 준법감사실 신설 이어 내부감사 조직도 개편",
+     "url": "https://www.newsis.com/view/NISX20261221_0003918112",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "브라질",
    "traffic": "100+",
@@ -12,15 +63,15 @@
      "source": "한국경제"
     },
     {
-     "title": "[단독] BYD에 밀린 기아의 '대반격'…브라질 첫 공장 승부수",
-     "url": "https://www.hankyung.com/article/2026122262161",
+     "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+     "url": "https://www.hankyung.com/article/2026122261431",
      "source": "한국경제"
     }
    ]
   },
   {
    "kw": "가짜ai",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 22일 17:00",
    "news": [
     {
@@ -41,14 +92,14 @@
    "when": "12월 22일 17:00",
    "news": [
     {
+     "title": "한준호 본회의 참석에 국힘 \"거짓말\" 야유…정점식 2시간 필버(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222132201001",
+     "source": "연합뉴스"
+    },
+    {
      "title": "조정식 의장 \"지난 본회의에서 다친 의원들‥위로와 유감\"",
      "url": "https://imnews.imbc.com/news/2026/politics/article/10002403_36911.html",
      "source": "MBC 뉴스"
-    },
-    {
-     "title": "국힘, 한준호 본회의 참석에 “거짓말” 야유…趙 의장에 ‘曺 탄핵 저지농성 부상’ 사과 요구",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261222.99099007521",
-     "source": "국제신문"
     }
    ]
   },
@@ -58,14 +109,14 @@
    "when": "12월 22일 16:50",
    "news": [
     {
-     "title": "소유, ‘주식 부자설’에 입 열었다 “하이닉스 10년 전 매수 NO..집 살 정도 아냐”(소유기)",
-     "url": "https://www.koreadaily.com/article/20261221030105407",
-     "source": "미주중앙일보"
-    },
-    {
      "title": "소유 “10년 전 하이닉스 투자 사실 아냐” 해명",
      "url": "https://www.mk.co.kr/news/hot-issues/12239732",
      "source": "매일경제"
+    },
+    {
+     "title": "소유, 금수저설 입 연 뒤 \"지금은 공격형 주식도 한다\"",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919259",
+     "source": "뉴시스"
     }
    ]
   },
@@ -109,65 +160,14 @@
    "when": "12월 22일 16:40",
    "news": [
     {
-     "title": "버블맵스(BMT), 약세장 속 업비트 18% 급등…AI 결제 도입·밈코인 폭로 화제",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854246",
-     "source": "제민일보"
-    },
-    {
-     "title": "\"거래량 19배 터졌다\"…인터폴드, 하루 만에 60% 폭등[특징코인]",
-     "url": "https://www.news1.kr/finance/blockchain-fintech/6395446",
+     "title": "상장 직후 반토막 난 젠레이어…이틀간 40% 급등[특징코인]",
+     "url": "https://www.news1.kr/finance/blockchain-fintech/6395227",
      "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "은마아파트",
-   "traffic": "1000+",
-   "when": "12월 22일 16:20",
-   "news": [
-    {
-     "title": "상가의 저주?…은마 재건축 '빨간불'",
-     "url": "https://story.pay.naver.com/content/4256_4_C10",
-     "source": "네이버페이 머니스토리"
     },
     {
-     "title": "강남구, 은마아파트 이주 기간 10개월…\"대규모 재건축 수요 분산\"",
-     "url": "https://news.dlive.kr/news/articleView.html?idxno=30023",
-     "source": "딜라이브뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "퇴직",
-   "traffic": "2000+",
-   "when": "12월 22일 16:10",
-   "news": [
-    {
-     "title": "신한은행, '신한 슈퍼SOL' 퇴직연금 로보어드바이저 일임서비스",
-     "url": "https://www.yna.co.kr/view/AKR20261221060800002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“AI가 내 연금 굴려준다”…널뛰는 증시에 증권사 ‘로보 연금’ 경쟁 본격화",
-     "url": "https://www.chosun.com/economy/money/2026/12/22/ZSBKMQ5LIZAYVEZTMNWHORAU6I/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "김혜성",
-   "traffic": "500+",
-   "when": "12월 22일 16:00",
-   "news": [
-    {
-     "title": "멕시코 리그, MLB 개막 지연 시 팀당 빅리거 6명까지 영입 가능",
-     "url": "https://www.yna.co.kr/view/AKR20261222058700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
-     "url": "https://www.mt.co.kr/sports/2026/12/22/202612221417779456O",
-     "source": "머니투데이"
+     "title": "빗썸 거래소, 밈코인·퀀트 등 3종 신규 상장",
+     "url": "https://news.jkn.co.kr/post/1186737",
+     "source": "재경일보"
     }
    ]
   }
