@@ -1,26 +1,140 @@
 {
- "updated": "2026-12-22 14:23",
+ "updated": "2026-12-22 15:23",
  "items": [
+  {
+   "kw": "김민우",
+   "traffic": "100+",
+   "when": "12월 22일 14:20",
+   "news": [
+    {
+     "title": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
+     "url": "https://www.koreadaily.com/article/20261221070234680",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "시즌2",
+   "traffic": "200+",
+   "when": "12월 22일 14:10",
+   "news": [
+    {
+     "title": "정다정, 쿠팡플레이 '가족계획' 시즌2 합류···사건의 시작 알리는 최유빈 역",
+     "url": "https://www.etnews.com/20261222000237",
+     "source": "전자신문"
+    },
+    {
+     "title": "박병은, 이런 비주얼 처음이야…가발에 콧수염+왕점까지(‘가족계획2’)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MY2GMYZTGE2WCNRRGU2WKMZSMU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "3기 신도시",
+   "traffic": "200+",
+   "when": "12월 22일 14:10",
+   "news": [
+    {
+     "title": "부산·대구 같은 영남권이라고?…돔구장 유치 ‘기계적 지역 안배’ 경계",
+     "url": "https://www.yeongnam.com/web/view.php?key=20261221027388140",
+     "source": "영남일보"
+    },
+    {
+     "title": "광명시, 광명시흥 3기 신도시 ‘5만 석 돔구장 품은 복합 돔시티’로 조성",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339941",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "철도",
+   "traffic": "200+",
+   "when": "12월 22일 14:10",
+   "news": [
+    {
+     "title": "광주역 철길 2.1㎞ 지하화…AI·주거 복합개발 구상(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222091351054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "온수~인천·안산 초지~중앙 등 경기·인천 5곳 철도 지하화 추진",
+     "url": "https://www.kyeonggi.com/article/20261222580136",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "미스터트롯",
+   "traffic": "1000+",
+   "when": "12월 22일 13:50",
+   "news": [
+    {
+     "title": "트로트 경연은 재기의 무대가 아니다 [지승훈의 훈풍]",
+     "url": "https://www.mk.co.kr/news/musics/12237503",
+     "source": "매일경제"
+    },
+    {
+     "title": "박지후→설운도 아들 터졌다…‘미스터트롯4’ 1000만뷰↑",
+     "url": "https://sports.donga.com/ent/article/all/20261222/135244200/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "국무회 의",
+   "traffic": "1000+",
+   "when": "12월 22일 13:40",
+   "news": [
+    {
+     "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+     "url": "https://www.khan.co.kr/article/202612221023001",
+     "source": "경향신문"
+    },
+    {
+     "title": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919272",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "전기 요금",
+   "traffic": "200+",
+   "when": "12월 22일 13:40",
+   "news": [
+    {
+     "title": "내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
+     "url": "https://www.yna.co.kr/view/AKR20261222064100530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "브리핑하는 김성환 기후에너지환경부 장관",
+     "url": "https://www.newsis.com/view/NISI20261222_0021576518",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "스마트폰",
    "traffic": "200+",
    "when": "12월 22일 13:20",
    "news": [
     {
-     "title": "LGU+, AI 안심·교육 기능 담은 키즈용 무너폰3 출시",
-     "url": "https://www.yna.co.kr/view/AKR20261222036400017",
+     "title": "LG유플러스, AI 안심·교육 담은 '무너폰3' 출시",
+     "url": "https://www.yna.co.kr/view/RPR20261222000400353",
      "source": "연합뉴스"
     },
     {
-     "title": "LG유플러스, AI로 유해 이미지 감지하는 ‘U+ 키즈폰 무너폰3’ 출시... 출고가 35만2000원",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/22/LOWZXY6P4BB5NAL2PX5J65T2SA/",
-     "source": "Chosunbiz"
+     "title": "LGU+, 키즈폰 '무너폰3' 출시…AI 안심·교육 탑재",
+     "url": "https://www.etnews.com/20261222000016",
+     "source": "전자신문"
     }
    ]
   },
   {
    "kw": "제니",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 22일 13:10",
    "news": [
     {
@@ -29,9 +143,9 @@
      "source": "연합뉴스TV"
     },
     {
-     "title": "제니, 때아닌 ‘뱃살’ 논란… 마른 여성 배 나오는 이유",
-     "url": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122201300.html",
-     "source": "헬스조선"
+     "title": "“여성 신체 평가 멈추세요”…제니 리허설 영상 공개에 외모 품평 논란",
+     "url": "https://www.mk.co.kr/news/hot-issues/12239241",
+     "source": "매일경제"
     }
    ]
   },
@@ -49,125 +163,6 @@
      "title": "코스피 5000대인데…존리 \"1만 넘어 5만도 가능\" 조건은?",
      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03178326645680816",
      "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "현행범",
-   "traffic": "200+",
-   "when": "12월 22일 12:50",
-   "news": [
-    {
-     "title": "“가족들이 내 물건 건드려 화났다” 집에 불 지른 60대",
-     "url": "https://www.khan.co.kr/article/202612212258001",
-     "source": "경향신문"
-    },
-    {
-     "title": "가족이 물건 건드리자 자택에 불 지른 60대 체포",
-     "url": "https://www.yna.co.kr/view/AKR20261221169400054",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "카를로스 알카라스",
-   "traffic": "500+",
-   "when": "12월 22일 12:50",
-   "news": [
-    {
-     "title": "[김경무의 오디세이] ‘코트 위의 품격’인가, ‘팬들의 사랑’인가?…알카라스와 시너, 다른 방식으로 다시 ATP 투어 정점에 서다",
-     "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54518",
-     "source": "테니스코리아"
-    },
-    {
-     "title": "알카라즈가 즈베레프를 제치고 세계 랭킹 1위에 오를 것으로 예측된다.",
-     "url": "https://www.vietnam.vn/ko/alcaraz-duoc-du-doan-se-soan-ngoi-so-mot-the-gioi-cua-zverev",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "동부건설",
-   "traffic": "1000+",
-   "when": "12월 22일 12:40",
-   "news": [
-    {
-     "title": "동부건설, 송도 반도체 테스트 공장 13개월 만에 완공",
-     "url": "https://www.viva100.com/article/20261222500633",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "동부건설, 앰코테크놀로지 송도사업장 테스트동 준공…1903억 규모",
-     "url": "https://www.newspim.com/news/view/20261222000739",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "개인정보",
-   "traffic": "200+",
-   "when": "12월 22일 12:40",
-   "news": [
-    {
-     "title": "나라별로 다른 아동 개인정보 보호…APEC 21개국 실태 첫 비교",
-     "url": "https://www.yna.co.kr/view/AKR20261222043700530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "개인정보위·KISA,아동·청소년 개인정보 보호 법·정책 연구 결과 공개",
-     "url": "http://www.asiatoday.co.kr/kn/view.php?key=20261222010009103",
-     "source": "아시아투데이"
-    }
-   ]
-  },
-  {
-   "kw": "쿠웨이트",
-   "traffic": "200+",
-   "when": "12월 22일 12:30",
-   "news": [
-    {
-     "title": "이란 \"미국의 영공 침범 대응해 쿠웨이트 미군 기지 공격\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10002258_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "미·이스라엘 회담 앞두고…이란, 쿠웨이트 기지 타격",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261222125418xxL",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "권한쟁의심판",
-   "traffic": "2000+",
-   "when": "12월 22일 12:20",
-   "news": [
-    {
-     "title": "대법원서 끝난 재판, 헌재 판단은…내일 ‘재판소원’ 첫 선고",
-     "url": "https://news.jtbc.co.kr/article/NB12334204",
-     "source": "JTBC"
-    },
-    {
-     "title": "헌재, 내일 '대법관 재제청' 권한쟁의 결론",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10002324_36967.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전투기",
-   "traffic": "2000+",
-   "when": "12월 22일 12:20",
-   "news": [
-    {
-     "title": "F-35 닮은 한국 KF-21…美 매체가 ‘진짜 경쟁자’로 꼽은 전투기는? [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261221601017",
-     "source": "나우뉴스"
-    },
-    {
-     "title": "록히드마틴도 주목한 KAI 디지털 엔지니어링…KF-21 개발비 1.2조원 절감",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318231",
-     "source": "스트레이트뉴스"
     }
    ]
   }
