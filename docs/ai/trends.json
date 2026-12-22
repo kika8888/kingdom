@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-23 04:12",
+ "updated": "2026-12-23 05:23",
  "items": [
+  {
+   "kw": "정청래",
+   "traffic": "100+",
+   "when": "12월 23일 04:20",
+   "news": [
+    {
+     "title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "민주당 윤리심판원 “최민희 최고위원 징계 재심 기각”…‘당원권 정지 2년’ 확정",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744313",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "서영교",
+   "traffic": "100+",
+   "when": "12월 23일 02:40",
+   "news": [
+    {
+     "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334289",
+     "source": "JTBC"
+    },
+    {
+     "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
+     "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "푸바오",
    "traffic": "100+",
@@ -30,8 +64,8 @@
     },
     {
      "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
-     "source": "마켓인"
+     "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -75,14 +109,14 @@
    "when": "12월 22일 23:50",
    "news": [
     {
-     "title": "[속보] 충남 서천군에서 규모 4.2 지진",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745883",
+     "title": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
      "source": "KBS 뉴스"
     },
     {
-     "title": "충남 서천에서 규모 3.6 지진 발생",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=463728",
-     "source": "서울Pn"
+     "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002491_36918.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
@@ -134,40 +168,6 @@
      "title": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
      "url": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
      "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "두번째 시그널",
-   "traffic": "100+",
-   "when": "12월 22일 23:30",
-   "news": [
-    {
-     "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-     "source": "매일경제"
-    },
-    {
-     "title": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
-     "url": "https://www.etnews.com/20261222000140",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "이차 전지",
-   "traffic": "100+",
-   "when": "12월 22일 23:20",
-   "news": [
-    {
-     "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261222088300053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
-     "url": "https://www.etnews.com/20261221000347",
-     "source": "전자신문"
     }
    ]
   }
