@@ -1,20 +1,71 @@
 {
- "updated": "2026-12-23 01:23",
+ "updated": "2026-12-23 02:23",
  "items": [
+  {
+   "kw": "국내총생산",
+   "traffic": "200+",
+   "when": "12월 23일 00:40",
+   "news": [
+    {
+     "title": "한국 다시 앞선 일본‥\"작년 1인당 GDP 6달러 차로 역전\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10002475_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "일본 지진",
+   "traffic": "100+",
+   "when": "12월 23일 00:30",
+   "news": [
+    {
+     "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "url": "https://www.khan.co.kr/article/202612211501011",
+     "source": "경향신문"
+    },
+    {
+     "title": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
+     "url": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
+     "source": "KBS 재난포털"
+    }
+   ]
+  },
   {
    "kw": "서천 지진",
    "traffic": "10000+",
    "when": "12월 22일 23:50",
    "news": [
     {
-     "title": "[속보]충남 서천 동쪽서 규모 4.2 추정 지진",
-     "url": "https://www.fnnews.com/news/202612230000137192",
-     "source": "파이낸셜뉴스"
+     "title": "[속보] 충남 서천군 동쪽 9km 지역 규모 4.2 지진 발생",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790355",
+     "source": "국제뉴스"
     },
     {
      "title": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
      "url": "https://www.imaeil.com/page/view/2026122223585763454",
      "source": "매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "한국 지진",
+   "traffic": "500+",
+   "when": "12월 22일 23:50",
+   "news": [
+    {
+     "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "url": "https://www.hankyung.com/article/2026122265067",
+     "source": "한국경제"
+    },
+    {
+     "title": "울산지법·군산지원 판사들 \"대법원장 탄핵 유감… 사법 독립 위협 용인 못 해\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/22/D6ZSR7UWM5HR3P72UGELGJ4H5A/",
+     "source": "조선일보"
     }
    ]
   },
@@ -32,6 +83,23 @@
      "title": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
      "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "돌싱앤모솔2",
+   "traffic": "100+",
+   "when": "12월 22일 23:50",
+   "news": [
+    {
+     "title": "'돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…\"불편하게 왜 와\" (돌싱N모솔)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
+     "url": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
+     "source": "스포츠동아"
     }
    ]
   },
@@ -80,9 +148,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "강원랜드·GKL, 일본 오사카 복합리조트 개장 대비 공동 대응 모색",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612222046143172f34b3b3f63_12",
-     "source": "로이슈"
+     "title": "김도균 강원랜드 대표 \"K카지노, 국가 전략산업으로 육성해야\"",
+     "url": "https://www.mt.co.kr/culture/2026/12/22/2026122210564250526",
+     "source": "머니투데이"
     }
    ]
   },
@@ -100,74 +168,6 @@
      "title": "유럽서 현대차 판매 20% 급감…BYD·체리·상하이차에 줄줄이 밀렸다",
      "url": "https://www.khan.co.kr/article/202612221533001",
      "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "지휘관",
-   "traffic": "100+",
-   "when": "12월 22일 22:40",
-   "news": [
-    {
-     "title": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
-     "url": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고",
-     "url": "https://www.yna.co.kr/view/AKR20261222175700079",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "hlb이노베이션",
-   "traffic": "200+",
-   "when": "12월 22일 22:30",
-   "news": [
-    {
-     "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
-     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
-     "source": "머니투데이"
-    },
-    {
-     "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
-     "url": "https://www.sedaily.com/article/20129515",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "sri lanka vs india",
-   "traffic": "2000+",
-   "when": "12월 22일 22:00",
-   "news": [
-    {
-     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 1st T20I",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/ball-by-ball-commentary",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "'Yuvraj will breathe a sigh of relief': Ravi Shastri and Indian fans react as Abhishek Sharma narrowly misses out on 6 sixes record in Rajkot",
-     "url": "https://sports.yahoo.com/cricket/articles/yuvraj-breathe-sigh-relief-ravi-154631904.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "송지효",
-   "traffic": "200+",
-   "when": "12월 22일 21:40",
-   "news": [
-    {
-     "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
-     "url": "https://sports.khan.co.kr/article/202612221535003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
-     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8444",
-     "source": "www.diarypoint.com"
     }
    ]
   }
