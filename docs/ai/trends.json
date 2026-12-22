@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-22 21:23",
+ "updated": "2026-12-22 22:23",
  "items": [
   {
-   "kw": "연비",
+   "kw": "부천 하나은행",
+   "traffic": "100+",
+   "when": "12월 22일 21:10",
+   "news": [
+    {
+     "title": "[엠빅뉴스] 입국 사흘 만의 데뷔전! 강렬했던 델라로사!!",
+     "url": "https://imnews.imbc.com/original/mbig/10002398_29041.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "새 얼굴 델라로사 12점 6리바운드…여자농구 신한은행 단독 선두",
+     "url": "https://www.yna.co.kr/view/AKR20261221166100007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "복지",
    "traffic": "1000+",
+   "when": "12월 22일 20:50",
+   "news": [
+    {
+     "title": "포항시 '내년 복지 예산 1조1537억' 편성…\"촘촘한 서비스\"",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919399",
+     "source": "뉴시스"
+    },
+    {
+     "title": "전시성 덜고 민생 채웠다…포항 내년 예산 3조2천825억 확정",
+     "url": "https://www.imaeil.com/page/view/2026122116503541850",
+     "source": "매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "민지",
+   "traffic": "2000+",
+   "when": "12월 22일 20:50",
+   "news": [
+    {
+     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222179700005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/22/GRRWENTCME3TGZBXGM2WKZRTGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "김무성",
+   "traffic": "500+",
+   "when": "12월 22일 20:50",
+   "news": [
+    {
+     "title": "김무성·이재오 ‘대통합’ 촉구…장동혁 “싸움 동력 떨어뜨려” 신경전",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "오세훈, 보수 원로 '대통합 요구'에 \"100% 동의‥충언 되새겨야\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10002431_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "연비",
+   "traffic": "2000+",
    "when": "12월 22일 20:20",
    "news": [
     {
@@ -29,26 +97,43 @@
      "source": "Pure Xbox"
     },
     {
-     "title": "Xbox Live Faces Sign In Disruptions Across Multiple Platforms",
-     "url": "https://www.limapagi.id/en/xbox-live-sign-in-disruption",
-     "source": "Limapagi"
+     "title": "Xbox outage locks simmers out of Microsoft Flight Simulator just before Christmas",
+     "url": "https://msfsaddons.com/2026/12/22/xbox-outage-locks-simmers-out-of-microsoft-flight-simulator-just-before-christmas/",
+     "source": "MSFS Addons"
     }
    ]
   },
   {
    "kw": "시루 케이크",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 22일 19:40",
    "news": [
+    {
+     "title": "“성심당 시루케이크 먹고싶다” 70대 엄마가 새벽부터 만든 시루떡 케이크에 눈물",
+     "url": "https://www.munhwa.com/article/11640586",
+     "source": "문화일보"
+    },
     {
      "title": "“성심당 케이크 먹고 싶다“ 딸 한마디에…70대 엄마가 만든 ’시루 케이크’",
      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222163326vBc",
      "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "화가",
+   "traffic": "500+",
+   "when": "12월 22일 19:30",
+   "news": [
+    {
+     "title": "물과 빛으로 자연의 색 빚어낸 김택상 화백 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261222149900005",
+     "source": "연합뉴스"
     },
     {
-     "title": "\"성심당 시루케이크 먹고싶다\" 했더니…70대 엄마가 새벽부터 만든 '시루떡 케이크' [따뜻했슈]",
-     "url": "https://www.fnnews.com/news/202612221323479655",
-     "source": "파이낸셜뉴스"
+     "title": "물로 빛을 그린 화가 김택상 21일 별세",
+     "url": "https://www.chosun.com/culture-life/art-gallery/2026/12/22/DOALKFA3XVCDBCTWRE4MOKRBRU/",
+     "source": "조선일보"
     }
    ]
   },
@@ -56,7 +141,18 @@
    "kw": "썬더스 대 울산 현대모비스",
    "traffic": "1000+",
    "when": "12월 22일 18:50",
-   "news": []
+   "news": [
+    {
+     "title": "◇오늘의 경기(22일)",
+     "url": "https://www.yna.co.kr/view/AKR20261221012400007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'칸터 동점 3점·31점' 서울 삼성, 현대모비스 99-96 연장 역전승…프로농구 공동 선두 복귀",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=854351",
+     "source": "제민일보"
+    }
+   ]
   },
   {
    "kw": "배임죄",
@@ -69,83 +165,9 @@
      "source": "네이버페이 머니스토리"
     },
     {
-     "title": "\"격차의 대물림 끊겠다\"‥K자 양극화 완화에 50조 원",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002452_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "디플러스 기아",
-   "traffic": "200+",
-   "when": "12월 22일 18:20",
-   "news": [
-    {
-     "title": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
-     "url": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
-     "source": "르몽드디플로마티크"
-    },
-    {
-     "title": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
-     "source": "전남일보|진일보"
-    }
-   ]
-  },
-  {
-   "kw": "이화 여대 학생 총회",
-   "traffic": "50000+",
-   "when": "12월 22일 18:10",
-   "news": [
-    {
-     "title": "[속보] 서울대도 학생총회 개의...1642명 모였다",
-     "url": "https://www.chosun.com/national/national_general/2026/12/22/JJYBDCAIQ5EPNNAOE3IA35OBIQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "서울대 ‘조희대 탄핵 논의’ 학생총회 개의",
-     "url": "https://weekly.khan.co.kr/article/202612222102001",
-     "source": "주간경향"
-    }
-   ]
-  },
-  {
-   "kw": "에이블뉴스",
-   "traffic": "1000+",
-   "when": "12월 22일 18:10",
-   "news": []
-  },
-  {
-   "kw": "실종자",
-   "traffic": "2000+",
-   "when": "12월 22일 18:00",
-   "news": [
-    {
-     "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
-     "url": "https://www.yna.co.kr/view/AKR20261222118400060",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "잠옷 차림으로 사라진 10대…3년10개월 만에 발견된 곳은?",
-     "url": "https://www.kyeonggi.com/article/20261222580523",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "국민은행",
-   "traffic": "500+",
-   "when": "12월 22일 18:00",
-   "news": [
-    {
-     "title": "KB국민은행, 직원 배임으로 36억원 규모 금융사고 발생",
-     "url": "https://edata.ekn.kr/article/view/ekn202612220035",
-     "source": "기후에너지데이터뱅크"
-    },
-    {
-     "title": "국민은행, 직원 업무상 배임으로 36억 금융사고…형사고소 예정",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450869",
-     "source": "연합인포맥스"
+     "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
+     "url": "https://www.mk.co.kr/news/economy/12240627",
+     "source": "매일경제"
     }
    ]
   }
