@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-22 15:23",
+ "updated": "2026-12-22 16:23",
  "items": [
   {
-   "kw": "김민우",
+   "kw": "여자 야구",
    "traffic": "100+",
+   "when": "12월 22일 15:20",
+   "news": [
+    {
+     "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰]",
+     "url": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나",
+     "url": "https://www.mt.co.kr/sports/2026/12/22/2026122210445318027",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "lig 디펜스&에어로스페이스",
+   "traffic": "100+",
+   "when": "12월 22일 15:10",
+   "news": [
+    {
+     "title": "한 달여 만에 29만→45만원…70% 폭락에 던진 개미들 '통곡' [종목+]",
+     "url": "https://www.hankyung.com/article/2026122245926",
+     "source": "한국경제"
+    },
+    {
+     "title": "특징주, LIG디펜스앤에어로스페이스-우주항공산업(누리호/인공위성 등) 테마 상승세에 10.51% ↑",
+     "url": "https://stock.mk.co.kr/news/view/1221700",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "종합병원",
+   "traffic": "500+",
+   "when": "12월 22일 15:10",
+   "news": [
+    {
+     "title": "인하대병원, 부평세림병원과 맞손…‘인천형 원격중환자실’ 확대",
+     "url": "https://www.kyeonggi.com/article/20261222580127",
+     "source": "경기일보"
+    },
+    {
+     "title": "지역 종합병원 중환자 치료 부담 나눈다…인하대병원 '원격중환자실' 확대",
+     "url": "http://www.rapportian.com/news/articleView.html?idxno=243985",
+     "source": "라포르시안"
+    }
+   ]
+  },
+  {
+   "kw": "공원",
+   "traffic": "200+",
+   "when": "12월 22일 15:00",
+   "news": [
+    {
+     "title": "구로구, 새해 첫날 매봉산서 해맞이 행사",
+     "url": "https://www.yna.co.kr/view/AKR20261222021000004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "붉은 양의 해…서울서 새해 첫 일출 어디서 볼까",
+     "url": "https://www.khan.co.kr/article/202612221401001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "공공기관",
+   "traffic": "200+",
+   "when": "12월 22일 15:00",
+   "news": [
+    {
+     "title": "박완수 경남지사 \"연말 산하 공공기관 재배치 확정…새해 발표\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222077000052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "2차 공공기관 이전 앞두고 경남도 기관 재배치 검토",
+     "url": "https://www.mk.co.kr/news/society/12240310",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "장동혁",
+   "traffic": "200+",
+   "when": "12월 22일 14:40",
+   "news": [
+    {
+     "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없다\"‥보수 통합 촉구",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10002306_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "국힘 원로들 “통합하라” “철없는 발언” 지적에도 꿈쩍않은 장동혁…얼굴 붉히며 끝나",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1293160.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "kw": "다산정약용함",
+   "traffic": "200+",
+   "when": "12월 22일 14:30",
+   "news": [
+    {
+     "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/22/GUKBX43HZFATHJZVSTU7NHTM6Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "HD현대중공업, 이지스구축함 ‘다산정약용함’ 해군에 인도",
+     "url": "https://www.donga.com/news/Economy/article/all/20261222/135247206/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "김민우",
+   "traffic": "200+",
    "when": "12월 22일 14:20",
    "news": [
     {
@@ -15,7 +134,7 @@
   },
   {
    "kw": "시즌2",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 22일 14:10",
    "news": [
     {
@@ -32,137 +151,18 @@
   },
   {
    "kw": "3기 신도시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 22일 14:10",
    "news": [
     {
-     "title": "부산·대구 같은 영남권이라고?…돔구장 유치 ‘기계적 지역 안배’ 경계",
-     "url": "https://www.yeongnam.com/web/view.php?key=20261221027388140",
-     "source": "영남일보"
-    },
-    {
-     "title": "광명시, 광명시흥 3기 신도시 ‘5만 석 돔구장 품은 복합 돔시티’로 조성",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339941",
-     "source": "인천일보"
-    }
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "200+",
-   "when": "12월 22일 14:10",
-   "news": [
-    {
-     "title": "광주역 철길 2.1㎞ 지하화…AI·주거 복합개발 구상(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261222091351054",
+     "title": "추경호 대구시장 \"돔구장 유치 마지막까지 최선을 다해달라\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221123200053",
      "source": "연합뉴스"
     },
     {
-     "title": "온수~인천·안산 초지~중앙 등 경기·인천 5곳 철도 지하화 추진",
-     "url": "https://www.kyeonggi.com/article/20261222580136",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "미스터트롯",
-   "traffic": "1000+",
-   "when": "12월 22일 13:50",
-   "news": [
-    {
-     "title": "트로트 경연은 재기의 무대가 아니다 [지승훈의 훈풍]",
-     "url": "https://www.mk.co.kr/news/musics/12237503",
-     "source": "매일경제"
-    },
-    {
-     "title": "박지후→설운도 아들 터졌다…‘미스터트롯4’ 1000만뷰↑",
-     "url": "https://sports.donga.com/ent/article/all/20261222/135244200/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "국무회 의",
-   "traffic": "1000+",
-   "when": "12월 22일 13:40",
-   "news": [
-    {
-     "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
-     "url": "https://www.khan.co.kr/article/202612221023001",
-     "source": "경향신문"
-    },
-    {
-     "title": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919272",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "전기 요금",
-   "traffic": "200+",
-   "when": "12월 22일 13:40",
-   "news": [
-    {
-     "title": "내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
-     "url": "https://www.yna.co.kr/view/AKR20261222064100530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "브리핑하는 김성환 기후에너지환경부 장관",
-     "url": "https://www.newsis.com/view/NISI20261222_0021576518",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "스마트폰",
-   "traffic": "200+",
-   "when": "12월 22일 13:20",
-   "news": [
-    {
-     "title": "LG유플러스, AI 안심·교육 담은 '무너폰3' 출시",
-     "url": "https://www.yna.co.kr/view/RPR20261222000400353",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "LGU+, 키즈폰 '무너폰3' 출시…AI 안심·교육 탑재",
-     "url": "https://www.etnews.com/20261222000016",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "제니",
-   "traffic": "1000+",
-   "when": "12월 22일 13:10",
-   "news": [
-    {
-     "title": "제니 리허설 영상에 때아닌 몸매 품평…\"연예인도 사람\" 반박",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222090358Hyo",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "“여성 신체 평가 멈추세요”…제니 리허설 영상 공개에 외모 품평 논란",
-     "url": "https://www.mk.co.kr/news/hot-issues/12239241",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "존리",
-   "traffic": "200+",
-   "when": "12월 22일 13:00",
-   "news": [
-    {
-     "title": "\"수익률 30%라서 판다? 부적절…코스피 5만도 가능\" 존리 대표 조언",
-     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122209053255313",
-     "source": "머니투데이"
-    },
-    {
-     "title": "코스피 5000대인데…존리 \"1만 넘어 5만도 가능\" 조건은?",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03178326645680816",
-     "source": "마켓인"
+     "title": "광명시, 3기 신도시를 5만석 돔구장 품은 복합 돔시티로 조성",
+     "url": "https://www.viva100.com/article/20261222501000",
+     "source": "브릿지경제"
     }
    ]
   }
