@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 02:23",
+ "updated": "2026-12-23 03:23",
  "items": [
   {
    "kw": "국내총생산",
@@ -7,9 +7,9 @@
    "when": "12월 23일 00:40",
    "news": [
     {
-     "title": "한국 다시 앞선 일본‥\"작년 1인당 GDP 6달러 차로 역전\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10002475_36925.html",
-     "source": "MBC 뉴스"
+     "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+     "url": "https://www.khan.co.kr/article/202612222243001",
+     "source": "경향신문"
     },
     {
      "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
@@ -24,31 +24,31 @@
    "when": "12월 23일 00:30",
    "news": [
     {
-     "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
-     "url": "https://www.khan.co.kr/article/202612211501011",
-     "source": "경향신문"
-    },
-    {
      "title": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
      "url": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
      "source": "KBS 재난포털"
+    },
+    {
+     "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "url": "https://www.khan.co.kr/article/202612211501011",
+     "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "서천 지진",
+   "kw": "충남 지진",
    "traffic": "10000+",
    "when": "12월 22일 23:50",
    "news": [
     {
-     "title": "[속보] 충남 서천군 동쪽 9km 지역 규모 4.2 지진 발생",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790355",
-     "source": "국제뉴스"
+     "title": "[속보] 충남 서천군에서 규모 4.2 지진",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745883",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
-     "url": "https://www.imaeil.com/page/view/2026122223585763454",
-     "source": "매일신문"
+     "title": "충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보)",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=463727",
+     "source": "서울Pn"
     }
    ]
   },
@@ -63,9 +63,9 @@
      "source": "한국경제"
     },
     {
-     "title": "울산지법·군산지원 판사들 \"대법원장 탄핵 유감… 사법 독립 위협 용인 못 해\"",
-     "url": "https://www.chosun.com/national/court_law/2026/12/22/D6ZSR7UWM5HR3P72UGELGJ4H5A/",
-     "source": "조선일보"
+     "title": "서울행정법원 \"재판 이유로 曺 탄핵소추\"…탄핵 반대 입장",
+     "url": "https://www.yna.co.kr/view/MYH20261222000900038",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -160,14 +160,14 @@
    "when": "12월 22일 23:00",
    "news": [
     {
-     "title": "[단독] 기아, 中에 작정하고 선전포고…30년 앓던 이까지 뽑았다",
-     "url": "https://www.hankyung.com/article/2026122262161",
-     "source": "한국경제"
+     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+     "url": "https://auto.danawa.com/news/all/6090813",
+     "source": "다나와 자동차"
     },
     {
-     "title": "유럽서 현대차 판매 20% 급감…BYD·체리·상하이차에 줄줄이 밀렸다",
-     "url": "https://www.khan.co.kr/article/202612221533001",
-     "source": "경향신문"
+     "title": "“한국車, 잘 만드는 것만으론 부족… SW조직 재구성해야”",
+     "url": "https://www.munhwa.com/article/11640494",
+     "source": "문화일보"
     }
    ]
   }
