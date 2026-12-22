@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-23 06:23",
+ "updated": "2026-12-23 07:23",
  "items": [
+  {
+   "kw": "inter vs lazio",
+   "traffic": "200+",
+   "when": "12월 23일 06:20",
+   "news": [
+    {
+     "title": "Inter vs Lazio: Federico Dimarco suffers left thigh problem, Chivu replaces him with Diouf at half-time",
+     "url": "https://www.goal.com/en-in/news/inter-vs-lazio-federico-dimarco-suffers-left-thigh-problem-chivu-replaces-him-with-diouf-at-half-time/bltcee0d8e267c58fd0",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Federico Dimarco off at half-time with thigh discomfort",
+     "url": "https://www.tufutbolero.com/en/news/federico-dimarco-off-at-half-time-with-thigh-discomfort-939f49",
+     "source": "Tu Futbolero"
+    }
+   ]
+  },
+  {
+   "kw": "연금",
+   "traffic": "2000+",
+   "when": "12월 23일 06:10",
+   "news": [
+    {
+     "title": "중소기업 퇴직연금 '푸른씨앗' 적립금 4년만에 2조원 돌파",
+     "url": "https://www.yna.co.kr/view/AKR20261222043900530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "중소기업 노동자 22만 명의 노후를 함께 준비하는 '푸른씨앗 ' 적립금 2조원 돌파, 2027년 더 큰 도약 시작...",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=463649",
+     "source": "서울Pn"
+    }
+   ]
+  },
+  {
+   "kw": "돼지",
+   "traffic": "100+",
+   "when": "12월 23일 05:30",
+   "news": [
+    {
+     "title": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
+     "url": "https://www.pigpeople.net/news/article.html?no=20542",
+     "source": "돼지와사람"
+    },
+    {
+     "title": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
+     "url": "https://www.hani.co.kr/arti/area/honam/1293210.html",
+     "source": "한겨레"
+    }
+   ]
+  },
   {
    "kw": "스페이스x 주가",
    "traffic": "200+",
@@ -37,24 +88,24 @@
   },
   {
    "kw": "인테르 대 라치오",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 23일 05:00",
    "news": [
     {
-     "title": "세리에A 구단 가치 변동: 라치오 9440만 유로 급증, 유벤투스·인테르나치오날레 하락",
-     "url": "https://m.dongqiudi.com/ko/article/100101447",
-     "source": "懂球帝"
+     "title": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
+     "url": "https://sports.khan.co.kr/article/202612211604003",
+     "source": "스포츠경향"
     },
     {
-     "title": "인터 밀란과 라치오, 22일 산시로서 수페르코파 이탈리아나 격돌",
-     "url": "https://news.jkn.co.kr/post/1184958",
-     "source": "재경일보"
+     "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
+     "source": "제민일보"
     }
    ]
   },
   {
    "kw": "황성빈",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 23일 04:50",
    "news": [
     {
@@ -80,26 +131,26 @@
      "source": "Lifehacker"
     },
     {
-     "title": "X is down for thousands of users",
-     "url": "https://www.sfgate.com/tech/article/x-down-22593787.php",
-     "source": "SFGATE"
+     "title": "Is X Down? Outage Reports Briefly Surge Tuesday",
+     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
+     "source": "Forbes"
     }
    ]
   },
   {
    "kw": "정청래",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 23일 04:20",
    "news": [
     {
-     "title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
-     "source": "동아일보"
+     "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1293228.html",
+     "source": "한겨레"
     },
     {
-     "title": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
-     "url": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082",
-     "source": "YTN"
+     "title": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
+     "url": "https://www.newspim.com/news/view/20261222000979",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -114,60 +165,9 @@
      "source": "JTBC"
     },
     {
-     "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
-     "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "푸바오",
-   "traffic": "200+",
-   "when": "12월 23일 02:20",
-   "news": [
-    {
-     "title": "中 돌아간 '푸바오' 동생들 영상 공개…경계심 줄고 식욕 늘어",
-     "url": "https://www.yna.co.kr/view/AKR20261222185500083",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745885",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "국내총생산",
-   "traffic": "500+",
-   "when": "12월 23일 00:40",
-   "news": [
-    {
-     "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
-     "url": "https://www.khan.co.kr/article/202612222243001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "일본 지진",
-   "traffic": "100+",
-   "when": "12월 23일 00:30",
-   "news": [
-    {
-     "title": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
-     "url": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
-     "source": "KBS 재난포털"
-    },
-    {
-     "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
-     "url": "https://www.mk.co.kr/news/world/12240835",
-     "source": "매일경제"
+     "title": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002512_37012.html",
+     "source": "MBC 뉴스"
     }
    ]
   }
