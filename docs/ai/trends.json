@@ -1,173 +1,162 @@
 {
- "updated": "2026-12-22 10:23",
+ "updated": "2026-12-22 11:26",
  "items": [
   {
-   "kw": "삼성중공업",
-   "traffic": "200+",
-   "when": "12월 22일 09:20",
+   "kw": "주한 미군",
+   "traffic": "1000+",
+   "when": "12월 22일 10:10",
    "news": [
     {
-     "title": "울산 산업AX 속도…고용안정대책 서둘러야",
-     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075852",
-     "source": "경상일보"
+     "title": "트럼프는 “미군 철수 가능성”…미 국방부는 한미 연합훈련 ‘홍보’",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744969",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련",
-     "url": "https://www.etnews.com/20261221000243",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "데스틴파워",
-   "traffic": "100+",
-   "when": "12월 22일 09:20",
-   "news": [
-    {
-     "title": "[특징주] 데스틴파워, 코스닥 입성 첫날 장초반 160%대 급등",
-     "url": "https://www.yna.co.kr/view/AKR20261222045700008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'AI 전력 수혜주' 데스틴파워, 코스닥 입성 첫날 150% 넘게 급등",
-     "url": "https://www.newsis.com/view/NISX20261222_0003918741",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "샬럿 대 필라데피아",
-   "traffic": "200+",
-   "when": "12월 22일 09:10",
-   "news": [
-    {
-     "title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-     "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
-     "source": "ESPN"
-    },
-    {
-     "title": "Joel Embiid to miss Monday’s game with ankle injury, will be re-evaluated in a week",
-     "url": "https://www.inquirer.com/sixers/joel-embiid-injury-report-ankle-re-evaluated-week-20261220.html",
-     "source": "Inquirer.com"
-    }
-   ]
-  },
-  {
-   "kw": "fc 파말리카오 대 fc 포르투",
-   "traffic": "100+",
-   "when": "12월 22일 09:10",
-   "news": [
-    {
-     "title": "Licensable picture: Lawmakers depart Congress after final House vote of the year in Washington",
-     "url": "https://www.reutersconnect.com/item/lawmakers-depart-congress-after-final-house-vote-of-the-year-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5DUEFYOVdHOA",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Licensable picture: Protest to demand an end to ICE enforcement operations at airports, in San Francisco",
-     "url": "https://www.reutersconnect.com/item/protest-to-demand-an-end-to-ice-enforcement-operations-at-airports-in-san-francisco/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFENFVXSg",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "kw": "동지날",
-   "traffic": "200+",
-   "when": "12월 22일 09:10",
-   "news": [
-    {
-     "title": "동지 하루 앞둔 삼광사, 팥죽 나눔 준비",
-     "url": "https://www.yna.co.kr/view/PYH20261221164600051",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[포토뉴스]불심으로 빚는 ‘동지 팥죽’ 새알심",
-     "url": "https://www.khan.co.kr/article/20261221204500A",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "애덤 백",
-   "traffic": "200+",
-   "when": "12월 22일 09:00",
-   "news": [
-    {
-     "title": "'사토시로 지목됐던' 애덤 백 \"사토시 110만개 비트코인 옮길 것\"",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04621526645680816&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "코브라, 사토시 비트코인(BTC) 110만개 이동이 최선이라며…동결·재산권 논쟁 재점화",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853421",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "아리엘 후라도",
-   "traffic": "100+",
-   "when": "12월 22일 08:40",
-   "news": [
-    {
-     "title": "'쉽지 않다'던 후라도·디아즈 재계약, 삼성은 어떻게 붙잡았나",
-     "url": "https://www.news1.kr/sports/baseball/6393388",
-     "source": "뉴스1"
-    },
-    {
-     "title": "6700만 원에 프로 데뷔→팔꿈치 수술→한국서 67억 벌었다…美 매체가 주목한 후라도의 인생 역전",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/20/GVTDANDGGQZDIYTCMFRTGYZYGA/",
+     "title": "美, 장병 1000명 참가한 한미 훈련 소개… \"우리가 주둔하는 이유\"",
+     "url": "https://www.chosun.com/international/us/2026/12/22/FS7D7FP2GZHUFNLKNFPGTQOF4I/",
      "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "에일리",
-   "traffic": "5000+",
-   "when": "12월 22일 08:30",
+   "kw": "청주시",
+   "traffic": "200+",
+   "when": "12월 22일 10:10",
+   "news": []
+  },
+  {
+   "kw": "새벽배송",
+   "traffic": "500+",
+   "when": "12월 22일 09:50",
    "news": [
     {
-     "title": "에일리·최시훈, 결혼 1년8개월 만에 파경…“서로의 앞날 응원”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261222/135243862/1",
-     "source": "동아일보"
+     "title": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
+     "source": "조선일보"
     },
     {
-     "title": "에일리·최시훈, 1년 8개월 만의 이별…협의이혼 절차 마무리 단계",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=854182",
-     "source": "제민일보"
+     "title": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221115300001",
+     "source": "연합뉴스"
     }
    ]
   },
   {
-   "kw": "군산시",
-   "traffic": "500+",
-   "when": "12월 22일 08:30",
+   "kw": "가디 아이젠코트",
+   "traffic": "200+",
+   "when": "12월 22일 09:40",
    "news": [
     {
-     "title": "군산항, 해상풍력 기자재 수송 기지로…1천200억원 민간 투자",
-     "url": "https://www.yna.co.kr/view/AKR20261221099400055",
+     "title": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222004300079",
      "source": "연합뉴스"
     },
     {
-     "title": "정부, 해상풍력 경쟁력 강화 전략 마련…비용절감·공급망 육성 추진",
-     "url": "https://www.newsis.com/view/NISX20261222_0003918595",
-     "source": "뉴시스"
+     "title": "이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"",
+     "url": "https://www.fnnews.com/news/202612220945068384",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "kw": "수도권 광역급행철도",
-   "traffic": "500+",
-   "when": "12월 22일 08:30",
+   "kw": "접종",
+   "traffic": "100+",
+   "when": "12월 22일 09:40",
    "news": [
     {
-     "title": "성동구 \"GTX-C노선 왕십리역 대합실 지하화해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261221051500004",
+     "title": "삼척시, 대상포진 접종 60세로 확대…예방 사각지대 축소",
+     "url": "https://www.yna.co.kr/view/AKR20261222049700062",
      "source": "연합뉴스"
     },
     {
-     "title": "GTX-C 왕십리역 대합실 갈등…권익위, 조정 추진",
-     "url": "https://www.newsis.com/view/NISX20261221_0003917828",
-     "source": "뉴시스"
+     "title": "진주시, 12월 31일까지 '인플루엔자(독감) 예방접종' 당부",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788068",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "배우",
+   "traffic": "500+",
+   "when": "12월 22일 09:30",
+   "news": [
+    {
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "url": "https://www.yna.co.kr/view/AKR20261222005300075",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "의원님이 보우하사",
+   "traffic": "100+",
+   "when": "12월 22일 09:30",
+   "news": [
+    {
+     "title": "‘의원님이 보우하사’ 김윤석, 김선호에게만 보이는 귀신 된다",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12239092",
+     "source": "매일경제"
+    },
+    {
+     "title": "김윤석 사망→김선호 운명적 첫 만남…27년 1월 16일 첫방 (의보사)",
+     "url": "https://sports.donga.com/ent/article/all/20261221/135236009/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "동지팥죽",
+   "traffic": "200+",
+   "when": "12월 22일 09:30",
+   "news": [
+    {
+     "title": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
+     "url": "https://www.yna.co.kr/view/AKR20261222033000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6394884",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "서경석",
+   "traffic": "100+",
+   "when": "12월 22일 09:30",
+   "news": [
+    {
+     "title": "\"나이 3살 차이인데 아들이 됐다\" 서경석·조혜련, 30년 만에 재회",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789251",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "조혜련·서경석, ‘울엄마’ 모자 인연 노래 무대로 이어",
+     "url": "https://www.jejutwn.com/news/article.html?no=465815",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "삼성중공업",
+   "traffic": "500+",
+   "when": "12월 22일 09:20",
+   "news": [
+    {
+     "title": "울산시, AX시대 맞춘 노동정책 수립 착수",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744599",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "울산 노사민정, 산업전환기 노동자 참여 확대 방안 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261220028800057",
+     "source": "연합뉴스"
     }
    ]
   }
