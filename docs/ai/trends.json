@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-22 12:23",
+ "updated": "2026-12-22 12:50",
  "items": [
   {
+   "kw": "유품 정리",
+   "traffic": "2000+",
+   "when": "12월 22일 11:20",
+   "news": [
+    {
+     "title": "딱 2개 팔았는데 1억4840만원…집주인 사망 후 유품 정리하다 발견한 15상자",
+     "url": "https://view.asiae.co.kr/article/2026122209294450081",
+     "source": "아시아경제"
+    },
+    {
+     "title": "유품 정리 중 발견한 미개봉 이것 15상자…상자당 8천만원[아하일본]",
+     "url": "https://www.munhwa.com/article/11640366",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
    "kw": "국무회의",
-   "traffic": "1000+",
+   "traffic": "500+",
    "when": "12월 22일 11:20",
    "news": [
     {
@@ -12,26 +29,26 @@
      "source": "연합뉴스TV"
     },
     {
-     "title": "李대통령, 공동거주 모델 언급에 한준호 “7500억 재원… 공공임대주택 사업 설계”",
-     "url": "https://www.sedaily.com/article/20129666",
-     "source": "서울경제"
+     "title": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1",
+     "source": "동아일보"
     }
    ]
   },
   {
    "kw": "축구 감독",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 22일 11:20",
    "news": [
     {
-     "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
-     "url": "https://www.yna.co.kr/view/AKR20261222012500007",
+     "title": "전쟁기념관 방문한 모레노 감독…\"먼저 그 나라를 이해해야!\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221082900007",
      "source": "연합뉴스"
     },
     {
-     "title": "'한국 국대 사령탑 관심' 마르티네스 감독, 결국 美 지휘봉 잡았다 \"월드컵 우승 목표... 매우 기쁘다\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/22/2026122208040841567",
-     "source": "머니투데이"
+     "title": "'아시안컵 올인' 모레노호, '변화 보다 안정'...2030년 월드컵 사이의 '딜레마'",
+     "url": "https://www.chosun.com/sports/football/2026/12/22/GAYWGYJUHBRTMZBUGY2TAZRTMY/",
+     "source": "조선일보"
     }
    ]
   },
@@ -58,14 +75,14 @@
    "when": "12월 22일 11:00",
    "news": [
     {
-     "title": "경기도, 농지 전수조사 내년 2월까지 연장…투기세력 근절",
-     "url": "https://www.yna.co.kr/view/AKR20261222039200061",
+     "title": "경기도, 농지 전수조사 내년 2월까지 연장…농지 투기 뿌리 뽑는다",
+     "url": "https://www.yna.co.kr/view/RPR20261222001100353",
      "source": "연합뉴스"
     },
     {
-     "title": "‘농지 투기 뿌리 뽑는다’…경기도, 농지전수조사 기간 2개월 연장",
-     "url": "https://www.kyeonggi.com/article/20261222580014",
-     "source": "경기일보"
+     "title": "경기 농지 122만 필지 전수조사 2개월 연장",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745030",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -105,7 +122,7 @@
   },
   {
    "kw": "박보검",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 22일 10:40",
    "news": [
     {
@@ -148,26 +165,9 @@
      "source": "메디컬투데이"
     },
     {
-     "title": "옆 동네는 무료인데…대상포진 접종도 지역 격차",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744584",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "주한 미군",
-   "traffic": "2000+",
-   "when": "12월 22일 10:10",
-   "news": [
-    {
-     "title": "트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/22/KN6XY2VIFNHYTKQQTJVY2IFTBQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "靑, 트럼프 주한미군 철수 언급 “돈 문제 얘기 과정서 나온 것”",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.99099007176",
-     "source": "국제신문"
+     "title": "GSK, 중국 지페이와 대상포진 백신 ‘싱그릭스’ 계약 조기 종료",
+     "url": "https://dosyahaber.com/post/ko-bc913325-17537384618944",
+     "source": "Dosya Haber"
     }
    ]
   }
