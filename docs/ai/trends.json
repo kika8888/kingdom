@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-23 14:23",
+ "updated": "2026-12-23 15:23",
  "items": [
   {
-   "kw": "김주원",
+   "kw": "대전광역시",
+   "traffic": "200+",
+   "when": "12월 23일 14:20",
+   "news": [
+    {
+     "title": "2차 이전 공공기관 42.5%가 충청권…지자체 일제 환영",
+     "url": "https://www.mk.co.kr/news/society/12241198",
+     "source": "매일경제"
+    },
+    {
+     "title": "KIST·건설연·한국벤처투자 대전 이전 확정",
+     "url": "https://www.hellodd.com/news/articleView.html?idxno=114336",
+     "source": "헬로디디"
+    }
+   ]
+  },
+  {
+   "kw": "헌혈",
    "traffic": "1000+",
+   "when": "12월 23일 14:10",
+   "news": [
+    {
+     "title": "\"이웃에 희망 되길\"…전주시 직원 5명, 헌혈증 334장 기증",
+     "url": "https://www.yna.co.kr/view/AKR20261223095900055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "생명을 잇는 가장 따뜻한 온기는 헌혈이다",
+     "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579463",
+     "source": "전북도민일보"
+    }
+   ]
+  },
+  {
+   "kw": "warriors vs mavericks",
+   "traffic": "200+",
+   "when": "12월 23일 14:00",
+   "news": [
+    {
+     "title": "MMBets Game of the Week: Can the Mavs avoid disaster against the Steph-less Warriors?",
+     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64777/dallas-mavericks-at-golden-state-warriors-fanduel-betting-preview-december-22-flagg-curry",
+     "source": "Mavs Moneyball"
+    },
+    {
+     "title": "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks",
+     "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-100-deposit-match-up-to-50-for-tuesday-warriors-vs-mavericks-230000744.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "김용빈",
+   "traffic": "1000+",
+   "when": "12월 23일 13:50",
+   "news": [
+    {
+     "title": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854358",
+     "source": "제민일보"
+    },
+    {
+     "title": "안산 장윤정·구로 김용빈까지…'미스터트롯4' 실력자 무대에 마스터들 긴장",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GBQTQYZZMVTDINBRMM4GMOBTME/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "충남혁신도시",
+   "traffic": "1000+",
+   "when": "12월 23일 13:40",
+   "news": [
+    {
+     "title": "충남지사 \"공공기관 12곳 이전 환영…종합 지원계획 마련할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223077300063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대한체육회 \"1729억 들여 지었는데 3년 만에 충북으로 가라고?\"",
+     "url": "https://www.kyeonggi.com/article/20261223580110",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "김주원",
+   "traffic": "2000+",
    "when": "12월 23일 13:20",
    "news": [
     {
@@ -12,32 +97,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "프로야구 NC, 김주원과 10년 310억원 역대 최대 규모 계약",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746403",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "경남신문",
-   "traffic": "100+",
-   "when": "12월 23일 13:20",
-   "news": [
-    {
-     "title": "2차 공공기관 이전 6곳 불과 경남 \"전혀 예상 못해…당황스러워\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223084100052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "진주시, 정부 제2차 공공기관 지방 이전 계획에 강한 유감…“재검토 촉구”",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261223.99099007735",
-     "source": "국제신문"
+     "title": "NC, 김주원과 ‘역대 최고액’ 10년 310억 비FA 계약…ML 도전도 보장",
+     "url": "https://www.donga.com/news/Sports/article/all/20261223/135254353/1",
+     "source": "동아일보"
     }
    ]
   },
   {
    "kw": "에어서울",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 23일 13:20",
    "news": [
     {
@@ -53,121 +121,53 @@
    ]
   },
   {
+   "kw": "경남신문",
+   "traffic": "200+",
+   "when": "12월 23일 13:20",
+   "news": [
+    {
+     "title": "2차공공기관 이전에 경남 정치권 엇갈린 반응…\"홀대\" vs \"환영\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223118200052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "진주시, 공공기관 2차 이전 전면 재검토 촉구[공공기관 이전]",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921108",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "범죄",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 23일 13:10",
    "news": [
     {
-     "title": "중수청·경찰, 중대범죄 통보·이첩 기준 정했다···수사 진행 상황 등 고려",
-     "url": "https://www.khan.co.kr/article/202612221500001",
-     "source": "경향신문"
+     "title": "섬유유연제·도자기에 마약을‥중수청 마약사범 16명 구속송치",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002607_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "중대범죄 사건, 언제 알리고 언제 넘기나…중수청·경찰·해경 기준 마련",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904818",
-     "source": "SBS 뉴스"
+     "title": "섬유유연제로 속여 액상 필로폰 밀수… 중수청, 마약류 사범 16명 구속 송치",
+     "url": "https://biz.chosun.com/topics/law_firm/2026/12/23/Y7FBLJHPMJF53E5FEOOEJV5QSM/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "전남대",
-   "traffic": "10000+",
-   "when": "12월 23일 12:40",
-   "news": [
-    {
-     "title": "[단독] 개혁신당, 대학생 총궐기 앞두고 경찰에 공문… “행진 대열 보호해달라”",
-     "url": "https://www.segye.com/newsView/20261223504413",
-     "source": "세계일보"
-    },
-    {
-     "title": "고려대 졸업생 1,591명 시국선언…“사법부 독립 수호해야”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746393",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김문수",
-   "traffic": "200+",
-   "when": "12월 23일 12:40",
-   "news": [
-    {
-     "title": "서삼석 의원, 한국수산업경영인중앙연합회 선정 국정감사 우수의원상 수상",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612222034187536f34b3b3f63_12",
-     "source": "로이슈"
-    },
-    {
-     "title": "안도걸 국회의원, 더불어민주당 국정감사 우수의원 3년 연속 선정",
-     "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/20/2026122050047.html",
-     "source": "뉴데일리"
-    }
-   ]
-  },
-  {
-   "kw": "뮤즈",
-   "traffic": "1000+",
-   "when": "12월 23일 12:40",
-   "news": [
-    {
-     "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
-     "source": "AI타임스"
-    },
-    {
-     "title": "메타, AI 에이전트끼리 대화해 약속 잡는 '뮤즈 네트워크' 출시",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854236",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "트로트",
-   "traffic": "200+",
-   "when": "12월 23일 12:40",
-   "news": [
-    {
-     "title": "2AM 창민, 가수 은퇴 고민에 방문판매까지…트로트로 인생 반전 (라스)",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135254240/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "2AM 창민, 트로트 도전한 이유…\"가수 은퇴 고민, 방문 판매까지\" (라스)",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529070",
-     "source": "iMBC 연예"
-    }
-   ]
-  },
-  {
-   "kw": "신상진",
+   "kw": "yg",
    "traffic": "100+",
-   "when": "12월 23일 12:40",
+   "when": "12월 23일 13:00",
    "news": [
     {
-     "title": "성남시, '재산세 감면' 원포인트 임시회 소집 요청",
-     "url": "https://www.yna.co.kr/view/RPR20261223002300353",
-     "source": "연합뉴스"
+     "title": "Exclusive: YG to Debut Five-Member Boy Group and Four-Member Girl Group Next Year",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/22/S7LJTUSSVNGNTEJN6JKLVWWRLE/",
+     "source": "조선일보"
     },
     {
-     "title": "성남시, 재산세 감면 조례안 재추진…28일 원포인트 임시회서 처리 주목",
-     "url": "https://www.kyeonggi.com/article/20261223580112",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "토트넘 홋스퍼 fc",
-   "traffic": "1000+",
-   "when": "12월 23일 12:20",
-   "news": [
-    {
-     "title": "19개월 동안 PK ‘0개’, 그래도 심판 속일 생각 없다… 데 제르비 토트넘 감독의 신념, “차라리 지는 게 낫다”",
-     "url": "https://www.besteleven.com/news/articleView.html?idxno=315136",
-     "source": "베스트일레븐"
-    },
-    {
-     "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
-     "url": "https://www.yna.co.kr/view/AKR20261222026300007",
-     "source": "연합뉴스"
+     "title": "Yang Hyun-suk focuses on new groups and music production",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/UNZ6U7EL7VBWJFFEHLQCHG6H44/",
+     "source": "Chosunbiz"
     }
    ]
   }
