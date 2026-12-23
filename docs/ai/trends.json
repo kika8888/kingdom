@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-23 10:23",
+ "updated": "2026-12-23 11:23",
  "items": [
+  {
+   "kw": "원자력",
+   "traffic": "500+",
+   "when": "12월 23일 10:20",
+   "news": [
+    {
+     "title": "[인사] 한국수력원자력",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376400",
+     "source": "전기신문"
+    },
+    {
+     "title": "이돈국 월성원전 신임 본부장 취임… ＂안전 최우선 가치로＂",
+     "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065591635332262",
+     "source": "울산종합일보"
+    }
+   ]
+  },
+  {
+   "kw": "카를로스 카라스코",
+   "traffic": "200+",
+   "when": "12월 23일 10:20",
+   "news": [
+    {
+     "title": "Morning Briefing: Carlos Carrasco Signs in Taiwan",
+     "url": "https://metsmerizedonline.com/morning-briefing-carlos-carrasco-signs-in-taiwan/",
+     "source": "Metsmerized"
+    },
+    {
+     "title": "Atlanta Braves Dealt Sudden News on Castoff Pitcher",
+     "url": "https://sports.yahoo.com/mlb/articles/atlanta-braves-dealt-sudden-news-211712533.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "헌법",
+   "traffic": "200+",
+   "when": "12월 23일 10:20",
+   "news": [
+    {
+     "title": "조희대 측 \"한 나라의 최고 법관, 법정에서 공개 신문...그 자체로 부적절\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/23/24UXIDFLF5CBZDY2A5QDCYZAH4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
+     "url": "https://imnews.imbc.com/replay/2026/nw930/article/10002572_36996.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "박유천",
+   "traffic": "200+",
+   "when": "12월 23일 10:10",
+   "news": [
+    {
+     "title": "'국내 활동 중단' 박유천, 얼굴 좋아졌네…일본서 근황 전해",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918670",
+     "source": "뉴시스"
+    },
+    {
+     "title": "한국어만 쏙 뺐다..박유천, 기모노 입고 日활동하더니 영어·일본어로 인사",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GE3DSYLDGQZTOZTFGNRTIYRYGQ/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "정동영",
+   "traffic": "200+",
+   "when": "12월 23일 10:10",
+   "news": [
+    {
+     "title": "정동영 퇴임 하루만에…하나재단 홍보물서 사라진 '북향민'(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222155051504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "남북하나재단, 한전산업개발과 탈북 위기가구 지원",
+     "url": "https://www.newspim.com/news/view/20261222001015",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "청년미래적금",
+   "traffic": "100+",
+   "when": "12월 23일 10:10",
+   "news": [
+    {
+     "title": "투자 상품 이해: 청년미래적금 2차 가입기간에는 신청자 68.8만명 가운데 41.4만명이 계좌를 열었습니다",
+     "url": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/261216071925391qz",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "조선업 상생 1호 추진…아동기본수당 월20만원, 우리아이자립펀드 신설[2027 경제정책]",
+     "url": "https://view.asiae.co.kr/article/2026122208430304323",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "케이크",
+   "traffic": "200+",
+   "when": "12월 23일 10:00",
+   "news": [
+    {
+     "title": "세븐일레븐, 1~2인 가구 겨냥 소용량 크리스마스 케이크 판매 실시",
+     "url": "https://www.etnews.com/20261223000059",
+     "source": "전자신문"
+    },
+    {
+     "title": "만년설 딸기로 쌓은 트리… 달콤한 연말 보내요",
+     "url": "https://www.chosun.com/special/special_section/2026/12/23/2QJ7ZAW2MJF67L3JF7UA5UR6HQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "계약직",
+   "traffic": "500+",
+   "when": "12월 23일 09:40",
+   "news": [
+    {
+     "title": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377",
+     "source": "매일노동뉴스"
+    },
+    {
+     "title": "내년부터 공공기관 경영평가 때 `지방이전 노력` 들여다본다",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.99099007656&kid=0200",
+     "source": "국제신문"
+    }
+   ]
+  },
   {
    "kw": "성리",
    "traffic": "200+",
@@ -20,7 +156,7 @@
   },
   {
    "kw": "히샬리송",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 23일 09:10",
    "news": [
     {
@@ -32,142 +168,6 @@
      "title": "’손흥민 옛 동료’ 히샤를리송, 튀르키예 리그로 이적 합의…이적료 170억원",
      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222094101ZXM",
      "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "앤 트로픽",
-   "traffic": "500+",
-   "when": "12월 23일 09:10",
-   "news": [
-    {
-     "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
-     "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
-     "source": "GeekNews"
-    },
-    {
-     "title": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223033700009",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "엠디에스코리아",
-   "traffic": "100+",
-   "when": "12월 23일 09:10",
-   "news": [
-    {
-     "title": "제논, 코스닥 신규 상장…24일 거래 개시",
-     "url": "https://stock.mk.co.kr/news/view/1222137",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "[특징주] 식품 제조사 엠디에스코리아, 코스닥 입성 첫날 ‘따블’",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/23/2LH7PB6EIJEI5FGL3B2T2AYHS4/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "추경호",
-   "traffic": "200+",
-   "when": "12월 23일 09:00",
-   "news": [
-    {
-     "title": "대구시, 개인택시조합 예산 집행 의혹 조사 착수",
-     "url": "https://sports.donga.com/region/article/all/20261223/135252299/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "“판공비 영수증 없이 집행”…대구개인택시조합 회계 논란, 市로 번져",
-     "url": "https://www.yeongnam.com/web/view.php?key=20261221022397082",
-     "source": "영남일보"
-    }
-   ]
-  },
-  {
-   "kw": "의용소방대",
-   "traffic": "200+",
-   "when": "12월 23일 09:00",
-   "news": [
-    {
-     "title": "울산소방본부, 의용소방대 활동성과 공유… 지역 안전망 강화",
-     "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065574904830609",
-     "source": "울산종합일보"
-    },
-    {
-     "title": "충남 부여 의용소방대, 2026년 성과보고회 개최",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119376",
-     "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "영화",
-   "traffic": "100+",
-   "when": "12월 23일 08:50",
-   "news": [
-    {
-     "title": "‘어벤져스:둠스데이’ 10억 달러 돌파…엔드게임 다음으로 빨랐다",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252527/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "어벤져스: 둠스데이-죽어도 돌아오는 영웅들, 수명 다한 멀티버스",
-     "url": "https://weekly.khan.co.kr/article/202612230600041",
-     "source": "주간경향"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관 지방이전",
-   "traffic": "10000+",
-   "when": "12월 23일 08:40",
-   "news": [
-    {
-     "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "한은 노조, 지방 이전에 반발…\"끝까지 투쟁\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223040800002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "재건축",
-   "traffic": "500+",
-   "when": "12월 23일 08:30",
-   "news": [
-    {
-     "title": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
-     "url": "https://www.yna.co.kr/view/AKR20261223027100004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "정미애",
-   "traffic": "200+",
-   "when": "12월 23일 08:30",
-   "news": [
-    {
-     "title": "국악 소녀에서 ‘미스트롯’ 선(善)까지…시련 딛고 피어난 트롯 여왕 정미애",
-     "url": "http://www.gndomin.com/news/articleView.html?idxno=502232",
-     "source": "경남도민신문"
-    },
-    {
-     "title": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
-     "source": "국제뉴스"
     }
    ]
   }
