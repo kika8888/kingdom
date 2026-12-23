@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-23 23:23",
+ "updated": "2026-12-24 00:23",
  "items": [
+  {
+   "kw": "항공 승무원",
+   "traffic": "100+",
+   "when": "12월 23일 22:50",
+   "news": [
+    {
+     "title": "하나증권 “대한항공, 유가 하락으로 돋보일 수 있고 합병 시너지도 기대돼”…목표주가 상향",
+     "url": "https://edata.ekn.kr/article/view/ekn202612230016",
+     "source": "기후에너지데이터뱅크"
+    },
+    {
+     "title": "비즈니스석 더 싸게 탄다…사라진 아시아나 마일리지의 반전",
+     "url": "https://www.koreadaily.com/article/20261222120045809",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "허경영",
+   "traffic": "200+",
+   "when": "12월 23일 22:30",
+   "news": [
+    {
+     "title": "허경영 ‘불로유’ 다룬 ‘악인취재기’ 2회 23일 방송",
+     "url": "https://www.jejutwn.com/news/article.html?no=465862",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "구더기 들끓는 '불로유'의 실체…'악인취재기' 허경영 편",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791535",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "보육",
+   "traffic": "100+",
+   "when": "12월 23일 22:30",
+   "news": [
+    {
+     "title": "한가연, 2026년 보육인대회 개최… 영아 보육 4대 정책과제 제시",
+     "url": "https://www.ibabynews.com/news/articleView.html?idxno=158854",
+     "source": "베이비뉴스"
+    },
+    {
+     "title": "경기도의회 차유미 의원, 다문화 보육 현장과 머리 맞대고 제도 개선 모색",
+     "url": "http://www.jonghapnews.com/news/articleView.html?idxno=499225",
+     "source": "경인종합일보"
+    }
+   ]
+  },
   {
    "kw": "배구",
    "traffic": "2000+",
@@ -12,9 +63,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "‘쇼 26점·방강호 17점’ 한국전력, 우리카드 3-2 꺾고 선두 탈환",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854658",
-     "source": "제민일보"
+     "title": "[사진]박예진 치어리더 '화이트 산타의 눈웃음'",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/23/HFRGGZJTMY4DKYJWGY2WKNZZGA/",
+     "source": "조선일보"
     }
    ]
   },
@@ -24,14 +75,14 @@
    "when": "12월 23일 22:00",
    "news": [
     {
-     "title": "수지, 송혜교와 친해진 계기는 두바이…“먼저 다가가 말 걸어”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261223/135256308/2",
+     "title": "유재석 “수지와 같은 체육관…오는 순간 다른 느낌”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135259126/1",
      "source": "동아일보"
     },
     {
-     "title": "\"체육관서 볼 때와 달라\" 유재석, '풀 메이크업' 수지에 진짜 감탄",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/HEZTEMJWGMZTIOJYGI4WMZBZMM/",
-     "source": "Chosunbiz"
+     "title": "“주차장서 물구나무, 나를 채찍질했다” 수지, ‘100억 소녀’ 뒤 혹독한 고백 폭발",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854665",
+     "source": "제민일보"
     }
    ]
   },
@@ -41,14 +92,14 @@
    "when": "12월 23일 21:50",
    "news": [
     {
-     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+     "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
      "source": "CNBC"
     },
     {
-     "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
-     "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-     "source": "The New York Times"
+     "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+     "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+     "source": "Yahoo Finance"
     }
    ]
   },
@@ -58,14 +109,14 @@
    "when": "12월 23일 21:40",
    "news": [
     {
-     "title": "'한국산' 쓸어 담으며 맹추격…중국이 노리는 한국 '텃밭'",
-     "url": "https://www.hankyung.com/article/2026122387511",
-     "source": "한국경제"
+     "title": "삼성D, CES 2027서 최대 밝기 5천200니트 TV용 QD-OLED 첫 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261223026900003",
+     "source": "연합뉴스"
     },
     {
-     "title": "\"LG디스플레이, 메모리 가격 상승에 OLED 성장 둔화…길게 봐야할 때\"",
-     "url": "https://www.fnnews.com/news/202612220839391413",
-     "source": "파이낸셜뉴스"
+     "title": "삼성D, 5200니트 고휘도 QD-OLED 출격…83형 패널 신설",
+     "url": "https://www.etnews.com/20261223000090",
+     "source": "전자신문"
     }
    ]
   },
@@ -83,23 +134,6 @@
      "title": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
      "url": "https://view.asiae.co.kr/article/2026122308175660857",
      "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "괴산사랑",
-   "traffic": "500+",
-   "when": "12월 23일 21:10",
-   "news": [
-    {
-     "title": "괴산군 \"내년부터 '걷다보니 통장부자' 인센티브 확대\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223058600064",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "괴산군, 걷기 보상 ‘두 배’로… 연 최대 24만원으로 상향",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119539",
-     "source": "충청매일"
     }
    ]
   },
@@ -126,48 +160,14 @@
    "when": "12월 23일 21:00",
    "news": [
     {
-     "title": "Thom Haye Menghilang dari DSP Persib vs Bhayangkara FC",
-     "url": "https://m.jpnn.com/news/thom-haye-menghilang-dari-dsp-persib-vs-bhayangkara-fc",
-     "source": "JPNN.com"
-    },
-    {
      "title": "Marc Klok Tebar Ambisi Persib: Sapu Bersih 3 Laga Tersisa di Putaran Pertama",
      "url": "https://onefootball.com/id/berita/marc-klok-tebar-ambisi-persib-sapu-bersih-3-laga-tersisa-di-putaran-pertama-44013984",
      "source": "OneFootball"
-    }
-   ]
-  },
-  {
-   "kw": "김연경",
-   "traffic": "2000+",
-   "when": "12월 23일 20:40",
-   "news": [
-    {
-     "title": "원더독스 수퍼스전 승패, 27일 최종회서 공개",
-     "url": "https://www.jejutwn.com/news/article.html?no=465852",
-     "source": "제주교통복지신문"
     },
     {
-     "title": "11회",
-     "url": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
-     "source": "MBC"
-    }
-   ]
-  },
-  {
-   "kw": "파운드리",
-   "traffic": "1000+",
-   "when": "12월 23일 20:20",
-   "news": [
-    {
-     "title": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
-     "url": "https://www.yna.co.kr/view/AKR20261223092700053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[패트롤]경북도-경북교육청",
-     "url": "https://edata.ekn.kr/article/view/ekn202612230031",
-     "source": "기후에너지데이터뱅크"
+     "title": "DSP Persib vs Bhayangkara: Minus Loncar dan Haye, Pemain Bintang Diparkir di Bench Cadangan",
+     "url": "https://jabar.tribunnews.com/superball/1193415/dsp-persib-vs-bhayangkara-minus-loncar-dan-haye-pemain-bintang-diparkir-di-bench-cadangan",
+     "source": "Tribunjabar.id"
     }
    ]
   }
