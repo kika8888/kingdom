@@ -1,37 +1,111 @@
 {
- "updated": "2026-12-23 15:23",
+ "updated": "2026-12-23 16:07",
  "items": [
   {
-   "kw": "대전광역시",
-   "traffic": "200+",
-   "when": "12월 23일 14:20",
+   "kw": "김수현",
+   "traffic": "500+",
+   "when": "12월 23일 15:00",
    "news": [
     {
-     "title": "2차 이전 공공기관 42.5%가 충청권…지자체 일제 환영",
-     "url": "https://www.mk.co.kr/news/society/12241198",
+     "title": "김수현, 60억 손배설 1년 만에…대만 벚꽃 축제 무대 선다",
+     "url": "https://www.mk.co.kr/news/hot-issues/12241014",
      "source": "매일경제"
     },
     {
-     "title": "KIST·건설연·한국벤처투자 대전 이전 확정",
-     "url": "https://www.hellodd.com/news/articleView.html?idxno=114336",
-     "source": "헬로디디"
+     "title": "‘60억 배상설’ 대만···김수현 다시 불렀다, 팬미팅 개최",
+     "url": "https://sports.khan.co.kr/article/202612230840003",
+     "source": "스포츠경향"
     }
    ]
   },
   {
-   "kw": "헌혈",
+   "kw": "그랜드 테프트 오토 vi",
+   "traffic": "500+",
+   "when": "12월 23일 15:00",
+   "news": [
+    {
+     "title": "GTA 6를 앞으로 몇 년이고 즐길 이유 – 새로운 싱글 플레이 '평생 게임'의 탄생",
+     "url": "https://kr.ign.com/grand-theft-auto-vi/16135/gta-6reul-apeuro-myeoc-nyeonigo-jeulgil-iyu-saeroun-singgeul-peulrei-pyeongsaeng-geimyi-tansaeng",
+     "source": "IGN Korea"
+    },
+    {
+     "title": "GTA 6 온라인 유출 주장: PS5·Xbox 크로스 플레이와 Gold Bars",
+     "url": "https://games.gg/ko/news/gta-6-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%9C%A0%EC%B6%9C-%EC%A3%BC%EC%9E%A5-ps5xbox-%ED%81%AC%EB%A1%9C%EC%8A%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%99%80-gold-bars/",
+     "source": "games.gg"
+    }
+   ]
+  },
+  {
+   "kw": "파면",
    "traffic": "1000+",
+   "when": "12월 23일 14:30",
+   "news": [
+    {
+     "title": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002635_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "2026년 겨울, 法治의 위기",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231560",
+     "source": "법률신문"
+    }
+   ]
+  },
+  {
+   "kw": "군용 수송기",
+   "traffic": "200+",
+   "when": "12월 23일 14:30",
+   "news": [
+    {
+     "title": "새 軍 수송기 덕에 부품 수출길도…국내 기업들, 글로벌 공급망 진입",
+     "url": "https://www.mk.co.kr/news/business/12241055",
+     "source": "매일경제"
+    },
+    {
+     "title": "공군 C-390 1호기 도입…터보팬 대형수송기, 2027년 말까지 3대",
+     "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=3796",
+     "source": "조달경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "한국은행 기준금리",
+   "traffic": "200+",
+   "when": "12월 23일 14:30",
+   "news": [
+    {
+     "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223044800002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "100만원 벌면 61만원 이자로…빚 허덕이는 자영업자만 늘었다",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009642",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대전광역시",
+   "traffic": "200+",
+   "when": "12월 23일 14:20",
+   "news": []
+  },
+  {
+   "kw": "헌혈",
+   "traffic": "2000+",
    "when": "12월 23일 14:10",
    "news": [
+    {
+     "title": "해군잠수함사, 바자회 수익금 기부와 헌혈로 이웃사랑 실천",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790822",
+     "source": "국제뉴스"
+    },
     {
      "title": "\"이웃에 희망 되길\"…전주시 직원 5명, 헌혈증 334장 기증",
      "url": "https://www.yna.co.kr/view/AKR20261223095900055",
      "source": "연합뉴스"
-    },
-    {
-     "title": "생명을 잇는 가장 따뜻한 온기는 헌혈이다",
-     "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579463",
-     "source": "전북도민일보"
     }
    ]
   },
@@ -41,20 +115,20 @@
    "when": "12월 23일 14:00",
    "news": [
     {
-     "title": "MMBets Game of the Week: Can the Mavs avoid disaster against the Steph-less Warriors?",
-     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64777/dallas-mavericks-at-golden-state-warriors-fanduel-betting-preview-december-22-flagg-curry",
-     "source": "Mavs Moneyball"
+     "title": "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
+     "url": "https://www.reutersconnect.com/item/nba-dallas-mavericks-vs-golden-state-warriors-in-san-francisco/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwREIzQlNP",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks",
-     "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-100-deposit-match-up-to-50-for-tuesday-warriors-vs-mavericks-230000744.html",
-     "source": "Yahoo Sports"
+     "title": "Warriors, down Curry and Green, get creative in loss to Mavericks",
+     "url": "https://www.redbluffdailynews.com/2026/12/22/warriors-down-curry-and-green-get-creative-in-loss-to-mavericks/",
+     "source": "Red Bluff Daily News"
     }
    ]
   },
   {
    "kw": "김용빈",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 23일 13:50",
    "news": [
     {
@@ -75,99 +149,14 @@
    "when": "12월 23일 13:40",
    "news": [
     {
-     "title": "충남지사 \"공공기관 12곳 이전 환영…종합 지원계획 마련할 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223077300063",
+     "title": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발'",
+     "url": "https://www.yna.co.kr/view/AKR20261223110600064",
      "source": "연합뉴스"
     },
     {
-     "title": "대한체육회 \"1729억 들여 지었는데 3년 만에 충북으로 가라고?\"",
-     "url": "https://www.kyeonggi.com/article/20261223580110",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "김주원",
-   "traffic": "2000+",
-   "when": "12월 23일 13:20",
-   "news": [
-    {
-     "title": "프로야구 NC, 김주원과 10년 310억원 역대 최대 규모 계약",
-     "url": "https://www.yna.co.kr/view/AKR20261223100900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "NC, 김주원과 ‘역대 최고액’ 10년 310억 비FA 계약…ML 도전도 보장",
-     "url": "https://www.donga.com/news/Sports/article/all/20261223/135254353/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "에어서울",
-   "traffic": "200+",
-   "when": "12월 23일 13:20",
-   "news": [
-    {
-     "title": "[단독] 객실 승무원이 실수로 승객 노트북 파손…에어서울 ‘헐값 배상’ 논란, 양측 입장 차 극명",
-     "url": "https://m.ekn.kr/view.php?key=20261222029136404",
-     "source": "에너지경제신문"
-    },
-    {
-     "title": "‘통합 진에어’ 출범 앞둔 에어서울…승무원 과실 인정하고 소비자원엔 ‘소통 이력 없다’ 주장",
-     "url": "https://contents.premium.naver.com/newsfield/newsfieldpremium/contents/261221133216442hu",
-     "source": "네이버 프리미엄콘텐츠"
-    }
-   ]
-  },
-  {
-   "kw": "경남신문",
-   "traffic": "200+",
-   "when": "12월 23일 13:20",
-   "news": [
-    {
-     "title": "2차공공기관 이전에 경남 정치권 엇갈린 반응…\"홀대\" vs \"환영\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223118200052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "진주시, 공공기관 2차 이전 전면 재검토 촉구[공공기관 이전]",
-     "url": "https://www.newsis.com/view/NISX20261223_0003921108",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "범죄",
-   "traffic": "200+",
-   "when": "12월 23일 13:10",
-   "news": [
-    {
-     "title": "섬유유연제·도자기에 마약을‥중수청 마약사범 16명 구속송치",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002607_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "섬유유연제로 속여 액상 필로폰 밀수… 중수청, 마약류 사범 16명 구속 송치",
-     "url": "https://biz.chosun.com/topics/law_firm/2026/12/23/Y7FBLJHPMJF53E5FEOOEJV5QSM/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "yg",
-   "traffic": "100+",
-   "when": "12월 23일 13:00",
-   "news": [
-    {
-     "title": "Exclusive: YG to Debut Five-Member Boy Group and Four-Member Girl Group Next Year",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/22/S7LJTUSSVNGNTEJN6JKLVWWRLE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "Yang Hyun-suk focuses on new groups and music production",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/UNZ6U7EL7VBWJFFEHLQCHG6H44/",
-     "source": "Chosunbiz"
+     "title": "한국공항공사·국민체육진흥공단 등 16개 공공기관 충북으로…신용한 지사 “정착지원·일자리 창출로 보답할 것”",
+     "url": "https://www.khan.co.kr/article/202612231444001",
+     "source": "경향신문"
     }
    ]
   }
