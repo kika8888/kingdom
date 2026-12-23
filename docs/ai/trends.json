@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-23 18:23",
+ "updated": "2026-12-23 19:23",
  "items": [
   {
-   "kw": "청년문화예술패스",
+   "kw": "휴머노이드 로봇",
+   "traffic": "100+",
+   "when": "12월 23일 18:20",
+   "news": [
+    {
+     "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
+     "url": "https://www.donga.com/news/Physical+AI/article/all/20261223/135253117/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
+     "url": "http://www.inews24.com/view/9991103",
+     "source": "아이뉴스24"
+    }
+   ]
+  },
+  {
+   "kw": "렉스턴",
+   "traffic": "5000+",
+   "when": "12월 23일 18:10",
+   "news": [
+    {
+     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223124756",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "KGM, 렉스턴 PHEV 사전 계약 실시… 4390만 원부터",
+     "url": "https://www.autoview.co.kr/ko-kr/articles/103038",
+     "source": "오토뷰"
+    }
+   ]
+  },
+  {
+   "kw": "이진숙",
    "traffic": "200+",
+   "when": "12월 23일 17:50",
+   "news": [
+    {
+     "title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002698_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이진숙 헌법소원 448일 만에 각하…\"조희대 심판서도 같은 일 일어날 수 있어\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334476",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "유강남",
+   "traffic": "2000+",
+   "when": "12월 23일 17:30",
+   "news": [
+    {
+     "title": "'80억 포수' 였던 유강남 앞에 놓인 두 개의 길...1억원? 5000만원? 마지막 자존심 살릴 수 있을까",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1737427",
+     "source": "MHN스포츠"
+    },
+    {
+     "title": "유강남, 롯데 포수진 중심에 선 베테랑…신인들의 높은 벽",
+     "url": "https://news.jkn.co.kr/post/1190159",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "청년문화예술패스",
+   "traffic": "500+",
    "when": "12월 23일 17:20",
    "news": [
     {
@@ -20,7 +88,7 @@
   },
   {
    "kw": "이재시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 23일 17:10",
    "news": [
     {
@@ -54,7 +122,7 @@
   },
   {
    "kw": "거창군",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 23일 17:00",
    "news": [
     {
@@ -63,9 +131,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "거창군, AI·드론·로봇 산업 실증 거점 조성…청년 일자리 창출",
-     "url": "https://www.newspim.com/news/view/20261223001073",
-     "source": "뉴스핌"
+     "title": "거창군, AI·드론·로봇 자문단 위촉…신산업 육성 본격화",
+     "url": "https://www.yna.co.kr/view/AKR20261223126300052",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -88,77 +156,9 @@
   },
   {
    "kw": "이찬진",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 23일 16:40",
    "news": []
-  },
-  {
-   "kw": "닛케이 평균주가",
-   "traffic": "100+",
-   "when": "12월 23일 16:20",
-   "news": [
-    {
-     "title": "日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓",
-     "url": "https://www.newsis.com/view/NISX20261223_0003921500",
-     "source": "뉴시스"
-    },
-    {
-     "title": "아시아증시, 반도체 규제 후폭풍 탓 혼조⋯日 닛케이 1.3%↓",
-     "url": "https://www.etoday.co.kr/news/view/2664737",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "강동윤",
-   "traffic": "500+",
-   "when": "12월 23일 16:00",
-   "news": [
-    {
-     "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
-     "url": "https://www.yna.co.kr/view/AKR20261223094200007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "바둑계 '세계 챔피언 부부' 탄생…강동윤·오유진, 내년 2월 결혼",
-     "url": "https://www.news1.kr/sports/general-sport/6396417",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "hd현대중공업",
-   "traffic": "1000+",
-   "when": "12월 23일 16:00",
-   "news": [
-    {
-     "title": "HD현대중공업, 외국인 근로자에 성과급 등 500억원 지급",
-     "url": "http://www.haesanews.com/news/articleView.html?idxno=154166",
-     "source": "해사신문"
-    },
-    {
-     "title": "HD현대중, 외국인 근로자 1인당 최대 660만원 성과·격려금 지급",
-     "url": "https://www.yna.co.kr/view/AKR20261223067700057",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이부진",
-   "traffic": "500+",
-   "when": "12월 23일 15:50",
-   "news": [
-    {
-     "title": "문체부, '2027 코리아그랜드세일' 개막…1천800개 기업 참여",
-     "url": "https://stock.mk.co.kr/news/view/1222396",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "[보도사진] 강유정 문화체육관광부 장관 사진",
-     "url": "https://www.news1.kr/photos/8278355",
-     "source": "뉴스1"
-    }
-   ]
   }
  ]
 }
