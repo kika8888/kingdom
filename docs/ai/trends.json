@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-23 22:23",
+ "updated": "2026-12-23 23:23",
  "items": [
+  {
+   "kw": "배구",
+   "traffic": "2000+",
+   "when": "12월 23일 22:10",
+   "news": [
+    {
+     "title": "남자배구 한국전력, 우리카드 5세트 접전서 꺾고 1위 도약",
+     "url": "https://www.yna.co.kr/view/AKR20261223180300007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘쇼 26점·방강호 17점’ 한국전력, 우리카드 3-2 꺾고 선두 탈환",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854658",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "수지",
+   "traffic": "500+",
+   "when": "12월 23일 22:00",
+   "news": [
+    {
+     "title": "수지, 송혜교와 친해진 계기는 두바이…“먼저 다가가 말 걸어”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261223/135256308/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"체육관서 볼 때와 달라\" 유재석, '풀 메이크업' 수지에 진짜 감탄",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/HEZTEMJWGMZTIOJYGI4WMZBZMM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "pce",
+   "traffic": "200+",
+   "when": "12월 23일 21:50",
+   "news": [
+    {
+     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+     "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "kw": "유기 발광 다이오드",
+   "traffic": "500+",
+   "when": "12월 23일 21:40",
+   "news": [
+    {
+     "title": "'한국산' 쓸어 담으며 맹추격…중국이 노리는 한국 '텃밭'",
+     "url": "https://www.hankyung.com/article/2026122387511",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"LG디스플레이, 메모리 가격 상승에 OLED 성장 둔화…길게 봐야할 때\"",
+     "url": "https://www.fnnews.com/news/202612220839391413",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "유진 박",
+   "traffic": "100+",
+   "when": "12월 23일 21:40",
+   "news": [
+    {
+     "title": "‘천재 바이올리니스트’ 유진박, 제천 떡갈비집서 지내는 근황",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60995",
+     "source": "주간조선"
+    },
+    {
+     "title": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
+     "url": "https://view.asiae.co.kr/article/2026122308175660857",
+     "source": "아시아경제"
+    }
+   ]
+  },
   {
    "kw": "괴산사랑",
    "traffic": "500+",
@@ -37,18 +122,18 @@
   },
   {
    "kw": "persib bandung vs bhayangkara fc",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 23일 21:00",
    "news": [
     {
-     "title": "Line Up Persib vs Bhayangkara Malam Ini: Tolic Tak Mainkan Skema Tiga Bek! Barros-Ragnar-Balsa Starter, Duel Seimbang Allano vs Walsh",
-     "url": "https://afu.id/olahraga/line-up-persib-vs-bhayangkara-tolic-tak-mainkan-skema-tiga-bek-barrosragnarbalsa-starter-duel-seimbang-allano-vs-walsh",
-     "source": "AFU.id"
+     "title": "Thom Haye Menghilang dari DSP Persib vs Bhayangkara FC",
+     "url": "https://m.jpnn.com/news/thom-haye-menghilang-dari-dsp-persib-vs-bhayangkara-fc",
+     "source": "JPNN.com"
     },
     {
-     "title": "Nonton Bola Live Streaming Hari Ini 23 Desember 2026: Jadwal & TV",
-     "url": "https://journalarta.com/news/2026/12/23/nonton-bola-live-streaming-hari-ini/",
-     "source": "JournalArta"
+     "title": "Marc Klok Tebar Ambisi Persib: Sapu Bersih 3 Laga Tersisa di Putaran Pertama",
+     "url": "https://onefootball.com/id/berita/marc-klok-tebar-ambisi-persib-sapu-bersih-3-laga-tersisa-di-putaran-pertama-44013984",
+     "source": "OneFootball"
     }
    ]
   },
@@ -63,15 +148,15 @@
      "source": "제주교통복지신문"
     },
     {
-     "title": "수퍼스와 관중 앞 자존심 대결…'필승 원더독스' 최종전 결과는?",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791529",
-     "source": "국제뉴스"
+     "title": "11회",
+     "url": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
+     "source": "MBC"
     }
    ]
   },
   {
    "kw": "파운드리",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 23일 20:20",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "[패트롤]경북도-경북교육청",
      "url": "https://edata.ekn.kr/article/view/ekn202612230031",
      "source": "기후에너지데이터뱅크"
-    }
-   ]
-  },
-  {
-   "kw": "괴산군수",
-   "traffic": "1000+",
-   "when": "12월 23일 20:10",
-   "news": [
-    {
-     "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
-     "url": "https://view.asiae.co.kr/article/2026122220553635084",
-     "source": "아시아경제"
-    },
-    {
-     "title": "금산군, 농어촌 기본소득 선정 등 10대 뉴스 선정",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119220",
-     "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "대탈출",
-   "traffic": "200+",
-   "when": "12월 23일 20:10",
-   "news": [
-    {
-     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
-     "url": "https://enter.etoday.co.kr/news/view/307088",
-     "source": "비즈엔터"
-    }
-   ]
-  },
-  {
-   "kw": "kg모빌리티",
-   "traffic": "5000+",
-   "when": "12월 23일 19:40",
-   "news": [
-    {
-     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
-     "url": "https://zdnet.co.kr/view/?no=20261223124756",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "곽재선 회장 “기술엔 국경 없다”…KGM, 렉스턴 PHEV로 연 8만대 승부수",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376551",
-     "source": "전기신문"
-    }
-   ]
-  },
-  {
-   "kw": "윤정수",
-   "traffic": "2000+",
-   "when": "12월 23일 19:00",
-   "news": [
-    {
-     "title": "원진서 “윤정수 처음 만났을 때 파산 직전…자신감 없었다”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "목사",
-   "traffic": "1000+",
-   "when": "12월 23일 18:50",
-   "news": [
-    {
-     "title": "김하나 목사에게 되묻다",
-     "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401010",
-     "source": "뉴스앤조이"
-    },
-    {
-     "title": "홍철웅 목사, 목회·치유·선교·저술 잇는 통합 사역 펼쳐 : 목회/신학",
-     "url": "https://www.christiantoday.co.kr/news/379532",
-     "source": "크리스천투데이"
     }
    ]
   }
