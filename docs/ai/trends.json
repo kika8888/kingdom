@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-23 19:23",
+ "updated": "2026-12-23 20:23",
  "items": [
   {
-   "kw": "휴머노이드 로봇",
+   "kw": "윤정수",
+   "traffic": "200+",
+   "when": "12월 23일 19:00",
+   "news": [
+    {
+     "title": "원진서 “윤정수 처음 만났을 때 파산 직전…자신감 없었다”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "고양 소노 대 대구 한국가스공사",
+   "traffic": "500+",
+   "when": "12월 23일 18:50",
+   "news": [
+    {
+     "title": "Lee Jung-hyun ‘Driving to the Basket Is My Strength’ [MK Photo]",
+     "url": "https://www.mk.co.kr/en/sports/12241596",
+     "source": "매일경제"
+    },
+    {
+     "title": "[Photo] Goyang Sono's Lee Jung-hyun Hits 3-Pointer in 4th Against Seoul SK",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122018290390333",
+     "source": "스타뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "목사",
+   "traffic": "500+",
+   "when": "12월 23일 18:50",
+   "news": [
+    {
+     "title": "공천 대가 금품 요구 혐의 전광훈 목사에 징역 5년 구형",
+     "url": "https://www.yna.co.kr/view/AKR20261223154300004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "공소청, '공천 대가 금품 요구' 혐의 전광훈 목사에 징역 5년 구형",
+     "url": "https://www.fnnews.com/news/202612231918288329",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "중앙그룹",
+   "traffic": "500+",
+   "when": "12월 23일 18:50",
+   "news": [
+    {
+     "title": "중앙일보, 인수 후 내일 첫 이사회…이석준 대표 선임 예정",
+     "url": "https://www.yna.co.kr/view/AKR20261223150400008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "다우·CJ 23일 5200억 납입… 중앙일보·중앙그룹 61년 관계 정리 수순",
+     "url": "https://www.journalist.or.kr/m/m_article.html?no=62359",
+     "source": "한국기자협회"
+    }
+   ]
+  },
+  {
+   "kw": "이재 시",
+   "traffic": "1000+",
+   "when": "12월 23일 18:40",
+   "news": [
+    {
+     "title": "역대급 메기녀 이동국 딸 이재시, 이승훈에 관심…난리 (내새끼의연애3)",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135252242/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "메기남 이승훈에 세 여자 몰렸다…‘내 새끼의 연애3’ 사각 데이트 예고",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854365",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "대탈출 도시괴담",
    "traffic": "100+",
+   "when": "12월 23일 18:40",
+   "news": [
+    {
+     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
+     "url": "https://enter.etoday.co.kr/news/view/307088",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "kw": "휴머노이드 로봇",
+   "traffic": "200+",
    "when": "12월 23일 18:20",
    "news": [
     {
@@ -19,25 +121,8 @@
    ]
   },
   {
-   "kw": "렉스턴",
-   "traffic": "5000+",
-   "when": "12월 23일 18:10",
-   "news": [
-    {
-     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
-     "url": "https://zdnet.co.kr/view/?no=20261223124756",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "KGM, 렉스턴 PHEV 사전 계약 실시… 4390만 원부터",
-     "url": "https://www.autoview.co.kr/ko-kr/articles/103038",
-     "source": "오토뷰"
-    }
-   ]
-  },
-  {
    "kw": "이진숙",
-   "traffic": "200+",
+   "traffic": "100+",
    "when": "12월 23일 17:50",
    "news": [
     {
@@ -85,80 +170,6 @@
      "source": "뉴데일리 충청세종"
     }
    ]
-  },
-  {
-   "kw": "이재시",
-   "traffic": "500+",
-   "when": "12월 23일 17:10",
-   "news": [
-    {
-     "title": "역대급 메기녀 이동국 딸 이재시, 이승훈에 관심…난리 (내새끼의연애3)",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135252242/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "메기남 이승훈에 세 여자 몰렸다…‘내 새끼의 연애3’ 사각 데이트 예고",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854365",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "푸바 오",
-   "traffic": "2000+",
-   "when": "12월 23일 17:10",
-   "news": [
-    {
-     "title": "’푸바오’ 쌍둥이 동생 잘 지낼까?…중국 적응 영상 보니",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223132236DFb",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[영상] \"저희 잘 있어요\"…루이·후이바오 '일주일 중국 적응기' 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261223115400704",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "거창군",
-   "traffic": "5000+",
-   "when": "12월 23일 17:00",
-   "news": [
-    {
-     "title": "거창군, AI·드론·로봇 실증수도 조성 본격화…항공우주·방산 전문가 총집결",
-     "url": "https://www.yna.co.kr/view/RPR20261223006600353",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "거창군, AI·드론·로봇 자문단 위촉…신산업 육성 본격화",
-     "url": "https://www.yna.co.kr/view/AKR20261223126300052",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "005930",
-   "traffic": "2000+",
-   "when": "12월 23일 16:50",
-   "news": [
-    {
-     "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
-     "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Samsung gets state grant to aid with $330M in improvements at North Austin site",
-     "url": "https://www.bizjournals.com/austin/news/2026/12/22/samsung-austin-greg-abbott-incentives-expansion.html",
-     "source": "The Business Journals"
-    }
-   ]
-  },
-  {
-   "kw": "이찬진",
-   "traffic": "500+",
-   "when": "12월 23일 16:40",
-   "news": []
   }
  ]
 }
