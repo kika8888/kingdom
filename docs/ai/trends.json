@@ -1,9 +1,162 @@
 {
- "updated": "2026-12-24 07:23",
+ "updated": "2026-12-24 08:23",
  "items": [
   {
+   "kw": "나스닥 100",
+   "traffic": "200+",
+   "when": "12월 24일 07:10",
+   "news": [
+    {
+     "title": "제프리스, 앤트로픽 '최선호주' 재확인…주가 10%↑",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451127",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "앤트로픽, 신형 클로드 효과에 10% 가까이 급등…기업가치 2조 달러 눈앞",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854705",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "vix",
+   "traffic": "200+",
+   "when": "12월 24일 07:10",
+   "news": [
+    {
+     "title": "What the latest VIX spike may be trying to tell investors",
+     "url": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "VIX Closes 9.63% Lower at 15.68 as U.S. Stocks Rise",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245",
+     "source": "AD HOC NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "nvda",
+   "traffic": "200+",
+   "when": "12월 24일 07:00",
+   "news": [
+    {
+     "title": "'I Remain Long-Term Bearish on the Company's Earnings,' Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
+     "url": "https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
+     "url": "https://www.fool.com/investing/2026/12/18/should-you-sell-palantir-stock-after-michael-burry-s-latest-bubble-warning/",
+     "source": "The Motley Fool"
+    }
+   ]
+  },
+  {
+   "kw": "전환사채",
+   "traffic": "200+",
+   "when": "12월 24일 06:50",
+   "news": [
+    {
+     "title": "타임X AI, 543억원 규모 영구 전환사채 발행 결정",
+     "url": "https://www.datatooza.com/article/20261223174038856652ef3b5daa_80",
+     "source": "데이터투자"
+    },
+    {
+     "title": "타임엑스에이아이, 543억 원 영구 전환사채 발행…전환가액 1,892원",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411132",
+     "source": "파이낸스투데이"
+    }
+   ]
+  },
+  {
+   "kw": "신인감독 김연경 2",
+   "traffic": "5000+",
+   "when": "12월 24일 06:40",
+   "news": [
+    {
+     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "url": "https://www.yna.co.kr/view/AKR20261223148500030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
+     "url": "https://www.etoday.co.kr/news/view/2664782",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "현대카드",
+   "traffic": "200+",
+   "when": "12월 24일 06:40",
+   "news": [
+    {
+     "title": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746771",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222119400002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "청년",
+   "traffic": "100+",
+   "when": "12월 24일 06:40",
+   "news": [
+    {
+     "title": "[기고] ‘선택적 모병제’, 과연 군의 전투력을 높이는 제도인가?",
+     "url": "https://www.munhwa.com/article/11640945",
+     "source": "문화일보"
+    },
+    {
+     "title": "복무 기간 2배 ‘기술 부사관’ 도입…월 400만 원 유인책 될까?",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8744575",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "전기 자동차",
+   "traffic": "200+",
+   "when": "12월 24일 06:30",
+   "news": [
+    {
+     "title": "EVAR(에바), 젠트로피·JR배터리시스템과 'BSS 기반 전기차 긴급출동 이동식 충전' MOU 체결",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221430404410442",
+     "source": "대한경제"
+    },
+    {
+     "title": "'전고체 배터리' 생산 준비 돌입... 토요타, 이르면 내년 첫 탑재 전기차 공개",
+     "url": "https://auto.danawa.com/news/6091138",
+     "source": "다나와 자동차"
+    }
+   ]
+  },
+  {
+   "kw": "수익률",
+   "traffic": "100+",
+   "when": "12월 24일 06:30",
+   "news": [
+    {
+     "title": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
+     "url": "https://stock.mk.co.kr/news/view/1223093",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02519046645681800",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
    "kw": "택시",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 24일 06:10",
    "news": [
     {
@@ -15,148 +168,6 @@
      "title": "정의선, 내년 CES 찾는다…미래사업 전략 구체화하나",
      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04847846645681472",
      "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "al-ahli saudi đấu với al-nassr",
-   "traffic": "100+",
-   "when": "12월 24일 06:00",
-   "news": [
-    {
-     "title": "Video bóng đá Al Ahli - Al Nassr: Ronaldo đoạt danh hiệu thứ 38 (Siêu cúp Saudi Arabia)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-ahli-al-nassr-loi-the-mong-manh-sieu-cup-saudi-arabia-c48a1821669.html",
-     "source": "Tin tức 24h"
-    },
-    {
-     "title": "Link xem Al Ahli vs Al Nassr chung kết Siêu cúp Saudi Arabia 2026/27",
-     "url": "https://baolaocai.vn/link-xem-al-ahli-vs-al-nassr-chung-ket-sieu-cup-saudi-arabia-202627-post918315.html",
-     "source": "Báo Lào Cai điện tử"
-    }
-   ]
-  },
-  {
-   "kw": "인천광역시",
-   "traffic": "100+",
-   "when": "12월 24일 06:00",
-   "news": [
-    {
-     "title": "인천광역시교육청신트리도서관, 2027년 정규 평생학습 프로그램 강사 공개 모집",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=812763",
-     "source": "일간투데이"
-    },
-    {
-     "title": "인천 영종구, 내년도 평생학습 프로그램 강사 77명 공개 모집",
-     "url": "https://www.kyeonggi.com/article/20261221580153",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "목적 기반 모빌리티",
-   "traffic": "100+",
-   "when": "12월 24일 06:00",
-   "news": [
-    {
-     "title": "'네모난 차' 누가 타나 했는데 1등 찍었다…역대급 돌풍",
-     "url": "https://www.hankyung.com/article/202612236873g",
-     "source": "한국경제"
-    },
-    {
-     "title": "기아 PV5, 글로벌 누적 판매 7만 대 돌파",
-     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612231603432539",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "현금",
-   "traffic": "1000+",
-   "when": "12월 24일 05:40",
-   "news": [
-    {
-     "title": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "복권",
-   "traffic": "2000+",
-   "when": "12월 24일 05:40",
-   "news": [
-    {
-     "title": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
-     "url": "https://www.etnews.com/20261223000162",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "보험",
-   "traffic": "500+",
-   "when": "12월 24일 05:30",
-   "news": [
-    {
-     "title": "내년 실손보험료 평균 9.2% 오른다…1∼4세대 인상",
-     "url": "https://www.yna.co.kr/view/AKR20261223131400002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "실손보험료 9% 오르는데…자동차보험료는 1% 내린다",
-     "url": "https://stock.mk.co.kr/news/view/1222733",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "대구광역시",
-   "traffic": "200+",
-   "when": "12월 24일 05:30",
-   "news": []
-  },
-  {
-   "kw": "김민석",
-   "traffic": "1000+",
-   "when": "12월 24일 04:00",
-   "news": [
-    {
-     "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
-     "url": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261223078651001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "al-ahli vs al-nassr",
-   "traffic": "500+",
-   "when": "12월 24일 01:10",
-   "news": [
-    {
-     "title": "Al Nassr's Cristiano Ronaldo Scores 992nd Goal in Super Cup Win",
-     "url": "https://www.starnewskorea.com/en/sports/2026/12/24/2026122405575791898",
-     "source": "스타뉴스"
-    },
-    {
-     "title": "Al Nassr beat Al Ahli to win the Saudi Super Cup (Video)",
-     "url": "https://www.voiceofemirates.com/en/sport/2026/12/23/al-nassr-beat-al-ahli-to-win-the-saudi-super-cup-video/",
-     "source": "صوت الإمارات"
     }
    ]
   }
