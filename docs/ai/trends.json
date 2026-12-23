@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-23 20:23",
+ "updated": "2026-12-23 21:23",
  "items": [
   {
-   "kw": "윤정수",
+   "kw": "파운드리",
    "traffic": "200+",
+   "when": "12월 23일 20:20",
+   "news": [
+    {
+     "title": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
+     "url": "https://www.yna.co.kr/view/AKR20261223092700053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[패트롤]경북도-경북교육청",
+     "url": "https://edata.ekn.kr/article/view/ekn202612230031",
+     "source": "기후에너지데이터뱅크"
+    }
+   ]
+  },
+  {
+   "kw": "괴산군수",
+   "traffic": "1000+",
+   "when": "12월 23일 20:10",
+   "news": [
+    {
+     "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+     "url": "https://view.asiae.co.kr/article/2026122220553635084",
+     "source": "아시아경제"
+    },
+    {
+     "title": "금산군, 농어촌 기본소득 선정 등 10대 뉴스 선정",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119220",
+     "source": "충청매일"
+    }
+   ]
+  },
+  {
+   "kw": "대탈출",
+   "traffic": "200+",
+   "when": "12월 23일 20:10",
+   "news": [
+    {
+     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
+     "url": "https://enter.etoday.co.kr/news/view/307088",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "kw": "kg모빌리티",
+   "traffic": "5000+",
+   "when": "12월 23일 19:40",
+   "news": [
+    {
+     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223124756",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "곽재선 회장 “기술엔 국경 없다”…KGM, 렉스턴 PHEV로 연 8만대 승부수",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376551",
+     "source": "전기신문"
+    }
+   ]
+  },
+  {
+   "kw": "윤정수",
+   "traffic": "1000+",
    "when": "12월 23일 19:00",
    "news": [
     {
@@ -15,23 +83,6 @@
      "title": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
      "url": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
      "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "고양 소노 대 대구 한국가스공사",
-   "traffic": "500+",
-   "when": "12월 23일 18:50",
-   "news": [
-    {
-     "title": "Lee Jung-hyun ‘Driving to the Basket Is My Strength’ [MK Photo]",
-     "url": "https://www.mk.co.kr/en/sports/12241596",
-     "source": "매일경제"
-    },
-    {
-     "title": "[Photo] Goyang Sono's Lee Jung-hyun Hits 3-Pointer in 4th Against Seoul SK",
-     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122018290390333",
-     "source": "스타뉴스"
     }
    ]
   },
@@ -49,6 +100,23 @@
      "title": "공소청, '공천 대가 금품 요구' 혐의 전광훈 목사에 징역 5년 구형",
      "url": "https://www.fnnews.com/news/202612231918288329",
      "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "고양 소노 대 대구 한국가스공사",
+   "traffic": "1000+",
+   "when": "12월 23일 18:50",
+   "news": [
+    {
+     "title": "Brooks Makes Korean Basketball League Debut as James' Replacement in South Korea [MK Photo]",
+     "url": "https://www.mk.co.kr/en/sports/12241624",
+     "source": "매일경제"
+    },
+    {
+     "title": "[Photo] Goyang Sono's Lee Jung-hyun Hits 3-Pointer in 4th Against Seoul SK",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122018290390333",
+     "source": "스타뉴스"
     }
    ]
   },
@@ -87,87 +155,19 @@
    ]
   },
   {
-   "kw": "대탈출 도시괴담",
-   "traffic": "100+",
-   "when": "12월 23일 18:40",
-   "news": [
-    {
-     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
-     "url": "https://enter.etoday.co.kr/news/view/307088",
-     "source": "비즈엔터"
-    }
-   ]
-  },
-  {
    "kw": "휴머노이드 로봇",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 23일 18:20",
    "news": [
     {
-     "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
-     "url": "https://www.donga.com/news/Physical+AI/article/all/20261223/135253117/2",
+     "title": "600㎏ 들고 두발로 걷는다…‘키 290㎝’ 슈퍼로봇 공개",
+     "url": "https://www.donga.com/news/Economy/article/all/20261223/135252869/1",
      "source": "동아일보"
     },
     {
-     "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
-     "url": "http://www.inews24.com/view/9991103",
-     "source": "아이뉴스24"
-    }
-   ]
-  },
-  {
-   "kw": "이진숙",
-   "traffic": "100+",
-   "when": "12월 23일 17:50",
-   "news": [
-    {
-     "title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002698_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "이진숙 헌법소원 448일 만에 각하…\"조희대 심판서도 같은 일 일어날 수 있어\"",
-     "url": "https://news.jtbc.co.kr/article/NB12334476",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "유강남",
-   "traffic": "2000+",
-   "when": "12월 23일 17:30",
-   "news": [
-    {
-     "title": "'80억 포수' 였던 유강남 앞에 놓인 두 개의 길...1억원? 5000만원? 마지막 자존심 살릴 수 있을까",
-     "url": "https://mhnse.com/news/articleView.html?idxno=1737427",
-     "source": "MHN스포츠"
-    },
-    {
-     "title": "유강남, 롯데 포수진 중심에 선 베테랑…신인들의 높은 벽",
-     "url": "https://news.jkn.co.kr/post/1190159",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "청년문화예술패스",
-   "traffic": "500+",
-   "when": "12월 23일 17:20",
-   "news": [
-    {
-     "title": "보은군, 청년문화예술패스 사업 활성화 전국 우수기관 선정",
-     "url": "https://www.yna.co.kr/view/RPR20261222003600353",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "20만원 문화비 '안 쓰면 손해', 보은군 청년 독려 전국 우수",
-     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/22/2026122250023.html",
-     "source": "뉴데일리 충청세종"
+     "title": "케이엔알시스템, 600kg 들어 올리는 '슈퍼휴머노이드' 실물 공개",
+     "url": "https://www.newspim.com/news/view/20261223000145",
+     "source": "뉴스핌"
     }
    ]
   }
