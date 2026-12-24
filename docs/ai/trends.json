@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-25 07:23",
+ "updated": "2026-12-25 07:46",
  "items": [
   {
-   "kw": "погода",
+   "kw": "키움 히어로즈",
    "traffic": "500+",
+   "when": "12월 25일 06:40",
+   "news": [
+    {
+     "title": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "สภาพอากาศ",
+   "traffic": "1000+",
+   "when": "12월 25일 06:30",
+   "news": [
+    {
+     "title": "หนาวส่งท้ายปี! ปภ. เตือนประชาชนดูแลสุขภาพ อุณหภูมิลดฮวบ 3-7 องศาฯ",
+     "url": "https://www.bangkokbiznews.com/news/news-update/1266174",
+     "source": "bangkokbiznews"
+    },
+    {
+     "title": "หนาวนี้ยังไม่จบ ลมหนาวมาอีก 2 ระลอก เคานต์ดาวน์รับความเย็นข้ามปี",
+     "url": "https://news.trueid.net/detail/NqZ3m7pb5Aj9",
+     "source": "TrueID"
+    }
+   ]
+  },
+  {
+   "kw": "thời tiết",
+   "traffic": "1000+",
+   "when": "12월 25일 06:30",
+   "news": [
+    {
+     "title": "Thời tiết ngày 25/12: Trung Bộ có nơi mưa rất to, Bắc Bộ trời rét",
+     "url": "https://congly.vn/thoi-tiet-ngay-25-12-trung-bo-co-noi-mua-rat-to-bac-bo-troi-ret-553561.html",
+     "source": "Báo Công Lý"
+    },
+    {
+     "title": "Tin mới nhất về thời tiết miền Bắc dịp Tết Dương lịch năm 2027",
+     "url": "https://www.doanhnghiepcuocsong.vn/tin-moi-nhat-ve-thoi-tiet-mien-bac-dip-tet-duong-lich-nam-2027-a290130.html",
+     "source": "Doanh nghiệp Cuộc sống"
+    }
+   ]
+  },
+  {
+   "kw": "스페이스x 주가",
+   "traffic": "100+",
+   "when": "12월 25일 06:30",
+   "news": [
+    {
+     "title": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+     "url": "https://www.mk.co.kr/news/it/12242503",
+     "source": "매일경제"
+    },
+    {
+     "title": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612241106130468",
+     "source": "YTN 사이언스"
+    }
+   ]
+  },
+  {
+   "kw": "погода",
+   "traffic": "1000+",
    "when": "12월 25일 06:20",
    "news": [
     {
@@ -20,7 +88,7 @@
   },
   {
    "kw": "이마트",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 25일 06:20",
    "news": [
     {
@@ -53,23 +121,6 @@
    ]
   },
   {
-   "kw": "대구날씨",
-   "traffic": "500+",
-   "when": "12월 25일 05:50",
-   "news": [
-    {
-     "title": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
-     "url": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
-     "source": "머니투데이"
-    },
-    {
-     "title": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
-     "url": "https://www.yna.co.kr/view/AKR20261225008800053",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
    "kw": "roblox",
    "traffic": "100+",
    "when": "12월 25일 01:40",
@@ -80,9 +131,9 @@
      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit",
-     "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
-     "source": "Montana Free Press"
+     "title": "Texas secures $75 million settlement with Roblox",
+     "url": "https://www.yahoo.com/news/us/articles/texas-secures-75-million-settlement-202800533.html",
+     "source": "Yahoo"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
      "url": "https://www.osen.co.kr/article/G1112927098",
      "source": "OSEN"
-    }
-   ]
-  },
-  {
-   "kw": "네이버 시계",
-   "traffic": "500+",
-   "when": "12월 24일 23:50",
-   "news": [
-    {
-     "title": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
-     "url": "https://story.pay.naver.com/content/4045",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
-     "url": "https://www.sentv.co.kr/article/view/sentv202612240079",
-     "source": "서울경제TV"
-    }
-   ]
-  },
-  {
-   "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "traffic": "1000+",
-   "when": "12월 24일 23:40",
-   "news": [
-    {
-     "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "에어버스 a321neo",
-   "traffic": "100+",
-   "when": "12월 24일 23:40",
-   "news": [
-    {
-     "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
-     "url": "https://www.mk.co.kr/news/business/12242392",
-     "source": "매일경제"
-    },
-    {
-     "title": "고유가 속 항공업계 기단 재편…'A321neo' 도입 열풍 이유는",
-     "url": "https://dosyahaber.com/post/a321neo-a63041d8-17537384623230",
-     "source": "Dosya Haber"
     }
    ]
   }
