@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-25 01:23",
+ "updated": "2026-12-25 02:23",
  "items": [
+  {
+   "kw": "fc온라인",
+   "traffic": "200+",
+   "when": "12월 25일 00:50",
+   "news": [
+    {
+     "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+     "source": "금강일보"
+    },
+    {
+     "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+     "url": "https://www.osen.co.kr/article/G1112927098",
+     "source": "OSEN"
+    }
+   ]
+  },
   {
    "kw": "천천히 강렬하게 파트3",
    "traffic": "100+",
@@ -58,14 +75,14 @@
    "when": "12월 24일 23:30",
    "news": [
     {
-     "title": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
-     "url": "https://news.tf.co.kr/read/releasecopy/2405511.htm",
-     "source": "더팩트"
+     "title": "세종 소방관 2명, 특별성과 포상금 1천만원 공동모금회에 기부",
+     "url": "https://www.yna.co.kr/view/AKR20261224121200063",
+     "source": "연합뉴스"
     },
     {
-     "title": "전남광주통합특별시 소방학교, 신임 소방관 155명 배출",
-     "url": "https://www.thepowernews.co.kr/view.php?ud=202612241705308683caa2b7671d_7",
-     "source": "m.thepowernews.co.kr"
+     "title": "세종소방관 2명, 포상금 전액 기부…취약계층 화재 예방",
+     "url": "https://www.newspim.com/news/view/20261224000952",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -88,7 +105,7 @@
   },
   {
    "kw": "유럽 중앙은행",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 24일 22:50",
    "news": [
     {
@@ -132,31 +149,14 @@
    "when": "12월 24일 22:10",
    "news": [
     {
-     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/ball-by-ball-commentary",
+     "title": "Ind vs SL 2nd T20I - Kishan, Arshdeep give India series win with one to go",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-match-blog",
      "source": "Cricinfo"
     },
     {
-     "title": "Record-breaker Ishan Kishan powers Team India with a commanding 82 off 54",
-     "url": "https://www.bcci.tv/videos/s-record-breaker-ishan-kishan-powers-team-india-with-a-commanding-82-off-54-9v8yje",
-     "source": "BCCI"
-    }
-   ]
-  },
-  {
-   "kw": "나홀로집에2",
-   "traffic": "200+",
-   "when": "12월 24일 22:10",
-   "news": [
-    {
-     "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
-     "source": "조선일보"
-    },
-    {
-     "title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
-     "url": "https://www.jejutwn.com/news/article.html?no=465882",
-     "source": "제주교통복지신문"
+     "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+     "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming",
+     "source": "Al Jazeera"
     }
    ]
   }
