@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-24 20:23",
+ "updated": "2026-12-24 21:23",
  "items": [
   {
-   "kw": "수원 kt 대 안양 정관장",
+   "kw": "김민",
    "traffic": "200+",
+   "when": "12월 24일 19:40",
+   "news": [
+    {
+     "title": "산불 뛰어든 근육질 배우, 올해 ‘제야의 종’ 울린다",
+     "url": "https://www.munhwa.com/article/11641189",
+     "source": "문화일보"
+    },
+    {
+     "title": "양궁 김우진·배우 김민 등 12명 ‘제야의 종’ 울린다",
+     "url": "https://www.khan.co.kr/article/202612242025015",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "박성광",
+   "traffic": "200+",
+   "when": "12월 24일 19:30",
+   "news": [
+    {
+     "title": "박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에 이사",
+     "url": "https://www.donga.com/news/Culture/article/all/20261224/135259701/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'박성광♥' 이솔이, 20억 펜트하우스 입주 때 10년은 이사 없다더니…2년 만에 또 짐 싼다 [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/MZSTEZJQMM3WMMLBGEYTSYRYMI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "농업협동조합",
+   "traffic": "200+",
+   "when": "12월 24일 19:30",
+   "news": [
+    {
+     "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261224081152002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "세종 이전 대상 오른 예보 노조, 예보위 찾아 \"철회 촉구\"‥이틀째 결의대회",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "강남구",
+   "traffic": "200+",
+   "when": "12월 24일 19:30",
+   "news": [
+    {
+     "title": "강남구, 서울시 정비사업 우수 자치구 선정…2.7만세대 착공 목표",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923502",
+     "source": "뉴시스"
+    },
+    {
+     "title": "속도내는 강남 재건축···강남구, 대한민국 도시행정 대상 수상",
+     "url": "https://www.khan.co.kr/article/202612230824001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "수원 kt 대 안양 정관장",
+   "traffic": "500+",
    "when": "12월 24일 19:10",
    "news": [
     {
@@ -24,37 +92,37 @@
    "when": "12월 24일 19:10",
    "news": [
     {
-     "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
-     "url": "https://www.yna.co.kr/view/AKR20261224078800001",
-     "source": "연합뉴스"
+     "title": "극한대치에 멈춘 국회‥'청년고용' 등 민생법 폐기 위기",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003058_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "국회 ‘탄핵 대치’에 예금자보험법 등 연내 처리 무산 우려",
-     "url": "https://www.donga.com/news/Politics/article/all/20261224/135262872/1",
-     "source": "동아일보"
+     "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224051000001",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "트로트",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 24일 19:00",
    "news": [
-    {
-     "title": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
-     "source": "Chosunbiz"
-    },
     {
      "title": "택배·배달 뛰던 슈스케 준우승자, 조영수 마스터 '소름 유발' 출연자..'미스터트롯4', 성탄 전야 안방 달군다",
      "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/UEPOMBNZ6JFLZKZ6R4PYWFCQFU/",
      "source": "조선일보"
+    },
+    {
+     "title": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
    "kw": "조영남",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 24일 18:50",
    "news": [
     {
@@ -63,32 +131,32 @@
      "source": "연합뉴스"
     },
     {
-     "title": "조영남 “윤여정, 내겐 가장 빛나는 천재였다” 고백",
-     "url": "https://www.donga.com/news/Culture/article/all/20261224/135262458/1",
-     "source": "동아일보"
+     "title": "조영남, 천재 101명 꼽으며 마지막에 전처 윤여정… “나에겐 가장 빛나는 천재였다”",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/4C7HWP7L3NFUTFBS743AOLNQKM/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
    "kw": "santa tracker",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 24일 18:50",
    "news": [
     {
-     "title": "Santa tracker 2026: How to follow his Christmas Eve trip",
-     "url": "https://www.usatoday.com/story/news/nation/2026/12/24/norad-google-santa-trackers-christmas-eve-2026/93351657007/",
-     "source": "USA Today"
+     "title": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you",
+     "url": "https://apnews.com/article/norad-tracks-santa-christmas-6053acbc17ac1c73cb499c1d8215a19e",
+     "source": "AP News"
     },
     {
-     "title": "Where is Santa right now? Santa Tracker LIVE with NORAD and Google",
-     "url": "https://www.techradar.com/news/live/santa-tracker-2026-live",
-     "source": "TechRadar"
+     "title": "Operation Track Santa's Location: We asked NORAD how they do it, so you can follow along",
+     "url": "https://komonews.com/news/nation-world/operation-track-santas-location-we-asked-norad-how-they-do-it-so-you-can-follow-along",
+     "source": "KOMO"
     }
    ]
   },
   {
    "kw": "부산 kcc 대 원주 db",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 24일 18:40",
    "news": [
     {
@@ -100,74 +168,6 @@
      "title": "◇오늘의 경기(24일)",
      "url": "https://www.yna.co.kr/view/AKR20261223091500007",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "sll 결승",
-   "traffic": "200+",
-   "when": "12월 24일 18:40",
-   "news": [
-    {
-     "title": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
-     "url": "https://www.kukinews.com/article/view/kuk202612240169",
-     "source": "쿠키뉴스"
-    },
-    {
-     "title": "SOOP SLL 윈터 결승, 김민교·스맵 이끄는 두 팀 우승 대결",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
-     "source": "로이슈"
-    }
-   ]
-  },
-  {
-   "kw": "시위",
-   "traffic": "1000+",
-   "when": "12월 24일 18:00",
-   "news": [
-    {
-     "title": "서강대교 고공시위 50대 구속…\"도주·증거인멸 우려\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261224057251004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'출근길 서강대교 고공 시위' 50대 남성 구속영장 발부",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003041_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "나솔",
-   "traffic": "5000+",
-   "when": "12월 24일 17:50",
-   "news": [
-    {
-     "title": "[속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼..\"또 실패할 순 없기에\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[엔터, 지금 뉴시스]결혼·임신·대수술…크리스마스이브 달군 스타들",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923510",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "고경표",
-   "traffic": "500+",
-   "when": "12월 24일 17:50",
-   "news": [
-    {
-     "title": "공소청, 음주운전하다 청소차 들이받은 배우 고경표 약식기소",
-     "url": "https://www.yna.co.kr/view/AKR20261224117300004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "공소청, ’만취운전’ 고경표 약식기소…벌금형 청구",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68",
-     "source": "연합뉴스TV"
     }
    ]
   }
