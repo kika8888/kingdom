@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-24 18:23",
+ "updated": "2026-12-24 19:07",
  "items": [
+  {
+   "kw": "시위",
+   "traffic": "500+",
+   "when": "12월 24일 18:00",
+   "news": [
+    {
+     "title": "‘출근길 서강대교 고공 시위’ 50대 남성 구속",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747524",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'출근길 서강대교 고공 시위' 50대 남성 구속영장",
+     "url": "https://www.yna.co.kr/view/AKR20261223175000004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "나솔",
+   "traffic": "2000+",
+   "when": "12월 24일 17:50",
+   "news": [
+    {
+     "title": "[속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼..\"또 실패할 순 없기에\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[엔터, 지금 뉴시스]결혼·임신·대수술…크리스마스이브 달군 스타들",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923510",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "고경표",
+   "traffic": "200+",
+   "when": "12월 24일 17:50",
+   "news": [
+    {
+     "title": "공소청, 음주운전하다 청소차 들이받은 배우 고경표 약식기소",
+     "url": "https://www.yna.co.kr/view/AKR20261224117300004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "공소청, ’만취운전’ 고경표 약식기소…벌금형 청구",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "kf-21 보라매",
+   "traffic": "500+",
+   "when": "12월 24일 17:50",
+   "news": [
+    {
+     "title": "KF-21 전투기, ‘미국산 심장’에 발목 잡히나…트럼프가 수출 반대할 가능성 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261223601020",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "KAI, 내년 동남아·중동 수출 집중..KF-21 해외진출 시험대",
+     "url": "https://www.fnnews.com/news/202612231456135626",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "경찰",
+   "traffic": "5000+",
+   "when": "12월 24일 17:40",
+   "news": [
+    {
+     "title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "서울대병원 \"조석래 사망 관련 살인혐의 사실무근\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224184410sg3",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "가비",
+   "traffic": "2000+",
+   "when": "12월 24일 17:40",
+   "news": [
+    {
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "url": "https://www.yna.co.kr/view/AKR20261224161700005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "가비, 3세 연하 가수 로브와 결혼 발표…2세 임신까지 겹경사",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264385/1",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "당진시",
    "traffic": "100+",
@@ -29,9 +131,9 @@
      "source": "KBS 뉴스"
     },
     {
-     "title": "[자막뉴스] \"법관으로서 보람 없어졌다\"…탄핵소추 후 서울 고법판사 첫 사표",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908556",
-     "source": "SBS 뉴스"
+     "title": "법원장·고법판사 잇단 사의…'曺 탄핵' 속 재판 업무 부담 가중 우려",
+     "url": "https://www.newspim.com/news/view/20261224000903",
+     "source": "뉴스핌"
     }
    ]
   },
@@ -55,108 +157,6 @@
      "title": "‘접기의 달인’으로 돌아온 황희찬의 부활 찬가",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8744619",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "005930",
-   "traffic": "5000+",
-   "when": "12월 24일 16:40",
-   "news": [
-    {
-     "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
-     "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
-     "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "kw": "방화",
-   "traffic": "500+",
-   "when": "12월 24일 16:40",
-   "news": [
-    {
-     "title": "\"담뱃불 실수\"라더니‥'서대문 빌라 화재' 20대 방화 혐의 구속 송치",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002939_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
-     "url": "https://www.yna.co.kr/view/IPT20261223000012365?section=gallery/index",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이해욱",
-   "traffic": "500+",
-   "when": "12월 24일 16:40",
-   "news": [
-    {
-     "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-     "url": "https://www.khan.co.kr/article/202612241444001",
-     "source": "경향신문"
-    },
-    {
-     "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
-     "url": "https://www.yna.co.kr/view/AKR20261224071200003",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "삼전닉스",
-   "traffic": "500+",
-   "when": "12월 24일 16:30",
-   "news": [
-    {
-     "title": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261224123251008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "반도체주 회복에도 외국인 매도…코스피 소폭 상승",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224165947QRp",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "sbs 가요대전",
-   "traffic": "200+",
-   "when": "12월 24일 16:20",
-   "news": [
-    {
-     "title": "‘성형설’ 트와이스 나연, 사뭇 달라진 인상…옆모습에서 더 도드라진 콧대",
-     "url": "https://www.mk.co.kr/news/entertain/12242336",
-     "source": "매일경제"
-    },
-    {
-     "title": "[현장포토] \"베이비 엔젤\"…나연, 날개 없는 천사",
-     "url": "https://www.dispatch.co.kr/2352610",
-     "source": "디스패치"
-    }
-   ]
-  },
-  {
-   "kw": "전국노래자랑",
-   "traffic": "100+",
-   "when": "12월 24일 16:10",
-   "news": [
-    {
-     "title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
-     "url": "https://sports.donga.com/ent/article/all/20261224/135260483/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "‘전국노래자랑’ 2026 연말결선, 이찬원·박서진·영탁 등 9팀 총출동",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3460194",
-     "source": "천지일보"
     }
    ]
   }
