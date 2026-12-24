@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-24 23:23",
+ "updated": "2026-12-25 00:23",
  "items": [
   {
+   "kw": "서장훈",
+   "traffic": "1000+",
+   "when": "12월 24일 23:00",
+   "news": [
+    {
+     "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
+     "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'이혼숙려캠프' 규칙 부부, 임신 중 외도에 만취 폭행까지",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792589",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "중소벤처기업진흥공단",
+   "traffic": "100+",
+   "when": "12월 24일 22:20",
+   "news": []
+  },
+  {
    "kw": "이상민",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 24일 22:10",
    "news": [
     {
@@ -36,25 +59,25 @@
    ]
   },
   {
-   "kw": "india vs sri lanka",
-   "traffic": "2000+",
-   "when": "12월 24일 22:00",
+   "kw": "india national cricket team vs sri lanka national cricket team match scorecard",
+   "traffic": "500+",
+   "when": "12월 24일 22:10",
    "news": [
+    {
+     "title": "Full scorecard: India inns",
+     "url": "https://m.rediff.com/match/score/10861241",
+     "source": "Rediff.com"
+    },
     {
      "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
      "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
      "source": "Cricinfo"
-    },
-    {
-     "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
-     "source": "Al Jazeera"
     }
    ]
   },
   {
    "kw": "단발",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 24일 22:00",
    "news": []
   },
@@ -64,20 +87,37 @@
    "when": "12월 24일 22:00",
    "news": [
     {
-     "title": "한 달에 한 번 맞는 치매 신약 온다… 릴리 ‘키썬라’ 국내 허가",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004137",
-     "source": "IT조선"
+     "title": "[진천소식]문백 옥성리·백곡 석현리 우수 치매안심마을 지정 등",
+     "url": "https://www.newsis.com/view/NISX20261224_0003922952",
+     "source": "뉴시스"
     },
     {
-     "title": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가",
-     "url": "https://www.dailypharm.com/user/news/346058",
-     "source": "데일리팜"
+     "title": "진천군, 문백 옥성리·백곡 석현리 우수 치매안심마을 지정",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791784",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "india vs sri lanka",
+   "traffic": "2000+",
+   "when": "12월 24일 22:00",
+   "news": [
+    {
+     "title": "Sri Lanka bowl, make three changes against unchanged India",
+     "url": "http://africa.espn.com/cricket/story/_/id/50872822/ind-vs-sl-sri-lanka-bowl-make-three-changes-unchanged-india",
+     "source": "ESPN"
+    },
+    {
+     "title": "\"Even more satisfying that it came in a win\": Axar Patel on achieving career-best T20I figures on home soil",
+     "url": "https://www.bignewsnetwork.com/news/279520760/even-more-satisfying-that-it-came-in-a-win-axar-patel-on-achieving-career-best-t20i-figures-on-home-soil",
+     "source": "Big News Network.com"
     }
    ]
   },
   {
    "kw": "물류",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 24일 21:50",
    "news": [
     {
@@ -106,57 +146,6 @@
      "title": "서태지 \"부모님 돌보는 중…하고픈 음악 많지만 현재 잠정 휴기\"",
      "url": "https://www.yna.co.kr/view/AKR20261224163300005",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "원희",
-   "traffic": "100+",
-   "when": "12월 24일 21:30",
-   "news": [
-    {
-     "title": "1,300만 뷰 챌린지💗 밀레니엄돌 이정현X아일릿의 만남! 환영쇼(?)부터 철판해물구이까지✨ | KBS 261224 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC5&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "아일릿도 입증?…신인 아이돌 사이 ‘편스토랑’ 소문 뭐길래",
-     "url": "https://sports.donga.com/ent/article/all/20261224/135260612/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "이지영",
-   "traffic": "500+",
-   "when": "12월 24일 21:10",
-   "news": [
-    {
-     "title": "이지영, 이투스 인강 중단 예고…\"개인 수강권 판매 복구하라\"",
-     "url": "https://www.news1.kr/society/education/6398590",
-     "source": "뉴스1"
-    },
-    {
-     "title": "이지영 강사, 크리스마스이브 '중대 발표' 라이브 예고",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792467",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "임혜진",
-   "traffic": "100+",
-   "when": "12월 24일 21:10",
-   "news": [
-    {
-     "title": "[사진]고예지 '뛰어'",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/23/MQYWGMZRGYYWIZDGGMYTEYZRGQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[사진]신서윤 치어리더 '응원봉 들고 종횡무진'",
-     "url": "https://www.osen.co.kr/article/G1112926662",
-     "source": "OSEN"
     }
    ]
   }
