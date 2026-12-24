@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24 11:23",
+ "updated": "2026-12-24 11:27",
  "items": [
   {
    "kw": "신현송",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 24일 10:10",
    "news": [
     {
@@ -53,36 +53,19 @@
    ]
   },
   {
-   "kw": "충남대",
+   "kw": "대동",
    "traffic": "500+",
    "when": "12월 24일 09:50",
    "news": [
     {
-     "title": "통합신청서 연내 제출해야 하는데…충남대 통합 재심의는 내년?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745563",
-     "source": "KBS 뉴스"
+     "title": "대동, 내년 영농철 대비 농기계 정비 서비스 강화",
+     "url": "https://www.etoday.co.kr/news/view/2664643",
+     "source": "이투데이"
     },
     {
-     "title": "충남대 \"평의원회에 연내 재심사 요청\"…공주대 평의원회, 심사 보류(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261222123851063",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대동",
-   "traffic": "200+",
-   "when": "12월 24일 09:50",
-   "news": [
-    {
-     "title": "AI트랙터 안팔려 재고 쌓이는데 900억 공장·로봇 투자...뼈아픈 오판",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=05415286645681144&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "대동 회생 신청에 진주 협력업체 '비상'…대금 360억 묶여",
-     "url": "https://www.yna.co.kr/view/AKR20261223070500052",
-     "source": "연합뉴스"
+     "title": "[더벨]대동, 하반기 직영 서비스 기사 정비 교육 실시",
+     "url": "https://www.mt.co.kr/stock/2026/12/23/2026122311209658494",
+     "source": "머니투데이"
     }
    ]
   },
@@ -168,6 +151,23 @@
      "title": "인천공항, 개항 이후 '무중단 운영'... 재난 대응 역량 국제인증 획득",
      "url": "https://www.fnnews.com/news/202612240928528229",
      "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "루닛",
+   "traffic": "200+",
+   "when": "12월 24일 09:00",
+   "news": [
+    {
+     "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[특징주] 루닛, 경영진 312억원 규모 주식 매도 예고에 16% 급락",
+     "url": "https://www.viva100.com/article/20261224500074",
+     "source": "브릿지경제"
     }
    ]
   }
