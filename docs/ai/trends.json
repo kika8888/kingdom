@@ -1,173 +1,162 @@
 {
- "updated": "2026-12-24 22:23",
+ "updated": "2026-12-24 23:23",
  "items": [
+  {
+   "kw": "이상민",
+   "traffic": "5000+",
+   "when": "12월 24일 22:10",
+   "news": [
+    {
+     "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+     "url": "https://weekly.khan.co.kr/article/202612241944001",
+     "source": "주간경향"
+    },
+    {
+     "title": "이상민, 이혜영과의 40억 논란 종결 선언…\"지난 20년 부정당할 수 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923706",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "나홀로집에2",
+   "traffic": "200+",
+   "when": "12월 24일 22:10",
+   "news": [
+    {
+     "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
+     "source": "조선일보"
+    },
+    {
+     "title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+     "url": "https://www.jejutwn.com/news/article.html?no=465882",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "india vs sri lanka",
+   "traffic": "2000+",
+   "when": "12월 24일 22:00",
+   "news": [
+    {
+     "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+     "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "kw": "단발",
+   "traffic": "500+",
+   "when": "12월 24일 22:00",
+   "news": []
+  },
+  {
+   "kw": "치매",
+   "traffic": "1000+",
+   "when": "12월 24일 22:00",
+   "news": [
+    {
+     "title": "한 달에 한 번 맞는 치매 신약 온다… 릴리 ‘키썬라’ 국내 허가",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004137",
+     "source": "IT조선"
+    },
+    {
+     "title": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가",
+     "url": "https://www.dailypharm.com/user/news/346058",
+     "source": "데일리팜"
+    }
+   ]
+  },
+  {
+   "kw": "물류",
+   "traffic": "100+",
+   "when": "12월 24일 21:50",
+   "news": [
+    {
+     "title": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
+     "url": "https://www.yna.co.kr/view/AKR20261224147100030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "동원그룹, 임원 16명 인사…물류·글로벌 사업에 힘",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04477206645681800&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "서태지",
+   "traffic": "500+",
+   "when": "12월 24일 21:40",
+   "news": [
+    {
+     "title": "‘은퇴 부인’ 서태지, 직접 전한 안타까운 근황…“부모님 기억 조금씩 잃어가셔”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264618/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "서태지 \"부모님 돌보는 중…하고픈 음악 많지만 현재 잠정 휴기\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224163300005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "원희",
+   "traffic": "100+",
+   "when": "12월 24일 21:30",
+   "news": [
+    {
+     "title": "1,300만 뷰 챌린지💗 밀레니엄돌 이정현X아일릿의 만남! 환영쇼(?)부터 철판해물구이까지✨ | KBS 261224 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC5&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "아일릿도 입증?…신인 아이돌 사이 ‘편스토랑’ 소문 뭐길래",
+     "url": "https://sports.donga.com/ent/article/all/20261224/135260612/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "이지영",
+   "traffic": "500+",
+   "when": "12월 24일 21:10",
+   "news": [
+    {
+     "title": "이지영, 이투스 인강 중단 예고…\"개인 수강권 판매 복구하라\"",
+     "url": "https://www.news1.kr/society/education/6398590",
+     "source": "뉴스1"
+    },
+    {
+     "title": "이지영 강사, 크리스마스이브 '중대 발표' 라이브 예고",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792467",
+     "source": "국제뉴스"
+    }
+   ]
+  },
   {
    "kw": "임혜진",
    "traffic": "100+",
    "when": "12월 24일 21:10",
    "news": [
     {
-     "title": "[사진]신서윤 '승리를 향해'",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/23/GA2TMM3FGY2DCMZRGY2DMYLEHE/",
+     "title": "[사진]고예지 '뛰어'",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/23/MQYWGMZRGYYWIZDGGMYTEYZRGQ/",
      "source": "Chosunbiz"
     },
     {
-     "title": "[사진]우혜준 '승리를 외쳐'",
-     "url": "https://www.osen.co.kr/article/G1112926641",
+     "title": "[사진]신서윤 치어리더 '응원봉 들고 종횡무진'",
+     "url": "https://www.osen.co.kr/article/G1112926662",
      "source": "OSEN"
-    }
-   ]
-  },
-  {
-   "kw": "설현",
-   "traffic": "200+",
-   "when": "12월 24일 21:00",
-   "news": [
-    {
-     "title": "설현도 보고 입틀막! 차승원의 [1등 제육볶음]👍 고추장 없이 양념 20겹 입힌 극한의 레이어드 | KBS 261224 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "차승원, '발연기 논란' 겪었던 설현 극찬..\"이번 작품 최대 수혜자\" (편스토랑)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MQYDSM3FMY3DONTCHFRTCYRTGI/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "해리포터",
-   "traffic": "200+",
-   "when": "12월 24일 20:40",
-   "news": [
-    {
-     "title": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
-     "url": "https://corp.oliveyoung.com/ko/newsroom/press/429",
-     "source": "CJ올리브영"
-    },
-    {
-     "title": "휴젤 웰라쥬, 올리브영 손잡고 해리포터 협업 제품 출시",
-     "url": "https://zdnet.co.kr/view/?no=20261224191232",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "200+",
-   "when": "12월 24일 20:40",
-   "news": [
-    {
-     "title": "Hujan Ringan Mendominasi Sumatera Barat saat Natal, Ini Prediksi Cuaca Besok (25/12)",
-     "url": "https://momsmoney.kontan.co.id/news/hujan-ringan-mendominasi-sumatera-barat-saat-natal-ini-prediksi-cuaca-besok-2512",
-     "source": "kontan.co.id"
-    },
-    {
-     "title": "Kota Padang Siaga Bencana Hidrometeorologi, Penyagaaan Personel BPBD, dan Tim Reaksi Cepat (TRC)",
-     "url": "https://scientia.id/2026/12/21/kota-padang-siaga-bencana-hidrometeorologi-penyagaaan-personel-bpbd-dan-tim-reaksi-cepat-trc/",
-     "source": "Scientia Indonesia"
-    }
-   ]
-  },
-  {
-   "kw": "이재용",
-   "traffic": "2000+",
-   "when": "12월 24일 20:30",
-   "news": [
-    {
-     "title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
-     "url": "https://www.segye.com/newsView/20261223516050",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "김재환",
-   "traffic": "500+",
-   "when": "12월 24일 20:30",
-   "news": [
-    {
-     "title": "[송재우의 야구 직관]떠난 선수 향한 분노, 어디까지가 팬심일까",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261221/135242478/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "“많이 고마웠다, 늘 평온한 시간 기다리고 있기를”…구자욱에게 건넨 삼성 김헌곤의 마지막 인사",
-     "url": "https://www.mk.co.kr/news/sports/12239711",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "김민",
-   "traffic": "200+",
-   "when": "12월 24일 19:40",
-   "news": [
-    {
-     "title": "산불 뛰어든 배우 김민, 보신각 ‘제야의 종’ 울린다",
-     "url": "https://www.donga.com/news/Society/article/all/20261224/135261679/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "올해 보신각 타종인사는…1만시간 봉사자·배우 김민 씨",
-     "url": "https://www.yna.co.kr/view/AKR20261224042700004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "농업협동조합",
-   "traffic": "500+",
-   "when": "12월 24일 19:30",
-   "news": [
-    {
-     "title": "“우린 공공기관 아닌데”…지방 이전 금융권 반발, 왜?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747840",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "농협·수협 등 4개 협동조합, 본사 지방 이전 공동 저지 돌입 By EBN",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2218844",
-     "source": "Investing.com 한국어"
-    }
-   ]
-  },
-  {
-   "kw": "박성광",
-   "traffic": "200+",
-   "when": "12월 24일 19:30",
-   "news": [
-    {
-     "title": "박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에 이사",
-     "url": "https://www.donga.com/news/Culture/article/all/20261224/135259701/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'박성광♥' 이솔이, 20억 펜트하우스 입주 때 10년은 이사 없다더니…2년 만에 또 짐 싼다 [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/MZSTEZJQMM3WMMLBGEYTSYRYMI/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "강남구",
-   "traffic": "500+",
-   "when": "12월 24일 19:30",
-   "news": [
-    {
-     "title": "룰루랩 ‘2026 강남구 일자리창출 우수기업’ 선정",
-     "url": "https://www.mk.co.kr/news/business/12242353",
-     "source": "매일경제"
-    },
-    {
-     "title": "수성구, 내관지 수변 취약지역 통합 안전인프라 구축 완료",
-     "url": "https://www.kukinews.com/article/view/kuk202612240071",
-     "source": "쿠키뉴스"
     }
    ]
   }
