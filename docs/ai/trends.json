@@ -1,9 +1,66 @@
 {
- "updated": "2026-12-24 14:23",
+ "updated": "2026-12-24 15:23",
  "items": [
   {
-   "kw": "풍자",
+   "kw": "경국대",
    "traffic": "100+",
+   "when": "12월 24일 14:20",
+   "news": []
+  },
+  {
+   "kw": "손해배상",
+   "traffic": "100+",
+   "when": "12월 24일 14:10",
+   "news": [
+    {
+     "title": "이승환, \"이혼이나 당하고\" 글 올린 윤서인 상대 손배소 패소",
+     "url": "https://www.yna.co.kr/view/AKR20261222120700004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이승환에 승소한 윤서인 \"이기고도 씁쓸 … 고교 선후배 간 소송 안타까워\"",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350335.html",
+     "source": "뉴데일리"
+    }
+   ]
+  },
+  {
+   "kw": "위례신도시",
+   "traffic": "500+",
+   "when": "12월 24일 14:00",
+   "news": [
+    {
+     "title": "철도 호재 잇따르는 위례…트램은 개통일도 미정",
+     "url": "https://www.metroseoul.co.kr/article/20261222500668",
+     "source": "메트로신문"
+    },
+    {
+     "title": "공정률 97% 위례선 트램…한신공영 계약 721억 늘고 또 연기",
+     "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11992",
+     "source": "리드경제"
+    }
+   ]
+  },
+  {
+   "kw": "신현 송",
+   "traffic": "200+",
+   "when": "12월 24일 13:30",
+   "news": [
+    {
+     "title": "\"제일 잘한 신현송 왜 찍혔나\"…한은 '세종행'에 놀란 野 [여의도는 지금]",
+     "url": "https://www.hankyung.com/article/202612238532i",
+     "source": "한국경제"
+    },
+    {
+     "title": "정부, 서민금융 지원에 ‘달러처럼 원화 찍는 것’ 검토…한국은행 ‘난색’",
+     "url": "https://news.jtbc.co.kr/article/NB12334463",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "풍자",
+   "traffic": "200+",
    "when": "12월 24일 13:20",
    "news": [
     {
@@ -29,32 +86,49 @@
      "source": "인베스트조선"
     },
     {
-     "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
-     "url": "https://www.yna.co.kr/view/AKR20261224088100002",
+     "title": "강원 이전 공공기관 18곳 원주에 집중…\"균형발전 맞나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224107800062",
      "source": "연합뉴스"
     }
    ]
   },
   {
+   "kw": "сеул",
+   "traffic": "100+",
+   "when": "12월 24일 13:20",
+   "news": [
+    {
+     "title": "Сеул — Самсунг: прогнозы 25 декабря 2026",
+     "url": "https://stavka.tv/matches/basketball/25-12-2026-seoul-sk-knights-samsung-thunders",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "Корейский блогер оказался налегке в Якутске в 40-градусный мороз без знания языка",
+     "url": "https://newslab.ru/news/1451001",
+     "source": "Newslab"
+    }
+   ]
+  },
+  {
    "kw": "장동혁",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 24일 13:10",
    "news": [
+    {
+     "title": "'승소' 배현진 \"장동혁 지도부에 사법적 사망선고‥다 사퇴해야\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10002917_36911.html",
+     "source": "MBC 뉴스"
+    },
     {
      "title": "배현진 ‘당원권 징계’ 무효... 장동혁 ‘윤리위 정치’ 타격",
      "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/",
      "source": "조선일보"
-    },
-    {
-     "title": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224140117u3X",
-     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "kw": "삼성중공업",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 24일 12:40",
    "news": [
     {
@@ -83,91 +157,6 @@
      "title": "정의경 국토부 차관 인사말",
      "url": "https://mobile.newsis.com/photo/NISI20261223_0021578249",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "대구 fc",
-   "traffic": "100+",
-   "when": "12월 24일 12:40",
-   "news": [
-    {
-     "title": "'K리그1 승격' 대구, 센터백 김강산과 2029년까지 재계약",
-     "url": "https://www.yna.co.kr/view/AKR20261223114300007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대구FC 김강산, 2029년까지 대구FC와 함께한다",
-     "url": "https://www.imaeil.com/page/view/2026122314071488026",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "강성형",
-   "traffic": "200+",
-   "when": "12월 24일 12:30",
-   "news": [
-    {
-     "title": "‘조던 30점’ 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854674",
-     "source": "제민일보"
-    },
-    {
-     "title": "[사진]박성은 치어리더, 상큼 발랄 산타걸",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/24/MM3TIMJWHAYDQYJRMNQTIMBWMQ/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "chuyển khoản",
-   "traffic": "200+",
-   "when": "12월 24일 12:30",
-   "news": [
-    {
-     "title": "Người đàn ông ở Cà Mau chuyển khoản 24.000.000 đồng vào tài khoản mang tên HANG NGOC D: Công an rà soát, xác minh giao dịch",
-     "url": "https://cafef.vn/nguoi-dan-ong-o-ca-mau-chuyen-khoan-24000000-dong-vao-tai-khoan-mang-ten-hang-ngoc-d-cong-an-ra-soat-xac-minh-giao-dich-188261223133559893.chn",
-     "source": "CafeF"
-    },
-    {
-     "title": "Cù Thị Vân chuyển khoản 11.000.000 đồng vào 1 tài khoản ngân hàng: 57 ngày sau, công an phường nhận tin báo, rà soát giao dịch",
-     "url": "https://cafef.vn/cu-thi-van-chuyen-khoan-11000000-dong-vao-1-tai-khoan-ngan-hang-57-ngay-sau-cong-an-phuong-nhan-tin-bao-ra-soat-giao-dich-188261222121402625.chn",
-     "source": "CafeF"
-    }
-   ]
-  },
-  {
-   "kw": "kgm 렉스턴",
-   "traffic": "2000+",
-   "when": "12월 24일 12:20",
-   "news": [
-    {
-     "title": "KGM, 4000만원대 '렉스턴 PHEV' 계약 개시…“판매목표 8만대”",
-     "url": "https://www.etnews.com/20261223000271",
-     "source": "전자신문"
-    },
-    {
-     "title": "'내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358552",
-     "source": "녹색경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "장기 기증",
-   "traffic": "5000+",
-   "when": "12월 24일 12:10",
-   "news": [
-    {
-     "title": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
-     "url": "https://www.yna.co.kr/view/AKR20261224047500530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“우주 최강만큼 사랑해” 10살 아들 두고 5명에 새 삶 주고 떠난 ‘영웅 아빠’",
-     "url": "https://www.donga.com/news/Society/article/all/20261224/135260522/1",
-     "source": "동아일보"
     }
    ]
   }
