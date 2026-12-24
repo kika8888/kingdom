@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-24 15:23",
+ "updated": "2026-12-24 16:23",
  "items": [
+  {
+   "kw": "조석래",
+   "traffic": "200+",
+   "when": "12월 24일 15:20",
+   "news": [
+    {
+     "title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "숙환 별세인 줄 알았는데 살해?…서울대병원 의료진 효성 조석래 명예회장 살인혐의 입건",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008358",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "더중앙플러스",
+   "traffic": "100+",
+   "when": "12월 24일 15:20",
+   "news": []
+  },
+  {
+   "kw": "압구정 현대아파트",
+   "traffic": "10000+",
+   "when": "12월 24일 15:00",
+   "news": [
+    {
+     "title": "둔촌주공 싸게 팔아서라도 간다?…마음 급해진 집주인들 [주간이집]",
+     "url": "https://www.hankyung.com/article/2026122254256",
+     "source": "한국경제"
+    },
+    {
+     "title": "“강남 집값은 지금이 바닥, 2년 뒤엔 다시 못 볼 가격”…전망 이유는",
+     "url": "https://www.donga.com/news/Economy/article/all/20261224/135259665/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "나 홀로 집에",
+   "traffic": "200+",
+   "when": "12월 24일 14:40",
+   "news": [
+    {
+     "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
+     "source": "조선일보"
+    },
+    {
+     "title": "크리스마스 연휴 뭐볼까...넷플릭스 신작부터 ‘러브 액츄얼리’까지",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009673",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "김지민",
+   "traffic": "200+",
+   "when": "12월 24일 14:30",
+   "news": [
+    {
+     "title": "\"같이 자면 남편 미워져\" 김지민, 김준호와 각방 고백",
+     "url": "https://www.fnnews.com/news/202612230705085809",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "김종국 \"정자 2억 마리\"…내년 2세 계획",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920298",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "처방전",
+   "traffic": "100+",
+   "when": "12월 24일 14:30",
+   "news": [
+    {
+     "title": "비대면진료 정식 시행, 이제 집에서 편하게 진료받으세요",
+     "url": "https://story.pay.naver.com/content/4289",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "비대면진료 7년 만에 정식 시행…달라지는 진료·처방 환경",
+     "url": "https://www.donga.com/news/Economy/article/all/20261224/135262239/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "명태균",
+   "traffic": "500+",
+   "when": "12월 24일 14:30",
+   "news": [
+    {
+     "title": "윤석열, '명태균 무상 여론조사' 무죄 확정",
+     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10002924_36967.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334637",
+     "source": "JTBC"
+    }
+   ]
+  },
   {
    "kw": "경국대",
    "traffic": "100+",
@@ -9,7 +117,7 @@
   },
   {
    "kw": "손해배상",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 24일 14:10",
    "news": [
     {
@@ -38,125 +146,6 @@
      "title": "공정률 97% 위례선 트램…한신공영 계약 721억 늘고 또 연기",
      "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11992",
      "source": "리드경제"
-    }
-   ]
-  },
-  {
-   "kw": "신현 송",
-   "traffic": "200+",
-   "when": "12월 24일 13:30",
-   "news": [
-    {
-     "title": "\"제일 잘한 신현송 왜 찍혔나\"…한은 '세종행'에 놀란 野 [여의도는 지금]",
-     "url": "https://www.hankyung.com/article/202612238532i",
-     "source": "한국경제"
-    },
-    {
-     "title": "정부, 서민금융 지원에 ‘달러처럼 원화 찍는 것’ 검토…한국은행 ‘난색’",
-     "url": "https://news.jtbc.co.kr/article/NB12334463",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "풍자",
-   "traffic": "200+",
-   "when": "12월 24일 13:20",
-   "news": [
-    {
-     "title": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "'시술 5천만원' 풍자, '이중턱 삭제' 적나라한 비포·애프터..포토샵 의혹까지",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-22/202612220100125470009451",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "공무원노동조합연맹",
-   "traffic": "2000+",
-   "when": "12월 24일 13:20",
-   "news": [
-    {
-     "title": "국책은행은 남기고 공제회는 시행령 고쳐 전북으로…민간 PEF도 '두 집 살림' 고민",
-     "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380072.html",
-     "source": "인베스트조선"
-    },
-    {
-     "title": "강원 이전 공공기관 18곳 원주에 집중…\"균형발전 맞나\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224107800062",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "сеул",
-   "traffic": "100+",
-   "when": "12월 24일 13:20",
-   "news": [
-    {
-     "title": "Сеул — Самсунг: прогнозы 25 декабря 2026",
-     "url": "https://stavka.tv/matches/basketball/25-12-2026-seoul-sk-knights-samsung-thunders",
-     "source": "Ставка ТВ"
-    },
-    {
-     "title": "Корейский блогер оказался налегке в Якутске в 40-градусный мороз без знания языка",
-     "url": "https://newslab.ru/news/1451001",
-     "source": "Newslab"
-    }
-   ]
-  },
-  {
-   "kw": "장동혁",
-   "traffic": "1000+",
-   "when": "12월 24일 13:10",
-   "news": [
-    {
-     "title": "'승소' 배현진 \"장동혁 지도부에 사법적 사망선고‥다 사퇴해야\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10002917_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "배현진 ‘당원권 징계’ 무효... 장동혁 ‘윤리위 정치’ 타격",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "삼성중공업",
-   "traffic": "1000+",
-   "when": "12월 24일 12:40",
-   "news": [
-    {
-     "title": "경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 맞춤형 정책자문",
-     "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363",
-     "source": "경기도뉴스포털"
-    },
-    {
-     "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손",
-     "url": "https://www.mk.co.kr/news/society/12241996",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "광주광역시",
-   "traffic": "500+",
-   "when": "12월 24일 12:40",
-   "news": [
-    {
-     "title": "강진-광주고속도로 통행료 구간별 1천100~1천400원대",
-     "url": "https://www.yna.co.kr/view/AKR20261224063400054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "정의경 국토부 차관 인사말",
-     "url": "https://mobile.newsis.com/photo/NISI20261223_0021578249",
-     "source": "뉴시스"
     }
    ]
   }
