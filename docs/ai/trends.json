@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-26 00:23",
+ "updated": "2026-12-26 01:23",
  "items": [
+  {
+   "kw": "삼성전기",
+   "traffic": "100+",
+   "when": "12월 26일 00:20",
+   "news": [
+    {
+     "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+     "url": "https://www.hankyung.com/article/202612251927i",
+     "source": "한국경제"
+    },
+    {
+     "title": "[마감분석] 삼성전기 1.18% 상승한 94만원에 거래 마감",
+     "url": "https://news.jkn.co.kr/post/1193146",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "이선민",
+   "traffic": "100+",
+   "when": "12월 26일 00:00",
+   "news": [
+    {
+     "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국",
+   "traffic": "200+",
+   "when": "12월 25일 23:50",
+   "news": []
+  },
   {
    "kw": "임혜인",
    "traffic": "200+",
@@ -14,23 +54,6 @@
     {
      "title": "임혁필 둘째도 연예계 가나…임혜인 서울예대 연기전공 합격",
      "url": "https://www.newsis.com/view/NISX20261225_0003924036",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "배준호",
-   "traffic": "100+",
-   "when": "12월 25일 22:30",
-   "news": [
-    {
-     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
-     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923399",
      "source": "뉴시스"
     }
    ]
@@ -53,6 +76,23 @@
    ]
   },
   {
+   "kw": "배준호",
+   "traffic": "100+",
+   "when": "12월 25일 22:30",
+   "news": [
+    {
+     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923399",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "시가총액",
    "traffic": "500+",
    "when": "12월 25일 22:20",
@@ -63,9 +103,26 @@
      "source": "한국경제"
     },
     {
-     "title": "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318269",
-     "source": "스트레이트뉴스"
+     "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/26/GFSGMYRVGA4WCYZVGNTDSODBHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "너의 그라운드",
+   "traffic": "200+",
+   "when": "12월 25일 22:20",
+   "news": [
+    {
+     "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855097",
+     "source": "제민일보"
+    },
+    {
+     "title": "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/HAYWCMRUGMZWCYRRGU2WIMZRGE/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -87,87 +144,19 @@
    ]
   },
   {
-   "kw": "너의 그라운드",
-   "traffic": "200+",
-   "when": "12월 25일 22:20",
-   "news": [
-    {
-     "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855097",
-     "source": "제민일보"
-    },
-    {
-     "title": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
-     "url": "https://www.etnews.com/20261224000188",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
    "kw": "미디어오늘",
    "traffic": "100+",
    "when": "12월 25일 22:20",
    "news": [
     {
-     "title": "조국 “조희대 탄핵 철회하자는 의원들 비겁 그자체…낮은 자세로 탄핵 정당성 알려야”",
-     "url": "https://www.khan.co.kr/article/202612251405001",
-     "source": "경향신문"
-    },
-    {
      "title": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
      "url": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html",
      "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전북 현대 모터스 fc",
-   "traffic": "200+",
-   "when": "12월 25일 22:10",
-   "news": [
-    {
-     "title": "'왼발 스페셜리스트' 이영재, 평생의 동반자 만났다...26일 서울서 결혼식",
-     "url": "https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/",
-     "source": "조선일보"
     },
     {
-     "title": "전북현대 이영재, 12월 26일 백년가약…새로운 인생의 출발",
-     "url": "https://www.sportsworldi.com/newsView/20261224516057",
-     "source": "스포츠월드"
-    }
-   ]
-  },
-  {
-   "kw": "성심당",
-   "traffic": "500+",
-   "when": "12월 25일 22:00",
-   "news": [
-    {
-     "title": "“큰돈 마다치 않는 한국인들”…성심당 ‘딸기시루 대란’ [잇슈 키워드]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747070",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "\"추워도 이건 꼭 사야죠\"…크리스마스 새벽 2시부터 '북새통'",
-     "url": "https://www.hankyung.com/article/2026122522267",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "유로",
-   "traffic": "100+",
-   "when": "12월 25일 21:50",
-   "news": [
-    {
-     "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-     "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "美달러화 올해 8% 넘게 상승…4년 만에 최대 강세",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04273846645681800",
-     "source": "마켓인"
+     "title": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1",
+     "source": "동아일보"
     }
    ]
   }
