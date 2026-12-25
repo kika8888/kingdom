@@ -1,20 +1,105 @@
 {
- "updated": "2026-12-25 17:23",
+ "updated": "2026-12-25 18:23",
  "items": [
   {
-   "kw": "세종역",
+   "kw": "sbs",
    "traffic": "200+",
-   "when": "12월 25일 15:40",
+   "when": "12월 25일 17:20",
    "news": [
     {
-     "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527",
-     "source": "KBS 뉴스"
+     "title": "Fire Breaks Out at Multi-family Housing in Songpa-gu, Seoul... Two Transported to Hospital",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909878",
+     "source": "news.sbs.co.kr"
     },
+    {
+     "title": "Fire Breaks Out at Villa in Samjeon-dong, Songpa-gu, Seoul... Thick Smoke Rising",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909870",
+     "source": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "넷플릭스",
+   "traffic": "2000+",
+   "when": "12월 25일 17:00",
+   "news": [
+    {
+     "title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
+     "source": "조선일보"
+    },
+    {
+     "title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
+     "url": "https://www.mk.co.kr/news/hot-issues/12241552",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "달",
+   "traffic": "100+",
+   "when": "12월 25일 16:50",
+   "news": [
+    {
+     "title": "오늘 놓치면 474년간 못 본다…크리스마스 이브에 뜬 ‘수퍼문’",
+     "url": "https://www.koreadaily.com/article/20261224020846611",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "한 해를 닫는 빛…전 세계 밤하늘에 뜬 올해 마지막 슈퍼문",
+     "url": "https://www.yna.co.kr/view/IPT20261224000003365",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "닛케이 평균주가",
+   "traffic": "100+",
+   "when": "12월 25일 16:30",
+   "news": [
+    {
+     "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855159",
+     "source": "제민일보"
+    },
+    {
+     "title": "日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓",
+     "url": "https://www.newsis.com/view/NISX20261225_0003924049",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "관세청",
+   "traffic": "100+",
+   "when": "12월 25일 16:20",
+   "news": [
+    {
+     "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "관세청 여행자 세관 신고 웹 AI 해킹‥86만 명 개인정보 유출",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10003185_36932.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "세종역",
+   "traffic": "500+",
+   "when": "12월 25일 15:40",
+   "news": [
     {
      "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
      "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html",
      "source": "뉴데일리 충청세종"
+    },
+    {
+     "title": "\"국토부, KTX 세종역 불가 원칙을 밝혀라\"",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119748",
+     "source": "충청매일"
     }
    ]
   },
@@ -41,37 +126,37 @@
    "when": "12월 25일 15:40",
    "news": [
     {
-     "title": "석유 최고가, 이번엔 동결…내년 휘발유부터 단계적 정상화 검토",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04752726645681800&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+     "url": "https://www.yna.co.kr/view/AKR20261224116100003",
+     "source": "연합뉴스"
     },
     {
-     "title": "기름값 다시 ‘동결’…최고가격제 해제시 물가 괜찮나?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748031",
-     "source": "KBS 뉴스"
+     "title": "[그래픽] 석유 최고가격 동결…유가 안정에 단계적 정상화 검토",
+     "url": "https://mobile.newsis.com/photo/NISI20261224_0002330121",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "조희대 대법원장 탄핵소추",
-   "traffic": "200+",
+   "traffic": "2000+",
    "when": "12월 25일 15:30",
    "news": [
     {
-     "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261225026051001",
-     "source": "연합뉴스"
+     "title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
+     "url": "https://www.khan.co.kr/article/202612251614001",
+     "source": "경향신문"
     },
     {
-     "title": "[사설]헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야",
-     "url": "https://www.khan.co.kr/article/202612251609001",
-     "source": "경향신문"
+     "title": "내일부터 다시 탄핵규탄 총회…중고생 교복집회도 예고",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225154624khB",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "kw": "외야수",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 25일 15:10",
    "news": [
     {
@@ -83,91 +168,6 @@
      "title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
      "url": "https://www.chosun.com/sports/baseball/2026/12/25/ME2GKZTEGI4TAMZWMUZTIOJVG4/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "당구",
-   "traffic": "1000+",
-   "when": "12월 25일 15:10",
-   "news": [
-    {
-     "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
-     "url": "https://mkbn.mk.co.kr/news/sports/12242065",
-     "source": "mkbn.mk.co.kr"
-    },
-    {
-     "title": "“당구치는 스타일 바꾸며 시행착오도” ‘제천 청풍호배’로 돌아온 당구천재 김행직",
-     "url": "https://mkbn.mk.co.kr/news/sports/12241367",
-     "source": "mkbn.mk.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "xrp 레저",
-   "traffic": "2000+",
-   "when": "12월 25일 15:00",
-   "news": [
-    {
-     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "url": "https://www.coinreaders.com/280983",
-     "source": "코인리더스"
-    },
-    {
-     "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
-     "url": "https://bloomingbit.io/feed/news/127224",
-     "source": "블루밍비트"
-    }
-   ]
-  },
-  {
-   "kw": "이자",
-   "traffic": "10000+",
-   "when": "12월 25일 14:50",
-   "news": [
-    {
-     "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
-     "url": "https://www.mk.co.kr/news/economy/12241478",
-     "source": "매일경제"
-    },
-    {
-     "title": "주택 하락거래 속출 속 '아직 덜 왔다'는 한은…통화정책 변수 될까",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451214",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "진중권",
-   "traffic": "500+",
-   "when": "12월 25일 14:50",
-   "news": [
-    {
-     "title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225145349VY8",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "“대법원장 탄핵엔 왜 아무것도 안 해!” 유리 인스타 몰려가 시비···‘무관용 원칙’ 대응 예고",
-     "url": "https://www.khan.co.kr/article/202612251426001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "김제시",
-   "traffic": "100+",
-   "when": "12월 25일 14:50",
-   "news": [
-    {
-     "title": "김제시, 두산 3천992억 증설투자 원스톱 행정지원 본격화",
-     "url": "https://www.yna.co.kr/view/AKR20261224105600055",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "전남광주시, 민선 9기 앰코·HD현대삼호 등 40개 기업 3조7천936억 투자유치",
-     "url": "https://www.etnews.com/20261221000030",
-     "source": "전자신문"
     }
    ]
   }
