@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-25 14:23",
+ "updated": "2026-12-25 15:23",
  "items": [
+  {
+   "kw": "땅집고",
+   "traffic": "2000+",
+   "when": "12월 25일 14:00",
+   "news": [
+    {
+     "title": "30가구 나홀로 주상복합이 27억?…강남 대치동 술렁인 아파트 정체",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401659.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "강남 대치동 남서울종합시장 부지, 14층 주상복합으로 탈바꿈",
+     "url": "https://dosyahaber.com/post/ko-f2885153-17537384623494",
+     "source": "Dosya Haber"
+    }
+   ]
+  },
+  {
+   "kw": "고양 소노 대 울산 현대모비스",
+   "traffic": "500+",
+   "when": "12월 25일 14:00",
+   "news": [
+    {
+     "title": "[AI프리뷰] 25일 KBL 고양 소노-현대모비스전, 이정현과 스펠맨의 외곽 화력 대결",
+     "url": "https://www.newspim.com/news/view/20261224000775",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "소노전 6연패 이유? 양동근 감독은 이유를 안다 \"결국 이정현을 막아야→국가대표 에이스 아닌가\" [고양 현장]",
+     "url": "https://www.mt.co.kr/sports/2026/12/25/2026122511100785433",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "창원 lg 대 대구 한국가스공사",
+   "traffic": "500+",
+   "when": "12월 25일 13:50",
+   "news": [
+    {
+     "title": "고양소노 프로농구단 응원 속에 ‘고양교육 RAS데이’",
+     "url": "https://www.kyeonggi.com/article/20261224580173",
+     "source": "경기일보"
+    },
+    {
+     "title": "[영상] 이것이 KBL의 농구다! ‘역대급 명승부’",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747424",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "오픈ai",
+   "traffic": "1000+",
+   "when": "12월 25일 13:50",
+   "news": [
+    {
+     "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+     "url": "https://www.yna.co.kr/view/AKR20261225021000009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용",
+     "url": "https://www.sedaily.com/article/20131073",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "마라톤",
+   "traffic": "200+",
+   "when": "12월 25일 13:50",
+   "news": [
+    {
+     "title": "하프코스 뛰고 풀코스 완주 자랑 한국인…측정 칩에 덜미, 글로벌 망신",
+     "url": "https://view.asiae.co.kr/article/2026122513232885994",
+     "source": "아시아경제"
+    },
+    {
+     "title": "“이게 무슨 나라 망신” 韓인플루언서, 마라톤 절반 뛴 뒤 완주한 척…기념품까지 모조리 챙겼다 [월드픽]",
+     "url": "https://www.seoul.co.kr/news/international/2026/12/25/20261225500067",
+     "source": "서울신문"
+    }
+   ]
+  },
+  {
+   "kw": "예금보험",
+   "traffic": "200+",
+   "when": "12월 25일 13:50",
+   "news": []
+  },
   {
    "kw": "금오산케이블카",
    "traffic": "500+",
@@ -14,138 +105,36 @@
    "news": []
   },
   {
+   "kw": "여자 야구",
+   "traffic": "100+",
+   "when": "12월 25일 13:00",
+   "news": [
+    {
+     "title": "김현아, 여자 야구 꿈나무 119명에게 크리스마스 선물",
+     "url": "https://www.donga.com/news/Sports/article/all/20261224/135261691/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "여자야구 국가대표 김현아, 꿈나무 119명에 타격장갑 선물",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923029",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
    "kw": "김민",
    "traffic": "500+",
    "when": "12월 25일 12:50",
    "news": [
     {
-     "title": "제야의 종 타종 행사에 배우 김민·사패산 시민 영웅 참여",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002937_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[잇슈 컬처] 김민·정준호·김우진, 보신각 ‘제야의 종’ 울린다",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748125",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "덤프 트럭",
-   "traffic": "500+",
-   "when": "12월 25일 12:30",
-   "news": [
-    {
-     "title": "안산 아파트공사장서 하역작업하던 트럭운전자 자재에 깔려 사망",
-     "url": "https://www.yna.co.kr/view/AKR20261224159500061",
+     "title": "올해 보신각 타종인사는…1만시간 봉사자·배우 김민 씨",
+     "url": "https://www.yna.co.kr/view/AKR20261224042700004",
      "source": "연합뉴스"
     },
     {
-     "title": "안산 아파트 공사장에서 자재에 깔린 60대 남성 사망",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003027_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이재호",
-   "traffic": "100+",
-   "when": "12월 25일 12:20",
-   "news": [
-    {
-     "title": "인천경찰청, 이재호 연수구청장 ‘수의계약 청탁 의혹’ 수사 착수",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747513",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "짝사랑",
-     "url": "https://www.kodominnews.com/news/articleView.html?idxno=87859",
-     "source": "전국도민뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "코엑스",
-   "traffic": "100+",
-   "when": "12월 25일 12:10",
-   "news": [
-    {
-     "title": "\"신나는 크리스마스\" 놀이공원 오픈런, 쇼핑몰도 나들이 인파",
-     "url": "https://www.yna.co.kr/view/AKR20261225025700004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "루돌프 대신 백호, 썰매 대신 가마 등장",
-     "url": "https://www.donga.com/news/Economy/article/all/20261222/135241098/2",
+     "title": "산불 막은 김민-사패산 영웅… 제야의 종 울린다",
+     "url": "https://www.donga.com/news/People/article/all/20261224/135264895/2",
      "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "광화문 크리스마스 마켓",
-   "traffic": "100+",
-   "when": "12월 25일 12:10",
-   "news": [
-    {
-     "title": "서울 도심 곳곳 크리스마스 축제…대형트리·빛초롱·산타마을",
-     "url": "https://www.yna.co.kr/view/AKR20261224055500004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "서울 곳곳 성탄절 맞이 행사…뚝섬·광화문에 성탄 마켓",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747420",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "영화",
-   "traffic": "1000+",
-   "when": "12월 25일 11:50",
-   "news": [
-    {
-     "title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
-     "source": "조선일보"
-    },
-    {
-     "title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
-     "url": "https://www.mk.co.kr/news/hot-issues/12241552",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "티맵",
-   "traffic": "100+",
-   "when": "12월 25일 11:50",
-   "news": [
-    {
-     "title": "골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사",
-     "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480151.html",
-     "source": "인베스트조선"
-    },
-    {
-     "title": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
-     "url": "https://v.daum.net/v/UqLeK46bQs",
-     "source": "Daum"
-    }
-   ]
-  },
-  {
-   "kw": "달성군",
-   "traffic": "1000+",
-   "when": "12월 25일 11:40",
-   "news": [
-    {
-     "title": "대구시민단체 \"2차 공공기관 이전, 지역과 실질적 상생해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224118300053",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대구 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 추진",
-     "url": "https://stock.mk.co.kr/news/view/1223564",
-     "source": "매일경제 마켓"
     }
    ]
   }
