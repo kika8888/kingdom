@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-26 07:46",
+ "updated": "2026-12-26 08:23",
  "items": [
   {
+   "kw": "이혜영",
+   "traffic": "1000+",
+   "when": "12월 26일 07:20",
+   "news": [
+    {
+     "title": "최고의 생일 보낸 이혜영, 최악의 크리스마스..침묵은 ‘금’ 아닌 ‘독’",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HA2DSYTGMUZGGYLFMNSTGMRYMU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적\"",
+     "url": "https://www.newsis.com/view/NISX20261224_0003922318",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "혁신도시",
+   "traffic": "500+",
+   "when": "12월 26일 07:20",
+   "news": [
+    {
+     "title": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
+     "url": "https://www.sedaily.com/article/20131100",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "에코프로",
+   "traffic": "100+",
+   "when": "12월 26일 07:20",
+   "news": [
+    {
+     "title": "에코프로, 1조 조달 효과 반년뿐…순차입 전환에 신용도 하락",
+     "url": "https://v.daum.net/v/5jtGoDrNSJ",
+     "source": "Daum"
+    },
+    {
+     "title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451235",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "la 레이커스 대 필라데피아",
+   "traffic": "1000+",
+   "when": "12월 26일 07:10",
+   "news": [
+    {
+     "title": "Philadelphia 76ers vs. Los Angeles Lakers Live NBA Updates, Scores and Highlights",
+     "url": "https://bleacherreport.com/liveblogs/25548842-philadelphia-76ers-vs-los-angeles-lakers-live-nba-updates-scores-and-highlights",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Sixers will have to break out of slump with all the basketball world watching",
+     "url": "https://www.libertyballers.com/76ers-game-previews/104299/sixers-lakers-preview-christmas-day-lebron-james-luka-doncic-tyrese-maxey-austin-reaves",
+     "source": "Liberty Ballers"
+    }
+   ]
+  },
+  {
+   "kw": "이규혁",
+   "traffic": "500+",
+   "when": "12월 26일 07:00",
+   "news": [
+    {
+     "title": "‘이규혁♥’ 손담비, 2살 딸에 ‘명품 패딩’ 선물..럭셔리 크리스마스",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GNRDGYJVGQ3GEMTBGYZTANRUMY/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "손담비, 2층 집 꽃으로 도배하려고? “꽃 왕창 들이고 크리스마스 분위기”",
+     "url": "https://www.newsen.com/news_view.php?uid=202612241318136110",
+     "source": "뉴스엔"
+    }
+   ]
+  },
+  {
    "kw": "한국경제tv",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 26일 06:40",
    "news": [
     {
@@ -19,8 +104,25 @@
    ]
   },
   {
+   "kw": "현궁",
+   "traffic": "100+",
+   "when": "12월 26일 06:30",
+   "news": [
+    {
+     "title": "LIG D&A, 해양정보함 이어 대전차미사일 ‘현궁’까지…하루 새 3267억 수주 [공시pick]",
+     "url": "https://m.joseilbo.com/news/view.htm?newsid=582555",
+     "source": "조세일보"
+    },
+    {
+     "title": "연말에 몰리는 방산계약…제재 가처분 LIG D&A도 이달 1.1조 수주",
+     "url": "https://www.donga.com/news/Economy/article/all/20261224/135263921/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
    "kw": "김혜성",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 26일 06:20",
    "news": [
     {
@@ -37,7 +139,7 @@
   },
   {
    "kw": "노경필",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 26일 06:20",
    "news": [
     {
@@ -58,107 +160,16 @@
    "when": "12월 26일 06:00",
    "news": [
     {
-     "title": "What To Watch In Seahawks' Christmas Night Game vs. Rams",
-     "url": "https://www.seahawks.com/news/what-to-watch-in-the-seahawks-christmas-night-game-vs-the-rams",
-     "source": "Seattle Seahawks"
+     "title": "NFL Christmas Gameday Returns Today with Two Blockbuster Matchups",
+     "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
+     "source": "Netflix"
     },
     {
-     "title": "Underdog NFL Picks Today: Parkinson Higher, Mixon Higher",
-     "url": "https://www.oddsshopper.com/articles/expert-picks/underdog-picks-2026-12-25",
-     "source": "OddsShopper"
+     "title": "Christmas Day Live Game Thread and Discussion",
+     "url": "https://www.thephinsider.com/miami-dolphins-discussion/126575/christmas-day-live-game-thread-and-discussion",
+     "source": "The Phinsider"
     }
    ]
-  },
-  {
-   "kw": "재난지원금",
-   "traffic": "5000+",
-   "when": "12월 26일 04:10",
-   "news": [
-    {
-     "title": "일조량 부족…시설 재배 작물도 직격탄",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261224108251030",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "nba",
-   "traffic": "500+",
-   "when": "12월 26일 03:10",
-   "news": [
-    {
-     "title": "NBA Approves 31st Franchise in Las Vegas",
-     "url": "https://www.chosun.com/english/sports-en/2026/12/24/7WBA7V4N6FE3RIIJT44R6DAN4Y/",
-     "source": "조선일보"
-    },
-    {
-     "title": "NBA Board of Governors awards Las Vegas expansion team to Nancy and Bill Laurie",
-     "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie",
-     "source": "NBA.com"
-    }
-   ]
-  },
-  {
-   "kw": "뉴욕 대 샌안토니오",
-   "traffic": "500+",
-   "when": "12월 26일 02:10",
-   "news": [
-    {
-     "title": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855222",
-     "source": "제민일보"
-    },
-    {
-     "title": "NBA 소셜미디어 영상 조회수 1위 ‘외계인’ 웸바냐마",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "삼성전기",
-   "traffic": "200+",
-   "when": "12월 26일 00:20",
-   "news": [
-    {
-     "title": "삼성전자·브로드컴부터 삼성전기·LG이노텍까지…AI 칩 병목, 후공정에 By FinancialPost",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2219011",
-     "source": "Investing.com 한국어"
-    },
-    {
-     "title": "기판 못 구해 발동동 거리는 빅테크들 …삼성전기·LG이노텍 ‘AI 기판’ 기회 왔다 [반도체 투자 리포트]",
-     "url": "https://www.segye.com/newsView/20261225503687",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "이선민",
-   "traffic": "100+",
-   "when": "12월 26일 00:00",
-   "news": [
-    {
-     "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855076",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국",
-   "traffic": "200+",
-   "when": "12월 25일 23:50",
-   "news": []
   }
  ]
 }
