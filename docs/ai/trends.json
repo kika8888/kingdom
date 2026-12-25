@@ -1,9 +1,100 @@
 {
- "updated": "2026-12-25 20:23",
+ "updated": "2026-12-25 21:23",
  "items": [
   {
-   "kw": "무안군",
+   "kw": "cl",
+   "traffic": "200+",
+   "when": "12월 25일 20:20",
+   "news": [
+    {
+     "title": "Dirección del Trabajo recuerda normativa para feriados obligatorios e irrenunciables del comercio en Navidad y Año Nuevo",
+     "url": "https://www.dt.gob.cl/portal/1627/w3-article-130055.html",
+     "source": "Dirección del Trabajo"
+    },
+    {
+     "title": "Qué está abierto durante el feriado irrenunciable del 25 de diciembre",
+     "url": "https://www.latercera.com/servicios/noticia/que-esta-abierto-durante-el-feriado-irrenunciable-del-25-de-diciembre/",
+     "source": "La Tercera"
+    }
+   ]
+  },
+  {
+   "kw": "해커",
    "traffic": "500+",
+   "when": "12월 25일 20:10",
+   "news": [
+    {
+     "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
+     "url": "https://www.hankyung.com/article/2026122524151",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
+     "source": "YTN 사이언스"
+    }
+   ]
+  },
+  {
+   "kw": "지수",
+   "traffic": "1000+",
+   "when": "12월 25일 20:10",
+   "news": [
+    {
+     "title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+     "url": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "30주년 'SBS 가요대전' 레드카펫…지수·신유·운학 MC, 샤이니·스트레이 키즈 총출동",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855169",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "거점국립대학교",
+   "traffic": "100+",
+   "when": "12월 25일 20:10",
+   "news": []
+  },
+  {
+   "kw": "필릭스",
+   "traffic": "200+",
+   "when": "12월 25일 20:00",
+   "news": [
+    {
+     "title": "[잇슈 컬처] 스트레이 키즈·에이티즈…독감으로 일정 ‘줄취소’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748124",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "netflix",
+   "traffic": "200+",
+   "when": "12월 25일 20:00",
+   "news": [
+    {
+     "title": "Mike McDaniel to Join Netflix’s Christmas Day NFL Coverage",
+     "url": "https://frontofficesports.com/article/mike-mcdaniel-to-join-netflixs-christmas-day-nfl-coverage/",
+     "source": "Front Office Sports"
+    },
+    {
+     "title": "Mike McDaniel lands television job weeks after Chargers firing",
+     "url": "https://www.thebiglead.com/mike-mcdaniel-television-job-weeks-chargers-firing/",
+     "source": "The Big Lead"
+    }
+   ]
+  },
+  {
+   "kw": "무안군",
+   "traffic": "2000+",
    "when": "12월 25일 19:10",
    "news": [
     {
@@ -20,7 +111,7 @@
   },
   {
    "kw": "민생회복 소비쿠폰",
-   "traffic": "2000+",
+   "traffic": "10000+",
    "when": "12월 25일 18:50",
    "news": [
     {
@@ -37,7 +128,7 @@
   },
   {
    "kw": "harry potter",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 25일 18:40",
    "news": [
     {
@@ -53,121 +144,19 @@
    ]
   },
   {
-   "kw": "채소",
-   "traffic": "500+",
-   "when": "12월 25일 18:10",
-   "news": [
-    {
-     "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
-     "url": "https://zdnet.co.kr/view/?no=20261225120836",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
-     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
-     "source": "메디컬투데이"
-    }
-   ]
-  },
-  {
-   "kw": "더불어민주당",
-   "traffic": "100+",
-   "when": "12월 25일 18:10",
-   "news": [
-    {
-     "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10003151_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "’성찰론’ 속 잇단 설화…’집중심리’ 여론전 고삐",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225183803cui",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "제이크 폴",
+   "kw": "크로스2",
    "traffic": "200+",
-   "when": "12월 25일 17:50",
+   "when": "12월 25일 18:30",
    "news": [
     {
-     "title": "“지면 은퇴“ 복싱 유튜버 복서 제이크 폴, 복귀전에서 KO패",
-     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266245/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "턱뼈 두 곳 부러졌던 유튜버 제이크 폴, 1년 만의 복귀전서 턱 맞고 KO패",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/MRQWCMRVGQ3TOOBQMVSDQNLBGQ/",
+     "title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "제주공항",
-   "traffic": "100+",
-   "when": "12월 25일 17:50",
-   "news": [
-    {
-     "title": "항공기 131대 결항·지연…악천후 제주 곳곳 '생채기'",
-     "url": "https://www.jejusori.net/news/articleView.html?idxno=509674",
-     "source": "제주의소리"
     },
     {
-     "title": "제주에 또 강풍 '부러지고 떨어지고'…항공편 무더기 결항",
-     "url": "https://www.yna.co.kr/view/AKR20261225049000056",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "가요대전 라인업",
-   "traffic": "500+",
-   "when": "12월 25일 17:30",
-   "news": [
-    {
-     "title": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 2부",
-     "url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
-     "url": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "불",
-   "traffic": "500+",
-   "when": "12월 25일 17:30",
-   "news": [
-    {
-     "title": "한준호 행안장관, 송파구 다세대주택 화재에 총력 대응 주문",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003192_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[속보] 오후 4시 26분 신고 접수…\"검은 연기 솟구쳐\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "sbs",
-   "traffic": "500+",
-   "when": "12월 25일 17:20",
-   "news": [
-    {
-     "title": "Russia and Ukraine See Unstable Christmas Truce on Day 2; Putin Draws Line on Extending Ceasefire",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909964",
-     "source": "news.sbs.co.kr"
-    },
-    {
-     "title": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
-     "url": "https://www.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
-     "source": "CNN"
+     "title": "\"황정민·염정아·윤경호\" 넷플릭스 '크로스2' 첫 선",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200566",
+     "source": "주간한국"
     }
    ]
   }
