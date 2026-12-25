@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-25 10:23",
+ "updated": "2026-12-25 11:23",
  "items": [
   {
-   "kw": "김민재",
+   "kw": "개",
    "traffic": "1000+",
+   "when": "12월 25일 10:00",
+   "news": [
+    {
+     "title": "충주시·진천군, 기후부 주관 '분산에너지 특화지역' 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261224136700064",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "여주 가남읍 일대 분산에너지특화지역 지정…재생에너지 전력 자급 추진",
+     "url": "https://www.kyeonggi.com/article/20261224580125",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "해군 부사관",
+   "traffic": "500+",
+   "when": "12월 25일 09:50",
+   "news": [
+    {
+     "title": "해군 부사관 124명 임관…쌍둥이 자매 동반입대·재입대자 눈길",
+     "url": "https://www.yna.co.kr/view/AKR20261224120000052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[포토뉴스] “해군의 숭고한 사명을 가슴 깊이 새긴다”",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122415454078606",
+     "source": "부산일보"
+    }
+   ]
+  },
+  {
+   "kw": "독도 방어훈련",
+   "traffic": "100+",
+   "when": "12월 25일 09:50",
+   "news": [
+    {
+     "title": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
+     "url": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224012100504",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "운석",
+   "traffic": "100+",
+   "when": "12월 25일 09:50",
+   "news": [
+    {
+     "title": "하동군, 2026 매니페스토 문화정책 콘체르토 문화거버넌스구현 분야 최우수상 수상",
+     "url": "https://www.yna.co.kr/view/RPR20261224003900353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "봉화군, 베트남과 800년 인연 살린 문화포용 정책 우수상",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726691",
+     "source": "뉴스타운"
+    }
+   ]
+  },
+  {
+   "kw": "이규한",
+   "traffic": "500+",
+   "when": "12월 25일 09:40",
+   "news": [
+    {
+     "title": "이규한 “난 루틴 정확한 사람”…솔비와 극과 극 아침",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "46세 이규한♥42세 솔비, 결혼 전부터 양가 2세 압박… “벌써 기도 들어가셔”",
+     "url": "https://www.sedaily.com/article/20130846",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "한국교직원공제회",
+   "traffic": "200+",
+   "when": "12월 25일 09:40",
+   "news": [
+    {
+     "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
+     "url": "https://www.mk.co.kr/news/economy/12242691",
+     "source": "매일경제"
+    },
+    {
+     "title": "“우린 공공기관 아닌데”…지방 이전 금융권 반발, 왜?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747840",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "안민석",
+   "traffic": "200+",
+   "when": "12월 25일 09:30",
+   "news": [
+    {
+     "title": "안민석 \"가족을 돌봐야만 하는 학생, 교육청이 돌보겠다\"… 교육·돌봄 벽 허문다",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297236",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "경기도교육청, 가족돌봄청소년 학습·휴식 지원… 경기도사회서비스원과 협력",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612241704197528d94aa4ada6_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  {
+   "kw": "연차",
+   "traffic": "200+",
+   "when": "12월 25일 09:30",
+   "news": [
+    {
+     "title": "\"연차 이틀이면 11일 쉰다\"…앞으로 10년치 달력 펼쳐봤더니",
+     "url": "https://www.ajunews.com/view/20261223112635025",
+     "source": "아주경제"
+    },
+    {
+     "title": "“연차 4일로 열흘 쉬려면?”…크리스마스 연말연시 활용법",
+     "url": "https://www.jejutwn.com/news/article.html?no=465866",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  {
+   "kw": "김민재",
+   "traffic": "2000+",
    "when": "12월 25일 09:20",
    "news": [
     {
@@ -24,150 +160,14 @@
    "when": "12월 25일 09:20",
    "news": [
     {
-     "title": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
-     "url": "https://www.yna.co.kr/view/AKR20261224050400530",
+     "title": "김광용 재난안전관리본부장, 성탄절 대비 안전관리 현장점검",
+     "url": "https://www.yna.co.kr/view/PYH20261224152100013",
      "source": "연합뉴스"
     },
     {
      "title": "성탄·연말연시 화재 증가…소방 특별경계근무",
      "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8748000",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "관세사",
-   "traffic": "200+",
-   "when": "12월 25일 09:00",
-   "news": [
-    {
-     "title": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
-     "url": "https://www.khan.co.kr/article/202612242021001",
-     "source": "경향신문"
-    },
-    {
-     "title": "[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다",
-     "url": "https://www.mk.co.kr/news/society/12242690",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "의료",
-   "traffic": "100+",
-   "when": "12월 25일 09:00",
-   "news": [
-    {
-     "title": "[네트워크 현장] 목포시 “특별법 개정안 의료격차 해소 길 열려” 외",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747760",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[패트롤]목포시-영광군-함평군-곡성군",
-     "url": "https://m.ekn.kr/view.php?key=20261224025307765",
-     "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "소방방재신문",
-   "traffic": "100+",
-   "when": "12월 25일 09:00",
-   "news": [
-    {
-     "title": "[기획/나는 소방안전관리자입니다①]“아무 일 없이 지나가는 하루가 가장 큰 보람입니다”",
-     "url": "https://www.fpn119.co.kr/261396",
-     "source": "소방방재신문"
-    },
-    {
-     "title": "제2경인고속도로 달리던 화물차서 불…다친 사람 없어",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746150",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "최홍만",
-   "traffic": "100+",
-   "when": "12월 25일 09:00",
-   "news": [
-    {
-     "title": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6397945",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "운세",
-   "traffic": "5000+",
-   "when": "12월 25일 08:40",
-   "news": [
-    {
-     "title": "2026년 12월 25일, 오늘의 띠별 운세 [인포그래픽]",
-     "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251399",
-     "source": "시선뉴스"
-    },
-    {
-     "title": "[오늘의 운세] 25일 금요일 나의 운세는?",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200675",
-     "source": "금강일보"
-    }
-   ]
-  },
-  {
-   "kw": "배당",
-   "traffic": "20000+",
-   "when": "12월 25일 08:30",
-   "news": [
-    {
-     "title": "‘국민주’ 삼성전자 배당 받으려면 언제까지 사야 하나",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03899926645681472&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]",
-     "url": "https://www.segye.com/newsView/20261224512380",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "해병대",
-   "traffic": "200+",
-   "when": "12월 25일 08:30",
-   "news": [
-    {
-     "title": "해병대 예비역들, 임성근 전 사단장 국회 위증 혐의 엄정 처벌 촉구",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002951_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[앵커 한마디] 대법원 판결에 이의 있습니다",
-     "url": "https://news.jtbc.co.kr/article/NB12333734",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "연기금",
-   "traffic": "200+",
-   "when": "12월 25일 08:20",
-   "news": [
-    {
-     "title": "정부 기금 증시 유입 기대, 미 물가 뚫은 AI 랠리",
-     "url": "https://story.pay.naver.com/content/4309_39_C9",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "\"미래기금發 연초효과 강할 것…'AA-' 크레디트 최대 수혜\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451319",
-     "source": "연합인포맥스"
     }
    ]
   }
