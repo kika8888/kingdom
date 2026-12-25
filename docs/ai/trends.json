@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-25 18:23",
+ "updated": "2026-12-25 19:16",
  "items": [
   {
-   "kw": "sbs",
+   "kw": "채소",
    "traffic": "200+",
+   "when": "12월 25일 18:10",
+   "news": [
+    {
+     "title": "샐러드 채소 손질, 겉잎 제거 기준은 종류마다 달라",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=430119",
+     "source": "비건뉴스"
+    },
+    {
+     "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
+     "url": "https://zdnet.co.kr/view/?no=20261225120836",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "제이크 폴",
+   "traffic": "200+",
+   "when": "12월 25일 17:50",
+   "news": [
+    {
+     "title": "“지면 은퇴“ 복싱 유튜버 복서 제이크 폴, 복귀전에서 KO패",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266245/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "턱뼈 두 곳 부러졌던 유튜버 제이크 폴, 1년 만의 복귀전서 턱 맞고 KO패",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/MRQWCMRVGQ3TOOBQMVSDQNLBGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "가요대전 라인업",
+   "traffic": "200+",
+   "when": "12월 25일 17:30",
+   "news": [
+    {
+     "title": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 1부",
+     "url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+     "url": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "불",
+   "traffic": "500+",
+   "when": "12월 25일 17:30",
+   "news": [
+    {
+     "title": "서울 송파구 삼전동 다세대주택서 불…\"폭발음 같은 소리 들려\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334833",
+     "source": "JTBC"
+    },
+    {
+     "title": "성탄절 송파구 빌라 화재 2시간 만에 완진…7명 부상",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225185653P7N",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "sbs",
+   "traffic": "500+",
    "when": "12월 25일 17:20",
    "news": [
     {
-     "title": "Fire Breaks Out at Multi-family Housing in Songpa-gu, Seoul... Two Transported to Hospital",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909878",
+     "title": "Fire Breaks Out at Villa in Songpa-gu, Seoul; 7 Injured",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909912",
      "source": "news.sbs.co.kr"
     },
     {
-     "title": "Fire Breaks Out at Villa in Samjeon-dong, Songpa-gu, Seoul... Thick Smoke Rising",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909870",
-     "source": "news.sbs.co.kr"
+     "title": "2 injured in fire at multi-unit residential building in southern Seoul",
+     "url": "https://en.yna.co.kr/view/AEN20261225003700315",
+     "source": "Yonhap News Agency"
     }
    ]
   },
@@ -75,14 +143,14 @@
    "when": "12월 25일 16:20",
    "news": [
     {
-     "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261225038052002",
-     "source": "연합뉴스"
+     "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/25/QD56OOOXMFCWJL7E75JBMK3R5Y/",
+     "source": "조선일보"
     },
     {
-     "title": "관세청 여행자 세관 신고 웹 AI 해킹‥86만 명 개인정보 유출",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10003185_36932.html",
-     "source": "MBC 뉴스"
+     "title": "관세청 웹 해킹에 86만명 정보유출 추정…이름·여권번호 등(종합)",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261225.99099008608",
+     "source": "국제신문"
     }
    ]
   },
@@ -92,82 +160,14 @@
    "when": "12월 25일 15:40",
    "news": [
     {
-     "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
-     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html",
-     "source": "뉴데일리 충청세종"
-    },
-    {
-     "title": "\"국토부, KTX 세종역 불가 원칙을 밝혀라\"",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119748",
-     "source": "충청매일"
-    }
-   ]
-  },
-  {
-   "kw": "노화",
-   "traffic": "1000+",
-   "when": "12월 25일 15:40",
-   "news": [
-    {
-     "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
-     "url": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/",
-     "source": "보그 코리아 (Vogue Korea)"
-    },
-    {
-     "title": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분 [똑똑한 웰니스]",
-     "url": "https://www.fnnews.com/news/202612221434478320",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "석유",
-   "traffic": "100+",
-   "when": "12월 25일 15:40",
-   "news": [
-    {
-     "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
-     "url": "https://www.yna.co.kr/view/AKR20261224116100003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[그래픽] 석유 최고가격 동결…유가 안정에 단계적 정상화 검토",
-     "url": "https://mobile.newsis.com/photo/NISI20261224_0002330121",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "조희대 대법원장 탄핵소추",
-   "traffic": "2000+",
-   "when": "12월 25일 15:30",
-   "news": [
-    {
-     "title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
-     "url": "https://www.khan.co.kr/article/202612251614001",
-     "source": "경향신문"
-    },
-    {
-     "title": "내일부터 다시 탄핵규탄 총회…중고생 교복집회도 예고",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225154624khB",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "외야수",
-   "traffic": "10000+",
-   "when": "12월 25일 15:10",
-   "news": [
-    {
-     "title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747490",
+     "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527",
      "source": "KBS 뉴스"
     },
     {
-     "title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/25/ME2GKZTEGI4TAMZWMUZTIOJVG4/",
-     "source": "조선일보"
+     "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html",
+     "source": "뉴데일리 충청세종"
     }
    ]
   }
