@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-26 03:23",
+ "updated": "2026-12-26 04:23",
  "items": [
+  {
+   "kw": "nba",
+   "traffic": "100+",
+   "when": "12월 26일 03:10",
+   "news": [
+    {
+     "title": "Spurs bring Christmas Day drip to New York for NBA Finals rematch against Knicks",
+     "url": "https://sports.yahoo.com/nba/articles/spurs-bring-christmas-day-drip-181541339.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "get your Christmas Eve started the right way 👽 #spurs #nba #wemby",
+     "url": "https://bvmsports.com/2026/12/24/get-your-christmas-eve-started-the-right-way-%F0%9F%91%BD-spurs-nba-wemby/",
+     "source": "BVM Sports"
+    }
+   ]
+  },
   {
    "kw": "뉴욕 대 샌안토니오",
    "traffic": "200+",
@@ -35,9 +52,9 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/",
-     "source": "Chosunbiz"
+     "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855076",
+     "source": "제민일보"
     }
    ]
   },
@@ -53,14 +70,14 @@
    "when": "12월 25일 23:40",
    "news": [
     {
-     "title": "무엇이든 해줄지니 - 비서진 : 이서진×김광규, 리사 굿즈 티셔츠 직접 구매해 입고 노리는 친밀도 상승",
-     "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485226017",
+     "title": "무엇이든 해줄지니 - 비서진 16회 다시보기 : 스타 블랙핑크 리사 편",
+     "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/vod/90104/22000641663?div=live_end",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "리사, 美 공연 스태프에 루이비통 선물 플렉스..이서진 “능력 되니까” (‘비서진’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MUYTGN3DG5RTSZLCMJTDMOBYGI/",
-     "source": "Chosunbiz"
+     "title": "블랙핑크 리사, '집 3채' 공개…'비서진'서 밝힌 한국·미국·태국 오가는 일상",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855211",
+     "source": "제민일보"
     }
    ]
   },
@@ -129,23 +146,6 @@
      "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8748080",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "너의 그라운드",
-   "traffic": "200+",
-   "when": "12월 25일 22:20",
-   "news": [
-    {
-     "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855097",
-     "source": "제민일보"
-    },
-    {
-     "title": "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/HAYWCMRUGMZWCYRRGU2WIMZRGE/",
-     "source": "Chosunbiz"
     }
    ]
   }
