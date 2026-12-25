@@ -1,9 +1,106 @@
 {
- "updated": "2026-12-25 13:23",
+ "updated": "2026-12-25 14:23",
  "items": [
   {
-   "kw": "영화",
+   "kw": "금오산케이블카",
    "traffic": "500+",
+   "when": "12월 25일 13:10",
+   "news": []
+  },
+  {
+   "kw": "라이엇",
+   "traffic": "100+",
+   "when": "12월 25일 13:10",
+   "news": []
+  },
+  {
+   "kw": "김민",
+   "traffic": "500+",
+   "when": "12월 25일 12:50",
+   "news": [
+    {
+     "title": "제야의 종 타종 행사에 배우 김민·사패산 시민 영웅 참여",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002937_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[잇슈 컬처] 김민·정준호·김우진, 보신각 ‘제야의 종’ 울린다",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748125",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "덤프 트럭",
+   "traffic": "500+",
+   "when": "12월 25일 12:30",
+   "news": [
+    {
+     "title": "안산 아파트공사장서 하역작업하던 트럭운전자 자재에 깔려 사망",
+     "url": "https://www.yna.co.kr/view/AKR20261224159500061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "안산 아파트 공사장에서 자재에 깔린 60대 남성 사망",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003027_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이재호",
+   "traffic": "100+",
+   "when": "12월 25일 12:20",
+   "news": [
+    {
+     "title": "인천경찰청, 이재호 연수구청장 ‘수의계약 청탁 의혹’ 수사 착수",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747513",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "짝사랑",
+     "url": "https://www.kodominnews.com/news/articleView.html?idxno=87859",
+     "source": "전국도민뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "코엑스",
+   "traffic": "100+",
+   "when": "12월 25일 12:10",
+   "news": [
+    {
+     "title": "\"신나는 크리스마스\" 놀이공원 오픈런, 쇼핑몰도 나들이 인파",
+     "url": "https://www.yna.co.kr/view/AKR20261225025700004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "루돌프 대신 백호, 썰매 대신 가마 등장",
+     "url": "https://www.donga.com/news/Economy/article/all/20261222/135241098/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "광화문 크리스마스 마켓",
+   "traffic": "100+",
+   "when": "12월 25일 12:10",
+   "news": [
+    {
+     "title": "서울 도심 곳곳 크리스마스 축제…대형트리·빛초롱·산타마을",
+     "url": "https://www.yna.co.kr/view/AKR20261224055500004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "서울 곳곳 성탄절 맞이 행사…뚝섬·광화문에 성탄 마켓",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747420",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "영화",
+   "traffic": "1000+",
    "when": "12월 25일 11:50",
    "news": [
     {
@@ -49,125 +146,6 @@
      "title": "대구 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 추진",
      "url": "https://stock.mk.co.kr/news/view/1223564",
      "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "교사",
-   "traffic": "200+",
-   "when": "12월 25일 11:40",
-   "news": [
-    {
-     "title": "교사 42% \"교육활동 침해 경험\"…피해 교사 8%만 교권보호위로",
-     "url": "https://www.yna.co.kr/view/AKR20261224058100530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "교사 42% “악성민원 등 피해 경험”…절반이상이 보복성 신고 두려워 무대응",
-     "url": "https://www.donga.com/news/Society/article/all/20261224/135262080/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "안동시",
-   "traffic": "100+",
-   "when": "12월 25일 11:40",
-   "news": [
-    {
-     "title": "안동시, 인사발표",
-     "url": "https://www.dailydgnews.com/news/article.html?no=273661",
-     "source": "데일리대구경북뉴스"
-    },
-    {
-     "title": "[인사] 상주시의회 2027년 상반기 인사 심의 결과",
-     "url": "https://www.ktnnews.co.kr/135562",
-     "source": "코리아투데이뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "전시 작전통제권",
-   "traffic": "200+",
-   "when": "12월 25일 11:30",
-   "news": [
-    {
-     "title": "전작권 돌려받은 뒤에도 美 핵우산은 펼쳐질까",
-     "url": "https://www.chosun.com/politics/north_korea/2026/12/25/PBCFXCDAF5GB3FVWEQI6G6ERSQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "한미, 전작권 전환에 맞춰 ’작계’ 수정하나…연합 지휘구조와 연동",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225091702aPV",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "부고",
-   "traffic": "100+",
-   "when": "12월 25일 11:30",
-   "news": [
-    {
-     "title": "[부고]임형욱(교촌에프앤비 커뮤니케이션 상무)씨 장모상",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=05464486645681800&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "[부고] 임형욱(교촌에프앤비 커뮤니케이션 본부장)씨 빙모상",
-     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088476",
-     "source": "뉴스클레임"
-    }
-   ]
-  },
-  {
-   "kw": "명동",
-   "traffic": "100+",
-   "when": "12월 25일 11:20",
-   "news": [
-    {
-     "title": "아기예수 탄생 축하 미디어파사드",
-     "url": "https://www.yna.co.kr/view/PYH20261224164700013",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "성탄 미사에 크리스마스 마켓까지...명동성당 인파",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0106_202612251156439149_005.html",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "안도 미키",
-   "traffic": "200+",
-   "when": "12월 25일 11:20",
-   "news": [
-    {
-     "title": "김연아 1.29점 차로 꺾었던 日 피겨 스타, 미혼 출산한 딸이 벌써 13살...39세 안도 미키 근황 공개",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'피겨 스타에서 엄마로' 안도 미키, 어느덧 39세…여전한 미모로 전한 근황",
-     "url": "https://www.newsis.com/view/NISX20261224_0003922257",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "주일 미군",
-   "traffic": "200+",
-   "when": "12월 25일 11:00",
-   "news": [
-    {
-     "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
-     "url": "https://www.yna.co.kr/view/AKR20261225029800073",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "트럼프 '방위비 청구서' 절반 깎았다…日 주둔비 13조 합의",
-     "url": "https://www.hankyung.com/article/2026122520577",
-     "source": "한국경제"
     }
    ]
   }
