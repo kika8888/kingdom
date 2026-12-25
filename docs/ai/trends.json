@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 01:23",
+ "updated": "2026-12-26 02:23",
  "items": [
   {
    "kw": "삼성전기",
@@ -59,25 +59,8 @@
    ]
   },
   {
-   "kw": "천천히 강렬 하게",
-   "traffic": "200+",
-   "when": "12월 25일 22:30",
-   "news": [
-    {
-     "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
-     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
-     "source": "미디어오늘"
-    },
-    {
-     "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
-     "url": "https://www.munhwa.com/article/11641202",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
    "kw": "배준호",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 25일 22:30",
    "news": [
     {
@@ -94,18 +77,18 @@
   },
   {
    "kw": "시가총액",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 25일 22:20",
    "news": [
     {
-     "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
-     "url": "https://www.hankyung.com/article/202612102543i",
-     "source": "한국경제"
+     "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+     "url": "https://www.yna.co.kr/view/AKR20261225005300009",
+     "source": "연합뉴스"
     },
     {
-     "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/26/GFSGMYRVGA4WCYZVGNTDSODBHE/",
-     "source": "Chosunbiz"
+     "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748080",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -116,7 +99,7 @@
    "news": [
     {
      "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855097",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855097",
      "source": "제민일보"
     },
     {
@@ -132,13 +115,13 @@
    "when": "12월 25일 22:20",
    "news": [
     {
-     "title": "성시경 - 사랑에 빠지고 싶다 | KBS 261225 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC1&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480",
+     "title": "신승훈 X 성시경 - Silver Bells | KBS 261225 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480",
      "source": "대한민국 대표 공영미디어 KBS"
     },
     {
-     "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/",
+     "title": "\"꼴보기 싫어\" 로이킴, 장발→'미사' 소지섭 충격 변신..규현도 졌다? ('고막남친')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MMZDGMJWMI4DMMZQGEYGKZTFHA/",
      "source": "Chosunbiz"
     }
    ]
@@ -157,6 +140,23 @@
      "title": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
      "url": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1",
      "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "전북 현대 모터스 fc",
+   "traffic": "200+",
+   "when": "12월 25일 22:10",
+   "news": [
+    {
+     "title": "'왼발 스페셜리스트' 이영재, 평생의 동반자 만났다...26일 서울서 결혼식",
+     "url": "https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "전북현대 이영재, 12월 26일 백년가약…새로운 인생의 출발",
+     "url": "https://www.sportsworldi.com/newsView/20261224516057",
+     "source": "스포츠월드"
     }
    ]
   }
