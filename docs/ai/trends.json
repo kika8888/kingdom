@@ -1,20 +1,88 @@
 {
- "updated": "2026-12-27 02:23",
+ "updated": "2026-12-27 03:23",
  "items": [
+  {
+   "kw": "에버튼 대 선덜랜드 순위",
+   "traffic": "200+",
+   "when": "12월 27일 02:10",
+   "news": [
+    {
+     "title": "데이비드 모예스, 에버턴 최다 경기 감독에게 아직 없는 트로피",
+     "url": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/",
+     "source": "Martin Cid Magazine"
+    },
+    {
+     "title": "선덜랜드, 에버턴 원정서 2-0 승리…17라운드 무패 이어가",
+     "url": "https://news.jkn.co.kr/post/1199221",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "kw": "엄지성",
+   "traffic": "100+",
+   "when": "12월 27일 02:10",
+   "news": [
+    {
+     "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855368",
+     "source": "제민일보"
+    },
+    {
+     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "헐 시티 대 리버풀",
+   "traffic": "2000+",
+   "when": "12월 27일 01:40",
+   "news": [
+    {
+     "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+     "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
+     "url": "https://www.besteleven.com/news/articleView.html?idxno=315160",
+     "source": "베스트일레븐"
+    }
+   ]
+  },
+  {
+   "kw": "레스터 시티 대 afc 윔블던",
+   "traffic": "100+",
+   "when": "12월 27일 01:40",
+   "news": [
+    {
+     "title": "Leicester City 4-1 AFC Wimbledon: Foxes fight back to thump Dons",
+     "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Leicester City vs AFC Wimbledon - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
   {
    "kw": "기사",
    "traffic": "500+",
    "when": "12월 27일 01:00",
    "news": [
     {
-     "title": "울산 중구, 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상 수상",
-     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076162",
-     "source": "경상일보"
-    },
-    {
      "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
      "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813106",
      "source": "일간투데이"
+    },
+    {
+     "title": "16개 시도 중 1위..전북자치도, 제19회 대한민국 지방재정대상 대통령상 영예",
+     "url": "https://kpenews.com/View.aspx?No=4374805",
+     "source": "한국정경신문"
     }
    ]
   },
@@ -46,15 +114,15 @@
      "source": "BBC"
     },
     {
-     "title": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
-     "url": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/",
-     "source": "조선일보"
+     "title": "주유엔 美대사 \"쿠바 정권 고립돼…존립 기반 붕괴\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227002100071",
+     "source": "연합뉴스"
     }
    ]
   },
   {
    "kw": "임종훈",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 00:10",
    "news": [
     {
@@ -92,77 +160,9 @@
      "source": "BBC"
     },
     {
-     "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "kw": "입스위치 대 브렌트퍼드",
-   "traffic": "500+",
-   "when": "12월 26일 23:20",
-   "news": [
-    {
-     "title": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
-     "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
-     "source": "BBC"
-    },
-    {
-     "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
-     "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
-     "source": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "kw": "울브스 대 스완지 시티",
-   "traffic": "2000+",
-   "when": "12월 26일 23:10",
-   "news": [
-    {
-     "title": "Wolverhampton Wanderers 2-2 Swansea City: Wolves denied as Swans twice come from behind",
-     "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Wolverhampton Wanderers vs Swansea City - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "kw": "박주민",
-   "traffic": "500+",
-   "when": "12월 26일 23:10",
-   "news": [
-    {
-     "title": "국회, 조희대 업추비 등 의혹 정조준‥24개 항목 사실조회 신청",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
-     "url": "https://www.donga.com/news/Politics/article/all/20261226/135268347/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "xrp",
-   "traffic": "200+",
-   "when": "12월 26일 23:10",
-   "news": [
-    {
-     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-     "source": "The Block"
-    },
-    {
-     "title": "Zcash ETFs average $51 million in monthly net i...",
-     "url": "https://pluang.com/en/news-feed/arus-masuk-etf-zcash-ungguli-xrp-dan-solana",
-     "source": "Pluang"
+     "title": "Beaten on Boxing Day - Cherries' winless run extends after narrow defeat at Spurs",
+     "url": "https://uk.news.yahoo.com/beaten-boxing-day-cherries-winless-170500683.html",
+     "source": "Yahoo News UK"
     }
    ]
   }
