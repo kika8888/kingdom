@@ -1,173 +1,151 @@
 {
- "updated": "2026-12-26 08:23",
+ "updated": "2026-12-26 09:23",
  "items": [
   {
-   "kw": "이혜영",
-   "traffic": "1000+",
-   "when": "12월 26일 07:20",
+   "kw": "오은영",
+   "traffic": "2000+",
+   "when": "12월 26일 08:20",
    "news": [
     {
-     "title": "최고의 생일 보낸 이혜영, 최악의 크리스마스..침묵은 ‘금’ 아닌 ‘독’",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HA2DSYTGMUZGGYLFMNSTGMRYMU/",
-     "source": "조선일보"
+     "title": "\"오은영 선생님?\"...19㎏ 빼고 갸름해진 얼굴 '깜짝'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/26/2026122607363725490",
+     "source": "머니투데이"
     },
     {
-     "title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적\"",
-     "url": "https://www.newsis.com/view/NISX20261224_0003922318",
+     "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
+     "url": "https://www.newsis.com/view/NISX20261225_0003924118",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "혁신도시",
-   "traffic": "500+",
-   "when": "12월 26일 07:20",
+   "kw": "드라마",
+   "traffic": "5000+",
+   "when": "12월 26일 08:20",
    "news": [
     {
-     "title": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
-     "source": "조선일보"
-    },
-    {
-     "title": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
-     "url": "https://www.sedaily.com/article/20131100",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "에코프로",
-   "traffic": "100+",
-   "when": "12월 26일 07:20",
-   "news": [
-    {
-     "title": "에코프로, 1조 조달 효과 반년뿐…순차입 전환에 신용도 하락",
-     "url": "https://v.daum.net/v/5jtGoDrNSJ",
-     "source": "Daum"
-    },
-    {
-     "title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451235",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "la 레이커스 대 필라데피아",
-   "traffic": "1000+",
-   "when": "12월 26일 07:10",
-   "news": [
-    {
-     "title": "Philadelphia 76ers vs. Los Angeles Lakers Live NBA Updates, Scores and Highlights",
-     "url": "https://bleacherreport.com/liveblogs/25548842-philadelphia-76ers-vs-los-angeles-lakers-live-nba-updates-scores-and-highlights",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "Sixers will have to break out of slump with all the basketball world watching",
-     "url": "https://www.libertyballers.com/76ers-game-previews/104299/sixers-lakers-preview-christmas-day-lebron-james-luka-doncic-tyrese-maxey-austin-reaves",
-     "source": "Liberty Ballers"
-    }
-   ]
-  },
-  {
-   "kw": "이규혁",
-   "traffic": "500+",
-   "when": "12월 26일 07:00",
-   "news": [
-    {
-     "title": "‘이규혁♥’ 손담비, 2살 딸에 ‘명품 패딩’ 선물..럭셔리 크리스마스",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GNRDGYJVGQ3GEMTBGYZTANRUMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "손담비, 2층 집 꽃으로 도배하려고? “꽃 왕창 들이고 크리스마스 분위기”",
-     "url": "https://www.newsen.com/news_view.php?uid=202612241318136110",
-     "source": "뉴스엔"
-    }
-   ]
-  },
-  {
-   "kw": "한국경제tv",
-   "traffic": "500+",
-   "when": "12월 26일 06:40",
-   "news": [
-    {
-     "title": "주식, 알아야번다",
-     "url": "https://www.wowtv.co.kr/Broad/ProgramMain/Index?menuSeq=644&programCode=P4048&broadWatchNumber=152294",
-     "source": "한국경제TV"
-    },
-    {
-     "title": "뉴스플러스",
-     "url": "https://www.wowtv.co.kr/Broad/ProgramMain/Index?menuSeq=644&programCode=P3127&broadWatchNumber=152289",
-     "source": "한국경제TV"
-    }
-   ]
-  },
-  {
-   "kw": "현궁",
-   "traffic": "100+",
-   "when": "12월 26일 06:30",
-   "news": [
-    {
-     "title": "LIG D&A, 해양정보함 이어 대전차미사일 ‘현궁’까지…하루 새 3267억 수주 [공시pick]",
-     "url": "https://m.joseilbo.com/news/view.htm?newsid=582555",
-     "source": "조세일보"
-    },
-    {
-     "title": "연말에 몰리는 방산계약…제재 가처분 LIG D&A도 이달 1.1조 수주",
-     "url": "https://www.donga.com/news/Economy/article/all/20261224/135263921/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "김혜성",
-   "traffic": "500+",
-   "when": "12월 26일 06:20",
-   "news": [
-    {
-     "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'김혜성 경쟁자 왔다' 다저스, 토로 마이너 계약…빅리그 오르면 120만달러",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854810",
+     "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855111",
      "source": "제민일보"
+    },
+    {
+     "title": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
+     "url": "https://www.fnnews.com/news/202612231737593476",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "kw": "노경필",
+   "kw": "루이바오",
    "traffic": "200+",
-   "when": "12월 26일 06:20",
+   "when": "12월 26일 08:20",
+   "news": []
+  },
+  {
+   "kw": "헌법",
+   "traffic": "100+",
+   "when": "12월 26일 08:20",
    "news": [
     {
-     "title": "계엄 해제 의결 이후에야 \"거절\"? 풀리지 않는 의혹들",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003208_37004.html",
-     "source": "MBC 뉴스"
+     "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 조희대",
+     "url": "https://www.donga.com/news/Politics/article/all/20261226/135268347/2",
+     "source": "동아일보"
     },
     {
-     "title": "탄핵소추단 “조희대 말한 ‘강경한 성명서’, 노경필은 자료 없다고”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261225/135265764/1",
+     "title": "\"주 2~3회 집중심리\"‥본격 심리 앞두고 신경전",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "도널드 j. 트럼프",
+   "traffic": "200+",
+   "when": "12월 26일 08:10",
+   "news": []
+  },
+  {
+   "kw": "매일경제신문",
+   "traffic": "500+",
+   "when": "12월 26일 08:10",
+   "news": [
+    {
+     "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224134200008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+     "url": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
      "source": "동아일보"
     }
    ]
   },
   {
-   "kw": "nfl",
-   "traffic": "100+",
-   "when": "12월 26일 06:00",
+   "kw": "안유진",
+   "traffic": "500+",
+   "when": "12월 26일 08:10",
    "news": [
     {
-     "title": "NFL Christmas Gameday Returns Today with Two Blockbuster Matchups",
-     "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
-     "source": "Netflix"
+     "title": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
+     "url": "https://www.mk.co.kr/news/hot-issues/12242829",
+     "source": "매일경제"
     },
     {
-     "title": "Christmas Day Live Game Thread and Discussion",
-     "url": "https://www.thephinsider.com/miami-dolphins-discussion/126575/christmas-day-live-game-thread-and-discussion",
-     "source": "The Phinsider"
+     "title": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "적금",
+   "traffic": "100+",
+   "when": "12월 26일 08:10",
+   "news": [
+    {
+     "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+     "url": "https://www.hankyung.com/article/202612241095i",
+     "source": "한국경제"
+    },
+    {
+     "title": "생애주기 맞춤형 상품 쉽게 찾는다…상품공시시스템 개선",
+     "url": "https://www.yna.co.kr/view/AKR20261223072200002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "sk하이닉스",
+   "traffic": "2000+",
+   "when": "12월 26일 08:00",
+   "news": [
+    {
+     "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+     "url": "https://www.donga.com/news/Society/article/all/20261225/135266393/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "삼성 동기·로펌 前대표의 '3900억 기술 유출' 전말…SK하닉 협력사 등록까지",
+     "url": "https://www.news1.kr/society/court-prosecution/6398466",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "육군",
+   "traffic": "200+",
+   "when": "12월 26일 08:00",
+   "news": [
+    {
+     "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
+     "url": "https://www.yna.co.kr/view/AKR20261225064100504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "육군, 내년부터 부대 경비에 민간 인력 시범 투입",
+     "url": "https://biz.chosun.com/policy/politics/2026/12/25/DLZEYYQDBZDFVOEY7ZU5JOJNKQ/",
+     "source": "Chosunbiz"
     }
    ]
   }
