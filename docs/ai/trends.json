@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-27 01:15",
+ "updated": "2026-12-27 02:23",
  "items": [
+  {
+   "kw": "기사",
+   "traffic": "500+",
+   "when": "12월 27일 01:00",
+   "news": [
+    {
+     "title": "울산 중구, 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상 수상",
+     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076162",
+     "source": "경상일보"
+    },
+    {
+     "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813106",
+     "source": "일간투데이"
+    }
+   ]
+  },
+  {
+   "kw": "웨스트 햄 대 노리치 시티",
+   "traffic": "200+",
+   "when": "12월 27일 00:50",
+   "news": [
+    {
+     "title": "웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4563776",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Scott Parker \"Jarrod Bowen, 이번 주말 잔디 훈련 가능성\"…Norwich전 결장",
+     "url": "https://m.dongqiudi.com/ko/news/522526",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "군함",
+   "traffic": "200+",
+   "when": "12월 27일 00:30",
+   "news": [
+    {
+     "title": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
+     "url": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+     "source": "BBC"
+    },
+    {
+     "title": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
+     "url": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/",
+     "source": "조선일보"
+    }
+   ]
+  },
   {
    "kw": "임종훈",
    "traffic": "100+",
@@ -19,36 +70,31 @@
    ]
   },
   {
+   "kw": "셀틱 대 머더웰",
+   "traffic": "500+",
+   "when": "12월 26일 23:40",
+   "news": [
+    {
+     "title": "Celtic의 Boxing Day Motherwell전, TV 생중계 없이 치러진다",
+     "url": "https://m.dongqiudi.com/ko/news/523615",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
    "kw": "spurs vs bournemouth",
    "traffic": "500+",
    "when": "12월 26일 23:40",
    "news": [
     {
-     "title": "Confirmed line-ups | Spurs vs AFC Bournemouth",
-     "url": "https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026",
-     "source": "Tottenham Hotspur"
+     "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
+     "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+     "source": "BBC"
     },
     {
-     "title": "Van de Ven and 72.6-mile Tottenham teammate among trio who should be axed vs Bournemouth",
-     "url": "https://www.footballinsider247.com/tottenham-hotspur/van-de-ven-and-726-mile-tottenham-teammate-among-trio-who-should-be-axed-vs-bournemouth",
-     "source": "Football Insider"
-    }
-   ]
-  },
-  {
-   "kw": "셀틱 대 머더웰",
-   "traffic": "200+",
-   "when": "12월 26일 23:40",
-   "news": [
-    {
-     "title": "스코티시 프리미어십: 미국대표팀 새 사령탑 로베르토 마르티네스, 셀틱-마더웰전 참관",
-     "url": "https://m.dongqiudi.com/ko/article/100106332",
-     "source": "懂球帝"
-    },
-    {
-     "title": "한국에 0-1 무너진 뒤 대혼란…눈 뜨고 코 베인 카타르, 유럽 명장 선임하려다 미국에 뺏겼다",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102667",
-     "source": "포포투"
+     "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+     "source": "The Guardian"
     }
    ]
   },
@@ -58,24 +104,24 @@
    "when": "12월 26일 23:20",
    "news": [
     {
+     "title": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
+     "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
+     "source": "BBC"
+    },
+    {
      "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
      "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
      "source": "Sky Sports"
-    },
-    {
-     "title": "Confirmed Ipswich Town v Brentford team news: Balcombe makes Premier League debut",
-     "url": "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
-     "source": "Brentford FC"
     }
    ]
   },
   {
    "kw": "울브스 대 스완지 시티",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 26일 23:10",
    "news": [
     {
-     "title": "Wolverhampton Wanderers v Swansea City: Championship stats & head-to-head",
+     "title": "Wolverhampton Wanderers 2-2 Swansea City: Wolves denied as Swans twice come from behind",
      "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
      "source": "BBC"
     },
@@ -109,56 +155,16 @@
    "when": "12월 26일 23:10",
    "news": [
     {
-     "title": "A proposal would burn 30.8 billion XRP held in Ripple escrow, but it has not yet gone to a formal vote.",
-     "url": "https://pluang.com/en/news-feed/usulan-pembakaran-30-8-miliar-xrp-milik-ripple",
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+     "source": "The Block"
+    },
+    {
+     "title": "Zcash ETFs average $51 million in monthly net i...",
+     "url": "https://pluang.com/en/news-feed/arus-masuk-etf-zcash-ungguli-xrp-dan-solana",
      "source": "Pluang"
-    },
-    {
-     "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-     "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
-     "source": "CryptoSlate"
     }
    ]
-  },
-  {
-   "kw": "토트넘 대 본머스",
-   "traffic": "20000+",
-   "when": "12월 26일 23:00",
-   "news": [
-    {
-     "title": "[토트넘 본머스] 경기 지켜보는 로제 감독",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793488",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "[토트넘 본머스] 충돌한 매디슨-스콧",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793490",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "죽음",
-   "traffic": "200+",
-   "when": "12월 26일 22:50",
-   "news": [
-    {
-     "title": "그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건",
-     "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641686",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "'그것이 알고 싶다'(그알) 부산 모텔 사망 사건의 충격적인 진실",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793352",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "pss vs persija jakarta",
-   "traffic": "100+",
-   "when": "12월 26일 22:20",
-   "news": []
   }
  ]
 }
