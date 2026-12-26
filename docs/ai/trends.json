@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 05:23",
+ "updated": "2026-12-27 05:47",
  "items": [
   {
    "kw": "풀럼 대 브라이턴 & 호브 앨비언 fc",
@@ -7,31 +7,14 @@
    "when": "12월 27일 03:50",
    "news": [
     {
+     "title": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+     "source": "BBC"
+    },
+    {
      "title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
      "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
      "source": "ESPN"
-    },
-    {
-     "title": "Fulham 0-4 Brighton: What Arbeloa said",
-     "url": "https://www.bbc.com/sport/football/articles/crz66lv8y228o",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "kw": "hull vs liverpool",
-   "traffic": "100+",
-   "when": "12월 27일 03:20",
-   "news": [
-    {
-     "title": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
-     "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
-     "source": "BBC"
-    },
-    {
-     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-     "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-     "source": "BBC"
     }
    ]
   },
@@ -49,6 +32,23 @@
      "title": "[사진]감스트, 여자친구 기래민과 함께",
      "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MVSGEZLEG4ZDAZBXGJQTCY3FGE/",
      "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "hull vs liverpool",
+   "traffic": "100+",
+   "when": "12월 27일 03:20",
+   "news": [
+    {
+     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+     "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+     "source": "BBC"
+    },
+    {
+     "title": "Hull City 1-1 Liverpool: Premier League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+     "source": "The Guardian"
     }
    ]
   },
@@ -71,7 +71,7 @@
   },
   {
    "kw": "엄지성",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 02:10",
    "news": [
     {
@@ -126,14 +126,14 @@
    "when": "12월 27일 01:00",
    "news": [
     {
-     "title": "바운드리스(ZKC), AI 무료 구독권 출시에 장중 30원대 찍고 반락…첫 물량 대부분 공석",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855374",
-     "source": "제민일보"
+     "title": "충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보",
+     "url": "https://www.bzeronews.com/news/articleView.html?idxno=827215",
+     "source": "공뉴스"
     },
     {
-     "title": "Fireworks AI, Flex 및 Spot 추론 기능 정식 출시",
-     "url": "https://www.unite.ai/ko/fireworks-ai-makes-flex-and-spot-inference-generally-available/",
-     "source": "Unite.AI"
+     "title": "충북도, 1,082억원 농촌용수개발 3개 지구 신규 선정",
+     "url": "https://www.newsfire.co.kr/news/articleView.html?idxno=2045038",
+     "source": "뉴스파이어"
     }
    ]
   },
@@ -165,9 +165,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
-     "url": "https://www.voakorea.com/a/8240345.html",
-     "source": "VOA 한국어 홈페이지"
+     "title": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+     "url": "https://www.yna.co.kr/view/AKR20261226047500009",
+     "source": "연합뉴스"
     }
    ]
   }
