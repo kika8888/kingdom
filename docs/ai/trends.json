@@ -1,28 +1,113 @@
 {
- "updated": "2026-12-26 23:23",
+ "updated": "2026-12-27 00:23",
  "items": [
+  {
+   "kw": "입스위치 대 브렌트퍼드",
+   "traffic": "200+",
+   "when": "12월 26일 23:20",
+   "news": [
+    {
+     "title": "[오피셜] 3151억 쓰고도 10경기 무승→19위 추락하자…‘황희찬 은사’ 오닐 감독, 부임 반년 만에 전격 경질",
+     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-3151%E1%84%8B%E1%85%A5%E1%86%A8-%E1%84%8A%E1%85%B3%E1%84%80%E1%85%A9%E1%84%83%E1%85%A9-10%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E2%86%9219%E1%84%8B%E1%85%B1-%E1%84%8E%E1%85%AE%E1%84%85%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%8C%E1%85%A1--%E1%84%92%E1%85%AA%E1%86%BC%E1%84%92%E1%85%B4%E1%84%8E%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%B3%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B5%E1%86%AF-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%AE%E1%84%8B%E1%85%B5%E1%86%B7-%E1%84%87%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%B5%E1%86%AF/blt13ef5b17513e5bed",
+     "source": "Goal.com"
+    },
+    {
+     "title": "‘20위’ 맨체스터 유나이티드서 경질되더니…19위 입스위치 복귀도 무산, 최종 감독 후보서 ‘제외’",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102837",
+     "source": "포포투"
+    }
+   ]
+  },
+  {
+   "kw": "울브스 대 스완지 시티",
+   "traffic": "1000+",
+   "when": "12월 26일 23:10",
+   "news": [
+    {
+     "title": "Wolverhampton Wanderers v Swansea City: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Wolverhampton Wanderers vs Swansea City - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "kw": "박주민",
+   "traffic": "500+",
+   "when": "12월 26일 23:10",
+   "news": [
+    {
+     "title": "국회, 조희대 업추비 등 의혹 정조준‥24개 항목 사실조회 신청",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
+     "url": "https://www.donga.com/news/Politics/article/all/20261226/135268347/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "xrp",
+   "traffic": "200+",
+   "when": "12월 26일 23:10",
+   "news": [
+    {
+     "title": "A proposal would burn 30.8 billion XRP held in Ripple escrow, but it has not yet gone to a formal vote.",
+     "url": "https://pluang.com/en/news-feed/usulan-pembakaran-30-8-miliar-xrp-milik-ripple",
+     "source": "Pluang"
+    },
+    {
+     "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+     "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+     "source": "CryptoSlate"
+    }
+   ]
+  },
+  {
+   "kw": "토트넘 대 본머스",
+   "traffic": "10000+",
+   "when": "12월 26일 23:00",
+   "news": [
+    {
+     "title": "6861억원 가까이 쓰고도 모자란다고?…토트넘 데제르비 감독 “경쟁하려면 돈 더 써야”",
+     "url": "https://sports.khan.co.kr/article/202612261114003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "프리미어리그: 데 제르비 \"EPL 경쟁하려면 지출 필요하지만, 명확한 구상이 더 중요\"",
+     "url": "https://m.dongqiudi.com/ko/article/100105601",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "죽음",
+   "traffic": "200+",
+   "when": "12월 26일 22:50",
+   "news": [
+    {
+     "title": "그것이 알고싶다 : [12월 26일 예고] 나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건",
+     "url": "https://programs.sbs.co.kr/culture/unansweredquestions/clip/55073/22000641698",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "'그것이 알고 싶다'(그알) 부산 모텔 사망 사건의 충격적인 진실",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793352",
+     "source": "국제뉴스"
+    }
+   ]
+  },
   {
    "kw": "pss vs persija jakarta",
    "traffic": "100+",
    "when": "12월 26일 22:20",
    "news": []
-  },
-  {
-   "kw": "แอสตันวิลลา พบ ลีดส์",
-   "traffic": "200+",
-   "when": "12월 26일 22:00",
-   "news": [
-    {
-     "title": "พรีเมียร์ลีก: แอสตัน วิลลา แพ้ 4 นัดติดในวันบ็อกซิงเดย์ แต่มีชัยชนะรวมเป็นรองแค่แมนฯ ยูไนเต็ด",
-     "url": "https://m.dongqiudi.com/th/article/100106197",
-     "source": "懂球帝"
-    },
-    {
-     "title": "การทำนายผลการแข่งขันระหว่างแอสตันวิลล่ากับลีดส์: การปะทะกันระหว่างสองทีมที่อยู่ในฟอร์มที่ดี",
-     "url": "https://www.vietnam.vn/th/nhan-dinh-aston-villa-vs-leeds-man-so-tai-cua-hai-doi-vao-phom",
-     "source": "Vietnam.vn"
-    }
-   ]
   },
   {
    "kw": "승무원",
@@ -42,19 +127,19 @@
    ]
   },
   {
-   "kw": "kbs",
+   "kw": "แอสตันวิลลา พบ ลีดส์",
    "traffic": "200+",
-   "when": "12월 26일 21:40",
+   "when": "12월 26일 22:00",
    "news": [
     {
-     "title": "[Photo] Park Seong-ho walks red carpet with junior colleagues",
-     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/26/4G6Q5AYL6BD5ZETGASUZX34Q7Y/",
-     "source": "Chosunbiz"
+     "title": "สุดยอดที่สุดในพรีเมียร์ลีก! แอสตัน วิลลา ยืดสถิติไร้พ่าย 13 นัด ชนะ 7 เสมอ 6",
+     "url": "https://m.dongqiudi.com/th/article/100106354",
+     "source": "懂球帝"
     },
     {
-     "title": "“I Never Knew an Award Could Come Out of the Blue Like This”... Park Yong-taik Stunned by ‘Our Neighborhood Baseball Captain’ Win [2026 KBS Entertainment Awards]",
-     "url": "https://www.mk.co.kr/en/broadcasting-service/12243401",
-     "source": "매일경제"
+     "title": "\"สิงห์ผงาด\" เปิดถ้ำอัด \"ยูงทอง\" ศึกบ็อกซิงเดย์",
+     "url": "https://www.dailynews.co.th/news/6467772/",
+     "source": "เดลินิวส์"
     }
    ]
   },
@@ -64,99 +149,14 @@
    "when": "12월 26일 21:30",
    "news": [
     {
-     "title": "明天的天氣/寒流發威氣溫驟降！這1天全台更濕冷「跌破6度」最凍時間曝， 下周氣象一次看",
-     "url": "https://www.storm.mg/lifestyle/11194572",
-     "source": "風傳媒"
+     "title": "明天的天氣／週日清晨低溫恐探8度！西半部轉乾冷 跨年夜又有冷空氣",
+     "url": "https://newsdaily.tw/news/kt34jj4x36n",
+     "source": "newsdaily.tw"
     },
     {
-     "title": "今晚到明晨最冷！低溫下探6度 下週一陽光露臉回暖",
-     "url": "https://video.ltn.com.tw/article/Zy4CvYIZS_8/PLI7xntdRxhw25xi0xfr9JyGul5rEME7cJ",
-     "source": "自由時報"
-    }
-   ]
-  },
-  {
-   "kw": "로또1256",
-   "traffic": "200+",
-   "when": "12월 26일 21:20",
-   "news": [
-    {
-     "title": "[속보]로또 1256회 당첨번호 ‘9·10·15·21·23·40’…보너스 ‘28’",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01476006645682456&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "1256회 로또 1등 15명…당첨금 각 20억1천만원(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261226050100002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "면세점",
-   "traffic": "200+",
-   "when": "12월 26일 21:20",
-   "news": [
-    {
-     "title": "K면세점의 '세계 정복' 꿈…스스로 접은 이유",
-     "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/24/0029",
-     "source": "비즈워치"
-    },
-    {
-     "title": "롯데면세점 해외 점포 잇단 철수…투자금 96% 손상 처리",
-     "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34154",
-     "source": "필드뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "aston villa vs leeds",
-   "traffic": "500+",
-   "when": "12월 26일 21:00",
-   "news": [
-    {
-     "title": "Aston Villa vs Leeds Confirmed Lineups",
-     "url": "https://www.whoscored.com/news/X03p5zwxwECE1-SzGnn6-g/show/cng112-20261226-aston-villa-vs-leeds-confirmed-lineup-1798284393",
-     "source": "WhoScored.com"
-    },
-    {
-     "title": "WATCH Ipswich Town vs Brentford Live Free Score Updates, Stats and EPL Play-by-Play 2026",
-     "url": "https://steady.page/en/live-score-updates/posts/8cb5192d-9a01-481d-8c97-c7a1bec62438",
-     "source": "Steady"
-    }
-   ]
-  },
-  {
-   "kw": "사고",
-   "traffic": "1000+",
-   "when": "12월 26일 21:00",
-   "news": [
-    {
-     "title": "어린 자녀 태우고 만취 운전하다 택시 추돌…30대 여성 입건",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748819",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "대전서 택시 들이받고 뒤집힌 음주운전 차량... 운전자 ‘면허취소’ 수준",
-     "url": "https://news.jtbc.co.kr/article/NB12334921",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "한갱",
-   "traffic": "200+",
-   "when": "12월 26일 21:00",
-   "news": [
-    {
-     "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226048600017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[사진]‘2026 숲 스트리머 대상’ 영광의 얼굴",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GE4GENBXMVRTQMRSMYYTCZRXMI/",
-     "source": "Chosunbiz"
+     "title": "寒流冰封東亞！衛星雲圖驚見千公里冷平流雲系 台灣明轉乾冷",
+     "url": "https://newtalk.tw/news/view/2026-12-26/1078909",
+     "source": "Newtalk新聞"
     }
    ]
   }
