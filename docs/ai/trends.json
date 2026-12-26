@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-27 06:23",
+ "updated": "2026-12-27 07:23",
  "items": [
   {
-   "kw": "김종국",
+   "kw": "대구신문",
    "traffic": "200+",
+   "when": "12월 27일 06:20",
+   "news": []
+  },
+  {
+   "kw": "맨체스터 유나이티드 fc",
+   "traffic": "100+",
+   "when": "12월 27일 05:50",
+   "news": [
+    {
+     "title": "[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나이티드 리산드로 마르티네스→마타이스 더 리흐트, 결국 부상으로 노팅엄전 OUT",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "90년 만에 20위로 성탄 맞은 맨유…‘복싱데이 안방 불패’ 지킬까",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "김종국",
+   "traffic": "1000+",
    "when": "12월 27일 05:20",
    "news": [
     {
@@ -20,13 +43,13 @@
   },
   {
    "kw": "newcastle vs man city",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 05:20",
    "news": [
     {
-     "title": "Newcastle vs Man City: Lineups, Prediction, Odds & Bet Builder Tip",
-     "url": "https://www.whoscored.com/articles/nISu_-dkika6oyjP0-sDTg/show/cng111-20261226-newcastle-vs-man-city-prediction-1798290058",
-     "source": "WhoScored.com"
+     "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+     "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+     "source": "BBC"
     },
     {
      "title": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
@@ -41,7 +64,7 @@
    "when": "12월 27일 03:50",
    "news": [
     {
-     "title": "Fulham vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+     "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
      "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
      "source": "BBC"
     },
@@ -63,25 +86,25 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[사진]감스트, 여자친구 기래민과 함께",
-     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MVSGEZLEG4ZDAZBXGJQTCY3FGE/",
-     "source": "조선일보"
+     "title": "[사진]감스트, 여자친구 기래민과 '파이팅'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GEZGGMJSGJSTCYJZGEZTMMDFHA/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
    "kw": "hull vs liverpool",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 03:20",
    "news": [
     {
-     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-     "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-     "source": "BBC"
+     "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
+     "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+     "source": "ESPN"
     },
     {
-     "title": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
-     "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
+     "title": "Hull 1-1 Liverpool: How the players rated",
+     "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
      "source": "BBC"
     }
    ]
@@ -92,13 +115,13 @@
    "when": "12월 27일 02:10",
    "news": [
     {
-     "title": "'꼴찌' 맨유, 선덜랜드 핵심 없다고 안심할 수 없다...브로비-자카 빠졌는데, 에버턴 상대로 완승! 사령탑 \"공 잘 소유했고, 조직적으로 움직였어\" 칭찬",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701530",
-     "source": "인터풋볼"
+     "title": "'모예스 600번째 경기 악몽' 에버턴, 선덜랜드에 0-2 패배…EPL 7경기 무승·홈팬 야유",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855372",
+     "source": "제민일보"
     },
     {
-     "title": "프리미어리그: 에버튼, 데이비드 모예스 체제 첫 3연패…2011년 이후 처음",
-     "url": "https://m.dongqiudi.com/ko/article/100106637",
+     "title": "프리미어리그: 모예스: 에버튼은 올바른 방향으로 가고 있다, 내 경험이 팀을 이끌길",
+     "url": "https://m.dongqiudi.com/ko/article/100105314",
      "source": "懂球帝"
     }
    ]
@@ -114,9 +137,9 @@
      "source": "제민일보"
     },
     {
-     "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855368",
-     "source": "제민일보"
+     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -126,48 +149,14 @@
    "when": "12월 27일 01:40",
    "news": [
     {
-     "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
-     "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
-     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218226",
-     "source": "풋볼리스트"
-    }
-   ]
-  },
-  {
-   "kw": "레스터 시티 대 afc 윔블던",
-   "traffic": "100+",
-   "when": "12월 27일 01:40",
-   "news": [
-    {
-     "title": "Leicester City 4-1 AFC Wimbledon: Foxes fight back to thump Dons",
-     "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Leicester City vs AFC Wimbledon - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "kw": "기사",
-   "traffic": "1000+",
-   "when": "12월 27일 01:00",
-   "news": [
-    {
-     "title": "팔콘파이낸스(FF), 첫 언락 이틀 앞두고 ‘3개월 분할 해제’ 표결…3개 지갑 5,500만 표 찬성",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855382",
+     "title": "'에건 동점골' 헐시티, 리버풀 1-1 무승부…EPL 홈 무패 행진·리버풀 승점 30",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855389",
      "source": "제민일보"
     },
     {
-     "title": "세종시민 직장 만족도 확 달라졌다…워라밸 중시 경향 뚜렷",
-     "url": "https://www.kcilbo.com/articles/2026122760081",
-     "source": "경충일보"
+     "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+     "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+     "source": "스포츠조선"
     }
    ]
   }
