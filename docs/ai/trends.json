@@ -1,9 +1,83 @@
 {
- "updated": "2026-12-26 10:23",
+ "updated": "2026-12-26 11:23",
  "items": [
   {
+   "kw": "이투스교육",
+   "traffic": "100+",
+   "when": "12월 26일 10:10",
+   "news": [
+    {
+     "title": "1.7만원을 46만원에 사라니… 일타 강사, 인강 권력과 전면전",
+     "url": "https://www.chosun.com/national/education/2026/12/25/KIUNU6I5HNF33CHZXTKYBUUF4E/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이지영 결국 폭탄선언 하더니…드러난 인강 시장의 민낯",
+     "url": "https://www.hankyung.com/article/2026122524261",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "금융감독원",
+   "traffic": "100+",
+   "when": "12월 26일 10:10",
+   "news": [
+    {
+     "title": "[사설] 심판이 선수로 직행하는 ‘신종 낙하산’의 출현",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/26/KZVL53TPARFO3LD7C343UWDI5A/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[사설]농협금융 회장 내정된 금감원 부원장… 이런 경우는 없었다",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261224/135264829/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국 기후에너지환경부 장관",
+   "traffic": "200+",
+   "when": "12월 26일 10:00",
+   "news": []
+  },
+  {
+   "kw": "세종특별자치시",
+   "traffic": "2000+",
+   "when": "12월 26일 09:40",
+   "news": [
+    {
+     "title": "4개 특별자치시도, 재정·자치권 공동 대응",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746016",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "한은도 세종 가는데 국회는 여의도에…행정수도법 연내 처리 무산",
+     "url": "https://www.fnnews.com/news/202612231640436236",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "용인서울고속도로",
+   "traffic": "200+",
+   "when": "12월 26일 09:30",
+   "news": [
+    {
+     "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기 착공 필요성 커져",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340156",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
    "kw": "정철원",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 26일 09:10",
    "news": [
     {
@@ -20,7 +94,7 @@
   },
   {
    "kw": "김포시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 26일 09:10",
    "news": []
   },
@@ -43,7 +117,7 @@
   },
   {
    "kw": "야구",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 26일 08:50",
    "news": [
     {
@@ -59,95 +133,10 @@
    ]
   },
   {
-   "kw": "대한민국 축구 국가대표팀",
-   "traffic": "200+",
-   "when": "12월 26일 08:50",
-   "news": [
-    {
-     "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428",
-     "source": "인터풋볼"
-    },
-    {
-     "title": "\"아틀레티코서 450경기 뛰고 은퇴하고 싶다\" 이강인 동료 깜짝 고백…계약 만료 6개월 앞둔 베테랑 미친 충성심",
-     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102636",
-     "source": "포포투"
-    }
-   ]
-  },
-  {
    "kw": "대전광역시",
    "traffic": "200+",
    "when": "12월 26일 08:50",
    "news": []
-  },
-  {
-   "kw": "인공지능",
-   "traffic": "500+",
-   "when": "12월 26일 08:40",
-   "news": [
-    {
-     "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
-     "url": "https://www.hankyung.com/article/202612252526i",
-     "source": "한국경제"
-    },
-    {
-     "title": "美 칩수출통제법, 中 따라올 시간 늦춘다...\"AI 격차 2개월 확대 관측\"",
-     "url": "https://www.fnnews.com/news/202612260912427270",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "신동엽",
-   "traffic": "1000+",
-   "when": "12월 26일 08:30",
-   "news": [
-    {
-     "title": "관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GI4DKZLFGRRTSZRVGVTGENZZGI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "전현무·신동엽·김숙·김영희 대상 경쟁…‘2026 KBS 연예대상’ 오늘 개최 [돌파구]",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12243120",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "오은영",
-   "traffic": "5000+",
-   "when": "12월 26일 08:20",
-   "news": [
-    {
-     "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
-     "url": "https://www.newsis.com/view/NISX20261225_0003924118",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "드라마",
-   "traffic": "10000+",
-   "when": "12월 26일 08:20",
-   "news": [
-    {
-     "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855111",
-     "source": "제민일보"
-    },
-    {
-     "title": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
-     "url": "https://www.fnnews.com/news/202612231737593476",
-     "source": "파이낸셜뉴스"
-    }
-   ]
   }
  ]
 }
