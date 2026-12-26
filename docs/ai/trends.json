@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-27 03:23",
+ "updated": "2026-12-27 04:23",
  "items": [
   {
+   "kw": "hull vs liverpool",
+   "traffic": "100+",
+   "when": "12월 27일 03:20",
+   "news": [
+    {
+     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+     "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Hull City vs Liverpool - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
    "kw": "에버튼 대 선덜랜드 순위",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 02:10",
    "news": [
     {
@@ -75,14 +92,14 @@
    "when": "12월 27일 01:00",
    "news": [
     {
-     "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813106",
-     "source": "일간투데이"
+     "title": "서해안고속도로 고창 대산휴게소 인근서 눈길 차량 추돌 사고",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748841",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "16개 시도 중 1위..전북자치도, 제19회 대한민국 지방재정대상 대통령상 영예",
-     "url": "https://kpenews.com/View.aspx?No=4374805",
-     "source": "한국정경신문"
+     "title": "서해안고속도로에서 승합차 방호벽 들이받고 넘어져",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612211720394838",
+     "source": "YTN"
     }
    ]
   },
@@ -114,9 +131,9 @@
      "source": "BBC"
     },
     {
-     "title": "주유엔 美대사 \"쿠바 정권 고립돼…존립 기반 붕괴\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227002100071",
-     "source": "연합뉴스"
+     "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
+     "url": "https://www.voakorea.com/a/8240345.html",
+     "source": "VOA 한국어 홈페이지"
     }
    ]
   },
@@ -143,26 +160,14 @@
    "when": "12월 26일 23:40",
    "news": [
     {
-     "title": "Celtic의 Boxing Day Motherwell전, TV 생중계 없이 치러진다",
-     "url": "https://m.dongqiudi.com/ko/news/523615",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "spurs vs bournemouth",
-   "traffic": "500+",
-   "when": "12월 26일 23:40",
-   "news": [
-    {
-     "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
-     "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
-     "source": "BBC"
+     "title": "셀틱, 머더웰과 1-1 무승부…막판 동점골 허용",
+     "url": "https://news.jkn.co.kr/post/1199223",
+     "source": "재경일보"
     },
     {
-     "title": "Beaten on Boxing Day - Cherries' winless run extends after narrow defeat at Spurs",
-     "url": "https://uk.news.yahoo.com/beaten-boxing-day-cherries-winless-170500683.html",
-     "source": "Yahoo News UK"
+     "title": "하트 오브 미들로디언 대 하이버니언 중계 – 스코티시 프리미어십 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4557671",
+     "source": "懂球帝"
     }
    ]
   }
