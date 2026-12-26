@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-26 18:44",
+ "updated": "2026-12-26 19:23",
  "items": [
   {
+   "kw": "주제 무리뉴",
+   "traffic": "200+",
+   "when": "12월 26일 18:10",
+   "news": [
+    {
+     "title": "'충격! 6년 재계약한지 4개월만에…' 비니시우스, 아스널 임대 이적설 급부상! 英스카이스포츠 \"레알도 제안에 열려 있다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/25/G42DQNBRG43WMYJWMMZTOZBRMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'비니시우스가 어쩌다 임대 매물로...' 6년 재계약 잉크도 안 말랐는데, 레알 태도 돌변! 아스날 초대형 영입 기회",
+     "url": "https://www.koreadaily.com/article/20261224234313909",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "sll 결승",
+   "traffic": "200+",
+   "when": "12월 26일 18:00",
+   "news": [
+    {
+     "title": "SOOP SLL 윈터 결승, 김민교·스맵 이끄는 두 팀 우승 대결",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
+     "source": "로이슈"
+    },
+    {
+     "title": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
+     "url": "https://www.kukinews.com/article/view/kuk202612240169",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "south africa vs england",
+   "traffic": "200+",
+   "when": "12월 26일 17:50",
+   "news": [
+    {
+     "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Proteas fired up to show they're still world's No.1 - Bavuma | Coventry Telegraph - newspaper",
+     "url": "https://www.magzter.com/stories/newspaper/Coventry-Telegraph/PROTEAS-FIRED-UP-TO-SHOW-THEYRE-STILL-WORLDS-NO1-BAVUMA",
+     "source": "Magzter"
+    }
+   ]
+  },
+  {
    "kw": "손영권",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 26일 17:40",
    "news": [
     {
@@ -12,15 +63,15 @@
      "source": "매일경제"
     },
     {
-     "title": "45세 김자연, 남편 70세 삼성 고문 손영권과 첫 성탄절 \"더 없이 감사\"",
-     "url": "https://www.newsis.com/view/NISX20261225_0003924124",
-     "source": "뉴시스"
+     "title": "모델 김자연, '25살 연상 남편' 손영권 삼성전자 고문과 첫 성탄절",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01348086645682456&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
   {
    "kw": "강풍",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 26일 17:40",
    "news": [
     {
@@ -117,57 +168,6 @@
      "title": "오산시의회, 제308회 제2차 정례회 폐회…27일간의 의정활동 마무리",
      "url": "https://www.sisanpeople.com/17869",
      "source": "시사앤피플"
-    }
-   ]
-  },
-  {
-   "kw": "jyp 엔터테인먼트",
-   "traffic": "1000+",
-   "when": "12월 26일 16:30",
-   "news": [
-    {
-     "title": "새해에도 글로벌 인기…'K팝 아이돌' 해외서 새해맞이 나선다",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909336",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "스트레이 키즈, 크리스마스 '더 시즌즈'·'가요대전' 동시 출격",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=792682",
-     "source": "싱글리스트"
-    }
-   ]
-  },
-  {
-   "kw": "고우림",
-   "traffic": "500+",
-   "when": "12월 26일 16:30",
-   "news": [
-    {
-     "title": "고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로 해야 할 듯”(불후)",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12243113",
-     "source": "매일경제"
-    },
-    {
-     "title": "고우림·조민규, A20 LITE '미혼 & 기혼' 듀오 결성",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793299",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김성원",
-   "traffic": "100+",
-   "when": "12월 26일 16:20",
-   "news": [
-    {
-     "title": "2차 공공기관 이전 여야 대립‥\"전면 재검토\"·\"방치는 자해\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10003283_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "항공안전기술원 이전 후폭풍…드론산업 기반 흔들리는 인천",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340190",
-     "source": "인천일보"
     }
    ]
   }
