@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-26 20:23",
+ "updated": "2026-12-26 21:23",
  "items": [
+  {
+   "kw": "디씨",
+   "traffic": "200+",
+   "when": "12월 26일 20:20",
+   "news": [
+    {
+     "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
+     "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
+     "source": "Fox News"
+    },
+    {
+     "title": "Former patient waited 5 hours for doctor before shooting him in Reston Hospital parking lot",
+     "url": "https://www.nbcwashington.com/news/local/northern-virginia/physician-shot-at-reston-hospital-center-parking-lot/4199772/",
+     "source": "NBC4 Washington"
+    }
+   ]
+  },
+  {
+   "kw": "자녀",
+   "traffic": "200+",
+   "when": "12월 26일 20:10",
+   "news": [
+    {
+     "title": "어린 자녀 둘 태우고 만취운전한 30대 엄마…택시 들이박아 6명 부상",
+     "url": "https://www.donga.com/news/Society/article/all/20261226/135269126/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "대전서 택시 들이받고 뒤집힌 음주운전 차량... 운전자 ‘면허취소’ 수준",
+     "url": "https://news.jtbc.co.kr/article/NB12334921",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "아이폰",
+   "traffic": "200+",
+   "when": "12월 26일 20:10",
+   "news": [
+    {
+     "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+     "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
+     "url": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
+     "source": "CNET"
+    }
+   ]
+  },
+  {
+   "kw": "미미미누",
+   "traffic": "200+",
+   "when": "12월 26일 19:50",
+   "news": [
+    {
+     "title": "승제T가 호출한 수학반 재수생 부모님!? “다 제 탓이에요”",
+     "url": "https://ichannela.com/program/clip/000000566150.do",
+     "source": "채널A"
+    },
+    {
+     "title": "전현무, \"내 딸은 사교육 없이 전교 1등 해야\"라는 정승제에 \"결혼도 안 해놓고\" (티처스3)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/24/G44TGYRUMRRTOZBQMQYDMMZWMM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "김주애",
+   "traffic": "100+",
+   "when": "12월 26일 19:50",
+   "news": [
+    {
+     "title": "김정은, 백두산 스키휴양지 준공식…주애, 가죽코트입고 활강(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226008451504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "흐뭇한 김정은 옆 열렬 박수…'김주애 스키샷' 또 꺼냈다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910586",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "레버리지",
+   "traffic": "2000+",
+   "when": "12월 26일 19:40",
+   "news": [
+    {
+     "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
+     "url": "https://www.hankyung.com/article/2026122493436",
+     "source": "한국경제"
+    },
+    {
+     "title": "출시 독려하더니 이젠 상폐 거론… 단일종목 ETF 7개월 만에 퇴출 위기",
+     "url": "https://www.hankookilbo.com/news/article/A2026122315590003506",
+     "source": "한국일보"
+    }
+   ]
+  },
   {
    "kw": "로이킴",
    "traffic": "100+",
@@ -19,19 +121,36 @@
    ]
   },
   {
+   "kw": "스피드",
+   "traffic": "100+",
+   "when": "12월 26일 19:20",
+   "news": [
+    {
+     "title": "박지수를 버텨야 했던 BNK, 모자랐던 리카의 힘",
+     "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065614207751591",
+     "source": "바스켓코리아"
+    },
+    {
+     "title": "[포토] 열정 넘치는 최윤아 감독",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751689",
+     "source": "폴리뉴스 Polinews"
+    }
+   ]
+  },
+  {
    "kw": "우선주",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 26일 19:00",
    "news": [
     {
-     "title": "삼성전자보다 더 오른 삼성전자우, 왜?",
-     "url": "https://www.mk.co.kr/news/economy/12241269",
-     "source": "매일경제"
+     "title": "씨엔에스 파마슈티컬스 주가 전망…우선주 264만주 발행 자산 인수",
+     "url": "https://news.jkn.co.kr/post/1198565",
+     "source": "재경일보"
     },
     {
-     "title": "연말 배당 기대감에 삼성전자우 강세… 배당수익률 따져보니",
-     "url": "https://www.etoday.co.kr/news/view/2663571",
-     "source": "이투데이"
+     "title": "‘미운 오리’ 삼전우 몸값 다시 매겨질까",
+     "url": "https://www.mk.co.kr/news/economy/12242261",
+     "source": "매일경제"
     }
    ]
   },
@@ -49,125 +168,6 @@
      "title": "강동윤·오유진 9단, 바둑 ‘세계 챔피언 부부’ 탄생",
      "url": "https://www.chosun.com/sports/sports_general/2026/12/24/2JOH5EDYSZGCVJ2GSPMBBBXOJ4/",
      "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "sa vs eng",
-   "traffic": "200+",
-   "when": "12월 26일 18:40",
-   "news": [
-    {
-     "title": "Can upbeat England breach South Africa's fortress?",
-     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "England Restricts South Africa to 72-4 at Lunch in Centurion",
-     "url": "https://cwibc.co.id/en/england-dominates-south-africa-centurion",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "kw": "행운버거",
-   "traffic": "200+",
-   "when": "12월 26일 18:30",
-   "news": [
-    {
-     "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
-     "url": "https://www.hankyung.com/article/202612241589i",
-     "source": "한국경제"
-    },
-    {
-     "title": "햄버거 하나 먹으면 100원 기부…맥도날드 ‘행운버거’ 28일 출시",
-     "url": "https://www.mk.co.kr/news/business/12242800",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "주제 무리뉴",
-   "traffic": "1000+",
-   "when": "12월 26일 18:10",
-   "news": [
-    {
-     "title": "주제 무리뉴, 1월 선수 매각 반대…레알 마드리드 현 선수단 그대로 간다",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855344",
-     "source": "제민일보"
-    },
-    {
-     "title": "“손흥민, 너 경기 뛰기 싫어?” 韓 축구 캡틴 SON에게 독설 뱉었던 무리뉴 감독 “레알 마드리드에 1월 선수...",
-     "url": "https://sports.khan.co.kr/article/202612260707003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "kw": "sll 결승",
-   "traffic": "200+",
-   "when": "12월 26일 18:00",
-   "news": [
-    {
-     "title": "SOOP SLL 윈터 결승, 김민교·스맵 이끄는 두 팀 우승 대결",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
-     "source": "로이슈"
-    },
-    {
-     "title": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
-     "url": "http://www.inews24.com/view/9991943",
-     "source": "아이뉴스24"
-    }
-   ]
-  },
-  {
-   "kw": "손영권",
-   "traffic": "1000+",
-   "when": "12월 26일 17:40",
-   "news": [
-    {
-     "title": "김자연, 25세 연상 삼성전자 고문 남편과 첫 성탄절…“더없이 감사”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12243117",
-     "source": "매일경제"
-    },
-    {
-     "title": "모델 김자연, '25살 연상 남편' 손영권 삼성전자 고문과 첫 성탄절",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01348086645682456&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "강풍",
-   "traffic": "1000+",
-   "when": "12월 26일 17:40",
-   "news": [
-    {
-     "title": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261226035901056",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한라산에 13.2㎝ 폭설…산간도로·한라산 탐방로 ‘전면통제’",
-     "url": "https://www.donga.com/news/Society/article/all/20261226/135268673/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "김성주",
-   "traffic": "1000+",
-   "when": "12월 26일 17:30",
-   "news": [
-    {
-     "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
-     "source": "조선일보"
-    },
-    {
-     "title": "대구 동구, 2차 공공기관 4개 핵심기관 중점 유치",
-     "url": "https://www.viva100.com/article/20261226500278",
-     "source": "브릿지경제"
     }
    ]
   }
