@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-26 18:23",
+ "updated": "2026-12-26 18:44",
  "items": [
+  {
+   "kw": "손영권",
+   "traffic": "100+",
+   "when": "12월 26일 17:40",
+   "news": [
+    {
+     "title": "김자연, 25세 연상 삼성전자 고문 남편과 첫 성탄절…“더없이 감사”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12243117",
+     "source": "매일경제"
+    },
+    {
+     "title": "45세 김자연, 남편 70세 삼성 고문 손영권과 첫 성탄절 \"더 없이 감사\"",
+     "url": "https://www.newsis.com/view/NISX20261225_0003924124",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "강풍",
+   "traffic": "500+",
+   "when": "12월 26일 17:40",
+   "news": [
+    {
+     "title": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226035901056",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "잇단 교통사고에 차량 수십대 고립…제주 대설·한파에 피해 속출",
+     "url": "https://www.mk.co.kr/news/society/12243223",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "김성주",
+   "traffic": "1000+",
+   "when": "12월 26일 17:30",
+   "news": [
+    {
+     "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "대구 동구, 2차 공공기관 4개 핵심기관 중점 유치",
+     "url": "https://www.viva100.com/article/20261226500278",
+     "source": "브릿지경제"
+    }
+   ]
+  },
   {
    "kw": "김신영",
    "traffic": "100+",
@@ -12,15 +63,15 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
-     "url": "https://www.koreadaily.com/article/20261225074241729",
-     "source": "미주중앙일보"
+     "title": "‘나 혼자 산다’ 봄동비빔국수 장면 최고 5.8%",
+     "url": "https://www.jejutwn.com/news/article.html?no=465946",
+     "source": "제주교통복지신문"
     }
    ]
   },
   {
    "kw": "범죄",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 26일 17:00",
    "news": [
     {
@@ -71,7 +122,7 @@
   },
   {
    "kw": "jyp 엔터테인먼트",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 26일 16:30",
    "news": [
     {
@@ -117,57 +168,6 @@
      "title": "항공안전기술원 이전 후폭풍…드론산업 기반 흔들리는 인천",
      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340190",
      "source": "인천일보"
-    }
-   ]
-  },
-  {
-   "kw": "캠퍼밴",
-   "traffic": "200+",
-   "when": "12월 26일 16:20",
-   "news": [
-    {
-     "title": "레이보다 작은데 2.26m 침대에 샤워기까지…2천만 원대 캠핑카 등장",
-     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065623187192848",
-     "source": "더드라이브"
-    },
-    {
-     "title": "3천만원에 침실·주방·태양광·무시동 히터까지…다 갖춘 초소형 카라반 등장",
-     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065602443092246",
-     "source": "더드라이브"
-    }
-   ]
-  },
-  {
-   "kw": "수원 kt 대 부산 kcc",
-   "traffic": "1000+",
-   "when": "12월 26일 16:10",
-   "news": [
-    {
-     "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
-     "url": "https://sports.khan.co.kr/article/202612261624003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
-     "url": "https://www.sportsworldi.com/newsView/20261226503640",
-     "source": "스포츠월드"
-    }
-   ]
-  },
-  {
-   "kw": "성리",
-   "traffic": "500+",
-   "when": "12월 26일 16:00",
-   "news": [
-    {
-     "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434",
-     "source": "전남일보|진일보"
-    },
-    {
-     "title": "트로트 4대천왕 성리·김용빈, 왕좌 놓고 최후의 격돌…더팬 2,556표 차 초접전",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854572",
-     "source": "제민일보"
     }
    ]
   }
