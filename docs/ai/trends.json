@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-26 17:23",
+ "updated": "2026-12-26 18:23",
  "items": [
+  {
+   "kw": "김신영",
+   "traffic": "100+",
+   "when": "12월 26일 17:10",
+   "news": [
+    {
+     "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+     "url": "https://www.koreadaily.com/article/20261225074241729",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "범죄",
+   "traffic": "200+",
+   "when": "12월 26일 17:00",
+   "news": [
+    {
+     "title": "[단독] 尹 경호본부장, 총선 앞두고 ‘범죄와의 전쟁’ 포스터에 민주당 의원 합성 지시",
+     "url": "https://www.segye.com/newsView/20261225502778",
+     "source": "세계일보"
+    },
+    {
+     "title": "법원, 야당 비방 합성물 전파 지시한 尹 정부 경호본부장 해임에 \"적법\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003186_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "정지소",
+   "traffic": "100+",
+   "when": "12월 26일 17:00",
+   "news": [
+    {
+     "title": "정지소, 성(姓)까지 바꾼 가정사 고백..\"재혼 사실, 동생이 알게 하고 싶지 않아\"",
+     "url": "https://www.fnnews.com/news/202612261321054293",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "“동생을 위해”...정지소, 새아버지 성으로 개명한 이유",
+     "url": "https://www.mk.co.kr/news/culture/12243195",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "오산시장",
+   "traffic": "200+",
+   "when": "12월 26일 16:40",
+   "news": [
+    {
+     "title": "[강대웅의 정문일침(頂門一鍼)] 조용호 시장, 민생을 살피고 '자족도시 오산' 설계하다",
+     "url": "https://www.ajunews.com/view/20261225185121673",
+     "source": "아주경제"
+    },
+    {
+     "title": "오산시의회, 제308회 제2차 정례회 폐회…27일간의 의정활동 마무리",
+     "url": "https://www.sisanpeople.com/17869",
+     "source": "시사앤피플"
+    }
+   ]
+  },
+  {
+   "kw": "jyp 엔터테인먼트",
+   "traffic": "500+",
+   "when": "12월 26일 16:30",
+   "news": [
+    {
+     "title": "새해에도 글로벌 인기…'K팝 아이돌' 해외서 새해맞이 나선다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909336",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "스트레이 키즈, 크리스마스 '더 시즌즈'·'가요대전' 동시 출격",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=792682",
+     "source": "싱글리스트"
+    }
+   ]
+  },
+  {
+   "kw": "고우림",
+   "traffic": "500+",
+   "when": "12월 26일 16:30",
+   "news": [
+    {
+     "title": "고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로 해야 할 듯”(불후)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243113",
+     "source": "매일경제"
+    },
+    {
+     "title": "고우림·조민규, A20 LITE '미혼 & 기혼' 듀오 결성",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793299",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김성원",
+   "traffic": "100+",
+   "when": "12월 26일 16:20",
+   "news": [
+    {
+     "title": "2차 공공기관 이전 여야 대립‥\"전면 재검토\"·\"방치는 자해\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003283_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "항공안전기술원 이전 후폭풍…드론산업 기반 흔들리는 인천",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340190",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "캠퍼밴",
+   "traffic": "200+",
+   "when": "12월 26일 16:20",
+   "news": [
+    {
+     "title": "레이보다 작은데 2.26m 침대에 샤워기까지…2천만 원대 캠핑카 등장",
+     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065623187192848",
+     "source": "더드라이브"
+    },
+    {
+     "title": "3천만원에 침실·주방·태양광·무시동 히터까지…다 갖춘 초소형 카라반 등장",
+     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065602443092246",
+     "source": "더드라이브"
+    }
+   ]
+  },
   {
    "kw": "수원 kt 대 부산 kcc",
    "traffic": "1000+",
@@ -29,136 +165,11 @@
      "source": "전남일보|진일보"
     },
     {
-     "title": "김용빈, 과반 득표로 트로트 왕좌 수성…팬투표 2연패 달성",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854870",
+     "title": "트로트 4대천왕 성리·김용빈, 왕좌 놓고 최후의 격돌…더팬 2,556표 차 초접전",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854572",
      "source": "제민일보"
     }
    ]
-  },
-  {
-   "kw": "미확인비행체",
-   "traffic": "1000+",
-   "when": "12월 26일 15:50",
-   "news": [
-    {
-     "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
-     "url": "https://www.khan.co.kr/article/202612261007001",
-     "source": "경향신문"
-    },
-    {
-     "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507&plink=ORI&cooper=RSS",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "필리버스터",
-   "traffic": "500+",
-   "when": "12월 26일 15:50",
-   "news": [
-    {
-     "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
-     "url": "https://www.khan.co.kr/article/202612261409001",
-     "source": "경향신문"
-    },
-    {
-     "title": "與, 국힘에 \"학생 행진 보답한다면서 청년·민생법 처리는 막나\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226028500001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스테픈 커리",
-   "traffic": "100+",
-   "when": "12월 26일 15:40",
-   "news": [
-    {
-     "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854904",
-     "source": "제민일보"
-    },
-    {
-     "title": "‘오른쪽 팔꿈치 통증’ 스테픈 커리, 덴버와의 크리스마스 경기 출전 불투명",
-     "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133204",
-     "source": "루키"
-    }
-   ]
-  },
-  {
-   "kw": "소비",
-   "traffic": "200+",
-   "when": "12월 26일 15:30",
-   "news": [
-    {
-     "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
-     "url": "https://www.hankyung.com/article/202612239164i",
-     "source": "한국경제"
-    },
-    {
-     "title": "배달거지 허위 환불 사기죄 처벌은… 305회 770여만원 편취 징역 1년",
-     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8680",
-     "source": "https://www.diarypoint.com/"
-    }
-   ]
-  },
-  {
-   "kw": "박충권",
-   "traffic": "200+",
-   "when": "12월 26일 15:10",
-   "news": [
-    {
-     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-     "url": "https://www.khan.co.kr/article/202612261136001",
-     "source": "경향신문"
-    },
-    {
-     "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
-     "url": "https://news.jtbc.co.kr/article/NB12334826",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "양지원",
-   "traffic": "200+",
-   "when": "12월 26일 14:50",
-   "news": [
-    {
-     "title": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855089",
-     "source": "제민일보"
-    },
-    {
-     "title": "\"13년간 활동은 고작 몇 달\"…택배·배달로 생계 이어간 '슈퍼스타' 준우승자의 사연, 결국 눈물바다('미스터트롯4')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MZRTSYLBGVQTKOLGHAZWGMTGMY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "영공",
-   "traffic": "500+",
-   "when": "12월 26일 14:30",
-   "news": [
-    {
-     "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[그래픽] 최근 러시아 유럽 침범 현황",
-     "url": "https://www.yna.co.kr/view/GYH20261226000100044",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "한화시스템",
-   "traffic": "500+",
-   "when": "12월 26일 14:20",
-   "news": []
   }
  ]
 }
