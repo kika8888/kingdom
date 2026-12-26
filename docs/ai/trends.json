@@ -1,9 +1,145 @@
 {
- "updated": "2026-12-26 11:23",
+ "updated": "2026-12-26 11:54",
  "items": [
   {
-   "kw": "이투스교육",
+   "kw": "김송",
+   "traffic": "2000+",
+   "when": "12월 26일 10:40",
+   "news": [
+    {
+     "title": "‘강원래♥’ 김송, 9시간 대수술 후 “생존 신고”…퉁퉁 부은 얼굴, 대체 무슨 일?",
+     "url": "https://www.sedaily.com/article/20130714",
+     "source": "서울경제"
+    },
+    {
+     "title": "\"완벽하네\" 김송, 얼굴·목까지...9시간 걸려 받은 성형수술 뭐길래 '깜짝' [헬스톡]",
+     "url": "https://www.fnnews.com/news/202612241352483295",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "강남세브란스병원",
+   "traffic": "500+",
+   "when": "12월 26일 10:40",
+   "news": [
+    {
+     "title": "이대목동·강남세브란스병원은 왜 탈락했나…상급종합병원 지정평가 뜯어보니",
+     "url": "https://m.medigatenews.com/news/978431142",
+     "source": "MEDI:GATE NEWS"
+    },
+    {
+     "title": "차그룹·인제대 ‘웃고’ 이대·연대 ‘답답’",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=944068",
+     "source": "데일리메디"
+    }
+   ]
+  },
+  {
+   "kw": "부대",
+   "traffic": "200+",
+   "when": "12월 26일 10:40",
+   "news": [
+    {
+     "title": "연말 전방부대 방문-신병교육 수료식 행사",
+     "url": "https://www.president.go.kr/photos/president/uM7w1oOc",
+     "source": "대한민국 청와대"
+    },
+    {
+     "title": "병사에게 ‘하트’ 선물 받은 이 대통령…\"건강하게 복무 잘하라\" 격려",
+     "url": "https://news.jtbc.co.kr/article/NB12334495",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "인천대학교 송도캠퍼스",
+   "traffic": "500+",
+   "when": "12월 26일 10:30",
+   "news": [
+    {
+     "title": "[속보]인천대 학생총회서 ‘유승민 딸’ 교수 임용 문제 안건으로 다룬다",
+     "url": "https://www.munhwa.com/article/11641259",
+     "source": "문화일보"
+    },
+    {
+     "title": "부정청탁 맞지만 임용은 그대로?…유담 교수직 유지에 인천대 ‘규탄 총회’ 소집",
+     "url": "https://news.jtbc.co.kr/article/NB12334803",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "경비",
+   "traffic": "500+",
+   "when": "12월 26일 10:30",
+   "news": [
+    {
+     "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
+     "url": "https://www.yna.co.kr/view/AKR20261225064100504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“군 위병소 경계근무 갔다올게”…내년부터 민간인도 투입한다는데, 이유가",
+     "url": "https://www.mk.co.kr/news/politics/12243151",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "관광객",
+   "traffic": "500+",
+   "when": "12월 26일 10:30",
+   "news": [
+    {
+     "title": "\"꼭 다시 올래요\"…관광객 3천만 시대 앞당긴다",
+     "url": "https://www.yna.co.kr/view/MYH20261225007200038",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "방한객 2000만 시대 … 네이버, 지도 앞세워 외국인 소비 잡는다",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450130.html",
+     "source": "뉴데일리 경제"
+    }
+   ]
+  },
+  {
+   "kw": "노홍철",
+   "traffic": "200+",
+   "when": "12월 26일 10:30",
+   "news": [
+    {
+     "title": "MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원' 극복전략?",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401732.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "노홍철 152억 가로수길 빌딩 숙박업 도전 수지타산 분석",
+     "url": "https://www.christiandaily.co.kr/news/169539",
+     "source": "기독일보"
+    }
+   ]
+  },
+  {
+   "kw": "방시혁",
    "traffic": "100+",
+   "when": "12월 26일 10:30",
+   "news": [
+    {
+     "title": "‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다 [종목Pick]",
+     "url": "https://biz.heraldcorp.com/article/10979883",
+     "source": "헤럴드경제"
+    },
+    {
+     "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
+     "url": "https://www.segye.com/newsView/20261223516050",
+     "source": "세계일보"
+    }
+   ]
+  },
+  {
+   "kw": "이투스교육",
+   "traffic": "200+",
    "when": "12월 26일 10:10",
    "news": [
     {
@@ -20,7 +156,7 @@
   },
   {
    "kw": "금융감독원",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 26일 10:10",
    "news": [
     {
@@ -34,109 +170,6 @@
      "source": "동아일보"
     }
    ]
-  },
-  {
-   "kw": "대한민국 기후에너지환경부 장관",
-   "traffic": "200+",
-   "when": "12월 26일 10:00",
-   "news": []
-  },
-  {
-   "kw": "세종특별자치시",
-   "traffic": "2000+",
-   "when": "12월 26일 09:40",
-   "news": [
-    {
-     "title": "4개 특별자치시도, 재정·자치권 공동 대응",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746016",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "한은도 세종 가는데 국회는 여의도에…행정수도법 연내 처리 무산",
-     "url": "https://www.fnnews.com/news/202612231640436236",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "용인서울고속도로",
-   "traffic": "200+",
-   "when": "12월 26일 09:30",
-   "news": [
-    {
-     "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기 착공 필요성 커져",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340156",
-     "source": "인천일보"
-    }
-   ]
-  },
-  {
-   "kw": "정철원",
-   "traffic": "2000+",
-   "when": "12월 26일 09:10",
-   "news": [
-    {
-     "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
-     "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "김포시",
-   "traffic": "500+",
-   "when": "12월 26일 09:10",
-   "news": []
-  },
-  {
-   "kw": "음악회",
-   "traffic": "200+",
-   "when": "12월 26일 09:00",
-   "news": [
-    {
-     "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
-     "url": "https://www.sedaily.com/article/20130555",
-     "source": "서울경제"
-    },
-    {
-     "title": "왈츠부터 국악까지…골라 즐기는 신년음악회",
-     "url": "https://www.hankyung.com/article/202612249873i",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "야구",
-   "traffic": "5000+",
-   "when": "12월 26일 08:50",
-   "news": [
-    {
-     "title": "딘딘 잡는 '06년생 슈스' 등장…박재현, '1박 2일'로 생애 첫 버라이어티 도전",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GY3WIYZUMZRTKOBZG44DMOJQMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "나성범→황성빈, 야구장 밖에선 이런 모습?…반전 예능감 (1박2일)",
-     "url": "https://sports.donga.com/ent/article/all/20261225/135265646/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "대전광역시",
-   "traffic": "200+",
-   "when": "12월 26일 08:50",
-   "news": []
   }
  ]
 }
