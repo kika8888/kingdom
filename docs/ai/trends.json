@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-26 11:54",
+ "updated": "2026-12-26 12:23",
  "items": [
+  {
+   "kw": "총학생회",
+   "traffic": "100+",
+   "when": "12월 26일 11:20",
+   "news": [
+    {
+     "title": "‘부산대 남부대공’… 연단에 과잠 걸고 연설한 학생회장, 온라인서 화제",
+     "url": "https://www.chosun.com/national/regional/2026/12/25/XGDDOYTUK5FPJOLGYCJH4MM7NU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "과잠 벗어 단상에 건 부산대 총학생회장…‘남부대공’ 별명까지",
+     "url": "https://www.donga.com/news/Society/article/all/20261226/135268945/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "australia vs new zealand",
+   "traffic": "100+",
+   "when": "12월 26일 11:20",
+   "news": [
+    {
+     "title": "There's a sneaky way to watch Australia vs New Zealand Boxing Day Test for FREE",
+     "url": "https://www.tomsguide.com/entertainment/sports/theres-a-sneaky-way-to-watch-australia-vs-new-zealand-boxing-day-test-for-free",
+     "source": "Tom's Guide"
+    },
+    {
+     "title": "Jamieson, Henry strike early before rain hits Boxing Day Test",
+     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report-1",
+     "source": "Cricinfo"
+    }
+   ]
+  },
+  {
+   "kw": "충북혁신도시",
+   "traffic": "500+",
+   "when": "12월 26일 11:00",
+   "news": [
+    {
+     "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "미국 이민세관단속국",
+   "traffic": "100+",
+   "when": "12월 26일 11:00",
+   "news": [
+    {
+     "title": "ICE, 미 시민권자 6,835명 체포",
+     "url": "https://www.koreatimes.com/article/11636801",
+     "source": "미주한국일보"
+    },
+    {
+     "title": "차량번호판으로 이민 기록까지 조회 … ICE 첨단 감시 단속 확대",
+     "url": "https://www.radiokorea.com/news/article.php?uid=513539",
+     "source": "라디오코리아"
+    }
+   ]
+  },
   {
    "kw": "김송",
    "traffic": "2000+",
@@ -36,25 +104,8 @@
    ]
   },
   {
-   "kw": "부대",
-   "traffic": "200+",
-   "when": "12월 26일 10:40",
-   "news": [
-    {
-     "title": "연말 전방부대 방문-신병교육 수료식 행사",
-     "url": "https://www.president.go.kr/photos/president/uM7w1oOc",
-     "source": "대한민국 청와대"
-    },
-    {
-     "title": "병사에게 ‘하트’ 선물 받은 이 대통령…\"건강하게 복무 잘하라\" 격려",
-     "url": "https://news.jtbc.co.kr/article/NB12334495",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
    "kw": "인천대학교 송도캠퍼스",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 26일 10:30",
    "news": [
     {
@@ -71,7 +122,7 @@
   },
   {
    "kw": "경비",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 26일 10:30",
    "news": [
     {
@@ -117,57 +168,6 @@
      "title": "노홍철 152억 가로수길 빌딩 숙박업 도전 수지타산 분석",
      "url": "https://www.christiandaily.co.kr/news/169539",
      "source": "기독일보"
-    }
-   ]
-  },
-  {
-   "kw": "방시혁",
-   "traffic": "100+",
-   "when": "12월 26일 10:30",
-   "news": [
-    {
-     "title": "‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다 [종목Pick]",
-     "url": "https://biz.heraldcorp.com/article/10979883",
-     "source": "헤럴드경제"
-    },
-    {
-     "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
-     "url": "https://www.segye.com/newsView/20261223516050",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "이투스교육",
-   "traffic": "200+",
-   "when": "12월 26일 10:10",
-   "news": [
-    {
-     "title": "1.7만원을 46만원에 사라니… 일타 강사, 인강 권력과 전면전",
-     "url": "https://www.chosun.com/national/education/2026/12/25/KIUNU6I5HNF33CHZXTKYBUUF4E/",
-     "source": "조선일보"
-    },
-    {
-     "title": "이지영 결국 폭탄선언 하더니…드러난 인강 시장의 민낯",
-     "url": "https://www.hankyung.com/article/2026122524261",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "금융감독원",
-   "traffic": "200+",
-   "when": "12월 26일 10:10",
-   "news": [
-    {
-     "title": "[사설] 심판이 선수로 직행하는 ‘신종 낙하산’의 출현",
-     "url": "https://www.chosun.com/opinion/editorial/2026/12/26/KZVL53TPARFO3LD7C343UWDI5A/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[사설]농협금융 회장 내정된 금감원 부원장… 이런 경우는 없었다",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261224/135264829/2",
-     "source": "동아일보"
     }
    ]
   }
