@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-26 16:23",
+ "updated": "2026-12-26 17:23",
  "items": [
   {
-   "kw": "박충권",
+   "kw": "수원 kt 대 부산 kcc",
+   "traffic": "1000+",
+   "when": "12월 26일 16:10",
+   "news": [
+    {
+     "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
+     "url": "https://sports.khan.co.kr/article/202612261624003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
+     "url": "https://www.sportsworldi.com/newsView/20261226503640",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "kw": "성리",
+   "traffic": "500+",
+   "when": "12월 26일 16:00",
+   "news": [
+    {
+     "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434",
+     "source": "전남일보|진일보"
+    },
+    {
+     "title": "김용빈, 과반 득표로 트로트 왕좌 수성…팬투표 2연패 달성",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854870",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "미확인비행체",
+   "traffic": "1000+",
+   "when": "12월 26일 15:50",
+   "news": [
+    {
+     "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
+     "url": "https://www.khan.co.kr/article/202612261007001",
+     "source": "경향신문"
+    },
+    {
+     "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507&plink=ORI&cooper=RSS",
+     "source": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "필리버스터",
+   "traffic": "500+",
+   "when": "12월 26일 15:50",
+   "news": [
+    {
+     "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
+     "url": "https://www.khan.co.kr/article/202612261409001",
+     "source": "경향신문"
+    },
+    {
+     "title": "與, 국힘에 \"학생 행진 보답한다면서 청년·민생법 처리는 막나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226028500001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "스테픈 커리",
    "traffic": "100+",
+   "when": "12월 26일 15:40",
+   "news": [
+    {
+     "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854904",
+     "source": "제민일보"
+    },
+    {
+     "title": "‘오른쪽 팔꿈치 통증’ 스테픈 커리, 덴버와의 크리스마스 경기 출전 불투명",
+     "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133204",
+     "source": "루키"
+    }
+   ]
+  },
+  {
+   "kw": "소비",
+   "traffic": "200+",
+   "when": "12월 26일 15:30",
+   "news": [
+    {
+     "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612239164i",
+     "source": "한국경제"
+    },
+    {
+     "title": "배달거지 허위 환불 사기죄 처벌은… 305회 770여만원 편취 징역 1년",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8680",
+     "source": "https://www.diarypoint.com/"
+    }
+   ]
+  },
+  {
+   "kw": "박충권",
+   "traffic": "200+",
    "when": "12월 26일 15:10",
    "news": [
     {
@@ -12,9 +114,9 @@
      "source": "경향신문"
     },
     {
-     "title": "[속보]주호영 “김민석 형과 김어준, ‘망언 대상’ 놓고 경합”",
-     "url": "https://www.munhwa.com/article/11641295",
-     "source": "문화일보"
+     "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
+     "url": "https://news.jtbc.co.kr/article/NB12334826",
+     "source": "JTBC"
     }
    ]
   },
@@ -36,12 +138,6 @@
    ]
   },
   {
-   "kw": "kbl",
-   "traffic": "200+",
-   "when": "12월 26일 14:50",
-   "news": []
-  },
-  {
    "kw": "영공",
    "traffic": "500+",
    "when": "12월 26일 14:30",
@@ -60,94 +156,9 @@
   },
   {
    "kw": "한화시스템",
-   "traffic": "200+",
-   "when": "12월 26일 14:20",
-   "news": [
-    {
-     "title": "한화시스템, 레이저 대공무기 ‘천광’ 추가 양산… 1653억원 규모",
-     "url": "https://biz.chosun.com/industry/company/2026/12/23/SEJ3HNU2XNA6ZPFXA5ON6FUQRA/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[단독] 휴전선 ‘드론 방어망’ 한화시스템이 맡는다…北 무인기 전파로 무력화",
-     "url": "https://biz.heraldcorp.com/article/10980039",
-     "source": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "kw": "한반도",
    "traffic": "500+",
    "when": "12월 26일 14:20",
-   "news": [
-    {
-     "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
-     "url": "https://www.khan.co.kr/article/202612261007001",
-     "source": "경향신문"
-    },
-    {
-     "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261226002300071",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "warriors vs nuggets",
-   "traffic": "100+",
-   "when": "12월 26일 14:20",
-   "news": [
-    {
-     "title": "(NBATODAY) Denver Nuggets vs Golden State Warriors",
-     "url": "https://steady.page/en/nflgamepass/posts/8637bc60-2818-42ad-a2b1-84ae4d8fa51a",
-     "source": "Steady"
-    },
-    {
-     "title": "Nikola Jokić records 205th triple-double as Denver beats Golden State and sets a new franchise appearance record",
-     "url": "https://karlobag.eu/en/sports/nikola-jokic-records-205th-triple-double-as-denver-beats-golden-state-and-sets-a-uzock/",
-     "source": "KarloBag.eu"
-    }
-   ]
-  },
-  {
-   "kw": "육상 경기",
-   "traffic": "200+",
-   "when": "12월 26일 14:00",
-   "news": [
-    {
-     "title": "'26세 사망' 충격 비보→'약물 허용 대회 참가' 남아공 육상 기록 보유자, 어떻게 이런 일이…\"사생활 존중해 달라\" 유족들 사인 '비공개'",
-     "url": "https://www.xportsnews.com/article/2232439",
-     "source": "www.xportsnews.com"
-    },
-    {
-     "title": "\"올림픽 2회 출전\" 남아공 육상 스타, 28세에 돌연 사망",
-     "url": "https://www.sportschosun.com/sports-news/2026-12-26/202612260100149200011230",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "원주 db 대 안양 정관장",
-   "traffic": "1000+",
-   "when": "12월 26일 13:50",
    "news": []
-  },
-  {
-   "kw": "항소",
-   "traffic": "100+",
-   "when": "12월 26일 13:50",
-   "news": [
-    {
-     "title": "\"딸 있는 아빠들 그럴수도\"…성추행 신고 여직원에 막말 출연연 간부 벌금",
-     "url": "https://www.yna.co.kr/view/AKR20261224153800063",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“딸 둔 아빠 그럴 수도 있어”...추행 신고 무마 시도에 항소심도 벌금형",
-     "url": "https://www.kyeonggi.com/article/20261226580015",
-     "source": "경기일보"
-    }
-   ]
   }
  ]
 }
