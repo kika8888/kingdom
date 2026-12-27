@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-28 02:23",
+ "updated": "2026-12-28 03:23",
  "items": [
+  {
+   "kw": "맨유",
+   "traffic": "1000+",
+   "when": "12월 28일 02:00",
+   "news": [
+    {
+     "title": "이럴 수가! 맨체스터 유나이티드 추락한 에이스, '충격' 전망 나왔다…바이에른 뮌헨이 노린다 '초기 문의 진행'",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\"",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701569",
+     "source": "인터풋볼"
+    }
+   ]
+  },
+  {
+   "kw": "무료중계",
+   "traffic": "100+",
+   "when": "12월 28일 02:00",
+   "news": [
+    {
+     "title": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+     "url": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496",
+     "source": "인터풋볼"
+    }
+   ]
+  },
+  {
+   "kw": "แมนยู พบ ฟอเรสต์",
+   "traffic": "200+",
+   "when": "12월 28일 01:50",
+   "news": [
+    {
+     "title": "Pochettino ยืนยัน Lisandro Martinez และ Matthijs de Ligt พลาดเกมแมนฯ ยูไนเต็ดพบ Nottingham Forest",
+     "url": "https://m.dongqiudi.com/th/news/524437",
+     "source": "懂球帝"
+    },
+    {
+     "title": "แมนฯ ยูไนเต็ด มีโอกาสที่จะหนีพ้นโซนตกชั้นได้",
+     "url": "https://www.vietnam.vn/th/man-utd-truoc-co-hoi-thoat-nhom-xuong-hang",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "알나스르",
    "traffic": "100+",
@@ -19,19 +70,53 @@
    ]
   },
   {
+   "kw": "man utd đấu với nottm forest",
+   "traffic": "200+",
+   "when": "12월 28일 01:10",
+   "news": [
+    {
+     "title": "Ngoại hạng Anh: El Chiringuito: CĐV Man Utd tiếp tục biểu tình phản đối chủ sở hữu CLB",
+     "url": "https://m.dongqiudi.com/vi/article/100107626",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Man Utd 2-0 Nottingham: Rashford giải hạn",
+     "url": "https://yeuthethao.net.vn/man-utd-2-0-nottingham-rashford-giai-han-d907835.html",
+     "source": "yeuthethao.net.vn"
+    }
+   ]
+  },
+  {
+   "kw": "굴",
+   "traffic": "100+",
+   "when": "12월 28일 01:10",
+   "news": [
+    {
+     "title": "주방에선 예민 끝판왕 김성운🤯 미쉐린 셰프도 집에선 반찬 투정한다🤣 | KBS 261227 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232545-01-000_MFSC3&program_code=T2019-0063&program_id=PS-2026232545-01-000&section_code=04&broadcast_complete_yn=N&section_id=10717",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "“한 망에 150만원”…김성운, 태안 삼배체 굴 양식장 출격 (사당귀)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243645",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
    "kw": "man utd vs nottm forest",
    "traffic": "500+",
    "when": "12월 28일 00:50",
    "news": [
     {
-     "title": "Premier League: Bottom side Man Utd have goal disallowed against Nottm Forest",
+     "title": "Nottingham Forest",
      "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
      "source": "BBC"
     },
     {
-     "title": "Why Cunha is absent for the Forest game",
-     "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-     "source": "Manchester United"
+     "title": "Manchester United Struggles to Assemble Defense Amid Injury Crisis",
+     "url": "https://www.chosun.com/english/sports-en/2026/12/27/3TQNUZLAHNGOBECGS4JSHZ7HCM/",
+     "source": "조선일보"
     }
    ]
   },
@@ -58,14 +143,14 @@
    "when": "12월 28일 00:20",
    "news": [
     {
+     "title": "MD3: Al Nassr Club (KSA) 1-2 Al Wasl FC (UAE)",
+     "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1",
+     "source": "The AFC"
+    },
+    {
      "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
      "url": "https://jadwallive.com/en/news/22048",
      "source": "jadwallive.com"
-    },
-    {
-     "title": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
-     "url": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6",
-     "source": "Bolavip US"
     }
    ]
   },
@@ -82,81 +167,7 @@
     {
      "title": "fbl - eng - pr - coventry - chelsea",
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793860",
-     "source": "www.gukjenews.com"
-    }
-   ]
-  },
-  {
-   "kw": "제니",
-   "traffic": "1000+",
-   "when": "12월 27일 23:30",
-   "news": [
-    {
-     "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "원더독스",
-   "traffic": "200+",
-   "when": "12월 27일 23:00",
-   "news": [
-    {
-     "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855601",
-     "source": "제민일보"
-    },
-    {
-     "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "천위페이",
-   "traffic": "200+",
-   "when": "12월 27일 22:50",
-   "news": []
-  },
-  {
-   "kw": "청담동",
-   "traffic": "1000+",
-   "when": "12월 27일 22:40",
-   "news": [
-    {
-     "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
-     "url": "https://biz.heraldcorp.com/article/10980818",
-     "source": "헤럴드경제"
-    },
-    {
-     "title": "청담동 청담브르넨 경매 3회 유찰…최저가 33억",
-     "url": "https://news.jkn.co.kr/post/1201286",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "김지영",
-   "traffic": "100+",
-   "when": "12월 27일 22:40",
-   "news": [
-    {
-     "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
-     "url": "https://www.xportsnews.com/article/2232718",
-     "source": "엑스포츠뉴스"
-    },
-    {
-     "title": "김지영 KB스타즈 경기서 12점·6어시스트",
-     "url": "https://news.jkn.co.kr/post/1201268",
-     "source": "재경일보"
+     "source": "국제뉴스"
     }
    ]
   }
