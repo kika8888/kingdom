@@ -1,61 +1,146 @@
 {
- "updated": "2026-12-28 07:23",
+ "updated": "2026-12-28 08:23",
  "items": [
   {
-   "kw": "소득세",
-   "traffic": "100+",
-   "when": "12월 28일 06:00",
-   "news": [
-    {
-     "title": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
-     "url": "https://www.hankyung.com/article/2026122741201",
-     "source": "한국경제"
-    },
-    {
-     "title": "(보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다.",
-     "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148978793&pWise=mSub&pWiseSub=C1",
-     "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "김다현",
-   "traffic": "100+",
-   "when": "12월 28일 06:00",
-   "news": [
-    {
-     "title": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
-     "url": "https://www.hitech.co.kr/news/articleView.html?idxno=64345",
-     "source": "하이테크정보"
-    },
-    {
-     "title": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
-     "url": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670",
-     "source": "동방일보"
-    }
-   ]
-  },
-  {
-   "kw": "신인감독 김연경",
-   "traffic": "500+",
-   "when": "12월 28일 06:00",
-   "news": [
-    {
-     "title": "오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855589",
-     "source": "제민일보"
-    },
-    {
-     "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "คริสตัลพาเลซ พบ อาร์เซนอล",
+   "kw": "머니투데이",
    "traffic": "200+",
-   "when": "12월 28일 05:30",
+   "when": "12월 28일 07:20",
+   "news": [
+    {
+     "title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
+     "url": "https://www.newsis.com/view/NISX20261227_0003925007",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대동",
+   "traffic": "200+",
+   "when": "12월 28일 07:20",
+   "news": [
+    {
+     "title": "`농슬라` 대동 몰락에 남품업체들 `날벼락`",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01525206645682784&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
+     "url": "https://www.hankyung.com/article/202612241308r",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "캄보디아",
+   "traffic": "100+",
+   "when": "12월 28일 07:20",
+   "news": [
+    {
+     "title": "“근로자 21명 데리러 간건데”…경주시 공무원, 캄보디아 현지서 구금?",
+     "url": "https://www.mk.co.kr/news/world/12243796",
+     "source": "매일경제"
+    },
+    {
+     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "crystal palace f.c. vs arsenal f.c. standings",
+   "traffic": "200+",
+   "when": "12월 28일 07:10",
+   "news": [
+    {
+     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+     "source": "BBC"
+    },
+    {
+     "title": "Team news: Dowman one of four changes for Palace trip",
+     "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
+     "source": "Arsenal.com"
+    }
+   ]
+  },
+  {
+   "kw": "thứ hạng của crystal palace gặp arsenal",
+   "traffic": "100+",
+   "when": "12월 28일 07:10",
+   "news": [
+    {
+     "title": "Video bóng đá Crystal Palace - Arsenal: 1 điểm quý giá (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-crystal-palace-arsenal-1-diem-quy-gia-ngoai-hang-anh-c48a1822708.html",
+     "source": "Tin tức 24h"
+    },
+    {
+     "title": "Max Dowman 16 tuổi đá chính lần thứ hai tại Premier League, tiếp tục trên sân Crystal Palace",
+     "url": "https://m.dongqiudi.com/vi/article/100107912",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "天気",
+   "traffic": "200+",
+   "when": "12월 28일 07:00",
+   "news": [
+    {
+     "title": "年越しは荒天恐れ 正月は寒波予想",
+     "url": "https://news.yahoo.co.jp/pickup/6607817",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【年末年始の天気は】元日 大荒れのおそれ 気象予報士解説動画",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98636",
+     "source": "NHKニュース"
+    }
+   ]
+  },
+  {
+   "kw": "조세",
+   "traffic": "1000+",
+   "when": "12월 28일 06:50",
+   "news": [
+    {
+     "title": "디지털서비스세 도입을 위한 국조법 개정안 발의 및 한-미 조세협약상 상표권 양도대가의 소득구분에 관한 대법원 판결 소개",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231610",
+     "source": "법률신문"
+    },
+    {
+     "title": "독점판매권의 대가…한미조세협약상 '사용료소득 해당하지 않아' [판례연구]",
+     "url": "https://m.joseilbo.com/news/view.htm?newsid=582654&class2=&class=1",
+     "source": "조세일보"
+    }
+   ]
+  },
+  {
+   "kw": "날씨",
+   "traffic": "500000+",
+   "when": "12월 28일 06:40",
+   "news": [
+    {
+     "title": "중부지방 많은 눈‥출근길 '빙판' 주의",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[날씨] 추위 풀리고 아침까지 중부·전북 눈…출근길 빙판 주의",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228080213hQz",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
+   "traffic": "500+",
+   "when": "12월 28일 06:40",
    "news": [
     {
      "title": "พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ 11",
@@ -70,104 +155,19 @@
    ]
   },
   {
-   "kw": "박서진",
+   "kw": "สภาพอากาศ",
    "traffic": "1000+",
-   "when": "12월 28일 05:20",
+   "when": "12월 28일 06:40",
    "news": [
     {
-     "title": "‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”",
-     "url": "https://www.munhwa.com/article/11641380",
-     "source": "문화일보"
+     "title": "หนาวรับปีใหม่! กทม.18 องศาฯ! อีสานหนาวสุด 8 องศาฯ ยอดภู 5 องศาฯ อ่าวไทยคลื่นสูงเกิน 4 ม.",
+     "url": "https://www.banmuang.co.th/news/region/502802",
+     "source": "banmuang.co.th"
     },
     {
-     "title": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "url": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "thứ hạng của man utd gặp nottingham forest",
-   "traffic": "500+",
-   "when": "12월 28일 05:20",
-   "news": [
-    {
-     "title": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
-     "url": "https://m.dongqiudi.com/vi/news/533398",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Cunha lỡ trận MU gặp Nottingham Forest vì chấn thương và ốm",
-     "url": "https://yeuthethao.net.vn/cunha-lo-tran-mu-gap-nottingham-forest-vi-chan-thuong-va-om-d907837.html",
-     "source": "yeuthethao.net.vn"
-    }
-   ]
-  },
-  {
-   "kw": "ลำดับของ แมนยู พบ ฟอเรสต์",
-   "traffic": "1000+",
-   "when": "12월 28일 05:00",
-   "news": [
-    {
-     "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
-     "url": "https://www.sanook.com/sport/1674897/",
-     "source": "Sanook"
-    },
-    {
-     "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
-     "url": "https://m.dongqiudi.com/th/article/100107963",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "palace vs arsenal",
-   "traffic": "200+",
-   "when": "12월 28일 05:00",
-   "news": [
-    {
-     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-     "source": "BBC"
-    },
-    {
-     "title": "Crystal Palace vs Bournemouth Premier League Match Centre",
-     "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/",
-     "source": "Dave.Sport"
-    }
-   ]
-  },
-  {
-   "kw": "재판",
-   "traffic": "500+",
-   "when": "12월 28일 04:30",
-   "news": [
-    {
-     "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226043300004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대법원, 기피신청 받은 법관 그대로 소송 진행 유죄 내린 원심 파기환송",
-     "url": "https://www.lawissue.co.kr/view.php?ud=2026122713104648029a8c8bf58f_12",
-     "source": "로이슈"
-    }
-   ]
-  },
-  {
-   "kw": "이라크",
-   "traffic": "100+",
-   "when": "12월 28일 04:30",
-   "news": [
-    {
-     "title": "유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공략",
-     "url": "https://www.g-enews.com/article/Politics/2026/12/20261225184853692fbbec65dfb_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "이란 매체 \"호르무즈 인근서 유조선 4척 기뢰와 충돌\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226051100109",
-     "source": "연합뉴스"
+     "title": "ประจำวันที่ 27 ธันวาคม 2569 17.00 น.",
+     "url": "https://www.tmd.go.th/forecast/daily/271220261800",
+     "source": "กรมอุตุนิยมวิทยา"
     }
    ]
   }
