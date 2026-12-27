@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-28 00:22",
+ "updated": "2026-12-28 01:23",
  "items": [
+  {
+   "kw": "알나스르 대 알와슬",
+   "traffic": "500+",
+   "when": "12월 28일 00:20",
+   "news": [
+    {
+     "title": "Al-Nassr leave out all but two foreign players for Asian clash with Al-Wasl",
+     "url": "https://www.goal.com/en/news/al-nassr-leave-out-all-but-two-foreign-players-for-asian-clash-with-al-wasl/blt007443df978a92d1",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+     "url": "https://jadwallive.com/en/news/22048",
+     "source": "jadwallive.com"
+    }
+   ]
+  },
+  {
+   "kw": "첼시",
+   "traffic": "1000+",
+   "when": "12월 27일 23:40",
+   "news": [
+    {
+     "title": "[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시, 램파드의 코벤트리 3-1 격파! 8위로",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701584",
+     "source": "인터풋볼"
+    },
+    {
+     "title": "프리미어리그: 주앙 페드루, 부상 복귀 후 첫 골…리그 6호골",
+     "url": "https://m.dongqiudi.com/ko/article/100107625",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "제니",
+   "traffic": "1000+",
+   "when": "12월 27일 23:30",
+   "news": [
+    {
+     "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
   {
    "kw": "원더독스",
    "traffic": "200+",
@@ -12,9 +63,9 @@
      "source": "제민일보"
     },
     {
-     "title": "오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855589",
-     "source": "제민일보"
+     "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   },
@@ -35,26 +86,9 @@
      "source": "헤럴드경제"
     },
     {
-     "title": "이정재·정우성 550억 청담 빌딩, 월 2800만원 적자",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919347",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "한국경제신문사",
-   "traffic": "200+",
-   "when": "12월 27일 22:40",
-   "news": [
-    {
-     "title": "'꽃무늬 대란' 벌어졌다…요즘 여성들 푹 빠진 '핫템' 뭐길래 [장서우의 하입:hype]",
-     "url": "https://www.hankyung.com/article/202612238766i",
-     "source": "한국경제"
-    },
-    {
-     "title": "플라워스커트 유행이라는데…'영하 10도' 연말엔 입을 수 있을까 [살까말까]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01131606645682784&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "청담동 청담브르넨 경매 3회 유찰…최저가 33억",
+     "url": "https://news.jkn.co.kr/post/1201286",
+     "source": "재경일보"
     }
    ]
   },
@@ -69,15 +103,15 @@
      "source": "엑스포츠뉴스"
     },
     {
-     "title": "“뽑아죠” 한마디에 팬심 대폭발…올스타 1위 ‘벚꽃 열풍’ 女 농구판 흔든다",
-     "url": "https://eye.seoul.co.kr/news/newsView.php?id=20261225034002",
-     "source": "서울Eye"
+     "title": "김지영 KB스타즈 경기서 12점·6어시스트",
+     "url": "https://news.jkn.co.kr/post/1201268",
+     "source": "재경일보"
     }
    ]
   },
   {
    "kw": "coventry vs chelsea",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 27일 22:30",
    "news": [
     {
@@ -86,9 +120,9 @@
      "source": "BBC"
     },
     {
-     "title": "Coventry vs Chelsea Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
-     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/coventry-vs-chelsea-prediction-27-12-2026/",
-     "source": "FootballPredictions.com"
+     "title": "Coventry vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
     }
    ]
   },
@@ -98,14 +132,14 @@
    "when": "12월 27일 22:10",
    "news": [
     {
-     "title": "Live Blog - India eye clean sweep, SL search for consolation",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog",
+     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd T20I",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/ball-by-ball-commentary",
      "source": "Cricinfo"
     },
     {
-     "title": "IND vs SL Live Score, 3rd T20I: India run riot to post 259 against Sri Lanka, set up mammoth chase in series finale",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-3rd-t20i-2026-match-today-scorecard-vaibhav-sooryavanshi-maharashtra-cricket-stadium-gahunje-weather-forecast-live-streaming/liveblog/137080241.cms",
-     "source": "The Times of India"
+     "title": "IND vs SL 3rd T20I 2026 live scorecard, toss winner, winning probability, result and highlights from Pune",
+     "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-124318271.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
@@ -118,40 +152,6 @@
      "title": "Lee Won-seok Turns Out to Be the Fifth-Generation Eldest Grandson of a 'Golden Spoon' Family of Doctors and Lawyers... Cast Stunned by Impressive Family Tree ('My Little Old Boy')",
      "url": "https://www.sportschosun.com/en/celebrity/2026-12-27/202612270100157480011818",
      "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "기프트",
-   "traffic": "500+",
-   "when": "12월 27일 22:10",
-   "news": [
-    {
-     "title": "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
-     "url": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "‘기프트’ 한시현, 父 양동근에 결별 선언…3억 빚에도 야구 택했다",
-     "url": "https://www.mk.co.kr/news/entertain/12243765",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "한경",
-   "traffic": "2000+",
-   "when": "12월 27일 22:00",
-   "news": [
-    {
-     "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
-     "url": "https://www.hankyung.com/article/202612273876i",
-     "source": "한국경제"
-    },
-    {
-     "title": "엔비디아, 애플, 테슬라 가고 아마존, MS, 알파벳, 메타플랫폼스 뜬다",
-     "url": "https://www.fnnews.com/news/202612271615553652",
-     "source": "파이낸셜뉴스"
     }
    ]
   }
