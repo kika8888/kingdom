@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-27 08:23",
+ "updated": "2026-12-27 09:23",
  "items": [
   {
+   "kw": "이재명",
+   "traffic": "500+",
+   "when": "12월 27일 08:20",
+   "news": [
+    {
+     "title": "\"국민께 성과로 보답\" 인사·탄핵엔 침묵…SNS 게시글도 줄었다",
+     "url": "https://news.jtbc.co.kr/article/NB12334858",
+     "source": "JTBC"
+    },
+    {
+     "title": "[현장영상] 이 대통령, 성탄절 맞아 교회·성당 연달아 방문",
+     "url": "https://www.yna.co.kr/view/MYH20261225013300038",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
    "kw": "xrp 레저",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 07:20",
    "news": [
     {
@@ -20,17 +37,17 @@
   },
   {
    "kw": "증여",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 07:20",
    "news": [
     {
-     "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
-     "url": "https://www.munhwa.com/article/11641370",
-     "source": "문화일보"
+     "title": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923188",
+     "source": "뉴시스"
     },
     {
-     "title": "이혼 직전, 9억 아파트 시누이에 증여한 남편…\"너 놀고먹는 동안, 내가 벌었어\" [이런 法]",
-     "url": "https://www.fnnews.com/news/202612221028586830",
+     "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
+     "url": "https://www.fnnews.com/news/202612241706418925",
      "source": "파이낸셜뉴스"
     }
    ]
@@ -58,20 +75,20 @@
    "when": "12월 27일 07:10",
    "news": [
     {
-     "title": "２８日の天気（東日本）",
-     "url": "https://www.okinawatimes.co.jp/articles/-/1997776",
-     "source": "沖縄タイムス社"
+     "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+     "source": "NHKニュース"
     },
     {
-     "title": "写真：冬休み子どもたちに無料で昼食提供 「ゆいまーるスマイルフェス」来年1月4日まで 沖縄",
-     "url": "https://www.okinawatimes.co.jp/articles/gallery/1997610",
-     "source": "沖縄タイムス社"
+     "title": "日本海側中心に大雪 交通情報など",
+     "url": "https://news.yahoo.co.jp/pickup/6607694",
+     "source": "Yahoo!ニュース"
     }
    ]
   },
   {
    "kw": "예금",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 07:00",
    "news": [
     {
@@ -88,7 +105,7 @@
   },
   {
    "kw": "김영철",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 27일 06:50",
    "news": [
     {
@@ -97,9 +114,9 @@
      "source": "세계일보"
     },
     {
-     "title": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
-     "url": "https://www.mk.co.kr/news/entertain/12243367",
-     "source": "매일경제"
+     "title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
+     "url": "https://news.jkn.co.kr/post/1199456",
+     "source": "재경일보"
     }
    ]
   },
@@ -109,8 +126,8 @@
    "when": "12월 27일 06:50",
    "news": [
     {
-     "title": "พรีเมียร์ลีก: หมุดหมาย: เฌเรมี โดกู ยิงประตูที่ 50 ในอาชีพ",
-     "url": "https://m.dongqiudi.com/th/article/100106879",
+     "title": "พรีเมียร์ลีก: โดกู: ต้องมั่นใจในการยิงของตัวเอง และต้องกลับมาสู่เส้นทางแห่งชัยชนะให้ได้",
+     "url": "https://m.dongqiudi.com/th/article/100106961",
      "source": "懂球帝"
     },
     {
@@ -126,8 +143,8 @@
    "when": "12월 27일 06:50",
    "news": [
     {
-     "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
+     "title": "Video bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
      "source": "Tin tức 24h"
     },
     {
@@ -139,35 +156,18 @@
   },
   {
    "kw": "인도",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 27일 06:40",
    "news": [
+    {
+     "title": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "url": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+     "source": "NBC News"
+    },
     {
      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
      "source": "Al Jazeera"
-    },
-    {
-     "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
-     "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
-     "source": "Reuters"
-    }
-   ]
-  },
-  {
-   "kw": "배우",
-   "traffic": "100+",
-   "when": "12월 27일 06:30",
-   "news": [
-    {
-     "title": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 스타투데이",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12240917",
-     "source": "매일경제"
-    },
-    {
-     "title": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마",
-     "url": "https://www.wikitree.co.kr/articles/1185721",
-     "source": "위키트리"
     }
    ]
   }
