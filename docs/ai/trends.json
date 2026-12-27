@@ -1,15 +1,94 @@
 {
- "updated": "2026-12-27 23:27",
+ "updated": "2026-12-28 00:22",
  "items": [
   {
-   "kw": "이원석",
-   "traffic": "1000+",
-   "when": "12월 27일 22:10",
+   "kw": "원더독스",
+   "traffic": "200+",
+   "when": "12월 27일 23:00",
    "news": [
     {
-     "title": "Lee Won-seok Turns Out to Be the Fifth-Generation Eldest Grandson of a 'Golden Spoon' Family of Doctors and Lawyers... Cast Stunned by Impressive Family Tree ('My Little Old Boy')",
-     "url": "https://www.sportschosun.com/en/celebrity/2026-12-27/202612270100157480011818",
-     "source": "스포츠조선"
+     "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855601",
+     "source": "제민일보"
+    },
+    {
+     "title": "오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855589",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "천위페이",
+   "traffic": "200+",
+   "when": "12월 27일 22:50",
+   "news": []
+  },
+  {
+   "kw": "청담동",
+   "traffic": "1000+",
+   "when": "12월 27일 22:40",
+   "news": [
+    {
+     "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
+     "url": "https://biz.heraldcorp.com/article/10980818",
+     "source": "헤럴드경제"
+    },
+    {
+     "title": "이정재·정우성 550억 청담 빌딩, 월 2800만원 적자",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919347",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "한국경제신문사",
+   "traffic": "200+",
+   "when": "12월 27일 22:40",
+   "news": [
+    {
+     "title": "'꽃무늬 대란' 벌어졌다…요즘 여성들 푹 빠진 '핫템' 뭐길래 [장서우의 하입:hype]",
+     "url": "https://www.hankyung.com/article/202612238766i",
+     "source": "한국경제"
+    },
+    {
+     "title": "플라워스커트 유행이라는데…'영하 10도' 연말엔 입을 수 있을까 [살까말까]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01131606645682784&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "김지영",
+   "traffic": "100+",
+   "when": "12월 27일 22:40",
+   "news": [
+    {
+     "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
+     "url": "https://www.xportsnews.com/article/2232718",
+     "source": "엑스포츠뉴스"
+    },
+    {
+     "title": "“뽑아죠” 한마디에 팬심 대폭발…올스타 1위 ‘벚꽃 열풍’ 女 농구판 흔든다",
+     "url": "https://eye.seoul.co.kr/news/newsView.php?id=20261225034002",
+     "source": "서울Eye"
+    }
+   ]
+  },
+  {
+   "kw": "coventry vs chelsea",
+   "traffic": "500+",
+   "when": "12월 27일 22:30",
+   "news": [
+    {
+     "title": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+     "source": "BBC"
+    },
+    {
+     "title": "Coventry vs Chelsea Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/coventry-vs-chelsea-prediction-27-12-2026/",
+     "source": "FootballPredictions.com"
     }
    ]
   },
@@ -24,9 +103,21 @@
      "source": "Cricinfo"
     },
     {
-     "title": "India vs Sri Lanka, 3rd T20I: Preview",
-     "url": "https://www.cricbuzz.com/cricket-videos/226174/india-vs-sri-lanka-3rd-t20i-preview",
-     "source": "Cricbuzz"
+     "title": "IND vs SL Live Score, 3rd T20I: India run riot to post 259 against Sri Lanka, set up mammoth chase in series finale",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-3rd-t20i-2026-match-today-scorecard-vaibhav-sooryavanshi-maharashtra-cricket-stadium-gahunje-weather-forecast-live-streaming/liveblog/137080241.cms",
+     "source": "The Times of India"
+    }
+   ]
+  },
+  {
+   "kw": "이원석",
+   "traffic": "1000+",
+   "when": "12월 27일 22:10",
+   "news": [
+    {
+     "title": "Lee Won-seok Turns Out to Be the Fifth-Generation Eldest Grandson of a 'Golden Spoon' Family of Doctors and Lawyers... Cast Stunned by Impressive Family Tree ('My Little Old Boy')",
+     "url": "https://www.sportschosun.com/en/celebrity/2026-12-27/202612270100157480011818",
+     "source": "스포츠조선"
     }
    ]
   },
@@ -61,108 +152,6 @@
      "title": "엔비디아, 애플, 테슬라 가고 아마존, MS, 알파벳, 메타플랫폼스 뜬다",
      "url": "https://www.fnnews.com/news/202612271615553652",
      "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "한국남부발전",
-   "traffic": "100+",
-   "when": "12월 27일 22:00",
-   "news": [
-    {
-     "title": "[단독] 대미투자 1호에 남부발전 직원보내 일감 챙긴다",
-     "url": "https://www.mk.co.kr/news/business/12243745",
-     "source": "매일경제"
-    },
-    {
-     "title": "한-텍사스 전력 인프라 포럼 오스틴서 첫 개최(음성서비스)",
-     "url": "https://kjhou.com/%ED%95%9C-%ED%85%8D%EC%82%AC%EC%8A%A4-%EC%A0%84%EB%A0%A5-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%8F%AC%EB%9F%BC-%EC%98%A4%EC%8A%A4%ED%8B%B4%EC%84%9C-%EC%B2%AB-%EA%B0%9C%EC%B5%9C%EC%9D%8C%EC%84%B1%EC%84%9C/",
-     "source": "Korean Journal Houston"
-    }
-   ]
-  },
-  {
-   "kw": "허경환 나이",
-   "traffic": "500+",
-   "when": "12월 27일 22:00",
-   "news": [
-    {
-     "title": "허경환, ♥예비신부 공개…“배우 닮았다” 난리 (미우새)",
-     "url": "https://sports.donga.com/ent/article/all/20261227/135269635/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "허경환,'♥예비신부' 정체는 피아니스트?..'중단발' 헤어스타일 눈길 ('미우새')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GYYWCM3FGE3DAODBGI4TIZBUMU/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "신유빈",
-   "traffic": "1000+",
-   "when": "12월 27일 21:40",
-   "news": [
-    {
-     "title": "세계 1위 임종훈-신유빈 무너졌다 ... 권혁-유한나 조, 대어 낚고 종합선수권 결승 行",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/27/OM3SSR4KJVFYBFDRWVIBCCLTIM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "실업 입성한 '탁구 신동' 이승수 \"올림픽 금메달 두 개 따야죠\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227042700007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "새마을금고",
-   "traffic": "200+",
-   "when": "12월 27일 21:40",
-   "news": [
-    {
-     "title": "새마을금고, 사기계좌 지급정지 요청 1년간 누락…정부 검사",
-     "url": "https://www.yna.co.kr/view/AKR20261226041200002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "새마을금고 사기계좌 지급정지 1년여 누락…내년 초 정부 검사",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890623",
-     "source": "공감신문"
-    }
-   ]
-  },
-  {
-   "kw": "제조업",
-   "traffic": "100+",
-   "when": "12월 27일 21:20",
-   "news": [
-    {
-     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227024900003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’",
-     "url": "https://www.khan.co.kr/article/202612271949015",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "패트릭 위즈덤",
-   "traffic": "2000+",
-   "when": "12월 27일 21:10",
-   "news": [
-    {
-     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
-     "source": "연합뉴스TV"
     }
    ]
   }
