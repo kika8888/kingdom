@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-27 19:23",
+ "updated": "2026-12-27 20:23",
  "items": [
+  {
+   "kw": "소방관",
+   "traffic": "500+",
+   "when": "12월 27일 19:20",
+   "news": [
+    {
+     "title": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261227034600065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
+     "url": "https://www.donga.com/news/People/article/all/20261227/135272969/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "김재중",
+   "traffic": "200+",
+   "when": "12월 27일 19:00",
+   "news": [
+    {
+     "title": "김재중 “母 암 투병 중, 오래오래 사셨으면” [2026 KBS 연예대상] - 스타투데이",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243410",
+     "source": "매일경제"
+    },
+    {
+     "title": "김재중·이찬원, 인기상 수상! | KBS 261226 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC6&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882",
+     "source": "대한민국 대표 공영미디어 KBS"
+    }
+   ]
+  },
+  {
+   "kw": "1박2일",
+   "traffic": "500+",
+   "when": "12월 27일 19:00",
+   "news": [
+    {
+     "title": "'바둑계 전설' 이세돌, 예능 신인상 받았다…\"쑥스러워\"[KBS 연예대상]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01489126645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "김재원, 청룡시리즈어워즈로 시작 KBS 연예대상 신인상까지 싹쓸이..'대세' 굳히기",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/G5TGEZJWG5SWEYJUGQZGINDCGI/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "메가프로젝트",
+   "traffic": "100+",
+   "when": "12월 27일 18:50",
+   "news": [
+    {
+     "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+     "url": "https://zdnet.co.kr/view/?no=20261224225112",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "\"R&D 새로운 판과 철학 필요\"···3대 메가 프로젝트 성공 방안 토론",
+     "url": "https://www.hellodd.com/news/articleView.html?idxno=114329",
+     "source": "헬로디디"
+    }
+   ]
+  },
+  {
+   "kw": "영탁",
+   "traffic": "100+",
+   "when": "12월 27일 18:50",
+   "news": [
+    {
+     "title": "영탁 이름을 목청껏 부르던 팬들, 아이들 이름을 한 자 한 자 써 내려갔다…‘산탁클로스’의 다섯 번째 겨울",
+     "url": "https://www.sportsseoul.com/news/read/1658681",
+     "source": "스포츠서울"
+    },
+    {
+     "title": "영탁 팬모임 '산탁클로스', 5년째 이어온 크리스마스 나눔...아이들 성장 공간까지 챙겼다",
+     "url": "https://www.nc.press/news/articleView.html?idxno=633984",
+     "source": "뉴스컬처"
+    }
+   ]
+  },
   {
    "kw": "아프리카",
    "traffic": "200+",
@@ -20,7 +105,7 @@
   },
   {
    "kw": "달력",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 27일 18:10",
    "news": [
     {
@@ -36,8 +121,25 @@
    ]
   },
   {
+   "kw": "허찬미",
+   "traffic": "100+",
+   "when": "12월 27일 18:10",
+   "news": [
+    {
+     "title": "‘불금’ 허찬미, 립싱크 의심 부른 라이브…김용빈과 재대결서 승리",
+     "url": "https://sports.donga.com/ent/article/all/20261226/135268845/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "‘불타는 금요일’ 크리스마스 특집 2주 연속 무승부 기록",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098615",
+     "source": "전남일보|진일보"
+    }
+   ]
+  },
+  {
    "kw": "숲",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 27일 17:50",
    "news": [
     {
@@ -54,111 +156,9 @@
   },
   {
    "kw": "sll",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 17:50",
    "news": []
-  },
-  {
-   "kw": "south africa vs england",
-   "traffic": "100+",
-   "when": "12월 27일 17:50",
-   "news": [
-    {
-     "title": "South Africa vs England: Temba Bavuma holds up tourists in Boxing Day Test",
-     "url": "https://www.bbc.com/sport/cricket/articles/cqkgg1wm9ry3o",
-     "source": "BBC"
-    },
-    {
-     "title": "South Africa v England: second men’s cricket Test, day one – as it happened",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "kw": "역주행",
-   "traffic": "1000+",
-   "when": "12월 27일 17:30",
-   "news": [
-    {
-     "title": "4세 손녀 태우고 음주운전…역주행하다 SUV 들이받은 60대 남성",
-     "url": "https://www.donga.com/news/Society/article/all/20261227/135269941/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "[속보]폭설 속 미성년 손녀 태우고 만취운전 역주행 60대…병원 이송",
-     "url": "https://www.munhwa.com/article/11641408",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "제설",
-   "traffic": "500+",
-   "when": "12월 27일 17:30",
-   "news": [
-    {
-     "title": "기상청, 서울 전역 대설주의보 발령",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003417_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "수도권 대설특보…내일까지 2~7cm 눈, 출근길 빙판 주의",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749058",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "종이팩",
-   "traffic": "200+",
-   "when": "12월 27일 17:20",
-   "news": [
-    {
-     "title": "“종이팩, 헹군 뒤 말리지 않고 펼쳐 버리세요”…새해 분리배출 의무화",
-     "url": "https://www.khan.co.kr/article/202612271220001",
-     "source": "경향신문"
-    },
-    {
-     "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
-     "url": "https://www.mk.co.kr/news/society/12243562",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "독재",
-   "traffic": "5000+",
-   "when": "12월 27일 17:10",
-   "news": [
-    {
-     "title": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
-     "url": "https://www.khan.co.kr/article/202612271717001",
-     "source": "경향신문"
-    },
-    {
-     "title": "李 \"권한은 강제할 수 있는 힘\" 파장 野 \"독재 선언이냐\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/27/KUJMN2R5ZFAZRBK3HYFTED6WOU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "이대호",
-   "traffic": "200+",
-   "when": "12월 27일 17:00",
-   "news": [
-    {
-     "title": "런닝맨 : [선공개] 류현진, 괴력으로 지석진 ‘마지막 풍선’ 빼앗으며 복수 성공",
-     "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC485231680",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "이대호, 연봉 협상하다 돌연 '은퇴' 선언? .\"매니저 불러달라\" 촬영 중단 위 (런닝맨)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/MYYDINRVMI2WIYRZGZRWMNBSME/",
-     "source": "Chosunbiz"
-    }
-   ]
   }
  ]
 }
