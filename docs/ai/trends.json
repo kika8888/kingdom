@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-27 15:23",
+ "updated": "2026-12-27 16:03",
  "items": [
   {
-   "kw": "크리스 페덱",
+   "kw": "사발렌카",
+   "traffic": "100+",
+   "when": "12월 27일 14:40",
+   "news": [
+    {
+     "title": "‘19세’ 안드레예바, 세계 2위 사발렌카 꺾고 ‘더 식스’ 우승",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749034",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[사진]'더 식스' 결승전 찾은 최태원 SK 회장",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/G5RDAOJTMU2WMZTFMI4TGMBYMM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "최용수",
+   "traffic": "1000+",
+   "when": "12월 27일 14:30",
+   "news": [
+    {
+     "title": "25억 빌딩 매입해 신축한 최용수…가로수길 상권 폭발때 200억 폭등",
+     "url": "https://www.news1.kr/realestate/general/6399182",
+     "source": "뉴스1"
+    },
+    {
+     "title": "최용수, 25억에 산 신사동 건물 225억 가치로 뛰었다",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502719",
+     "source": "스페셜타임스"
+    }
+   ]
+  },
+  {
+   "kw": "박지훈 두산",
    "traffic": "500+",
+   "when": "12월 27일 14:30",
+   "news": [
+    {
+     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "크리스 페덱",
+   "traffic": "1000+",
    "when": "12월 27일 14:10",
    "news": [
     {
@@ -24,13 +75,13 @@
    "when": "12월 27일 14:00",
    "news": [
     {
-     "title": "[사진]안영준 슛블록, '베즐리 덩크 막아라'",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MIZTIODCMEYGGZTDGMZDCZTFGY/",
+     "title": "[사진]베즐리, 모두가 놀란 버저비터",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MUZTOZBWGJRWEZDFMNRDENBZMY/",
      "source": "Chosunbiz"
     },
     {
-     "title": "[사진]박기량 치어리더, 열정적인 무대",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/27/G5RDANBVGEZTANZYMQ2DQNRWMI/",
+     "title": "[현장인터뷰]전희철 감독 \"힉스 허리 좋지 않아서 뛰지 못한다\" vs 양동근 감독 \"스펠맨 마지막 경기\"",
+     "url": "https://www.chosun.com/sports/basketball/2026/12/27/MEYGGNJVMZSGCZTGMJTDONLFMY/",
      "source": "조선일보"
     }
    ]
@@ -41,14 +92,14 @@
    "when": "12월 27일 13:50",
    "news": [
     {
-     "title": "“삼 남매 선물 사러 간 사이”…‘슬픔’ 잠긴 마을",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748860",
-     "source": "KBS 뉴스"
+     "title": "성탄절 선물 사러 간 사이 참변‥\"숟가락으로 출입문 고정\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003310_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "장흥군, 삼남매 잃은 부모에 생계·주거 지원",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10003379_36967.html",
-     "source": "MBC 뉴스"
+     "title": "\"마지막 인사라도 해주고 싶어\"…세 남매 빈소에 애도 발길",
+     "url": "https://www.yna.co.kr/view/AKR20261227036000054",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -58,14 +109,14 @@
    "when": "12월 27일 13:40",
    "news": [
     {
-     "title": "[MLB] 美 매체 \"송성문, 주력 다소 아쉬워…유망주 키워야 할 때\"",
-     "url": "https://www.newspim.com/news/view/20261226000042",
-     "source": "뉴스핌"
+     "title": "“도루·병살·사구…야구용어 바꾸자” 日고교야구 ‘폭언 방지 대책’에 갑론을박",
+     "url": "https://www.seoul.co.kr/news/international/japan/2026/12/27/20261227500012",
+     "source": "서울신문"
     },
     {
-     "title": "송성문, 빅리그 13도루에도 여전히 위기···美 매체 “샌디에이고에는 더 빠른 선수가 필요하다”",
-     "url": "https://sports.khan.co.kr/article/202612261000003",
-     "source": "스포츠경향"
+     "title": "도루 용어 변경 추진…미야기 고교야구 ‘ST’ 검토",
+     "url": "https://news.jkn.co.kr/post/1200345",
+     "source": "재경일보"
     }
    ]
   },
@@ -75,31 +126,31 @@
    "when": "12월 27일 13:40",
    "news": [
     {
-     "title": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227025100063",
-     "source": "연합뉴스"
+     "title": "철도화물 수송량 수년 만에 반등…올해 1856만t 전망",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376650",
+     "source": "전기신문"
     },
     {
-     "title": "철도화물 수송량 1856만t…수년 만에 반등",
-     "url": "https://www.fnnews.com/news/202612271430539794",
-     "source": "파이낸셜뉴스"
+     "title": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
+     "url": "https://www.mk.co.kr/news/society/12243533",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "자녀",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 13:30",
    "news": [
+    {
+     "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
+     "url": "https://www.hankyung.com/article/2026122740207",
+     "source": "한국경제"
+    },
     {
      "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
      "url": "https://www.newsis.com/view/NISX20261226_0003924276",
      "source": "뉴시스"
-    },
-    {
-     "title": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
-     "url": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987",
-     "source": "머니투데이"
     }
    ]
   },
@@ -117,57 +168,6 @@
      "title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
      "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "주식시장",
-   "traffic": "200+",
-   "when": "12월 27일 13:30",
-   "news": [
-    {
-     "title": "[베트남 증시] VN지수, 대형주 투매에 2.15% 급락…연중 최저치",
-     "url": "https://www.newspim.com/news/view/20261224001063",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "연말 마지막 주, 주식 시장에 있어 중요한 시험대가 될 것입니다.",
-     "url": "https://www.vietnam.vn/ko/phep-thu-quan-trong-voi-thi-truong-chung-khoan-tuan-cuoi-nam",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "퇴직",
-   "traffic": "2000+",
-   "when": "12월 27일 13:00",
-   "news": [
-    {
-     "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261224159000030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'1.9조원' 중기 퇴직연기금, 벤처투자 빗장 푼다",
-     "url": "https://www.newsis.com/view/NISX20261227_0003924716",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "강원랜드",
-   "traffic": "200+",
-   "when": "12월 27일 12:50",
-   "news": [
-    {
-     "title": "강원랜드, 하이원 승강기에 ‘디지털 안전망’…AIoT 장치 50대 도입[PS]",
-     "url": "https://sports.donga.com/economy/article/all/20261226/135268924/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "승강기안전공단, 하이원리조트 승강기 원격 관리",
-     "url": "https://www.metroseoul.co.kr/article/20261224500421",
-     "source": "메트로신문"
     }
    ]
   }
