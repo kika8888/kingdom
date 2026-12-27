@@ -1,9 +1,106 @@
 {
- "updated": "2026-12-27 17:23",
+ "updated": "2026-12-27 18:23",
  "items": [
   {
+   "kw": "종이팩",
+   "traffic": "100+",
+   "when": "12월 27일 17:20",
+   "news": [
+    {
+     "title": "“종이팩, 헹군 뒤 말리지 않고 펼쳐 버리세요”…새해 분리배출 의무화",
+     "url": "https://www.khan.co.kr/article/202612271220001",
+     "source": "경향신문"
+    },
+    {
+     "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
+     "url": "https://www.mk.co.kr/news/society/12243562",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "노무라 증권",
+   "traffic": "200+",
+   "when": "12월 27일 17:00",
+   "news": [
+    {
+     "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+     "url": "https://www.mk.co.kr/news/stock/12243534",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "이대호",
+   "traffic": "100+",
+   "when": "12월 27일 17:00",
+   "news": [
+    {
+     "title": "런닝맨 : [선공개] 류현진, 괴력으로 지석진 ‘마지막 풍선’ 빼앗으며 복수 성공",
+     "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC485231680",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "류현진 이어 이대호도 상식 박살 “고조선 언젠데요?” (런닝맨)",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135270229/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "완주군",
+   "traffic": "100+",
+   "when": "12월 27일 16:50",
+   "news": [
+    {
+     "title": "완주 파크골프장 9곳 내년부터 직영…\"군민 모두의 품으로\"",
+     "url": "https://www.jjan.kr/article/20261224500034",
+     "source": "전북일보 인터넷신문"
+    },
+    {
+     "title": "완주군, 내년 1월부터 파크골프장 9곳 직영 전환",
+     "url": "https://www.news1.kr/local/jeonbuk/6399394",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "윤태화",
+   "traffic": "200+",
+   "when": "12월 27일 16:30",
+   "news": [
+    {
+     "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974",
+     "source": "전남일보|진일보"
+    },
+    {
+     "title": "이찬원, '전국노래자랑' 연말결선서 축하 무대…박서진·강문경과 트리오",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793740",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "엠마왓슨",
+   "traffic": "100+",
+   "when": "12월 27일 16:30",
+   "news": [
+    {
+     "title": "\"연기 안 하고 뭐 했나보니…\" 엠마 왓슨 석사 학위 취득",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "엠마 왓슨 옥스퍼드 석사 취득",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311034",
+     "source": "톱스타뉴스"
+    }
+   ]
+  },
+  {
    "kw": "창원 lg 대 고양 소노",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 27일 16:20",
    "news": [
     {
@@ -19,8 +116,25 @@
    ]
   },
   {
+   "kw": "서울 눈",
+   "traffic": "500+",
+   "when": "12월 27일 16:20",
+   "news": [
+    {
+     "title": "경기 시흥·광명에 대설주의보…부천 등 4곳 대설주의보 유지",
+     "url": "https://www.yna.co.kr/view/AKR20261227048000527",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천 전역 대설주의보…밤사이 많은 눈에 비상근무",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045342",
+     "source": "기호일보"
+    }
+   ]
+  },
+  {
    "kw": "일기예보",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 16:20",
    "news": [
     {
@@ -36,138 +150,19 @@
    ]
   },
   {
-   "kw": "기상청",
-   "traffic": "200+",
-   "when": "12월 27일 16:20",
-   "news": [
-    {
-     "title": "[지진 속보] 울산 동구 동쪽 83km 해역서 2.1 규모 지진 발생",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "울산 동구 동쪽 83㎞ 해역서 규모 2.1 지진",
-     "url": "https://www.newsis.com/view/NISX20261227_0003924899",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
    "kw": "박명수",
    "traffic": "200+",
    "when": "12월 27일 16:00",
    "news": [
     {
-     "title": "'故김우중 회장 가사도우미' 박미희, 500억 매출 육박..순금바·300만원 돈다발 복지 화제(사당귀)",
-     "url": "https://www.koreadaily.com/article/20261226163423170",
-     "source": "미주중앙일보"
-    },
-    {
-     "title": "연매출 500억 박미희, 직원들에 금수저·현금 300만원까지 (사당귀)",
-     "url": "https://sports.donga.com/ent/article/all/20261227/135269657/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "눈",
-   "traffic": "200000+",
-   "when": "12월 27일 15:40",
-   "news": [
-    {
-     "title": "서울 늦은 오후부터 최대 7㎝ 눈…제설 비상근무 돌입",
-     "url": "https://news.jtbc.co.kr/article/NB12334973",
-     "source": "JTBC"
-    },
-    {
-     "title": "내일 아침 수도권 최대 7cm 눈 쌓인다…빙판길·살얼음 주의",
-     "url": "https://www.donga.com/news/Society/article/all/20261227/135271023/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "有馬記念",
-   "traffic": "100+",
-   "when": "12월 27일 15:40",
-   "news": [
-    {
-     "title": "【有馬記念】クロワデュノール復活Ｖで今年G1・３勝目、Ｃデムーロ騎手は連覇達成",
-     "url": "https://news.yahoo.co.jp/pickup/6607795",
-     "source": "Yahoo!ニュース"
-    },
-    {
-     "title": "【有馬記念】4番人気マスカレードボールは10着に沈む　ルメール「3角から馬場が緩く…」",
-     "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0266?fm=latestnews",
-     "source": "ｄメニューニュース"
-    }
-   ]
-  },
-  {
-   "kw": "보험",
-   "traffic": "5000+",
-   "when": "12월 27일 14:40",
-   "news": [
-    {
-     "title": "21살 하사 월급 얼마나 된다고…월 51만원짜리 종신보험 속여 팔았다",
-     "url": "https://www.mk.co.kr/news/economy/12243479",
+     "title": "“샘난다” 김용빈, 박명수♥최유리 듀엣에 질투 폭발 (‘사당귀’)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243694",
      "source": "매일경제"
     },
     {
-     "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
-     "url": "https://www.yna.co.kr/view/AKR20261226027700002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "사발렌카",
-   "traffic": "200+",
-   "when": "12월 27일 14:40",
-   "news": [
-    {
-     "title": "'19세' 안드레예바, 전 세계 1위 사발렌카 꺾고 '더 식스' 우승",
-     "url": "https://www.yna.co.kr/view/AKR20261227042400007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[사진]주먹 불끈 쥔 '벨라루스의 호랑이' 아리나 사발렌카",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MZRTSNJUGNQTSOLGMNSGGMBVGM/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "최용수",
-   "traffic": "2000+",
-   "when": "12월 27일 14:30",
-   "news": [
-    {
-     "title": "최용수, 지식욕 대폭발 \"축구만 해봤지 이런 공부는 처음\" (어른왕자)",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/27/G44DSNJZMRRGINZUMI2TMNBUGQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "최용수, 축구만 하느라 몰랐던 세상…“이런 걸 배워본 적이 없어” (어른왕자)",
-     "url": "https://sports.donga.com/ent/article/all/20261227/135269976/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "크리스 페덱",
-   "traffic": "1000+",
-   "when": "12월 27일 14:10",
-   "news": [
-    {
-     "title": "삼성에 12년 만의 우승 안긴 페덱, 일본에서도 우승 청부사 꿈꾼다…\"오래전부터 원했던 투수\" 사령탑도 반색",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/27/GUYTSYRUMMZDEMRWMRRWKN3DGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[NPB] '우승청부사' 페덱, 이번에는 日 롯데다…\"삼성 때처럼 우승으로 이끌어주길\"",
-     "url": "https://www.newspim.com/news/view/20261227000057",
-     "source": "뉴스핌"
+     "title": "김용빈, 한 달간 행사 29곳 돌고 시상식서 트로피 5개…첫 전국투어까지",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096283",
+     "source": "전남일보|진일보"
     }
    ]
   }
