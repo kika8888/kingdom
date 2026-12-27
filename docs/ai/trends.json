@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-28 08:23",
+ "updated": "2026-12-28 08:43",
  "items": [
   {
-   "kw": "머니투데이",
+   "kw": "치프스 대 포티나이너스",
    "traffic": "200+",
+   "when": "12월 28일 07:30",
+   "news": [
+    {
+     "title": "49ers, Chiefs head to halftime tied 6-6",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-head-to-halftime-tied-6-6",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Fred Warner Picks Off Patrick Mahomes vs. the Kansas City Chiefs",
+     "url": "https://www.49ers.com/video/fred-warner-picks-off-patrick-mahomes-vs-the-kansas-city-chiefs",
+     "source": "San Francisco 49ers"
+    }
+   ]
+  },
+  {
+   "kw": "klasemen crystal palace vs arsenal",
+   "traffic": "100+",
+   "when": "12월 28일 07:30",
+   "news": []
+  },
+  {
+   "kw": "머니투데이",
+   "traffic": "500+",
    "when": "12월 28일 07:20",
    "news": [
     {
@@ -15,6 +38,23 @@
      "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
      "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
      "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "캄보디아",
+   "traffic": "200+",
+   "when": "12월 28일 07:20",
+   "news": [
+    {
+     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[기획] 경주시, 농촌 일손 확보에만 급급했나…계절근로자 도입사업의 사각지대(중)",
+     "url": "https://m.ekn.kr/view.php?key=20261228022298544",
+     "source": "에너지경제신문"
     }
    ]
   },
@@ -32,23 +72,6 @@
      "title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
      "url": "https://www.hankyung.com/article/202612241308r",
      "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "캄보디아",
-   "traffic": "100+",
-   "when": "12월 28일 07:20",
-   "news": [
-    {
-     "title": "“근로자 21명 데리러 간건데”…경주시 공무원, 캄보디아 현지서 구금?",
-     "url": "https://www.mk.co.kr/news/world/12243796",
-     "source": "매일경제"
-    },
-    {
-     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
-     "source": "MBC 뉴스"
     }
    ]
   },
@@ -71,7 +94,7 @@
   },
   {
    "kw": "thứ hạng của crystal palace gặp arsenal",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 28일 07:10",
    "news": [
     {
@@ -87,19 +110,36 @@
    ]
   },
   {
+   "kw": "al-nassr vs al wasl f.c. standings",
+   "traffic": "500+",
+   "when": "12월 28일 07:00",
+   "news": [
+    {
+     "title": "Why is Cristiano Ronaldo not playing for Al-Nassr against Al-Wasl in the 2026-27 AFC Champions League Elite?",
+     "url": "https://worldsoccertalk.com/news/why-is-cristiano-ronaldo-not-playing-for-al-nassr-against-al-wasl-in-the-2026-27-afc-champions-league-elite/",
+     "source": "World Soccer Talk"
+    },
+    {
+     "title": "Licensable picture: AFC Champions League Elite - Al Nassr v Al Wasl",
+     "url": "https://www.reutersconnect.com/item/afc-champions-league-elite-al-nassr-v-al-wasl/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxODM0M1c",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
    "kw": "天気",
    "traffic": "200+",
    "when": "12월 28일 07:00",
    "news": [
     {
-     "title": "年越しは荒天恐れ 正月は寒波予想",
-     "url": "https://news.yahoo.co.jp/pickup/6607817",
+     "title": "積雪や凍結 30日にかけ道路影響大",
+     "url": "https://news.yahoo.co.jp/pickup/6607858",
      "source": "Yahoo!ニュース"
     },
     {
-     "title": "【年末年始の天気は】元日 大荒れのおそれ 気象予報士解説動画",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98636",
-     "source": "NHKニュース"
+     "title": "大みそか～元日は全国的に荒天 その後、強い寒気が南下 Uターンラッシュに影響か(気象予報士 堂本 幸代)",
+     "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/27/41796.html",
+     "source": "tenki.jp"
     }
    ]
   },
@@ -109,65 +149,14 @@
    "when": "12월 28일 06:50",
    "news": [
     {
-     "title": "디지털서비스세 도입을 위한 국조법 개정안 발의 및 한-미 조세협약상 상표권 양도대가의 소득구분에 관한 대법원 판결 소개",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231610",
-     "source": "법률신문"
-    },
-    {
-     "title": "독점판매권의 대가…한미조세협약상 '사용료소득 해당하지 않아' [판례연구]",
-     "url": "https://m.joseilbo.com/news/view.htm?newsid=582654&class2=&class=1",
+     "title": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
+     "url": "https://m.joseilbo.com/news/view.htm?newsid=582647",
      "source": "조세일보"
-    }
-   ]
-  },
-  {
-   "kw": "날씨",
-   "traffic": "500000+",
-   "when": "12월 28일 06:40",
-   "news": [
-    {
-     "title": "중부지방 많은 눈‥출근길 '빙판' 주의",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html",
-     "source": "MBC 뉴스"
     },
     {
-     "title": "[날씨] 추위 풀리고 아침까지 중부·전북 눈…출근길 빙판 주의",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228080213hQz",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
-   "traffic": "500+",
-   "when": "12월 28일 06:40",
-   "news": [
-    {
-     "title": "พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ 11",
-     "url": "https://m.dongqiudi.com/th/article/100106742",
-     "source": "懂球帝"
-    },
-    {
-     "title": "จ่าฝูงสะดุด อาร์เซนอล แค่เจ๊า พาเลซ ศึกพรีเมียร์ลีกนัด ลอนดอน ดาร์บีแมตช์ | Khaosod",
-     "url": "https://today.line.me/th/v3/article/Yar2q6j",
-     "source": "LINE TODAY"
-    }
-   ]
-  },
-  {
-   "kw": "สภาพอากาศ",
-   "traffic": "1000+",
-   "when": "12월 28일 06:40",
-   "news": [
-    {
-     "title": "หนาวรับปีใหม่! กทม.18 องศาฯ! อีสานหนาวสุด 8 องศาฯ ยอดภู 5 องศาฯ อ่าวไทยคลื่นสูงเกิน 4 ม.",
-     "url": "https://www.banmuang.co.th/news/region/502802",
-     "source": "banmuang.co.th"
-    },
-    {
-     "title": "ประจำวันที่ 27 ธันวาคม 2569 17.00 น.",
-     "url": "https://www.tmd.go.th/forecast/daily/271220261800",
-     "source": "กรมอุตุนิยมวิทยา"
+     "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360",
+     "source": "대한민국 정책브리핑"
     }
    ]
   }
