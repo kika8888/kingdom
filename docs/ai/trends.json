@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-28 05:23",
+ "updated": "2026-12-28 06:23",
  "items": [
+  {
+   "kw": "박서진",
+   "traffic": "1000+",
+   "when": "12월 28일 05:20",
+   "news": [
+    {
+     "title": "[잇슈#태그] ‘말자 할매’ 통했다…김영희, 첫 KBS 연예대상",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749055",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "김영희, 데뷔 후 첫 대상에 “마음에 품지도 못했던 상”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273586/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "thứ hạng của man utd gặp nottingham forest",
+   "traffic": "500+",
+   "when": "12월 28일 05:20",
+   "news": [
+    {
+     "title": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
+     "url": "https://m.dongqiudi.com/vi/news/533398",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Cunha lỡ trận MU gặp Nottingham Forest vì chấn thương và ốm",
+     "url": "https://yeuthethao.net.vn/cunha-lo-tran-mu-gap-nottingham-forest-vi-chan-thuong-va-om-d907837.html",
+     "source": "yeuthethao.net.vn"
+    }
+   ]
+  },
+  {
+   "kw": "ลำดับของ แมนยู พบ ฟอเรสต์",
+   "traffic": "500+",
+   "when": "12월 28일 05:00",
+   "news": [
+    {
+     "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
+     "url": "https://www.sanook.com/sport/1674897/",
+     "source": "Sanook"
+    },
+    {
+     "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
+     "url": "https://m.dongqiudi.com/th/article/100107963",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "palace vs arsenal",
+   "traffic": "200+",
+   "when": "12월 28일 05:00",
+   "news": [
+    {
+     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+     "source": "BBC"
+    },
+    {
+     "title": "Team news: Dowman one of four changes for Palace trip",
+     "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
+     "source": "Arsenal.com"
+    }
+   ]
+  },
   {
    "kw": "프리미어리그",
    "traffic": "500+",
@@ -20,13 +88,13 @@
   },
   {
    "kw": "크리스털 팰리스 대 아스널",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 28일 03:10",
    "news": [
     {
-     "title": "크리스탈 팰리스 vs 아스널 예측: 홈팀은 큰 도전에 직면할 것입니다.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-crystal-palace-vs-arsenal-chu-nha-dung-truoc-thu-thach-lon",
-     "source": "Vietnam.vn"
+     "title": "크리스털 팰리스 대 아스날, 1-1 무승부",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612280012",
+     "source": "bnt뉴스"
     },
     {
      "title": "프리미어리그: 미켈 아르테타와 토마스 프랑크, 11번째 맞대결 예고",
@@ -42,30 +110,13 @@
    "news": [
     {
      "title": "'주앙 페드루 해트트릭' 첼시, 코번트리 원정 3-1 승리…복귀전 선발서 시즌 8호골",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855610",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855610",
      "source": "제민일보"
     },
     {
      "title": "fbl - eng - pr - coventry - chelsea",
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793860",
      "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "man utd vs nottingham forest",
-   "traffic": "200+",
-   "when": "12월 28일 02:30",
-   "news": [
-    {
-     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-     "source": "BBC"
-    },
-    {
-     "title": "Arteta springs a surprise: 16-year-old wonderkid to start in derby against Crystal Palace",
-     "url": "https://fc-arsenal.com/arteta-springs-a-surprise-16-year-old-wonderkid-to-start-in-derby-against-crystal-palace/",
-     "source": "fc-arsenal.com"
     }
    ]
   },
@@ -104,70 +155,19 @@
    ]
   },
   {
-   "kw": "แมนยู พบ ฟอเรสต์",
-   "traffic": "200+",
-   "when": "12월 28일 01:50",
-   "news": [
-    {
-     "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
-     "url": "https://www.sanook.com/sport/1674897/",
-     "source": "Sanook"
-    },
-    {
-     "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
-     "url": "https://m.dongqiudi.com/th/article/100107963",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
    "kw": "알나스르",
    "traffic": "100+",
    "when": "12월 28일 01:20",
    "news": [
     {
-     "title": "AFC 챔피언스 리그 알 나스르 대 알 와슬 경기 예측",
-     "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo",
-     "source": "Laodong.vn"
-    },
-    {
      "title": "알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·Sadio Mané 휴식",
      "url": "https://m.dongqiudi.com/ko/news/533586",
      "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "굴",
-   "traffic": "100+",
-   "when": "12월 28일 01:10",
-   "news": [
-    {
-     "title": "전남광주해수원, 굴 양식 다각화로 생산성 향상 가능성 확인 > 뉴스",
-     "url": "https://www.thekorea.kr/news/580908",
-     "source": "더코리아"
     },
     {
-     "title": "경남 양식업 기후변화 대응…거제 개조개·멍게 시험연구 성과",
-     "url": "https://www.gibnews.kr/news/articleView.html?idxno=61868",
-     "source": "GIB 거제인터넷방송"
-    }
-   ]
-  },
-  {
-   "kw": "man utd đấu với nottm forest",
-   "traffic": "500+",
-   "when": "12월 28일 01:10",
-   "news": [
-    {
-     "title": "Man Utd đến Old Trafford sớm hơn 4 tiếng trước trận gặp Nottingham Forest vì lo ngại biểu tình của CĐV",
-     "url": "https://m.dongqiudi.com/vi/news/532076",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Cunha lỡ trận MU gặp Nottingham Forest vì chấn thương và ốm",
-     "url": "https://yeuthethao.net.vn/cunha-lo-tran-mu-gap-nottingham-forest-vi-chan-thuong-va-om-d907837.html",
-     "source": "yeuthethao.net.vn"
+     "title": "알 와슬, 알 나스르 2-1 제압…서부 지역 4위로 도약",
+     "url": "https://news.jkn.co.kr/post/1201398",
+     "source": "재경일보"
     }
    ]
   }
