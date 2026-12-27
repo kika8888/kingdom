@@ -1,26 +1,151 @@
 {
- "updated": "2026-12-27 11:23",
+ "updated": "2026-12-27 12:23",
  "items": [
   {
-   "kw": "보일러",
-   "traffic": "200+",
-   "when": "12월 27일 10:20",
+   "kw": "서인영",
+   "traffic": "1000+",
+   "when": "12월 27일 11:20",
    "news": [
     {
-     "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-     "url": "https://www.yna.co.kr/view/AKR20261227015300003",
-     "source": "연합뉴스"
+     "title": "“1억 꽃 알레르기” 진짜였나..서인영, 꽃 한 송이 없는 신부대기실 ‘눈길’",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/26/MMYDCNLDGAZTGYZQGFRDANJQMQ/",
+     "source": "조선일보"
     },
     {
-     "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
-     "url": "https://www.etnews.com/20261227000020",
-     "source": "전자신문"
+     "title": "가수 서인영, 6세 연상 사업가와 재혼 … 교회서 소박한 예식",
+     "url": "https://www.khan.co.kr/article/202612261420001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "새해",
+   "traffic": "500+",
+   "when": "12월 27일 11:20",
+   "news": [
+    {
+     "title": "불꽃놀이에 123층 해돋이까지…도심서 즐기는 새해맞이",
+     "url": "https://www.sedaily.com/article/20131007",
+     "source": "서울경제"
+    },
+    {
+     "title": "불꽃쇼부터 첫 일출까지…서울 곳곳서 새해맞이 행사[구청25]",
+     "url": "https://www.newsis.com/view/NISX20261226_0003924283",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "이투스교육",
+   "traffic": "100+",
+   "when": "12월 27일 11:20",
+   "news": [
+    {
+     "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+     "url": "https://www.hankyung.com/article/2026122518407",
+     "source": "한국경제"
+    },
+    {
+     "title": "“1.7만원 강의 원상 복구하라” 이지영 최후통첩에…이투스 결국",
+     "url": "https://www.koreadaily.com/article/20261224215158369",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "직원",
+   "traffic": "200+",
+   "when": "12월 27일 11:00",
+   "news": [
+    {
+     "title": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 \"5000만원 물어내\" 왜? [사장님 고충백서]",
+     "url": "https://www.hankyung.com/article/202612238402i",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
+     "url": "https://www.hankyung.com/article/2026122523841",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "부산 도시철도 2호선",
+   "traffic": "100+",
+   "when": "12월 27일 10:50",
+   "news": []
+  },
+  {
+   "kw": "화재",
+   "traffic": "200+",
+   "when": "12월 27일 10:50",
+   "news": [
+    {
+     "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
+     "url": "https://news.jtbc.co.kr/article/NB12334940",
+     "source": "JTBC"
+    },
+    {
+     "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모 생계·주거 지원",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003366_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "배윤정",
+   "traffic": "500+",
+   "when": "12월 27일 10:30",
+   "news": [
+    {
+     "title": "13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언니 예뻐졌다”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261226/135268655/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'프로포폴 자숙' 가인, \"병원 갔더니 아니었다\"..루머 직접 해명 ('가족같은 브아걸')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GY2DSOJUGA2TCY3EGY4DGMJWHE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "로버트 다우니 주니어",
+   "traffic": "200+",
+   "when": "12월 27일 10:30",
+   "news": [
+    {
+     "title": "로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트에 세 명의 피터 파커를 올리다",
+     "url": "https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men",
+     "source": "Hypebeast.KR"
+    },
+    {
+     "title": "로버트 다우니 주니어, 닥터 둠 목록 공개…시크릿 워즈 히어로 암시",
+     "url": "https://feeelthemovie.kr/report/article/190547/",
+     "source": "필더무비"
+    }
+   ]
+  },
+  {
+   "kw": "김어준",
+   "traffic": "500+",
+   "when": "12월 27일 10:30",
+   "news": [
+    {
+     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612261136001",
+     "source": "경향신문"
+    },
+    {
+     "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
+     "url": "https://news.jtbc.co.kr/article/NB12334826",
+     "source": "JTBC"
     }
    ]
   },
   {
    "kw": "네이버클라우드",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 10:20",
    "news": [
     {
@@ -29,134 +154,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
-     "url": "https://zdnet.co.kr/view/?no=20261225205751",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "기안84",
-   "traffic": "500+",
-   "when": "12월 27일 10:10",
-   "news": []
-  },
-  {
-   "kw": "하계 올림픽 탁구 혼합 복식",
-   "traffic": "500+",
-   "when": "12월 27일 10:00",
-   "news": [
-    {
-     "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-     "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "폭음",
-   "traffic": "100+",
-   "when": "12월 27일 09:50",
-   "news": [
-    {
-     "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
-     "url": "https://www.yna.co.kr/view/AKR20261225023000530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "박정우",
-   "traffic": "5000+",
-   "when": "12월 27일 09:40",
-   "news": [
-    {
-     "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'충격 이적' KIA 구상 뒤엎나, 당돌한 각오 일찍이 외쳤다…\"감독님, 단단히 잘못 보셨어요\"",
-     "url": "https://www.sportschosun.com/baseball/2026-12-25/202612250100148410011162",
-     "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "서희원",
-   "traffic": "5000+",
-   "when": "12월 27일 09:20",
-   "news": [
-    {
-     "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
-     "url": "https://www.newsis.com/view/NISX20261226_0003924500",
-     "source": "뉴시스"
-    },
-    {
-     "title": "구준엽·故 서희원 신혼집 138억에 매각…매입가보다 8억 낮아",
-     "url": "https://view.asiae.co.kr/article/2026122709580466229",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "박승규",
-   "traffic": "1000+",
-   "when": "12월 27일 09:20",
-   "news": [
-    {
-     "title": "\"적응하면 테임즈급 활약 기대\" SSG가 구자욱에 308억 베팅한 이유, '美 107홈런' 거포에게 있었다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'2군 출발→데뷔 첫 KS 우승' 삼성 안방마님 꿈꾸는 26살 포수, \"내년은 너야\" 강민호 한마디에 \"내가 보여줘야\"",
-     "url": "https://m.news.nate.com/view/20261224n03252",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "thứ hạng của newcastle gặp man city",
-   "traffic": "200+",
-   "when": "12월 27일 09:20",
-   "news": [
-    {
-     "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html",
-     "source": "Tin tức 24h"
-    },
-    {
-     "title": "שידור חי ניוקאסל נגד מנצ'סטר סיטי: ניוקאסל ניצחה בתיקו ללא שערים.",
-     "url": "https://www.vietnam.vn/he/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "한화오션",
-   "traffic": "500+",
-   "when": "12월 27일 09:00",
-   "news": [
-    {
-     "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
-     "url": "https://www.yna.co.kr/view/MYH20261226004100038",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
-     "source": "녹색경제신문"
+     "title": "성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다",
+     "url": "https://www.etnews.com/20261227000066",
+     "source": "전자신문"
     }
    ]
   }
