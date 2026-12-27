@@ -1,54 +1,156 @@
 {
- "updated": "2026-12-27 16:03",
+ "updated": "2026-12-27 17:23",
  "items": [
   {
-   "kw": "사발렌카",
+   "kw": "창원 lg 대 고양 소노",
+   "traffic": "500+",
+   "when": "12월 27일 16:20",
+   "news": [
+    {
+     "title": "[AI프리뷰] 27일 KBL 창원 LG-소노전, '부상 이탈' 마레이 공백 메워야 하는 LG",
+     "url": "https://www.newspim.com/news/view/20261226000085",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
+     "url": "https://www.hankooki.com/news/articleView.html?idxno=351581",
+     "source": "한국아이닷컴"
+    }
+   ]
+  },
+  {
+   "kw": "일기예보",
    "traffic": "100+",
+   "when": "12월 27일 16:20",
+   "news": [
+    {
+     "title": "12월 27일 날씨 예보: 기온이 섭씨 3도 아래로 떨어지는 지역은 어디일까요?",
+     "url": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "12월 27일 일기예보: 베트남 북부는 맑은 날씨를 보이겠지만, 기온이 매우 낮겠고, 산간 지역은 특히 심한 추위가 예상됩니다.",
+     "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-bac-bo-ngay-nang-troi-ret-dam-vung-nui-ret-hai",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "기상청",
+   "traffic": "200+",
+   "when": "12월 27일 16:20",
+   "news": [
+    {
+     "title": "[지진 속보] 울산 동구 동쪽 83km 해역서 2.1 규모 지진 발생",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "울산 동구 동쪽 83㎞ 해역서 규모 2.1 지진",
+     "url": "https://www.newsis.com/view/NISX20261227_0003924899",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "박명수",
+   "traffic": "200+",
+   "when": "12월 27일 16:00",
+   "news": [
+    {
+     "title": "'故김우중 회장 가사도우미' 박미희, 500억 매출 육박..순금바·300만원 돈다발 복지 화제(사당귀)",
+     "url": "https://www.koreadaily.com/article/20261226163423170",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "연매출 500억 박미희, 직원들에 금수저·현금 300만원까지 (사당귀)",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135269657/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "눈",
+   "traffic": "200000+",
+   "when": "12월 27일 15:40",
+   "news": [
+    {
+     "title": "서울 늦은 오후부터 최대 7㎝ 눈…제설 비상근무 돌입",
+     "url": "https://news.jtbc.co.kr/article/NB12334973",
+     "source": "JTBC"
+    },
+    {
+     "title": "내일 아침 수도권 최대 7cm 눈 쌓인다…빙판길·살얼음 주의",
+     "url": "https://www.donga.com/news/Society/article/all/20261227/135271023/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "有馬記念",
+   "traffic": "100+",
+   "when": "12월 27일 15:40",
+   "news": [
+    {
+     "title": "【有馬記念】クロワデュノール復活Ｖで今年G1・３勝目、Ｃデムーロ騎手は連覇達成",
+     "url": "https://news.yahoo.co.jp/pickup/6607795",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【有馬記念】4番人気マスカレードボールは10着に沈む　ルメール「3角から馬場が緩く…」",
+     "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0266?fm=latestnews",
+     "source": "ｄメニューニュース"
+    }
+   ]
+  },
+  {
+   "kw": "보험",
+   "traffic": "5000+",
    "when": "12월 27일 14:40",
    "news": [
     {
-     "title": "‘19세’ 안드레예바, 세계 2위 사발렌카 꺾고 ‘더 식스’ 우승",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749034",
-     "source": "KBS 뉴스"
+     "title": "21살 하사 월급 얼마나 된다고…월 51만원짜리 종신보험 속여 팔았다",
+     "url": "https://www.mk.co.kr/news/economy/12243479",
+     "source": "매일경제"
     },
     {
-     "title": "[사진]'더 식스' 결승전 찾은 최태원 SK 회장",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/G5RDAOJTMU2WMZTFMI4TGMBYMM/",
+     "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
+     "url": "https://www.yna.co.kr/view/AKR20261226027700002",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "사발렌카",
+   "traffic": "200+",
+   "when": "12월 27일 14:40",
+   "news": [
+    {
+     "title": "'19세' 안드레예바, 전 세계 1위 사발렌카 꺾고 '더 식스' 우승",
+     "url": "https://www.yna.co.kr/view/AKR20261227042400007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[사진]주먹 불끈 쥔 '벨라루스의 호랑이' 아리나 사발렌카",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MZRTSNJUGNQTSOLGMNSGGMBVGM/",
      "source": "Chosunbiz"
     }
    ]
   },
   {
    "kw": "최용수",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 14:30",
    "news": [
     {
-     "title": "25억 빌딩 매입해 신축한 최용수…가로수길 상권 폭발때 200억 폭등",
-     "url": "https://www.news1.kr/realestate/general/6399182",
-     "source": "뉴스1"
+     "title": "최용수, 지식욕 대폭발 \"축구만 해봤지 이런 공부는 처음\" (어른왕자)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/27/G44DSNJZMRRGINZUMI2TMNBUGQ/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "최용수, 25억에 산 신사동 건물 225억 가치로 뛰었다",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502719",
-     "source": "스페셜타임스"
-    }
-   ]
-  },
-  {
-   "kw": "박지훈 두산",
-   "traffic": "500+",
-   "when": "12월 27일 14:30",
-   "news": [
-    {
-     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
-     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
-     "source": "연합뉴스TV"
+     "title": "최용수, 축구만 하느라 몰랐던 세상…“이런 걸 배워본 적이 없어” (어른왕자)",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135269976/1",
+     "source": "스포츠동아"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "[NPB] '우승청부사' 페덱, 이번에는 日 롯데다…\"삼성 때처럼 우승으로 이끌어주길\"",
      "url": "https://www.newspim.com/news/view/20261227000057",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "서울 sk 대 울산 현대모비스",
-   "traffic": "500+",
-   "when": "12월 27일 14:00",
-   "news": [
-    {
-     "title": "[사진]베즐리, 모두가 놀란 버저비터",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MUZTOZBWGJRWEZDFMNRDENBZMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[현장인터뷰]전희철 감독 \"힉스 허리 좋지 않아서 뛰지 못한다\" vs 양동근 감독 \"스펠맨 마지막 경기\"",
-     "url": "https://www.chosun.com/sports/basketball/2026/12/27/MEYGGNJVMZSGCZTGMJTDONLFMY/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "장흥군",
-   "traffic": "500+",
-   "when": "12월 27일 13:50",
-   "news": [
-    {
-     "title": "성탄절 선물 사러 간 사이 참변‥\"숟가락으로 출입문 고정\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003310_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "\"마지막 인사라도 해주고 싶어\"…세 남매 빈소에 애도 발길",
-     "url": "https://www.yna.co.kr/view/AKR20261227036000054",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "도루",
-   "traffic": "500+",
-   "when": "12월 27일 13:40",
-   "news": [
-    {
-     "title": "“도루·병살·사구…야구용어 바꾸자” 日고교야구 ‘폭언 방지 대책’에 갑론을박",
-     "url": "https://www.seoul.co.kr/news/international/japan/2026/12/27/20261227500012",
-     "source": "서울신문"
-    },
-    {
-     "title": "도루 용어 변경 추진…미야기 고교야구 ‘ST’ 검토",
-     "url": "https://news.jkn.co.kr/post/1200345",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "200+",
-   "when": "12월 27일 13:40",
-   "news": [
-    {
-     "title": "철도화물 수송량 수년 만에 반등…올해 1856만t 전망",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376650",
-     "source": "전기신문"
-    },
-    {
-     "title": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
-     "url": "https://www.mk.co.kr/news/society/12243533",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "자녀",
-   "traffic": "500+",
-   "when": "12월 27일 13:30",
-   "news": [
-    {
-     "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
-     "url": "https://www.hankyung.com/article/2026122740207",
-     "source": "한국경제"
-    },
-    {
-     "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
-     "url": "https://www.newsis.com/view/NISX20261226_0003924276",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "고속철도",
-   "traffic": "500+",
-   "when": "12월 27일 13:30",
-   "news": [
-    {
-     "title": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
-     "source": "기호일보"
-    },
-    {
-     "title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
-     "source": "국제뉴스"
     }
    ]
   }
