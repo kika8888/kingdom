@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-27 20:23",
+ "updated": "2026-12-27 21:23",
  "items": [
   {
-   "kw": "소방관",
+   "kw": "외환위기",
    "traffic": "500+",
+   "when": "12월 27일 20:20",
+   "news": [
+    {
+     "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
+     "url": "https://www.hankyung.com/article/2026122741921",
+     "source": "한국경제"
+    },
+    {
+     "title": "'부채 비율 트라우마'…韓기업 DNA 바꾸다",
+     "url": "https://www.hankyung.com/article/2026122741591",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "서영교",
+   "traffic": "2000+",
+   "when": "12월 27일 20:00",
+   "news": [
+    {
+     "title": "\"부끄럽지 않습니까\" 조희대 측 주장 조목조목 반박한 변호사",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003413_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "대법원장 거취도, 확정판결 효력도 헌재 손에…흔들리는 대법원 위상",
+     "url": "https://www.khan.co.kr/article/202612271426001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "200+",
+   "when": "12월 27일 20:00",
+   "news": [
+    {
+     "title": "김숙자 우먼패키지 대표, 보훈가족·어르신에 따뜻한 나눔 실천",
+     "url": "https://news.tf.co.kr/read/national/2405763.htm",
+     "source": "더팩트"
+    },
+    {
+     "title": "스마일재단, 국가유공자 645명에 '구강건강' 선물",
+     "url": "https://www.dentin.kr/news/article.html?no=13235",
+     "source": "덴틴"
+    }
+   ]
+  },
+  {
+   "kw": "이다현",
+   "traffic": "1000+",
+   "when": "12월 27일 19:40",
+   "news": [
+    {
+     "title": "\"나 하나 때문에 한국 선수들이 욕먹을까 봐…\" 日 진출한 女배구 국대의 고백…힘들어도 티조차 못 내는 이유",
+     "url": "https://www.chosun.com/sports/volleyball/2026/12/27/GA3DIOLEMMYGCYTGHA2DOZLDME/",
+     "source": "조선일보"
+    },
+    {
+     "title": "일본 국대 많은 팀 소속 진출 첫해 올스타 선정 “난 한국에서 온 22번”",
+     "url": "https://www.khan.co.kr/article/202612271925015",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "소방관",
+   "traffic": "1000+",
    "when": "12월 27일 19:20",
    "news": [
     {
@@ -20,41 +88,24 @@
   },
   {
    "kw": "김재중",
-   "traffic": "200+",
-   "when": "12월 27일 19:00",
-   "news": [
-    {
-     "title": "김재중 “母 암 투병 중, 오래오래 사셨으면” [2026 KBS 연예대상] - 스타투데이",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12243410",
-     "source": "매일경제"
-    },
-    {
-     "title": "김재중·이찬원, 인기상 수상! | KBS 261226 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC6&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882",
-     "source": "대한민국 대표 공영미디어 KBS"
-    }
-   ]
-  },
-  {
-   "kw": "1박2일",
    "traffic": "500+",
    "when": "12월 27일 19:00",
    "news": [
     {
-     "title": "'바둑계 전설' 이세돌, 예능 신인상 받았다…\"쑥스러워\"[KBS 연예대상]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01489126645682456&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "옷깃 풀어헤친 김재중, '9남매母' 암투병 수발중…데뷔 23주년이 더욱 뜻깊은 이유",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/27/GRSDOZTEME2GMMJTGVQWEMZYMU/",
+     "source": "조선일보"
     },
     {
-     "title": "김재원, 청룡시리즈어워즈로 시작 KBS 연예대상 신인상까지 싹쓸이..'대세' 굳히기",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/G5TGEZJWG5SWEYJUGQZGINDCGI/",
-     "source": "조선일보"
+     "title": "김재중 “母 암 투병 중, 오래오래 사셨으면” [2026 KBS 연예대상] - 스타투데이",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243410",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "메가프로젝트",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 27일 18:50",
    "news": [
     {
@@ -75,20 +126,20 @@
    "when": "12월 27일 18:50",
    "news": [
     {
-     "title": "영탁 이름을 목청껏 부르던 팬들, 아이들 이름을 한 자 한 자 써 내려갔다…‘산탁클로스’의 다섯 번째 겨울",
-     "url": "https://www.sportsseoul.com/news/read/1658681",
-     "source": "스포츠서울"
+     "title": "'열린음악회 라인업' 김장훈·영탁·이은결 총출동",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793675",
+     "source": "국제뉴스"
     },
     {
-     "title": "영탁 팬모임 '산탁클로스', 5년째 이어온 크리스마스 나눔...아이들 성장 공간까지 챙겼다",
-     "url": "https://www.nc.press/news/articleView.html?idxno=633984",
-     "source": "뉴스컬처"
+     "title": "열린음악회 오늘(27일) 출연진·곡명…김장훈, 이은결, 영탁",
+     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98893",
+     "source": "더페어"
     }
    ]
   },
   {
    "kw": "아프리카",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 27일 18:20",
    "news": [
     {
@@ -105,7 +156,7 @@
   },
   {
    "kw": "달력",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 18:10",
    "news": [
     {
@@ -119,46 +170,6 @@
      "source": "매일신문"
     }
    ]
-  },
-  {
-   "kw": "허찬미",
-   "traffic": "100+",
-   "when": "12월 27일 18:10",
-   "news": [
-    {
-     "title": "‘불금’ 허찬미, 립싱크 의심 부른 라이브…김용빈과 재대결서 승리",
-     "url": "https://sports.donga.com/ent/article/all/20261226/135268845/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "‘불타는 금요일’ 크리스마스 특집 2주 연속 무승부 기록",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098615",
-     "source": "전남일보|진일보"
-    }
-   ]
-  },
-  {
-   "kw": "숲",
-   "traffic": "5000+",
-   "when": "12월 27일 17:50",
-   "news": [
-    {
-     "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226048600017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[사진]감스트, 여자친구 기래민과 함께",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/HA2DGMLFHA4WMNRXGRTDQYTBMQ/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "sll",
-   "traffic": "2000+",
-   "when": "12월 27일 17:50",
-   "news": []
   }
  ]
 }
