@@ -1,9 +1,100 @@
 {
- "updated": "2026-12-27 10:23",
+ "updated": "2026-12-27 11:23",
  "items": [
   {
+   "kw": "보일러",
+   "traffic": "200+",
+   "when": "12월 27일 10:20",
+   "news": [
+    {
+     "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261227015300003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+     "url": "https://www.etnews.com/20261227000020",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "네이버클라우드",
+   "traffic": "100+",
+   "when": "12월 27일 10:20",
+   "news": [
+    {
+     "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+     "url": "https://zdnet.co.kr/view/?no=20261225205751",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "기안84",
+   "traffic": "500+",
+   "when": "12월 27일 10:10",
+   "news": []
+  },
+  {
+   "kw": "하계 올림픽 탁구 혼합 복식",
+   "traffic": "500+",
+   "when": "12월 27일 10:00",
+   "news": [
+    {
+     "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
+     "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "폭음",
+   "traffic": "100+",
+   "when": "12월 27일 09:50",
+   "news": [
+    {
+     "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225023000530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "박정우",
+   "traffic": "5000+",
+   "when": "12월 27일 09:40",
+   "news": [
+    {
+     "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'충격 이적' KIA 구상 뒤엎나, 당돌한 각오 일찍이 외쳤다…\"감독님, 단단히 잘못 보셨어요\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-25/202612250100148410011162",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
    "kw": "서희원",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 27일 09:20",
    "news": [
     {
@@ -12,15 +103,15 @@
      "source": "뉴시스"
     },
     {
-     "title": "구준엽·故서희원 신혼집, 138억에 팔렸다…매입가보다 8억 낮아",
-     "url": "https://www.mk.co.kr/news/world/12243456",
-     "source": "매일경제"
+     "title": "구준엽·故 서희원 신혼집 138억에 매각…매입가보다 8억 낮아",
+     "url": "https://view.asiae.co.kr/article/2026122709580466229",
+     "source": "아시아경제"
     }
    ]
   },
   {
    "kw": "박승규",
-   "traffic": "200+",
+   "traffic": "1000+",
    "when": "12월 27일 09:20",
    "news": [
     {
@@ -46,8 +137,8 @@
      "source": "Tin tức 24h"
     },
     {
-     "title": "שידור חי ניוקאסל נגד מנצ'סטר סיטי: הרכבים פותחים",
-     "url": "https://www.vietnam.vn/he/truc-tieptruc-tiep-newcastle-vs-manchester-city-doi-hinh-xuat-phat",
+     "title": "שידור חי ניוקאסל נגד מנצ'סטר סיטי: ניוקאסל ניצחה בתיקו ללא שערים.",
+     "url": "https://www.vietnam.vn/he/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
      "source": "Vietnam.vn"
     }
    ]
@@ -66,108 +157,6 @@
      "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
      "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
      "source": "녹색경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "조상우",
-   "traffic": "200+",
-   "when": "12월 27일 08:50",
-   "news": [
-    {
-     "title": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
-     "url": "https://www.fnnews.com/news/202612252237229940",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까",
-     "url": "https://www.xportsnews.com/article/2232393",
-     "source": "엑스포츠뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "lg이노텍",
-   "traffic": "200+",
-   "when": "12월 27일 08:40",
-   "news": [
-    {
-     "title": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855277",
-     "source": "제민일보"
-    },
-    {
-     "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
-     "url": "https://m.ddaily.co.kr/page/view/2026122417124306917",
-     "source": "디지털데일리"
-    }
-   ]
-  },
-  {
-   "kw": "부동산",
-   "traffic": "5000+",
-   "when": "12월 27일 08:30",
-   "news": [
-    {
-     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261227.99099008646&kid=0240",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "kia 타이거즈",
-   "traffic": "2000+",
-   "when": "12월 27일 08:30",
-   "news": [
-    {
-     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/GQ4DAYRWHFRDAMBSGIZTKNDFME/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "이재명",
-   "traffic": "2000+",
-   "when": "12월 27일 08:20",
-   "news": [
-    {
-     "title": "검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227092815o62",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yna.co.kr/view/AKR20261225038600004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "증여",
-   "traffic": "1000+",
-   "when": "12월 27일 07:20",
-   "news": [
-    {
-     "title": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923188",
-     "source": "뉴시스"
-    },
-    {
-     "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
-     "url": "https://www.fnnews.com/news/202612241706418925",
-     "source": "파이낸셜뉴스"
     }
    ]
   }
