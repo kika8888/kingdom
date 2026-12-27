@@ -1,26 +1,128 @@
 {
- "updated": "2026-12-27 09:36",
+ "updated": "2026-12-27 10:23",
  "items": [
   {
-   "kw": "부동산",
+   "kw": "서희원",
    "traffic": "2000+",
+   "when": "12월 27일 09:20",
+   "news": [
+    {
+     "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
+     "url": "https://www.newsis.com/view/NISX20261226_0003924500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "구준엽·故서희원 신혼집, 138억에 팔렸다…매입가보다 8억 낮아",
+     "url": "https://www.mk.co.kr/news/world/12243456",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "박승규",
+   "traffic": "200+",
+   "when": "12월 27일 09:20",
+   "news": [
+    {
+     "title": "\"적응하면 테임즈급 활약 기대\" SSG가 구자욱에 308억 베팅한 이유, '美 107홈런' 거포에게 있었다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'2군 출발→데뷔 첫 KS 우승' 삼성 안방마님 꿈꾸는 26살 포수, \"내년은 너야\" 강민호 한마디에 \"내가 보여줘야\"",
+     "url": "https://m.news.nate.com/view/20261224n03252",
+     "source": "네이트"
+    }
+   ]
+  },
+  {
+   "kw": "thứ hạng của newcastle gặp man city",
+   "traffic": "200+",
+   "when": "12월 27일 09:20",
+   "news": [
+    {
+     "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html",
+     "source": "Tin tức 24h"
+    },
+    {
+     "title": "שידור חי ניוקאסל נגד מנצ'סטר סיטי: הרכבים פותחים",
+     "url": "https://www.vietnam.vn/he/truc-tieptruc-tiep-newcastle-vs-manchester-city-doi-hinh-xuat-phat",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "한화오션",
+   "traffic": "500+",
+   "when": "12월 27일 09:00",
+   "news": [
+    {
+     "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
+     "url": "https://www.yna.co.kr/view/MYH20261226004100038",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
+     "source": "녹색경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "조상우",
+   "traffic": "200+",
+   "when": "12월 27일 08:50",
+   "news": [
+    {
+     "title": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
+     "url": "https://www.fnnews.com/news/202612252237229940",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까",
+     "url": "https://www.xportsnews.com/article/2232393",
+     "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "lg이노텍",
+   "traffic": "200+",
+   "when": "12월 27일 08:40",
+   "news": [
+    {
+     "title": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855277",
+     "source": "제민일보"
+    },
+    {
+     "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
+     "url": "https://m.ddaily.co.kr/page/view/2026122417124306917",
+     "source": "디지털데일리"
+    }
+   ]
+  },
+  {
+   "kw": "부동산",
+   "traffic": "5000+",
    "when": "12월 27일 08:30",
    "news": [
     {
-     "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
-     "url": "https://stock.mk.co.kr/news/view/1223777",
-     "source": "매일경제 마켓"
+     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "부동산 34억 있어야 상위 1%…중간 가구와 20배 격차",
-     "url": "https://www.fnnews.com/news/202612270841398399",
-     "source": "파이낸셜뉴스"
+     "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261227.99099008646&kid=0240",
+     "source": "국제신문"
     }
    ]
   },
   {
    "kw": "kia 타이거즈",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 08:30",
    "news": [
     {
@@ -29,26 +131,26 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[분석] 35 홈런 위즈덤은 일본으로…KIA는 왜 카스트로를 택했나 | 스탠딩아웃 STANDING OUT",
-     "url": "https://v.daum.net/v/8n74Pwmj34",
-     "source": "Daum"
+     "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\"",
+     "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/GQ4DAYRWHFRDAMBSGIZTKNDFME/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "이재명",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 27일 08:20",
    "news": [
     {
-     "title": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워치]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227092815o62",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/",
-     "source": "조선일보"
+     "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
+     "url": "https://www.yna.co.kr/view/AKR20261225038600004",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
      "url": "https://www.fnnews.com/news/202612241706418925",
      "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "xrp 레저",
-   "traffic": "1000+",
-   "when": "12월 27일 07:20",
-   "news": [
-    {
-     "title": "XRP 레저, 두 풀에 수수료 37% 집중",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/460726",
-     "source": "토큰포스트"
-    },
-    {
-     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "url": "https://www.coinreaders.com/280983",
-     "source": "코인리더스"
-    }
-   ]
-  },
-  {
-   "kw": "天气",
-   "traffic": "500+",
-   "when": "12월 27일 07:20",
-   "news": [
-    {
-     "title": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
-     "url": "https://www.sina.cn/news/detail/5380325317285339.html",
-     "source": "新浪网"
-    },
-    {
-     "title": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
-     "url": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
-     "source": "HK01"
-    }
-   ]
-  },
-  {
-   "kw": "天気",
-   "traffic": "100+",
-   "when": "12월 27일 07:10",
-   "news": [
-    {
-     "title": "【沖縄の天気】12月27日から28日 沖縄本島地方・宮古島地方・八重山地方・大東島地方",
-     "url": "https://www.okinawatimes.co.jp/articles/-/1997769",
-     "source": "沖縄タイムス社"
-    },
-    {
-     "title": "【那覇市】12/25 最高23℃、風が気になる、夜はひんやりしそうな予想【朝版】",
-     "url": "https://news.yahoo.co.jp/articles/b8166572c954648997ec31a51c957de4705211b6",
-     "source": "Yahoo!ニュース"
-    }
-   ]
-  },
-  {
-   "kw": "예금",
-   "traffic": "2000+",
-   "when": "12월 27일 07:00",
-   "news": [
-    {
-     "title": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
-     "url": "https://stock.mk.co.kr/news/view/1156658",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "카드 안 쓰고 월급 안 옮겨도… 연 4% 예금 등장",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095",
-     "source": "IT조선"
-    }
-   ]
-  },
-  {
-   "kw": "김영철",
-   "traffic": "5000+",
-   "when": "12월 27일 06:50",
-   "news": [
-    {
-     "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
-     "url": "https://www.segye.com/newsView/20261218509655",
-     "source": "세계일보"
-    },
-    {
-     "title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
-     "url": "https://news.jkn.co.kr/post/1199456",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "นิวคาสเซิล พบ แมนซิตี",
-   "traffic": "100+",
-   "when": "12월 27일 06:50",
-   "news": [
-    {
-     "title": "พรีเมียร์ลีก: โดกู: ต้องมั่นใจในการยิงของตัวเอง และต้องกลับมาสู่เส้นทางแห่งชัยชนะให้ได้",
-     "url": "https://m.dongqiudi.com/th/article/100106961",
-     "source": "懂球帝"
-    },
-    {
-     "title": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
-     "url": "https://www.bangkokbiznews.com/news/sport/1266406",
-     "source": "bangkokbiznews"
     }
    ]
   }
