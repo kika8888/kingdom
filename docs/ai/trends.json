@@ -1,43 +1,60 @@
 {
- "updated": "2026-12-27 09:23",
+ "updated": "2026-12-27 09:36",
  "items": [
   {
-   "kw": "이재명",
-   "traffic": "500+",
-   "when": "12월 27일 08:20",
+   "kw": "부동산",
+   "traffic": "2000+",
+   "when": "12월 27일 08:30",
    "news": [
     {
-     "title": "\"국민께 성과로 보답\" 인사·탄핵엔 침묵…SNS 게시글도 줄었다",
-     "url": "https://news.jtbc.co.kr/article/NB12334858",
-     "source": "JTBC"
+     "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+     "url": "https://stock.mk.co.kr/news/view/1223777",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "[현장영상] 이 대통령, 성탄절 맞아 교회·성당 연달아 방문",
-     "url": "https://www.yna.co.kr/view/MYH20261225013300038",
-     "source": "연합뉴스"
+     "title": "부동산 34억 있어야 상위 1%…중간 가구와 20배 격차",
+     "url": "https://www.fnnews.com/news/202612270841398399",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "kw": "xrp 레저",
-   "traffic": "500+",
-   "when": "12월 27일 07:20",
+   "kw": "kia 타이거즈",
+   "traffic": "1000+",
+   "when": "12월 27일 08:30",
    "news": [
     {
-     "title": "XRP 레저, 두 풀에 수수료 37% 집중",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/460726",
-     "source": "토큰포스트"
+     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
+     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
+     "source": "연합뉴스"
     },
     {
-     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "url": "https://www.coinreaders.com/280983",
-     "source": "코인리더스"
+     "title": "[분석] 35 홈런 위즈덤은 일본으로…KIA는 왜 카스트로를 택했나 | 스탠딩아웃 STANDING OUT",
+     "url": "https://v.daum.net/v/8n74Pwmj34",
+     "source": "Daum"
+    }
+   ]
+  },
+  {
+   "kw": "이재명",
+   "traffic": "1000+",
+   "when": "12월 27일 08:20",
+   "news": [
+    {
+     "title": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워치]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "증여",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 27일 07:20",
    "news": [
     {
@@ -49,6 +66,23 @@
      "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
      "url": "https://www.fnnews.com/news/202612241706418925",
      "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "xrp 레저",
+   "traffic": "1000+",
+   "when": "12월 27일 07:20",
+   "news": [
+    {
+     "title": "XRP 레저, 두 풀에 수수료 37% 집중",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/460726",
+     "source": "토큰포스트"
+    },
+    {
+     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+     "url": "https://www.coinreaders.com/280983",
+     "source": "코인리더스"
     }
    ]
   },
@@ -75,13 +109,13 @@
    "when": "12월 27일 07:10",
    "news": [
     {
-     "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-     "source": "NHKニュース"
+     "title": "【沖縄の天気】12月27日から28日 沖縄本島地方・宮古島地方・八重山地方・大東島地方",
+     "url": "https://www.okinawatimes.co.jp/articles/-/1997769",
+     "source": "沖縄タイムス社"
     },
     {
-     "title": "日本海側中心に大雪 交通情報など",
-     "url": "https://news.yahoo.co.jp/pickup/6607694",
+     "title": "【那覇市】12/25 最高23℃、風が気になる、夜はひんやりしそうな予想【朝版】",
+     "url": "https://news.yahoo.co.jp/articles/b8166572c954648997ec31a51c957de4705211b6",
      "source": "Yahoo!ニュース"
     }
    ]
@@ -134,40 +168,6 @@
      "title": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
      "url": "https://www.bangkokbiznews.com/news/sport/1266406",
      "source": "bangkokbiznews"
-    }
-   ]
-  },
-  {
-   "kw": "newcastle đấu với man city",
-   "traffic": "100+",
-   "when": "12월 27일 06:50",
-   "news": [
-    {
-     "title": "Video bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
-     "source": "Tin tức 24h"
-    },
-    {
-     "title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισοπαλία χωρίς γκολ.",
-     "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "kw": "인도",
-   "traffic": "1000+",
-   "when": "12월 27일 06:40",
-   "news": [
-    {
-     "title": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-     "url": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
-     "source": "NBC News"
-    },
-    {
-     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-     "source": "Al Jazeera"
     }
    ]
   }
