@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-29 06:23",
+ "updated": "2026-12-29 07:23",
  "items": [
   {
-   "kw": "박수홍",
+   "kw": "반도체",
+   "traffic": "500+",
+   "when": "12월 29일 06:20",
+   "news": [
+    {
+     "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 ‘킹달러’",
+     "url": "https://www.hankyung.com/article/202612297048i",
+     "source": "한국경제"
+    },
+    {
+     "title": "뉴욕증시, 美쿠바 공습-반도체 규제 여파에 일제히 하락",
+     "url": "https://www.donga.com/news/Inter/article/all/20261229/135280785/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "kbo 리그",
+   "traffic": "200+",
+   "when": "12월 29일 06:10",
+   "news": [
+    {
+     "title": "CJ ENM, KBO리그 유무선 중계권 2031년까지 독점 연장…5년 계약 체결",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855868",
+     "source": "제민일보"
+    },
+    {
+     "title": "공식 발표 임박! 프로야구, 티빙으로 5년 더 봐야한다…핵심 궁금증은?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/29/G5SGKMBSGBSWIMRTMI2DEOLBGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "한화오션",
    "traffic": "100+",
+   "when": "12월 29일 06:00",
+   "news": [
+    {
+     "title": "한화오션 거제사업장에서 25일 40대 근로자 사망… 작업 중단",
+     "url": "https://biz.chosun.com/industry/company/2026/12/28/APINEBZOGJAHHJEO3K4Q2P44JM/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "한화오션, 사망사고에 거제조선소 일시 생산중단",
+     "url": "https://www.sedaily.com/article/20131803",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "아파트",
+   "traffic": "1000+",
+   "when": "12월 29일 05:50",
+   "news": [
+    {
+     "title": "아파트와 빌라 사이 대안은…‘도심블록형 기본주택’ 토론회",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
+     "source": "마켓인"
+    },
+    {
+     "title": "초고층 아파트도·빌라도 아닌 ‘중간집’… 도심블록형 기본주택 공론화",
+     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/MRXFEZMPXNC7BFNPEBYNPIV4RI/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "자동차",
+   "traffic": "1000+",
+   "when": "12월 29일 05:40",
+   "news": [
+    {
+     "title": "현대차그룹, 3년 연속 미국 IIHS 충돌 안전평가서 최다 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261228031400003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘차 1대 만들려 100대씩 박살내더니'⋯ 미국서 ‘가장 안전한 차’ 싹쓸이한 현대·기아",
+     "url": "https://www.viva100.com/article/20261228500249",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "축구 선수",
+   "traffic": "100+",
+   "when": "12월 29일 05:40",
+   "news": [
+    {
+     "title": "파주시, 파주프런티어FC 재심의 요청 전면 기각…감사 처분 유지",
+     "url": "https://www.kyeonggi.com/article/20261228580403",
+     "source": "경기일보"
+    },
+    {
+     "title": "[2026 올해의 민낯] '프로' 축구선수가 월급을 못 받는 시대...파주 사태로 드러난 '29개 구단' 몸집 불린 K리그의 그늘",
+     "url": "https://www.chosun.com/sports/football/2026/12/29/G4YWKNBQGBQTKMLBHE2TIOJTGE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "박수홍",
+   "traffic": "200+",
    "when": "12월 29일 05:00",
    "news": [
     {
@@ -37,24 +139,24 @@
   },
   {
    "kw": "롯데그룹",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 29일 00:00",
    "news": [
     {
-     "title": "롯데그룹, 김장·채용박람회·드림카페·워터파크… 계열사별 맞춤형 사회공헌",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
-     "source": "부산일보"
+     "title": "전략은 지주로, 경영은 현장으로…신동빈의 인사 포석",
+     "url": "https://www.mediapen.com/news/view/1147280",
+     "source": "미디어펜"
     },
     {
-     "title": "소화전·지팡이·창틀…동네 곳곳 묻어난다 기업의 '보이지 않는 손'",
-     "url": "https://www.hankyung.com/article/2026122849861",
-     "source": "한국경제"
+     "title": "[리더십] 롯데 3세 신유열 사장 지주 지분 0.07%",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088591",
+     "source": "뉴스클레임"
     }
    ]
   },
   {
    "kw": "삼성",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 28일 23:50",
    "news": [
     {
@@ -63,111 +165,9 @@
      "source": "한국경제"
     },
     {
-     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
-     "url": "https://dbr.donga.com/kfocus/view/article_no/4244",
-     "source": "동아비즈니스리뷰"
-    }
-   ]
-  },
-  {
-   "kw": "옥주현",
-   "traffic": "2000+",
-   "when": "12월 28일 23:30",
-   "news": [
-    {
-     "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "달 착륙",
-   "traffic": "500+",
-   "when": "12월 28일 23:00",
-   "news": [
-    {
-     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-     "url": "https://weekly.khan.co.kr/article/202612281611001",
-     "source": "주간경향"
-    },
-    {
-     "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
-     "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625",
-     "source": "진해신문"
-    }
-   ]
-  },
-  {
-   "kw": "카카오",
-   "traffic": "200+",
-   "when": "12월 28일 23:00",
-   "news": [
-    {
-     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
-     "url": "https://www.yna.co.kr/view/AKR20261228037900017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
-     "url": "https://v.daum.net/v/KO1fb7tWdM",
-     "source": "Daum"
-    }
-   ]
-  },
-  {
-   "kw": "화사",
-   "traffic": "100+",
-   "when": "12월 28일 23:00",
-   "news": [
-    {
-     "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "에이티즈",
-   "traffic": "100+",
-   "when": "12월 28일 23:00",
-   "news": [
-    {
-     "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228080400005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
-     "url": "https://www.kyeonggi.com/article/20261228580524",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "서울 이랜드 fc",
-   "traffic": "1000+",
-   "when": "12월 28일 22:40",
-   "news": [
-    {
-     "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
-     "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
-     "url": "https://www.newsis.com/view/NISX20261228_0003926662",
-     "source": "뉴시스"
+     "title": "SK ‘덜 쌓고 빨리’ 삼성 ‘더 높고 정교’…HBM4E서 다른 승부수",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004297",
+     "source": "IT조선"
     }
    ]
   }
