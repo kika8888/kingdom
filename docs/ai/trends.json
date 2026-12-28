@@ -1,168 +1,173 @@
 {
- "updated": "2026-12-28 12:23",
+ "updated": "2026-12-28 13:23",
  "items": [
   {
-   "kw": "la 클리퍼스 대 필라데피아",
+   "kw": "과천선",
    "traffic": "200+",
-   "when": "12월 28일 11:10",
+   "when": "12월 28일 12:20",
    "news": [
     {
-     "title": "76ers rule out LeBron James (lower back) vs. Clippers",
-     "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
-     "source": "ESPN"
+     "title": "\"위례과천선 양재IC역 신설 추진\"…국토부, 제3자 제안공고",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925392",
+     "source": "뉴시스"
     },
     {
-     "title": "Three keys for Sixers to finish off a successful stay in Los Angeles",
-     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-clippers-preview-lebron-james-tyrese-maxey-la-sweep/776996/",
-     "source": "NBC Sports Philadelphia"
+     "title": "위례과천선·CTX, 사업자 선정 절차 착수… 3자 공고 실시",
+     "url": "https://news.mtn.co.kr/article/2026122723291092534",
+     "source": "MTN 머니투데이방송"
     }
    ]
   },
   {
-   "kw": "경남신문",
-   "traffic": "100+",
-   "when": "12월 28일 11:10",
-   "news": [
-    {
-     "title": "합천군, 지역사랑상품권 운영평가 ′전국 최우수′…특교세 3.5억 확보",
-     "url": "https://kpinews.kr/newsView/1065594770235414",
-     "source": "KPI뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "제프리 힌턴",
-   "traffic": "200+",
-   "when": "12월 28일 11:00",
-   "news": [
-    {
-     "title": "‘AI 대부’ 힌턴 \"내년에 ‘체르노빌’ 같은 AI 대재앙 가능성\"",
-     "url": "https://www.hankyung.com/article/202612284785i",
-     "source": "한국경제"
-    },
-    {
-     "title": "“내년 체르노빌 원전 사고 같은 ‘AI 대재앙’ 올 수도”···‘AI 대부’ 힌턴의 경고",
-     "url": "https://www.khan.co.kr/article/202612280811001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "한전",
-   "traffic": "100+",
-   "when": "12월 28일 11:00",
-   "news": [
-    {
-     "title": "[단독] 한전 괌 발전기 실수로 멈춰…이틀간 순환정전",
-     "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10603",
-     "source": "자본시장뉴스"
-    },
-    {
-     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
-     "url": "https://www.hankyung.com/article/2026122741481",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "kw": "tvn",
-   "traffic": "100+",
-   "when": "12월 28일 11:00",
-   "news": [
-    {
-     "title": "Dzień Dobry TVN w poniedziałek. Paulina Holtz, Anna Iberszer i Anna Moskal powspominają młodzieńcze wpadki, które teraz wywołują tylko uśmiech",
-     "url": "https://dziendobry.tvn.pl/gorace-tematy/dzien-dobry-tvn-co-bedzie-w-programie-w-poniedzialek-28-grudnia-2026-roku-st9406513",
-     "source": "Dzień Dobry TVN"
-    },
-    {
-     "title": "Turniej Czterech Skoczni. Gdzie oglądać skoki narciarskie? Będzie w TV? Kiedy start?",
-     "url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291138/turniej-czterech-skoczni-gdzie-ogladac-skoki-narciarskie-bedzie-w-tv-kiedy-start",
-     "source": "SportoweFakty"
-    }
-   ]
-  },
-  {
-   "kw": "정의선",
-   "traffic": "1000+",
-   "when": "12월 28일 10:50",
-   "news": [
-    {
-     "title": "경찰, ‘라벨갈이 논란’ 현대차 경영진 수사 나서... 고발인 조사",
-     "url": "https://www.chosun.com/national/national_general/2026/12/28/2JKFW5CSUVCFFO55CZLJ7OVFRE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[단독] ‘불량 엔진 부품’ 의혹…시민단체, 정의선 회장 또 고발",
-     "url": "https://www.segye.com/newsView/20261222511660",
-     "source": "세계일보"
-    }
-   ]
-  },
-  {
-   "kw": "김민재",
-   "traffic": "10000+",
-   "when": "12월 28일 10:30",
-   "news": [
-    {
-     "title": "'김민재가 뒤집었다!' 獨 매체 전반기 결산서 타 제압... \"이탈리아 시절 괴물이 돌아왔다\"",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/27/GY3DCZJZHE3DOMLDHAYTCZLDGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "이런 선수가 대한민국 국가대표라니…독일 매체, '뮌헨 주전' 김민재 전반기 활약에 호평 일색! \"나폴리 시절 KIM의 별명은 '괴물'이었다\"",
-     "url": "https://m.news.nate.com/view/20261226n06979?mid=s22",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "난방",
+   "kw": "조진웅",
    "traffic": "2000+",
-   "when": "12월 28일 10:30",
+   "when": "12월 28일 12:10",
    "news": [
     {
-     "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸",
-     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B3%A0%ED%9A%A8%EC%9C%A8-%ED%9E%88%ED%8A%B8%ED%8E%8C%ED%94%84-%EB%83%89%EB%82%9C%EB%B0%A9%EC%8B%9C%EC%8A%A4%ED%85%9C-ehs-%EC%98%AC%EC%9D%B8%EC%9B%90-2",
-     "source": "samsung.com"
+     "title": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243862",
+     "source": "매일경제"
     },
     {
-     "title": "실외기 한 대로 냉난방하고 온수까지 공급",
-     "url": "https://www.donga.com/news/Economy/article/all/20261227/135272774/2",
+     "title": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855623",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "황현필",
+   "traffic": "100+",
+   "when": "12월 28일 12:10",
+   "news": [
+    {
+     "title": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
+     "url": "https://news.jtbc.co.kr/article/NB12335068",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "서민금융진흥원",
+   "traffic": "100+",
+   "when": "12월 28일 12:10",
+   "news": [
+    {
+     "title": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+     "url": "https://www.yna.co.kr/view/AKR20261228050800002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
+     "url": "https://www.ajunews.com/view/20261228094148948",
+     "source": "아주경제"
+    }
+   ]
+  },
+  {
+   "kw": "이기인",
+   "traffic": "500+",
+   "when": "12월 28일 11:50",
+   "news": [
+    {
+     "title": "이기인 “李에 감사…이토록 빨리 국민통합 이루다니” 비꼬아",
+     "url": "https://www.donga.com/news/Politics/article/all/20261228/135274535/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "개혁신당 \"이 대통령, 靑 밖으로 나와 학생들 목소리 들어야\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228110331G3I",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "한국고속철도",
+   "traffic": "500+",
+   "when": "12월 28일 11:50",
+   "news": [
+    {
+     "title": "서울~홍성 2시간 거리 ‘41분’ 만에 간다···서해안 KTX 건설 본격화",
+     "url": "https://www.khan.co.kr/article/202612271525001",
+     "source": "경향신문"
+    },
+    {
+     "title": "서울~홍성 40분대…서해안 고속철도 시대 열린다",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376663",
+     "source": "전기신문"
+    }
+   ]
+  },
+  {
+   "kw": "고성군",
+   "traffic": "100+",
+   "when": "12월 28일 11:50",
+   "news": [
+    {
+     "title": "전남광주 3개 자치구, 분산특구 추가 지정",
+     "url": "https://www.yna.co.kr/view/AKR20261227020600054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천 무의도 분산에너지 특구 지정…주민 전기료 20% 절감 기대",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "로봇",
+   "traffic": "2000+",
+   "when": "12월 28일 11:30",
+   "news": [
+    {
+     "title": "두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261228040400003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "크림봇, CES 2027서 자체 브랜드 ‘NEXA’ 공개…로봇·키오스크 통합 운영 플랫폼 첫선",
+     "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252374",
+     "source": "시선뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이지현",
+   "traffic": "1000+",
+   "when": "12월 28일 11:30",
+   "news": [
+    {
+     "title": "이지현, 미용실 ‘주 1일 근무설’ 해명…“몸이 부서져라 일해”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12243971",
+     "source": "매일경제"
+    },
+    {
+     "title": "쥬얼리 이지현, ‘주 1일 근무설’에 “몸이 부서져라 일해”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273550/1",
      "source": "동아일보"
     }
    ]
   },
   {
-   "kw": "고덕역",
-   "traffic": "500+",
-   "when": "12월 28일 10:30",
-   "news": [
-    {
-     "title": "강동구, 고덕역 일대 개발규제 완화…대규모 복합개발 유도",
-     "url": "https://www.yna.co.kr/view/AKR20261228037400004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "강동구, 명일동 상업용지 개발규제 완화…10여 년 만에 재정비",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793968",
-     "source": "www.gukjenews.com"
-    }
-   ]
-  },
-  {
-   "kw": "음주 운전",
+   "kw": "포포비치",
    "traffic": "1000+",
-   "when": "12월 28일 10:30",
+   "when": "12월 28일 11:30",
    "news": [
     {
-     "title": "대구 앞산순환도로서 눈길 음주운전 사고로 차량 15대 추돌",
-     "url": "https://www.yna.co.kr/view/AKR20261228059000053",
+     "title": "포포비치 호주 축구대표팀 감독 사임…K리그1 울산 지휘봉 잡나(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228054351007",
      "source": "연합뉴스"
     },
     {
-     "title": "눈 내린 대구 앞산순환도로서 차량 15대 추돌…30대 운전자 만취",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925761",
-     "source": "뉴시스"
+     "title": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
+     "url": "https://www.mk.co.kr/news/sports/12244038",
+     "source": "매일경제"
     }
    ]
   }
