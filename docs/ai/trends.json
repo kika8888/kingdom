@@ -1,173 +1,168 @@
 {
- "updated": "2026-12-28 11:23",
+ "updated": "2026-12-28 12:23",
  "items": [
   {
-   "kw": "kf-21 보라매",
-   "traffic": "500+",
-   "when": "12월 28일 10:20",
-   "news": [
-    {
-     "title": "韓 전투기 24대 계약한 필리핀…이번엔 KF-21까지 사나 [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261227601009",
-     "source": "나우뉴스"
-    },
-    {
-     "title": "KAI의 필리핀 FA-50 군수지원 계약, 11대 개량 계약보다 약 89억원 컸다",
-     "url": "https://www.g-enews.com/article/Politics/2026/12/202612270809418427fbbec65dfb_1",
-     "source": "글로벌이코노믹"
-    }
-   ]
-  },
-  {
-   "kw": "이효리",
+   "kw": "la 클리퍼스 대 필라데피아",
    "traffic": "200+",
-   "when": "12월 28일 10:10",
+   "when": "12월 28일 11:10",
    "news": [
     {
-     "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
-     "source": "동아일보"
+     "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+     "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+     "source": "ESPN"
     },
     {
-     "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/",
-     "source": "조선일보"
+     "title": "Three keys for Sixers to finish off a successful stay in Los Angeles",
+     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-clippers-preview-lebron-james-tyrese-maxey-la-sweep/776996/",
+     "source": "NBC Sports Philadelphia"
     }
    ]
   },
   {
-   "kw": "극우",
-   "traffic": "200+",
-   "when": "12월 28일 10:00",
-   "news": [
-    {
-     "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-     "url": "https://www.khan.co.kr/article/202612261136001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "정치",
-   "traffic": "200+",
-   "when": "12월 28일 10:00",
-   "news": [
-    {
-     "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
-     "url": "https://www.khan.co.kr/article/202612280959001",
-     "source": "경향신문"
-    },
-    {
-     "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
-     "url": "https://www.fnnews.com/news/202612280949021838",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "연말정산",
-   "traffic": "200+",
-   "when": "12월 28일 09:50",
-   "news": [
-    {
-     "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
-     "url": "https://zdnet.co.kr/view/?no=20261227070602",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227032600001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "수출규제",
-   "traffic": "500+",
-   "when": "12월 28일 09:40",
-   "news": [
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
-     "url": "https://stock.mk.co.kr/news/view/1224056",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "지역화폐",
-   "traffic": "200+",
-   "when": "12월 28일 09:30",
-   "news": [
-    {
-     "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
-     "url": "https://www.viva100.com/article/20261228500014",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
-     "url": "https://www.kukinews.com/article/view/kuk202612280019",
-     "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "중동",
+   "kw": "경남신문",
    "traffic": "100+",
-   "when": "12월 28일 09:20",
+   "when": "12월 28일 11:10",
    "news": [
     {
-     "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459",
-     "source": "연합인포맥스"
+     "title": "합천군, 지역사랑상품권 운영평가 ′전국 최우수′…특교세 3.5억 확보",
+     "url": "https://kpinews.kr/newsView/1065594770235414",
+     "source": "KPI뉴스"
     }
    ]
   },
   {
-   "kw": "연세대학교",
-   "traffic": "500+",
-   "when": "12월 28일 09:10",
+   "kw": "제프리 힌턴",
+   "traffic": "200+",
+   "when": "12월 28일 11:00",
    "news": [
     {
-     "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html",
-     "source": "MBC 뉴스"
+     "title": "‘AI 대부’ 힌턴 \"내년에 ‘체르노빌’ 같은 AI 대재앙 가능성\"",
+     "url": "https://www.hankyung.com/article/202612284785i",
+     "source": "한국경제"
     },
     {
-     "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
-     "url": "https://www.yna.co.kr/view/MYH20261227008300038",
-     "source": "연합뉴스"
+     "title": "“내년 체르노빌 원전 사고 같은 ‘AI 대재앙’ 올 수도”···‘AI 대부’ 힌턴의 경고",
+     "url": "https://www.khan.co.kr/article/202612280811001",
+     "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "장례",
-   "traffic": "5000+",
-   "when": "12월 28일 08:50",
+   "kw": "한전",
+   "traffic": "100+",
+   "when": "12월 28일 11:00",
    "news": [
     {
-     "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+     "title": "[단독] 한전 괌 발전기 실수로 멈춰…이틀간 순환정전",
+     "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10603",
+     "source": "자본시장뉴스"
+    },
+    {
+     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
+     "url": "https://www.hankyung.com/article/2026122741481",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "tvn",
+   "traffic": "100+",
+   "when": "12월 28일 11:00",
+   "news": [
+    {
+     "title": "Dzień Dobry TVN w poniedziałek. Paulina Holtz, Anna Iberszer i Anna Moskal powspominają młodzieńcze wpadki, które teraz wywołują tylko uśmiech",
+     "url": "https://dziendobry.tvn.pl/gorace-tematy/dzien-dobry-tvn-co-bedzie-w-programie-w-poniedzialek-28-grudnia-2026-roku-st9406513",
+     "source": "Dzień Dobry TVN"
+    },
+    {
+     "title": "Turniej Czterech Skoczni. Gdzie oglądać skoki narciarskie? Będzie w TV? Kiedy start?",
+     "url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291138/turniej-czterech-skoczni-gdzie-ogladac-skoki-narciarskie-bedzie-w-tv-kiedy-start",
+     "source": "SportoweFakty"
+    }
+   ]
+  },
+  {
+   "kw": "정의선",
+   "traffic": "1000+",
+   "when": "12월 28일 10:50",
+   "news": [
+    {
+     "title": "경찰, ‘라벨갈이 논란’ 현대차 경영진 수사 나서... 고발인 조사",
+     "url": "https://www.chosun.com/national/national_general/2026/12/28/2JKFW5CSUVCFFO55CZLJ7OVFRE/",
      "source": "조선일보"
     },
     {
-     "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
-     "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
-     "source": "상조장례뉴스"
+     "title": "[단독] ‘불량 엔진 부품’ 의혹…시민단체, 정의선 회장 또 고발",
+     "url": "https://www.segye.com/newsView/20261222511660",
+     "source": "세계일보"
+    }
+   ]
+  },
+  {
+   "kw": "김민재",
+   "traffic": "10000+",
+   "when": "12월 28일 10:30",
+   "news": [
+    {
+     "title": "'김민재가 뒤집었다!' 獨 매체 전반기 결산서 타 제압... \"이탈리아 시절 괴물이 돌아왔다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/27/GY3DCZJZHE3DOMLDHAYTCZLDGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이런 선수가 대한민국 국가대표라니…독일 매체, '뮌헨 주전' 김민재 전반기 활약에 호평 일색! \"나폴리 시절 KIM의 별명은 '괴물'이었다\"",
+     "url": "https://m.news.nate.com/view/20261226n06979?mid=s22",
+     "source": "네이트"
+    }
+   ]
+  },
+  {
+   "kw": "난방",
+   "traffic": "2000+",
+   "when": "12월 28일 10:30",
+   "news": [
+    {
+     "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸",
+     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B3%A0%ED%9A%A8%EC%9C%A8-%ED%9E%88%ED%8A%B8%ED%8E%8C%ED%94%84-%EB%83%89%EB%82%9C%EB%B0%A9%EC%8B%9C%EC%8A%A4%ED%85%9C-ehs-%EC%98%AC%EC%9D%B8%EC%9B%90-2",
+     "source": "samsung.com"
+    },
+    {
+     "title": "실외기 한 대로 냉난방하고 온수까지 공급",
+     "url": "https://www.donga.com/news/Economy/article/all/20261227/135272774/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "고덕역",
+   "traffic": "500+",
+   "when": "12월 28일 10:30",
+   "news": [
+    {
+     "title": "강동구, 고덕역 일대 개발규제 완화…대규모 복합개발 유도",
+     "url": "https://www.yna.co.kr/view/AKR20261228037400004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "강동구, 명일동 상업용지 개발규제 완화…10여 년 만에 재정비",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793968",
+     "source": "www.gukjenews.com"
+    }
+   ]
+  },
+  {
+   "kw": "음주 운전",
+   "traffic": "1000+",
+   "when": "12월 28일 10:30",
+   "news": [
+    {
+     "title": "대구 앞산순환도로서 눈길 음주운전 사고로 차량 15대 추돌",
+     "url": "https://www.yna.co.kr/view/AKR20261228059000053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "눈 내린 대구 앞산순환도로서 차량 15대 추돌…30대 운전자 만취",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925761",
+     "source": "뉴시스"
     }
    ]
   }
