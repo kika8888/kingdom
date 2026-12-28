@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-28 23:23",
+ "updated": "2026-12-29 00:23",
  "items": [
+  {
+   "kw": "달 착륙",
+   "traffic": "200+",
+   "when": "12월 28일 23:00",
+   "news": [
+    {
+     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+     "url": "https://weekly.khan.co.kr/article/202612281611001",
+     "source": "주간경향"
+    },
+    {
+     "title": "발자국만 남겼던 달… 이젠 삶의 터전 일군다",
+     "url": "https://www.khan.co.kr/article/202612271922005",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "카카오",
+   "traffic": "100+",
+   "when": "12월 28일 23:00",
+   "news": [
+    {
+     "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 형사고소 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261227029200017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "2028",
+   "traffic": "100+",
+   "when": "12월 28일 23:00",
+   "news": [
+    {
+     "title": "Knightscope Caps Record Revenue Year, Targets EBITDA Breakeven in 2028",
+     "url": "https://www.businesswire.com/news/home/20261228599817/en/Knightscope-Caps-Record-Revenue-Year-Targets-EBITDA-Breakeven-in-2028",
+     "source": "Business Wire"
+    },
+    {
+     "title": "Knightscope launches five security service tiers with set pricing By Investing.com",
+     "url": "https://uk.investing.com/news/stock-market-news/knightscope-launches-five-security-service-tiers-with-set-pricing-93CH-5047208",
+     "source": "Investing.com UK"
+    }
+   ]
+  },
+  {
+   "kw": "화사",
+   "traffic": "100+",
+   "when": "12월 28일 23:00",
+   "news": [
+    {
+     "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "서울 이랜드 fc",
+   "traffic": "500+",
+   "when": "12월 28일 22:40",
+   "news": [
+    {
+     "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
+     "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
+     "url": "https://www.newsis.com/view/NISX20261228_0003926662",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "소비",
+   "traffic": "500+",
+   "when": "12월 28일 22:30",
+   "news": [
+    {
+     "title": "대구시, 소비진작 대책 강화…내년 예산 두배로 늘린다",
+     "url": "https://www.yna.co.kr/view/AKR20261228115700053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "추경호 \"2027년 대구경북신공항 건설·행정통합에 역량 집중\"",
+     "url": "https://stock.mk.co.kr/news/view/1224267",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "서울 경전철 서부선",
+   "traffic": "200+",
+   "when": "12월 28일 22:30",
+   "news": [
+    {
+     "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
+     "url": "https://www.khan.co.kr/article/202612281828001",
+     "source": "경향신문"
+    },
+    {
+     "title": "서부선, 재공고에도 민자 유찰…재정사업으로 전환",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376713",
+     "source": "전기신문"
+    }
+   ]
+  },
   {
    "kw": "다산정약용함",
    "traffic": "200+",
@@ -24,149 +143,30 @@
    "when": "12월 28일 22:20",
    "news": [
     {
-     "title": "박홍근 \"조희대 탄핵 타이밍 아쉬워…與갈등, 주도권 문제도\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228119400002",
+     "title": "내년 1월부터 한국형 시장안정화예비분 제도 본격 시행",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376705",
+     "source": "전기신문"
+    },
+    {
+     "title": "온실가스 배출권 가격 뛰면 예비분 푼다…내년부터 시행",
+     "url": "https://www.yna.co.kr/view/AKR20261228127900002",
      "source": "연합뉴스"
-    },
-    {
-     "title": "박홍근 기획처 장관 “대법원장 탄핵소추 타이밍 판단 아쉬워”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749731",
-     "source": "KBS 뉴스"
     }
    ]
   },
   {
-   "kw": "삼성 갤럭시 z 폴드 6",
-   "traffic": "200+",
-   "when": "12월 28일 22:10",
-   "news": [
-    {
-     "title": "갤럭시Z폴드9, S펜 돌아오나…삼성 노트 앱에서 단서 포착",
-     "url": "https://zdnet.co.kr/view/?no=20261228163115",
-     "source": "지디넷코리아"
-    },
-    {
-     "title": "삼성전자, 폴더블 디지타이저 기술 美 특허…S펜 돌아오나",
-     "url": "https://www.etoday.co.kr/news/view/2665097",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "상표",
-   "traffic": "200+",
-   "when": "12월 28일 22:10",
-   "news": [
-    {
-     "title": "中, 3년간 안 쓴 상표 강제 취소…韓기업 상표 관리 비상",
-     "url": "https://www.mk.co.kr/news/it/12244028",
-     "source": "매일경제"
-    },
-    {
-     "title": "中 내년 악의적 상표 규제 강화…미사용 상표 직권취소",
-     "url": "https://www.newsis.com/view/NISX20261227_0003924770",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "이하늬",
+   "kw": "유담",
    "traffic": "1000+",
    "when": "12월 28일 22:10",
    "news": [
     {
-     "title": "이하늬 “‘천천히 강렬하게’ 힘들었지만, 보람 느껴” [일문일답]",
-     "url": "https://www.mk.co.kr/news/hot-issues/12244001",
-     "source": "매일경제"
-    },
-    {
-     "title": "이하늬 “‘천천히 강렬하게’ 양자의 대사에 위로받았죠”",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011073",
-     "source": "아시아투데이"
-    }
-   ]
-  },
-  {
-   "kw": "경산시",
-   "traffic": "100+",
-   "when": "12월 28일 22:10",
-   "news": [
-    {
-     "title": "사는 곳에서 통합돌봄 받게 한다더니…돌볼 돈도 사람도 없어 갈 길 멀다",
-     "url": "https://weekly.khan.co.kr/article/202612280600051",
-     "source": "주간경향"
-    },
-    {
-     "title": "[패트롤]경산시-칠곡군-청도군-수성구-영남대-iM뱅크",
-     "url": "https://m.ekn.kr/view.php?key=20261228024008711",
-     "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "수입",
-   "traffic": "200+",
-   "when": "12월 28일 21:50",
-   "news": [
-    {
-     "title": "지난해 줄어든 인천항 컨테이너 물동량…올해 소폭 반등 전망",
-     "url": "https://www.yna.co.kr/view/AKR20261228106100065",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘악재 불구’ 올해 인천항 컨테이너 물동량 1% 반등 전망",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749685",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "관세사",
-   "traffic": "2000+",
-   "when": "12월 28일 21:40",
-   "news": [
-    {
-     "title": "관세사 수석 남편도 화공안전기술사 시험서 ‘AI 부정행위’ 적발···“부부 공모 가능성도” 경찰 수사 중",
-     "url": "https://www.khan.co.kr/article/202612282045001",
-     "source": "경향신문"
-    },
-    {
-     "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
-     "url": "https://www.yna.co.kr/view/AKR20261228162400004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "교수",
-   "traffic": "500+",
-   "when": "12월 28일 21:10",
-   "news": [
-    {
-     "title": "[뉴스픽] 유승민 딸 유담 교수 임용 반발 확산‥인천대 학생총회서 논의",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003501_37012.html",
+     "title": "\"이게 공정이냐!\" 유승민 딸 임용도 '분노' 학생총회",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003724_37004.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "7년 만에 모인 인천대 학생들···‘대법원장 탄핵·유담 교수 임용 의혹’ 규탄",
-     "url": "https://www.khan.co.kr/article/202612282258001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "분식회계",
-   "traffic": "1000+",
-   "when": "12월 28일 20:20",
-   "news": [
-    {
-     "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
-     "url": "https://www.mk.co.kr/news/society/12244000",
-     "source": "매일경제"
-    },
-    {
-     "title": "수원중수청, '매출 부풀리기' 의혹 한주에이알티 압수수색",
-     "url": "https://www.yna.co.kr/view/AKR20261228115200061",
+     "title": "인천대 학생총회 '대법원장 탄핵소추 규탄' 결의…찬성 94.5%(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228164551065",
      "source": "연합뉴스"
     }
    ]
