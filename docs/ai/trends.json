@@ -1,37 +1,105 @@
 {
- "updated": "2026-12-28 14:23",
+ "updated": "2026-12-28 15:05",
  "items": [
+  {
+   "kw": "전국삼성전자노동조합",
+   "traffic": "100+",
+   "when": "12월 28일 14:00",
+   "news": [
+    {
+     "title": "삼전·하닉 성과급만 60조원 전망…달러 얼마나 풀까",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451320",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "삼성전자 메모리 TAI 100%…내년 OPI 이어 DS 자사주 성과급 별도 지급",
+     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612221927366070504",
+     "source": "대한경제"
+    }
+   ]
+  },
+  {
+   "kw": "병무청",
+   "traffic": "1000+",
+   "when": "12월 28일 13:50",
+   "news": [
+    {
+     "title": "병무청, 제19기 청춘예찬기자단 공개 모집",
+     "url": "https://www.munhwa.com/article/11641574",
+     "source": "문화일보"
+    },
+    {
+     "title": "병무청, 제19기 '청춘예찬기자단' 모집…영상기자 비중 확대",
+     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6399864",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "아폴로 8호",
+   "traffic": "200+",
+   "when": "12월 28일 13:50",
+   "news": [
+    {
+     "title": "58년간 아무도 몰랐다…AI가 찾아낸 中 핵실험 흔적",
+     "url": "https://zdnet.co.kr/view/?no=20261228140417",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "아폴로 8호에 찍힌 中 핵실험…AI가 58년 만에 찾아냈다",
+     "url": "https://www.chosun.com/economy/science/2026/12/28/42KETXAVPJH6BNAAHKPPEMVUNU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "bnk부산은행",
+   "traffic": "200+",
+   "when": "12월 28일 13:50",
+   "news": [
+    {
+     "title": "해운금융 민간자본 참여 확대 모색… KMI·해운협회 포럼 개최",
+     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122509285943964",
+     "source": "아시아경제"
+    },
+    {
+     "title": "BNK부산은행, 운임채권 유동화 프로그램 운영",
+     "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148819",
+     "source": "코리아쉬핑가제트"
+    }
+   ]
+  },
   {
    "kw": "땅집고",
    "traffic": "2000+",
    "when": "12월 28일 13:20",
    "news": [
     {
-     "title": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
-     "source": "땅집고"
-    },
-    {
      "title": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
      "url": "https://www.mk.co.kr/news/hot-issues/12243896",
      "source": "매일경제"
+    },
+    {
+     "title": "\"이세희 닮은, 9살 연하 마케팅女\" 허경환, AI 의심 속 '007작전' ♥story싹 공개 [종합]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "공군",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 28일 13:20",
    "news": [
     {
-     "title": "아이티센엔텍, 공군전술C4I체계 성능개량 사업 착수…“차세대 KCCS 사업 선점”",
-     "url": "https://www.etnews.com/20261228000125",
-     "source": "전자신문"
+     "title": "백설공주 옷까지… 최정예 F-35 조종사들 분장시킨 비행단장",
+     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/PE2VFLSXZJGSHMSA2WG3TDVEBQ/",
+     "source": "조선일보"
     },
     {
-     "title": "아이티센엔텍, 380억원 규모 공군 지휘통제체계 성능개량 착수",
-     "url": "https://zdnet.co.kr/view/?no=20261228101803",
-     "source": "지디넷코리아"
+     "title": "[단독] '부대장 가면' 쓰고 코스프레…\"자괴감\" 공군 발칵",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911428",
+     "source": "SBS 뉴스"
     }
    ]
   },
@@ -58,116 +126,48 @@
    "when": "12월 28일 13:20",
    "news": [
     {
-     "title": "'부상 안고 뛰었다?' 평상시와 달랐던 커리, 걱정되는 몸 상태",
-     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065561705451039&dt=m",
-     "source": "점프볼"
+     "title": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
+     "source": "국제뉴스"
     },
     {
-     "title": "'초비상' GSW 이기고도 슈퍼스타 부상에 울상... '무릎 부상 우려' 커리 재이탈→29일 경기 결장한다",
-     "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133393",
-     "source": "루키"
+     "title": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
+     "url": "https://www.kukinews.com/article/view/kuk202612280086",
+     "source": "쿠키뉴스"
     }
    ]
   },
   {
-   "kw": "보일러",
-   "traffic": "1000+",
-   "when": "12월 28일 13:10",
-   "news": [
-    {
-     "title": "보일러 외출 버튼, 오히려 가스비 더 나와…4시간 비울 땐 3도만 낮춰야",
-     "url": "https://www.segye.com/newsView/20261217511357",
-     "source": "세계일보"
-    },
-    {
-     "title": "\"보일러 얼마 틀지도 않았는데 50만원\" 고지서에 화들짝…외출모드 잘못 썼다간",
-     "url": "https://view.asiae.co.kr/article/2026122808205651630",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "한국경제신문",
-   "traffic": "500+",
-   "when": "12월 28일 13:00",
-   "news": [
-    {
-     "title": "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서",
-     "url": "https://www.yna.co.kr/view/AKR20261226043000004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[국제칼럼] 사법권력은 절제됐는가",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261228.22023008853",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "kb국민은행",
+   "kw": "스코티 셰플러",
    "traffic": "100+",
-   "when": "12월 28일 12:50",
+   "when": "12월 28일 13:20",
    "news": [
     {
-     "title": "KB국민은행, 공동구매 정기예금 출시…최고 연 4.1%",
-     "url": "https://www.yna.co.kr/view/AKR20261228060600002",
-     "source": "연합뉴스"
+     "title": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "KB국민은행, 최고 연 4.1% 공동구매 정기예금 출시",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02443606645683112",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "warriors vs timberwolves",
-   "traffic": "100+",
-   "when": "12월 28일 12:50",
-   "news": [
-    {
-     "title": "Golden State Warriors vs. Minnesota Timberwolves - 3rd Quarter Highlights",
-     "url": "https://www.nba.com/watch/video/golden-state-warriors-vs-minnesota-timberwolves-3rd-quarter-highlights-3?plsrc=nba&collection=steph-curry",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Stephen Curry posts 23 points, five triples in victory",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/stephen-curry-posts-23-points-five-triples-in-victory",
-     "source": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "kw": "과천선",
-   "traffic": "500+",
-   "when": "12월 28일 12:20",
-   "news": [
-    {
-     "title": "이소영 의원 “위례과천선 양재IC역 신설 추진 근거 마련”",
-     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813329",
-     "source": "일간투데이"
-    },
-    {
-     "title": "\"위례과천선 양재IC역 신설 추진\"…국토부, 제3자 제안공고",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925392",
+     "title": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925325",
      "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "조진웅",
-   "traffic": "5000+",
-   "when": "12월 28일 12:10",
+   "kw": "비료",
+   "traffic": "1000+",
+   "when": "12월 28일 13:10",
    "news": [
     {
-     "title": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12243862",
-     "source": "매일경제"
+     "title": "농진청, 공익직불제 비료 기준 강화… 토양검사 3차->2차로 판정 끝낸다",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010543",
+     "source": "아시아투데이"
     },
     {
-     "title": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855623",
-     "source": "제민일보"
+     "title": "공익직불금 비료 사용기준 강화…토양검사 두 차례 부적합 땐 10% 감액",
+     "url": "https://www.metroseoul.co.kr/article/20261227500287",
+     "source": "메트로신문"
     }
    ]
   }
