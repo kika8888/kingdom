@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-29 01:22",
+ "updated": "2026-12-29 02:23",
  "items": [
+  {
+   "kw": "전라남도",
+   "traffic": "100+",
+   "when": "12월 29일 00:10",
+   "news": [
+    {
+     "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
+     "url": "https://www.nocutnews.co.kr/news/6628040",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "전남전문건설협, 꿈실현금1000만 원 기탁",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925815",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "롯데그룹",
    "traffic": "100+",
@@ -63,9 +80,9 @@
      "source": "주간경향"
     },
     {
-     "title": "발자국만 남겼던 달… 이젠 삶의 터전 일군다",
-     "url": "https://www.khan.co.kr/article/202612271922005",
-     "source": "경향신문"
+     "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
+     "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869",
+     "source": "Dosya Haber"
     }
    ]
   },
@@ -75,14 +92,14 @@
    "when": "12월 28일 23:00",
    "news": [
     {
-     "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 형사고소 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261227029200017",
+     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261228037900017",
      "source": "연합뉴스"
     },
     {
-     "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682539",
+     "source": "블로터"
     }
    ]
   },
@@ -109,14 +126,14 @@
    "when": "12월 28일 23:00",
    "news": [
     {
-     "title": "The 2028 Democratic presidential primary tiers",
-     "url": "https://www.slowboring.com/p/the-2028-democratic-presidential",
-     "source": "Slow Boring"
+     "title": "Jon Ossoff—No Longer Denying 2028 Prospects—Is Amassing Billionaire Backers",
+     "url": "https://www.yahoo.com/news/politics/articles/jon-ossoff-no-longer-denying-130000965.html",
+     "source": "Yahoo"
     },
     {
-     "title": "What It’ll Take to Be Trump’s Heir Apparent",
-     "url": "https://nymag.com/intelligencer/article/gop-path-to-2028-presidential-nomination.html",
-     "source": "New York Magazine"
+     "title": "Eyes on 2028, Billionaires Line Up Behind Jon Ossoff",
+     "url": "https://www.newser.com/story/402368/eyes-on-2028-billionaires-line-up-behind-jon-ossoff.html",
+     "source": "Newser"
     }
    ]
   },
@@ -151,23 +168,6 @@
      "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
      "url": "https://www.newsis.com/view/NISX20261228_0003926662",
      "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "서울 경전철 서부선",
-   "traffic": "200+",
-   "when": "12월 28일 22:30",
-   "news": [
-    {
-     "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
-     "url": "https://www.khan.co.kr/article/202612281828001",
-     "source": "경향신문"
-    },
-    {
-     "title": "서부선, 재공고에도 민자 유찰…재정사업으로 전환",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376713",
-     "source": "전기신문"
     }
    ]
   }
