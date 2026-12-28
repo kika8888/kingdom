@@ -2203,7 +2203,8 @@
    "https://blog.naver.com/dkdk521/223183725023",
    "https://blog.naver.com/dkdk521/224533256619",
    "https://blog.naver.com/dkdk521/224533259349",
-   "https://blog.naver.com/dkdk521/223183698757"
+   "https://blog.naver.com/dkdk521/223183698757",
+   "https://blog.naver.com/dkdk521/223021978335"
   ],
   "known": [
    "https://blog.naver.com/dkdk521/224437715076",
@@ -3049,10 +3050,8 @@
    "https://blog.naver.com/dkdk521/224533256619",
    "https://blog.naver.com/dkdk521/224533259349"
   ],
-  "backlog": [
-   "https://blog.naver.com/dkdk521/223021978335"
-  ],
-  "last_old": 1798452179.71016,
+  "backlog": [],
+  "last_old": 1798462980.8368845,
   "tone": "존댓말",
   "hooks": [
    "화제가 된 이유를 정리했어요",
