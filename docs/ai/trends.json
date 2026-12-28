@@ -1,26 +1,162 @@
 {
- "updated": "2026-12-28 13:23",
+ "updated": "2026-12-28 14:23",
  "items": [
   {
-   "kw": "과천선",
+   "kw": "땅집고",
+   "traffic": "2000+",
+   "when": "12월 28일 13:20",
+   "news": [
+    {
+     "title": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12243896",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "공군",
    "traffic": "200+",
+   "when": "12월 28일 13:20",
+   "news": [
+    {
+     "title": "아이티센엔텍, 공군전술C4I체계 성능개량 사업 착수…“차세대 KCCS 사업 선점”",
+     "url": "https://www.etnews.com/20261228000125",
+     "source": "전자신문"
+    },
+    {
+     "title": "아이티센엔텍, 380억원 규모 공군 지휘통제체계 성능개량 착수",
+     "url": "https://zdnet.co.kr/view/?no=20261228101803",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "온통대전",
+   "traffic": "100+",
+   "when": "12월 28일 13:20",
+   "news": [
+    {
+     "title": "대전서 50만원 쓰면 5만5000원 돌려받는다···온통대전 캐시백 ‘최대 16%’",
+     "url": "https://www.khan.co.kr/article/202612281023001",
+     "source": "경향신문"
+    },
+    {
+     "title": "대전시, 내년 온통대전 충전 한도 50만원·캐시백 11%",
+     "url": "https://www.yna.co.kr/view/AKR20261228046500063",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "스테픈 커리",
+   "traffic": "200+",
+   "when": "12월 28일 13:20",
+   "news": [
+    {
+     "title": "'부상 안고 뛰었다?' 평상시와 달랐던 커리, 걱정되는 몸 상태",
+     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065561705451039&dt=m",
+     "source": "점프볼"
+    },
+    {
+     "title": "'초비상' GSW 이기고도 슈퍼스타 부상에 울상... '무릎 부상 우려' 커리 재이탈→29일 경기 결장한다",
+     "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133393",
+     "source": "루키"
+    }
+   ]
+  },
+  {
+   "kw": "보일러",
+   "traffic": "1000+",
+   "when": "12월 28일 13:10",
+   "news": [
+    {
+     "title": "보일러 외출 버튼, 오히려 가스비 더 나와…4시간 비울 땐 3도만 낮춰야",
+     "url": "https://www.segye.com/newsView/20261217511357",
+     "source": "세계일보"
+    },
+    {
+     "title": "\"보일러 얼마 틀지도 않았는데 50만원\" 고지서에 화들짝…외출모드 잘못 썼다간",
+     "url": "https://view.asiae.co.kr/article/2026122808205651630",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "한국경제신문",
+   "traffic": "500+",
+   "when": "12월 28일 13:00",
+   "news": [
+    {
+     "title": "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서",
+     "url": "https://www.yna.co.kr/view/AKR20261226043000004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[국제칼럼] 사법권력은 절제됐는가",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261228.22023008853",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "kw": "kb국민은행",
+   "traffic": "100+",
+   "when": "12월 28일 12:50",
+   "news": [
+    {
+     "title": "KB국민은행, 공동구매 정기예금 출시…최고 연 4.1%",
+     "url": "https://www.yna.co.kr/view/AKR20261228060600002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "KB국민은행, 최고 연 4.1% 공동구매 정기예금 출시",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02443606645683112",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "warriors vs timberwolves",
+   "traffic": "100+",
+   "when": "12월 28일 12:50",
+   "news": [
+    {
+     "title": "Golden State Warriors vs. Minnesota Timberwolves - 3rd Quarter Highlights",
+     "url": "https://www.nba.com/watch/video/golden-state-warriors-vs-minnesota-timberwolves-3rd-quarter-highlights-3?plsrc=nba&collection=steph-curry",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Stephen Curry posts 23 points, five triples in victory",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/stephen-curry-posts-23-points-five-triples-in-victory",
+     "source": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "kw": "과천선",
+   "traffic": "500+",
    "when": "12월 28일 12:20",
    "news": [
+    {
+     "title": "이소영 의원 “위례과천선 양재IC역 신설 추진 근거 마련”",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813329",
+     "source": "일간투데이"
+    },
     {
      "title": "\"위례과천선 양재IC역 신설 추진\"…국토부, 제3자 제안공고",
      "url": "https://www.newsis.com/view/NISX20261228_0003925392",
      "source": "뉴시스"
-    },
-    {
-     "title": "위례과천선·CTX, 사업자 선정 절차 착수… 3자 공고 실시",
-     "url": "https://news.mtn.co.kr/article/2026122723291092534",
-     "source": "MTN 머니투데이방송"
     }
    ]
   },
   {
    "kw": "조진웅",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 28일 12:10",
    "news": [
     {
@@ -32,142 +168,6 @@
      "title": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
      "url": "https://www.jemin.com/news/articleView.html?idxno=855623",
      "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "황현필",
-   "traffic": "100+",
-   "when": "12월 28일 12:10",
-   "news": [
-    {
-     "title": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
-     "url": "https://news.jtbc.co.kr/article/NB12335068",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "서민금융진흥원",
-   "traffic": "100+",
-   "when": "12월 28일 12:10",
-   "news": [
-    {
-     "title": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
-     "url": "https://www.yna.co.kr/view/AKR20261228050800002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
-     "url": "https://www.ajunews.com/view/20261228094148948",
-     "source": "아주경제"
-    }
-   ]
-  },
-  {
-   "kw": "이기인",
-   "traffic": "500+",
-   "when": "12월 28일 11:50",
-   "news": [
-    {
-     "title": "이기인 “李에 감사…이토록 빨리 국민통합 이루다니” 비꼬아",
-     "url": "https://www.donga.com/news/Politics/article/all/20261228/135274535/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "개혁신당 \"이 대통령, 靑 밖으로 나와 학생들 목소리 들어야\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228110331G3I",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "한국고속철도",
-   "traffic": "500+",
-   "when": "12월 28일 11:50",
-   "news": [
-    {
-     "title": "서울~홍성 2시간 거리 ‘41분’ 만에 간다···서해안 KTX 건설 본격화",
-     "url": "https://www.khan.co.kr/article/202612271525001",
-     "source": "경향신문"
-    },
-    {
-     "title": "서울~홍성 40분대…서해안 고속철도 시대 열린다",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376663",
-     "source": "전기신문"
-    }
-   ]
-  },
-  {
-   "kw": "고성군",
-   "traffic": "100+",
-   "when": "12월 28일 11:50",
-   "news": [
-    {
-     "title": "전남광주 3개 자치구, 분산특구 추가 지정",
-     "url": "https://www.yna.co.kr/view/AKR20261227020600054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "인천 무의도 분산에너지 특구 지정…주민 전기료 20% 절감 기대",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461",
-     "source": "아시아투데이"
-    }
-   ]
-  },
-  {
-   "kw": "로봇",
-   "traffic": "2000+",
-   "when": "12월 28일 11:30",
-   "news": [
-    {
-     "title": "두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261228040400003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "크림봇, CES 2027서 자체 브랜드 ‘NEXA’ 공개…로봇·키오스크 통합 운영 플랫폼 첫선",
-     "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252374",
-     "source": "시선뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이지현",
-   "traffic": "1000+",
-   "when": "12월 28일 11:30",
-   "news": [
-    {
-     "title": "이지현, 미용실 ‘주 1일 근무설’ 해명…“몸이 부서져라 일해”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12243971",
-     "source": "매일경제"
-    },
-    {
-     "title": "쥬얼리 이지현, ‘주 1일 근무설’에 “몸이 부서져라 일해”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273550/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "포포비치",
-   "traffic": "1000+",
-   "when": "12월 28일 11:30",
-   "news": [
-    {
-     "title": "포포비치 호주 축구대표팀 감독 사임…K리그1 울산 지휘봉 잡나(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261228054351007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
-     "url": "https://www.mk.co.kr/news/sports/12244038",
-     "source": "매일경제"
     }
    ]
   }
