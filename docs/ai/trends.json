@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-28 10:23",
+ "updated": "2026-12-28 11:23",
  "items": [
   {
-   "kw": "뉴데일리",
-   "traffic": "200+",
-   "when": "12월 28일 09:20",
+   "kw": "kf-21 보라매",
+   "traffic": "500+",
+   "when": "12월 28일 10:20",
    "news": [
     {
-     "title": "\"현실판 K드라마\" 美·中 달군 탄핵 규탄 학생총회",
-     "url": "https://www.chosun.com/national/national_general/2026/12/28/6VSMCHC56JED3DM4A4ULBN5L7I/",
+     "title": "韓 전투기 24대 계약한 필리핀…이번엔 KF-21까지 사나 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261227601009",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "KAI의 필리핀 FA-50 군수지원 계약, 11대 개량 계약보다 약 89억원 컸다",
+     "url": "https://www.g-enews.com/article/Politics/2026/12/202612270809418427fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    }
+   ]
+  },
+  {
+   "kw": "이효리",
+   "traffic": "200+",
+   "when": "12월 28일 10:10",
+   "news": [
+    {
+     "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "극우",
+   "traffic": "200+",
+   "when": "12월 28일 10:00",
+   "news": [
+    {
+     "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/",
      "source": "조선일보"
     },
     {
-     "title": "'과잠' 이어 '교복' 행진‥대학총회 줄이어",
-     "url": "https://imnews.imbc.com/replay/2026/nw930/article/10003538_36996.html",
-     "source": "MBC 뉴스"
+     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612261136001",
+     "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "장례",
-   "traffic": "2000+",
-   "when": "12월 28일 08:50",
-   "news": [
-    {
-     "title": "LG전자 라이프스굿 봉사단, 올해 4천500여 시간 나눔",
-     "url": "https://www.yna.co.kr/view/AKR20261228023000003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "LG전자 라이프스굿 봉사단, 올해 4544시간 봉사",
-     "url": "https://zdnet.co.kr/view/?no=20261228094050",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "관광객",
-   "traffic": "100+",
-   "when": "12월 28일 08:40",
-   "news": [
-    {
-     "title": "외국인 관광객 누적 2115만 명…비수도권 입국 전년비 28.5% ↑",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978729&pWise=main&pWiseMain=A2",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
-     "url": "https://www.yna.co.kr/view/AKR20261225040800004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "투자",
-   "traffic": "5000+",
-   "when": "12월 28일 08:30",
-   "news": [
-    {
-     "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
-     "url": "https://www.yna.co.kr/view/AKR20261228020100009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등'",
-     "url": "https://zdnet.co.kr/view/?no=20261228082928",
-     "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "삼성증권",
-   "traffic": "100+",
-   "when": "12월 28일 08:30",
-   "news": [
-    {
-     "title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
-     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995",
-     "source": "파이낸셜포스트"
-    },
-    {
-     "title": "불장 끝난 삼성증권, 이젠 성장보다 배당주로 주목[종목e슈]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645682456&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "갑질",
+   "kw": "정치",
    "traffic": "200+",
-   "when": "12월 28일 08:20",
+   "when": "12월 28일 10:00",
    "news": [
     {
-     "title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
-     "source": "SBS 뉴스"
+     "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
+     "url": "https://www.khan.co.kr/article/202612280959001",
+     "source": "경향신문"
     },
     {
-     "title": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
+     "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
+     "url": "https://www.fnnews.com/news/202612280949021838",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "연말정산",
+   "traffic": "200+",
+   "when": "12월 28일 09:50",
+   "news": [
+    {
+     "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+     "url": "https://zdnet.co.kr/view/?no=20261227070602",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227032600001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "수출규제",
+   "traffic": "500+",
+   "when": "12월 28일 09:40",
+   "news": [
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
+     "url": "https://stock.mk.co.kr/news/view/1224056",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "지역화폐",
+   "traffic": "200+",
+   "when": "12월 28일 09:30",
+   "news": [
+    {
+     "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
+     "url": "https://www.viva100.com/article/20261228500014",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
+     "url": "https://www.kukinews.com/article/view/kuk202612280019",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "중동",
+   "traffic": "100+",
+   "when": "12월 28일 09:20",
+   "news": [
+    {
+     "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459",
      "source": "연합인포맥스"
     }
    ]
   },
   {
-   "kw": "유학생",
+   "kw": "연세대학교",
    "traffic": "500+",
-   "when": "12월 28일 08:10",
+   "when": "12월 28일 09:10",
    "news": [
     {
-     "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-     "url": "https://www.hankyung.com/article/2026122741691",
-     "source": "한국경제"
+     "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
-     "url": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
-     "source": "글로벌 비즈 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대구날씨",
-   "traffic": "200+",
-   "when": "12월 28일 08:10",
-   "news": [
-    {
-     "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-     "url": "https://www.yna.co.kr/view/AKR20261228026100053",
+     "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
+     "url": "https://www.yna.co.kr/view/MYH20261227008300038",
      "source": "연합뉴스"
-    },
-    {
-     "title": "미끄러울라, 골목 눈 치우는 주민",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&provider_id=&cID=&type=Main&catg=&idx=2",
-     "source": "뉴시스"
     }
    ]
   },
   {
-   "kw": "권상우",
-   "traffic": "1000+",
-   "when": "12월 28일 08:00",
+   "kw": "장례",
+   "traffic": "5000+",
+   "when": "12월 28일 08:50",
    "news": [
     {
-     "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
-     "source": "동아일보"
+     "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+     "source": "조선일보"
     },
     {
-     "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
-     "url": "https://www.mk.co.kr/news/society/12243881",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "주민등록증",
-   "traffic": "100+",
-   "when": "12월 28일 08:00",
-   "news": [
-    {
-     "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-     "url": "https://www.fnnews.com/news/202612270200071488",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
-     "url": "https://www.fnnews.com/news/202612271827365315",
-     "source": "파이낸셜뉴스"
+     "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
+     "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
+     "source": "상조장례뉴스"
     }
    ]
   }
