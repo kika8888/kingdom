@@ -1,173 +1,173 @@
 {
- "updated": "2026-12-28 15:05",
+ "updated": "2026-12-28 16:23",
  "items": [
   {
-   "kw": "전국삼성전자노동조합",
-   "traffic": "100+",
-   "when": "12월 28일 14:00",
-   "news": [
-    {
-     "title": "삼전·하닉 성과급만 60조원 전망…달러 얼마나 풀까",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451320",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "삼성전자 메모리 TAI 100%…내년 OPI 이어 DS 자사주 성과급 별도 지급",
-     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612221927366070504",
-     "source": "대한경제"
-    }
-   ]
-  },
-  {
-   "kw": "병무청",
-   "traffic": "1000+",
-   "when": "12월 28일 13:50",
-   "news": [
-    {
-     "title": "병무청, 제19기 청춘예찬기자단 공개 모집",
-     "url": "https://www.munhwa.com/article/11641574",
-     "source": "문화일보"
-    },
-    {
-     "title": "병무청, 제19기 '청춘예찬기자단' 모집…영상기자 비중 확대",
-     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6399864",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "아폴로 8호",
+   "kw": "이소정",
    "traffic": "200+",
-   "when": "12월 28일 13:50",
+   "when": "12월 28일 15:20",
    "news": [
     {
-     "title": "58년간 아무도 몰랐다…AI가 찾아낸 中 핵실험 흔적",
-     "url": "https://zdnet.co.kr/view/?no=20261228140417",
-     "source": "지디넷코리아"
+     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
+     "url": "https://www.yna.co.kr/view/AKR20261228082100005",
+     "source": "연합뉴스"
     },
+    {
+     "title": "박민 때 인사도 못하고 떠났던 이소정 앵커 복귀… KBS ‘설명 저널리즘’ 강화",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339397",
+     "source": "미디어오늘"
+    }
+   ]
+  },
+  {
+   "kw": "전쟁",
+   "traffic": "100+",
+   "when": "12월 28일 15:20",
+   "news": [
+    {
+     "title": "미 병력 쿠바 주변 속속 집결…쿠바 대통령 “항복 없다”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749197",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[속보]트럼프 “쿠바 공습, 완전히 성공적”",
+     "url": "https://www.khan.co.kr/article/202612281615001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "안랩 주가",
+   "traffic": "100+",
+   "when": "12월 28일 15:20",
+   "news": [
+    {
+     "title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+     "url": "https://www.joongang.co.kr/article/25491078",
+     "source": "중앙일보"
+    },
+    {
+     "title": "특징주, 휴네시온-정보보안 테마 상승세에 12.99% ↑",
+     "url": "https://stock.mk.co.kr/news/view/1224215",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "경기도교육감",
+   "traffic": "100+",
+   "when": "12월 28일 15:20",
+   "news": [
+    {
+     "title": "교사는 가르치고, 학생은 성장, 행정은 변화… 경기교육 새판 짜기",
+     "url": "https://gg.newdaily.co.kr/site/data/html/2026/12/27/2026122750082.html",
+     "source": "뉴데일리 경기"
+    },
+    {
+     "title": "[경기도교육청] 2027년 경기도교육감 신년사",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813276",
+     "source": "일간투데이"
+    }
+   ]
+  },
+  {
+   "kw": "권영선",
+   "traffic": "500+",
+   "when": "12월 28일 15:10",
+   "news": [
+    {
+     "title": "'제주서 활동' 일렉트릭무드 재즈 피아니스트 권영선 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261228108600005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "재즈 피아니스트 권영선, 성탄 무대 뒤 별세···향년 37세",
+     "url": "https://sports.khan.co.kr/article/202612281153023",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "아폴로 8 호",
+   "traffic": "500+",
+   "when": "12월 28일 15:10",
+   "news": [
     {
      "title": "아폴로 8호에 찍힌 中 핵실험…AI가 58년 만에 찾아냈다",
      "url": "https://www.chosun.com/economy/science/2026/12/28/42KETXAVPJH6BNAAHKPPEMVUNU/",
      "source": "조선일보"
+    },
+    {
+     "title": "58년간 아무도 몰랐다…AI가 찾아낸 中 핵실험 흔적",
+     "url": "https://zdnet.co.kr/view/?no=20261228140417",
+     "source": "지디넷코리아"
     }
    ]
   },
   {
-   "kw": "bnk부산은행",
+   "kw": "타티아나 타라소바",
    "traffic": "200+",
-   "when": "12월 28일 13:50",
+   "when": "12월 28일 15:10",
    "news": [
     {
-     "title": "해운금융 민간자본 참여 확대 모색… KMI·해운협회 포럼 개최",
-     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122509285943964",
-     "source": "아시아경제"
-    },
-    {
-     "title": "BNK부산은행, 운임채권 유동화 프로그램 운영",
-     "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148819",
-     "source": "코리아쉬핑가제트"
-    }
-   ]
-  },
-  {
-   "kw": "땅집고",
-   "traffic": "2000+",
-   "when": "12월 28일 13:20",
-   "news": [
-    {
-     "title": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12243896",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"이세희 닮은, 9살 연하 마케팅女\" 허경환, AI 의심 속 '007작전' ♥story싹 공개 [종합]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "공군",
-   "traffic": "500+",
-   "when": "12월 28일 13:20",
-   "news": [
-    {
-     "title": "백설공주 옷까지… 최정예 F-35 조종사들 분장시킨 비행단장",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/PE2VFLSXZJGSHMSA2WG3TDVEBQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[단독] '부대장 가면' 쓰고 코스프레…\"자괴감\" 공군 발칵",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911428",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "온통대전",
-   "traffic": "100+",
-   "when": "12월 28일 13:20",
-   "news": [
-    {
-     "title": "대전서 50만원 쓰면 5만5000원 돌려받는다···온통대전 캐시백 ‘최대 16%’",
-     "url": "https://www.khan.co.kr/article/202612281023001",
+     "title": "‘김연아 라이벌’ 아사다 마오의 스승···‘러시아 피겨 명장’ 타라소바 별세",
+     "url": "https://www.khan.co.kr/article/202612281400001",
      "source": "경향신문"
     },
     {
-     "title": "대전시, 내년 온통대전 충전 한도 50만원·캐시백 11%",
-     "url": "https://www.yna.co.kr/view/AKR20261228046500063",
+     "title": "올림픽 金 7개 배출한 '러시아 피겨 대모' 타라소바 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261228047500007",
      "source": "연합뉴스"
     }
    ]
   },
   {
-   "kw": "스테픈 커리",
-   "traffic": "200+",
-   "when": "12월 28일 13:20",
-   "news": [
-    {
-     "title": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
-     "url": "https://www.kukinews.com/article/view/kuk202612280086",
-     "source": "쿠키뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "스코티 셰플러",
+   "kw": "신생아",
    "traffic": "100+",
-   "when": "12월 28일 13:20",
+   "when": "12월 28일 15:10",
    "news": [
     {
-     "title": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "작아지는 신생아···‘4㎏ 이상 출생아’ 30여년 새 4분의 1로, 왜?",
+     "url": "https://www.khan.co.kr/article/202612280859001",
+     "source": "경향신문"
     },
     {
-     "title": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925325",
-     "source": "뉴시스"
+     "title": "4kg 이상 ‘우량아’ 보기 힘들다는데…“고령 임신, 다태아 증가 영향”",
+     "url": "https://www.mk.co.kr/news/society/12243868",
+     "source": "매일경제"
     }
    ]
   },
   {
-   "kw": "비료",
-   "traffic": "1000+",
-   "when": "12월 28일 13:10",
+   "kw": "이선균",
+   "traffic": "100+",
+   "when": "12월 28일 15:10",
    "news": [
     {
-     "title": "농진청, 공익직불제 비료 기준 강화… 토양검사 3차->2차로 판정 끝낸다",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010543",
-     "source": "아시아투데이"
+     "title": "\"제주에 오겠다더니\"… 김민재, 故 이선균 3주기 앞두고 마지막 통화 회상",
+     "url": "https://www.hankookilbo.com/news/article/A2026122610290005887",
+     "source": "한국일보"
     },
     {
-     "title": "공익직불금 비료 사용기준 강화…토양검사 두 차례 부적합 땐 10% 감액",
-     "url": "https://www.metroseoul.co.kr/article/20261227500287",
-     "source": "메트로신문"
+     "title": "백해룡, 이선균 3주기 맞아 고백…\"부고 접한 날 밤 통곡\"",
+     "url": "https://www.hankyung.com/article/2026122844327",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시",
+   "traffic": "500+",
+   "when": "12월 28일 15:00",
+   "news": [
+    {
+     "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+     "url": "https://www.yna.co.kr/view/AKR20261228024500003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 ‘2027 삼성전자 세일 페스타’ 진행 - 삼성전자 뉴스룸",
+     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%8D%94%ED%95%98%EA%B3%A0-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%84%93%ED%9E%8C-2027-%EC%82%BC",
+     "source": "samsung.com"
     }
    ]
   }
