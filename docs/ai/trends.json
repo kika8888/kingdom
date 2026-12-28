@@ -1,9 +1,162 @@
 {
- "updated": "2026-12-28 17:23",
+ "updated": "2026-12-28 18:23",
  "items": [
   {
-   "kw": "sk그룹",
+   "kw": "이스라엘",
+   "traffic": "100+",
+   "when": "12월 28일 17:10",
+   "news": [
+    {
+     "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834",
+     "source": "경북일보"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 선물",
    "traffic": "500+",
+   "when": "12월 28일 17:10",
+   "news": [
+    {
+     "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "中 \"美칩통제법, 미중 합의 심각히 위배…시행시 단호히 반격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228142900083",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "탄핵",
+   "traffic": "5000+",
+   "when": "12월 28일 17:00",
+   "news": [
+    {
+     "title": "\"탄핵심판 시작되면 프레임 바뀔 것\"...김민석 \"기각돼도 거취와는 무관\"",
+     "url": "https://news.jtbc.co.kr/article/NB12335043",
+     "source": "JTBC"
+    },
+    {
+     "title": "김민석, 이언주·곽상언 ‘조희대 탄핵 취소’ 주장에 “징계 갈 수도”",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61163",
+     "source": "주간조선"
+    }
+   ]
+  },
+  {
+   "kw": "강남구",
+   "traffic": "500+",
+   "when": "12월 28일 17:00",
+   "news": [
+    {
+     "title": "강남미래교육센터, AI·천문·로봇 겨울방학 특강 놓치지 마세요",
+     "url": "https://www.yna.co.kr/view/RPR20261228000200353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "광명시, 겨울방학 초·중학생 디지털·메이킹 특강 운영",
+     "url": "https://www.pressian.com/pages/articles/2026122815510244824",
+     "source": "프레시안"
+    }
+   ]
+  },
+  {
+   "kw": "파라타항공",
+   "traffic": "100+",
+   "when": "12월 28일 17:00",
+   "news": [
+    {
+     "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+     "url": "https://www.fnnews.com/news/202612271259243664",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+     "url": "https://www.viva100.com/article/20261227500472",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "권력 분립",
+   "traffic": "2000+",
+   "when": "12월 28일 16:40",
+   "news": [
+    {
+     "title": "與 만난 대학생들, '조희대 탄핵' 쓴소리 \"청취가 소통인 건 아냐\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "경기 대학 5곳 학생총회…외대 글로벌캠 3시간 45분 만에 개회",
+     "url": "https://www.yna.co.kr/view/AKR20261228144400061",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "황연주",
+   "traffic": "200+",
+   "when": "12월 28일 16:40",
+   "news": [
+    {
+     "title": "여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식",
+     "url": "https://www.yna.co.kr/view/AKR20261228122300007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[기고] 꽃은 한 번만 피는 것이 아니다",
+     "url": "https://www.etnews.com/20261228000130",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "방탄소년단",
+   "traffic": "2000+",
+   "when": "12월 28일 16:30",
+   "news": [
+    {
+     "title": "[NOTICE] Update on Legal Proceedings Aga",
+     "url": "https://weverse.io/tws/notice/42099",
+     "source": "Weverse"
+    },
+    {
+     "title": "방탄소년단, 악성 게시물·스토킹·사칭 싹 다 '법적 조치' 취한다[공식]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MU2WCM3BGEZDMM3GGE3GCNTDGA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "이해욱",
+   "traffic": "1000+",
+   "when": "12월 28일 16:30",
+   "news": [
+    {
+     "title": "건설노조 DL본사 앞 집회‥\"이해욱 회장, '갑질 논란' 직접 사과해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003606_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "DL이앤씨 노조, 이해욱 회장 고소…'갑질 논란' 사과 요구",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913082",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "sk그룹",
+   "traffic": "1000+",
    "when": "12월 28일 16:20",
    "news": [
     {
@@ -12,162 +165,9 @@
      "source": "매일경제"
     },
     {
-     "title": "[DBR]AI 연산 비용 낮추고 시장 키우고… 성장의 선순환 구축",
-     "url": "https://www.donga.com/news/Economy/article/all/20261227/135266897/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "더 시즌즈 - 성시경의 고막남친",
-   "traffic": "200+",
-   "when": "12월 28일 16:20",
-   "news": [
-    {
-     "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "'성시경의 고막 남친' 신승훈→이영지, 솔로 관객 달랜 크리스마스 특집",
-     "url": "https://enter.etoday.co.kr/news/view/307190",
-     "source": "비즈엔터"
-    }
-   ]
-  },
-  {
-   "kw": "bbc",
-   "traffic": "200+",
-   "when": "12월 28일 16:20",
-   "news": [
-    {
-     "title": "Jennifer Saunders blames BBC for lack of French and Saunders revival",
-     "url": "https://uk.news.yahoo.com/jennifer-saunders-blames-bbc-lack-080000401.html",
-     "source": "Yahoo News UK"
-    },
-    {
-     "title": "Iconic BBC sketch show's return scuppered as corporation is 'too poor' and 'hasn't got the will'",
-     "url": "https://www.thesun.co.uk/tv/41530285/french-and-saunders-return-scuppered-bbc/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "kw": "미국 쿠바",
-   "traffic": "5000+",
-   "when": "12월 28일 16:10",
-   "news": [
-    {
-     "title": "[속보]트럼프 “쿠바 공습, 완전히 성공적”",
-     "url": "https://www.khan.co.kr/article/202612281615001",
-     "source": "경향신문"
-    },
-    {
-     "title": "美국방장관 \"쿠바 공습에 F-35 투입‥보복 시 압도적 무력 대응\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003658_36925.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "cuba",
-   "traffic": "1000+",
-   "when": "12월 28일 16:10",
-   "news": [
-    {
-     "title": "Live updates: US launches strike on Cuba",
-     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-     "source": "CNN"
-    },
-    {
-     "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "kw": "사미자",
-   "traffic": "1000+",
-   "when": "12월 28일 16:00",
-   "news": [
-    {
-     "title": "사미자, 건보료만 연 1440만원…60억 집 탓? 계산해보니",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GIZGINTCMVSDCZDDGNSDMYTDGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "사미자 수입 없는데...\"건강보험료 월 120만원 낸다\" 이유 알고 보니",
-     "url": "https://www.fnnews.com/news/202612280935353538",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "31기 옥순",
-   "traffic": "200+",
-   "when": "12월 28일 16:00",
-   "news": [
-    {
-     "title": "31기 옥순, 영호와 거짓 결별 폭로 \"아파트 해달라고\"",
-     "url": "https://www.newsis.com/view/NISX20261228_0003926109",
-     "source": "뉴시스"
-    },
-    {
-     "title": "“날 이용한 거구나” 31기 옥순, 영호 새 열애 소식에 직격",
-     "url": "https://www.sportsseoul.com/news/read/1659167",
-     "source": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "kw": "걸스데이",
-   "traffic": "1000+",
-   "when": "12월 28일 15:40",
-   "news": [
-    {
-     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
-     "url": "https://www.yna.co.kr/view/AKR20261228083700005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "걸스데이 출신 혜리·미스트롯 두리 뭉쳤다…한강시스터즈, 내달 21일 출격",
-     "url": "https://www.chosun.com/entertainments/music/2026/12/28/MQZWIZTDMMZWENJZGVQWKYLDGE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "유재환",
-   "traffic": "500+",
-   "when": "12월 28일 15:40",
-   "news": [
-    {
-     "title": "'작곡비 사기·강제추행 벌금' 유재환, 또 박명수·유재석·윤도현 이름 팔았다…또 작곡 의뢰인 모집 논란 [Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“모두 환불하겠다”던 유재환, 또 ‘작곡비 0원’ 내걸고 의뢰인 모집",
-     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34278",
-     "source": "한국신용신문"
-    }
-   ]
-  },
-  {
-   "kw": "elle",
-   "traffic": "200+",
-   "when": "12월 28일 15:30",
-   "news": [
-    {
-     "title": "« Elle est un rayon de soleil, toujours avec le sourire » : pendant 27 années, cette Vendéenne a assuré du service à domicile",
-     "url": "https://www.ouest-france.fr/pays-de-la-loire/les-epesses-85590/elle-est-un-rayon-de-soleil-toujours-avec-le-sourire-pendant-27-annees-cette-vendeenne-a-assure-du-service-a-domicile-2a21e98a-fade-11f1-9174-017bc1fb2c8f",
-     "source": "Ouest-France"
-    },
-    {
-     "title": "« Elle est un rayon de soleil, toujours avec le sourire » : pendant 27 années, cette Vendéenne a assuré du service à domicile",
-     "url": "https://lessablesdolonne.maville.com/actu/actudet_-elle-est-un-rayon-de-soleil-toujours-avec-le-sourire-pendant-27-annees-cette-vendeenne-a-assure-du-service-a-domicile_dep-7628076_actu.Htm",
-     "source": "maville.com"
+     "title": "SK하이닉스, 2028년 1월 서린빌딩 입주 추진",
+     "url": "http://www.inews24.com/view/9992610",
+     "source": "아이뉴스24"
     }
    ]
   }
