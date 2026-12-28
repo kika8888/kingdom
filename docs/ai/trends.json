@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-28 19:23",
+ "updated": "2026-12-28 20:23",
  "items": [
+  {
+   "kw": "원주 db 대 수원 kt",
+   "traffic": "1000+",
+   "when": "12월 28일 18:50",
+   "news": []
+  },
+  {
+   "kw": "여운국",
+   "traffic": "1000+",
+   "when": "12월 28일 18:30",
+   "news": [
+    {
+     "title": "이재명 정부 첫 검찰총장 후보 추천위 시작",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003636_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이재명 정부 초대 공소청장 후보 4명 압축…검사·판사 출신 각 2명",
+     "url": "https://www.kyeonggi.com/article/20261228580511",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "편의점",
+   "traffic": "1000+",
+   "when": "12월 28일 18:30",
+   "news": [
+    {
+     "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[단독] 고객정보 털려 128억 과징금 맞았는데…GS25, 이번엔 점주 정보 샜다",
+     "url": "https://www.mk.co.kr/news/business/12244213",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "준장",
+   "traffic": "500+",
+   "when": "12월 28일 18:30",
+   "news": [
+    {
+     "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+     "source": "OBS경인TV"
+    },
+    {
+     "title": "육군 장성 진급 인사 앞두고 준장 심사위원 '육사 2·비육사 3' 편성…ROTC 배출 확대 주목",
+     "url": "https://rotcnews.co.kr/View.aspx?No=4376038",
+     "source": "ROTC뉴스"
+    }
+   ]
+  },
   {
    "kw": "노종면",
    "traffic": "100+",
@@ -12,9 +69,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html",
-     "source": "뉴데일리"
+     "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -24,14 +81,14 @@
    "when": "12월 28일 17:40",
    "news": [
     {
-     "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
-     "url": "https://www.khan.co.kr/article/202612281728001",
-     "source": "경향신문"
+     "title": "정점식, 의총서 \"위헌적 대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228131300001",
+     "source": "연합뉴스"
     },
     {
-     "title": "4박 5일 도보투쟁 마친 장동혁 \"커다란 들불 만들 때\"",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/",
-     "source": "조선일보"
+     "title": "장동혁 \"학생 뜻 이어 결과 낼 것\"…당내 평가는 엇갈려",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228194154z4x",
+     "source": "연합뉴스TV"
     }
    ]
   },
@@ -53,23 +110,6 @@
    ]
   },
   {
-   "kw": "탄핵",
-   "traffic": "20000+",
-   "when": "12월 28일 17:00",
-   "news": [
-    {
-     "title": "[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228182028ahU",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
    "kw": "강남구",
    "traffic": "2000+",
    "when": "12월 28일 17:00",
@@ -80,15 +120,32 @@
      "source": "조선일보"
     },
     {
-     "title": "[포토]서울 아파트값 상승 둔화",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&mediaCodeNo=257",
+     "title": "[포토]상승 폭 둔화된 서울 아파트",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04044246645683112&mediaCodeNo=257",
      "source": "이데일리"
     }
    ]
   },
   {
+   "kw": "탄핵",
+   "traffic": "10000+",
+   "when": "12월 28일 17:00",
+   "news": [
+    {
+     "title": "[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228182028ahU",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "[속보]헌재 “현 단계선 김상환·오영준 회피 안해...각하 없이 진행”",
+     "url": "https://www.khan.co.kr/article/202612281822001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
    "kw": "파라타항공",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 28일 17:00",
    "news": [
     {
@@ -100,74 +157,6 @@
      "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
      "url": "https://www.viva100.com/article/20261227500472",
      "source": "브릿지경제"
-    }
-   ]
-  },
-  {
-   "kw": "권력 분립",
-   "traffic": "5000+",
-   "when": "12월 28일 16:40",
-   "news": [
-    {
-     "title": "[단독] 대학 공동행동 “정치권, 유의미한 응답 없다…대화 요건 충족 안 돼”",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1294023.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "“햄버거에 양심 팔아” “윤어게인 안 하냐”…진보·보수 양측서 공격받는 대학생",
-     "url": "https://www.sedaily.com/article/20131838",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "황연주",
-   "traffic": "500+",
-   "when": "12월 28일 16:40",
-   "news": [
-    {
-     "title": "여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식",
-     "url": "https://www.yna.co.kr/view/AKR20261228122300007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[기고] 꽃은 한 번만 피는 것이 아니다",
-     "url": "https://www.etnews.com/20261228000130",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "방탄소년단",
-   "traffic": "2000+",
-   "when": "12월 28일 16:30",
-   "news": [
-    {
-     "title": "[NOTICE] Update on Legal Proceedings Aga",
-     "url": "https://weverse.io/tws/notice/42099",
-     "source": "Weverse"
-    },
-    {
-     "title": "방탄소년단, 악성 게시물·스토킹·사칭 싹 다 '법적 조치' 취한다[공식]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MU2WCM3BGEZDMM3GGE3GCNTDGA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "이해욱",
-   "traffic": "1000+",
-   "when": "12월 28일 16:30",
-   "news": [
-    {
-     "title": "DL이앤씨 노조, '갑질 논란' 이해욱 회장 경찰 고소",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003642_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[단독] '이해욱 심야소집' 전에도...DL그룹 6년간 '갑질 신고' 31건",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612281843450522_005.html",
-     "source": "YTN"
     }
    ]
   }
