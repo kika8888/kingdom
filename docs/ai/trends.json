@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-28 09:23",
+ "updated": "2026-12-28 10:23",
  "items": [
   {
-   "kw": "갑질",
+   "kw": "뉴데일리",
+   "traffic": "200+",
+   "when": "12월 28일 09:20",
+   "news": [
+    {
+     "title": "\"현실판 K드라마\" 美·中 달군 탄핵 규탄 학생총회",
+     "url": "https://www.chosun.com/national/national_general/2026/12/28/6VSMCHC56JED3DM4A4ULBN5L7I/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'과잠' 이어 '교복' 행진‥대학총회 줄이어",
+     "url": "https://imnews.imbc.com/replay/2026/nw930/article/10003538_36996.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "장례",
+   "traffic": "2000+",
+   "when": "12월 28일 08:50",
+   "news": [
+    {
+     "title": "LG전자 라이프스굿 봉사단, 올해 4천500여 시간 나눔",
+     "url": "https://www.yna.co.kr/view/AKR20261228023000003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "LG전자 라이프스굿 봉사단, 올해 4544시간 봉사",
+     "url": "https://zdnet.co.kr/view/?no=20261228094050",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "관광객",
    "traffic": "100+",
+   "when": "12월 28일 08:40",
+   "news": [
+    {
+     "title": "외국인 관광객 누적 2115만 명…비수도권 입국 전년비 28.5% ↑",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978729&pWise=main&pWiseMain=A2",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
+     "url": "https://www.yna.co.kr/view/AKR20261225040800004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "투자",
+   "traffic": "5000+",
+   "when": "12월 28일 08:30",
+   "news": [
+    {
+     "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
+     "url": "https://www.yna.co.kr/view/AKR20261228020100009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등'",
+     "url": "https://zdnet.co.kr/view/?no=20261228082928",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "kw": "삼성증권",
+   "traffic": "100+",
+   "when": "12월 28일 08:30",
+   "news": [
+    {
+     "title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995",
+     "source": "파이낸셜포스트"
+    },
+    {
+     "title": "불장 끝난 삼성증권, 이젠 성장보다 배당주로 주목[종목e슈]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "갑질",
+   "traffic": "200+",
    "when": "12월 28일 08:20",
    "news": [
     {
@@ -20,7 +105,7 @@
   },
   {
    "kw": "유학생",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 28일 08:10",
    "news": [
     {
@@ -37,24 +122,24 @@
   },
   {
    "kw": "대구날씨",
-   "traffic": "500+",
+   "traffic": "200+",
    "when": "12월 28일 08:10",
    "news": [
     {
-     "title": "수도권에 최고 7cm 눈 쌓여‥서울시 비상근무 돌입",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003429_37004.html",
-     "source": "MBC 뉴스"
+     "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
+     "url": "https://www.yna.co.kr/view/AKR20261228026100053",
+     "source": "연합뉴스"
     },
     {
-     "title": "월요일 출근길 '빙판' 조심…오늘 오후부터 중부 중심 눈",
-     "url": "https://www.yna.co.kr/view/AKR20261227026700530",
-     "source": "연합뉴스"
+     "title": "미끄러울라, 골목 눈 치우는 주민",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&provider_id=&cID=&type=Main&catg=&idx=2",
+     "source": "뉴시스"
     }
    ]
   },
   {
    "kw": "권상우",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 28일 08:00",
    "news": [
     {
@@ -63,9 +148,9 @@
      "source": "동아일보"
     },
     {
-     "title": "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원",
-     "url": "https://www.sportsseoul.com/news/read/1659011",
-     "source": "스포츠서울"
+     "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
+     "url": "https://www.mk.co.kr/news/society/12243881",
+     "source": "매일경제"
     }
    ]
   },
@@ -83,80 +168,6 @@
      "title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
      "url": "https://www.fnnews.com/news/202612271827365315",
      "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "도로시 갓 데스",
-   "traffic": "100+",
-   "when": "12월 28일 08:00",
-   "news": [
-    {
-     "title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-     "url": "https://www.thisisgame.com/articles/434782",
-     "source": "디스이즈게임"
-    },
-    {
-     "title": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
-     "url": "https://www.wikitree.co.kr/articles/1186706",
-     "source": "위키트리"
-    }
-   ]
-  },
-  {
-   "kw": "전현무",
-   "traffic": "200+",
-   "when": "12월 28일 07:40",
-   "news": [
-    {
-     "title": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘대상 후보’ 전현무, 이영표 엿 선물에 “도대체 뭐하는 짓인지” [2026 KBS 연예대상]",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12243412",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "치프스 대 포티나이너스",
-   "traffic": "200+",
-   "when": "12월 28일 07:30",
-   "news": [
-    {
-     "title": "NFL Week 16 live scores and updates: Chiefs in control vs. 49ers, Raiders finally win at home - The Athletic",
-     "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
-     "source": "The New York Times"
-    },
-    {
-     "title": "San Francisco 49ers kicker Eddy Piñeiro’s 41-yard FG trims Kansas City Chiefs’ lead to 13-9 in fourth quarter",
-     "url": "https://www.nfl.com/videos/eddy-pineiro-s-41-yard-fg-trims-chiefs-lead-to-13-9-in-fourth-quarter",
-     "source": "NFL.com"
-    }
-   ]
-  },
-  {
-   "kw": "klasemen crystal palace vs arsenal",
-   "traffic": "100+",
-   "when": "12월 28일 07:30",
-   "news": []
-  },
-  {
-   "kw": "머니투데이",
-   "traffic": "500+",
-   "when": "12월 28일 07:20",
-   "news": [
-    {
-     "title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
-     "url": "https://www.newsis.com/view/NISX20261227_0003925007",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
-     "source": "머니투데이"
     }
    ]
   }
