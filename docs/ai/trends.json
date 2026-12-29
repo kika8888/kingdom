@@ -1,26 +1,117 @@
 {
- "updated": "2026-12-29 08:23",
+ "updated": "2026-12-29 09:23",
  "items": [
   {
-   "kw": "스크린골프",
-   "traffic": "500+",
-   "when": "12월 29일 07:20",
+   "kw": "고향사랑기부제",
+   "traffic": "200+",
+   "when": "12월 29일 08:10",
    "news": [
     {
-     "title": "우즈·김주형, TGL 개막전 패배…김시우는 데뷔전 승리",
-     "url": "https://www.yna.co.kr/view/AKR20261228071300007",
+     "title": "[인천소식] 인천시·세무사회, 고향사랑기부제 활성화 협약",
+     "url": "https://www.yna.co.kr/view/AKR20261228096200065",
      "source": "연합뉴스"
     },
     {
-     "title": "美 스크린 골프 인구 1060만명… 80%가 40대 이하",
-     "url": "https://www.chosun.com/international/international_general/2026/12/29/CK5HYO5Z5VD6XOCBQTPBS55ZCQ/",
+     "title": "인천시 고향사랑기부금 모금 ‘흥행 참패’",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045462",
+     "source": "기호일보"
+    }
+   ]
+  },
+  {
+   "kw": "투수",
+   "traffic": "1000+",
+   "when": "12월 29일 08:00",
+   "news": [
+    {
+     "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "‘ERA 7.81’ NC 새 외인의 기막힌 야구 인생…WS 우승 반지 예약, 하지만 빅리그 생존은 불투명",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME/",
      "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "이동건",
+   "kw": "육군",
    "traffic": "500+",
+   "when": "12월 29일 07:50",
+   "news": [
+    {
+     "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+     "url": "https://www.munhwa.com/article/11641412",
+     "source": "문화일보"
+    },
+    {
+     "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
+     "url": "https://www.kyeonggi.com/article/20261223580462",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "가스 터빈",
+   "traffic": "500+",
+   "when": "12월 29일 07:50",
+   "news": [
+    {
+     "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
+     "url": "https://www.mk.co.kr/news/business/12243736",
+     "source": "매일경제"
+    },
+    {
+     "title": "고점서 60% '뚝'…증권가가 '최선호주' 고집하는 이 회사 [종목e슈]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01318566645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "김은지",
+   "traffic": "200+",
+   "when": "12월 29일 07:50",
+   "news": []
+  },
+  {
+   "kw": "schd",
+   "traffic": "100+",
+   "when": "12월 29일 07:50",
+   "news": [
+    {
+     "title": "SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027",
+     "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441937/schd-etf-had-its-best-performance-in-years-but-faces-a-real-test-in-2027",
+     "source": "Benzinga"
+    },
+    {
+     "title": "SCHD Outpaces the S&P 500 as Value Stocks Hit a Milestone That Could Favor Retirement Portfolios",
+     "url": "https://financebuzz.com/news/schd-value-stocks-retirement-portfolios",
+     "source": "FinanceBuzz"
+    }
+   ]
+  },
+  {
+   "kw": "스크린골프",
+   "traffic": "1000+",
+   "when": "12월 29일 07:20",
+   "news": [
+    {
+     "title": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
+     "url": "https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "홍현지, 골프존 차이나 오픈 첫 한국인 우승…총상금 2,000만 위안",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794728",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이동건",
+   "traffic": "1000+",
    "when": "12월 29일 07:20",
    "news": [
     {
@@ -29,9 +120,26 @@
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 번으로 족해”[핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MVSDKNZXMVQTGYRWMNRWIZJVGQ/",
-     "source": "Chosunbiz"
+     "title": "조윤희, 딸 로아에 입단속…\"밖에서 '이동건' 부르지 마\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/29/2026122906444933512",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대중교통",
+   "traffic": "500+",
+   "when": "12월 29일 07:20",
+   "news": [
+    {
+     "title": "[부산소식] 부산시, 지속가능 교통도시 평가 2년 연속 최우수상",
+     "url": "https://www.yna.co.kr/view/AKR20261229021100051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "순천시, 지속가능 교통도시 우수상…공영자전거 ‘온누리’는 최우수정책상",
+     "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/28/2026122850334.html",
+     "source": "뉴데일리"
     }
    ]
   },
@@ -41,122 +149,14 @@
    "when": "12월 29일 07:10",
    "news": [
     {
-     "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-     "source": "Bloomberg.com"
+     "title": "Samsung, SK Hynix Ignite HBM4E AI Memory Battle",
+     "url": "https://dbr.donga.com/kfocus/view/en/article_no/4244",
+     "source": "동아비즈니스리뷰"
     },
     {
-     "title": "The Quarterly Tap",
-     "url": "https://www.quantisnow.com/desk/robert-sims/robert-the-quarterly-tap-2026-12-28",
-     "source": "Quantisnow"
-    }
-   ]
-  },
-  {
-   "kw": "광주경찰청",
-   "traffic": "200+",
-   "when": "12월 29일 06:40",
-   "news": [
-    {
-     "title": "양영우 광주경찰청장 \"합격 비율 70％ 여경들, 치안 역량 충분\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228083600054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "순경 합격자 70%가 여성… 광주경찰청장 “치안 업무 담당할 역량 충분”",
-     "url": "https://biz.chosun.com/topics/topics_social/2026/12/28/GOC5POPBIVC2TO4QNKWJ54BWHQ/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "연차",
-   "traffic": "200+",
-   "when": "12월 29일 06:40",
-   "news": [
-    {
-     "title": "국민 10명 중 7명 문화예술행사 관람‥소득별 격차는 더 커져",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10003540_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "올해 문화예술 관람률은? 영화·공연↑ 미술·클래식↓",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749354",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "반도체",
-   "traffic": "1000+",
-   "when": "12월 29일 06:20",
-   "news": [
-    {
-     "title": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02184486645683440&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "국제유가, 미국의 쿠바 공격에도 시선은 이란에‥WTI 1.3%↓",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003792_36925.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "kbo 리그",
-   "traffic": "500+",
-   "when": "12월 29일 06:10",
-   "news": [
-    {
-     "title": "CJ ENM, KBO리그 유무선 중계권 2031년까지 독점 연장…5년 계약 체결",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855868",
-     "source": "제민일보"
-    },
-    {
-     "title": "공식 발표 임박! 프로야구, 티빙으로 5년 더 봐야한다…핵심 궁금증은?",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/29/G5SGKMBSGBSWIMRTMI2DEOLBGQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "매일경제",
-   "traffic": "200+",
-   "when": "12월 29일 06:00",
-   "news": []
-  },
-  {
-   "kw": "한화오션",
-   "traffic": "100+",
-   "when": "12월 29일 06:00",
-   "news": [
-    {
-     "title": "한화오션 거제사업장에서 25일 40대 근로자 사망… 작업 중단",
-     "url": "https://biz.chosun.com/industry/company/2026/12/28/APINEBZOGJAHHJEO3K4Q2P44JM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "한화오션, 사망사고에 거제조선소 일시 생산중단",
-     "url": "https://www.sedaily.com/article/20131803",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "2000+",
-   "when": "12월 29일 05:50",
-   "news": [
-    {
-     "title": "독일 레버쿠젠서 4층 아파트 붕괴…1명 사망·10여명 실종",
-     "url": "https://www.yna.co.kr/view/AKR20261228151700098",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "독일 4층 아파트 붕괴‥2명 사망·10여 명 실종",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003779_37012.html",
-     "source": "MBC 뉴스"
+     "title": "SK hynix boosts HBM output 50% with eight-layer chips",
+     "url": "https://pulse.mk.co.kr/news/english/12243949",
+     "source": "매일경제"
     }
    ]
   }
