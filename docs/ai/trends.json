@@ -1,15 +1,100 @@
 {
- "updated": "2026-12-29 18:23",
+ "updated": "2026-12-29 19:23",
  "items": [
   {
+   "kw": "북대서양 조약 기구",
+   "traffic": "100+",
+   "when": "12월 29일 18:10",
+   "news": [
+    {
+     "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
+     "url": "https://www.news1.kr/world/europe/6402098",
+     "source": "뉴스1"
+    },
+    {
+     "title": "라브로프 외무장관, 러시아의 서방 접근 전망에 대해 언급",
+     "url": "https://ko.laodong.vn/the-gioi/ngoai-truong-lavrov-noi-ve-trien-vong-nga-xich-lai-gan-phuong-tay-1823723.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "장봉도",
+   "traffic": "100+",
+   "when": "12월 29일 17:50",
+   "news": [
+    {
+     "title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261229081600065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천 장봉~모도 연도교 예타 통과…옹진군 북도면, 영종도와 이어진다",
+     "url": "https://www.kyeongin.com/article/1777873",
+     "source": "경인일보"
+    }
+   ]
+  },
+  {
+   "kw": "마이클 버리",
+   "traffic": "500+",
+   "when": "12월 29일 17:40",
+   "news": [
+    {
+     "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+     "url": "https://www.hankyung.com/article/202612297809i",
+     "source": "한국경제"
+    },
+    {
+     "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
+     "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "탄핵",
+   "traffic": "5000+",
+   "when": "12월 29일 17:30",
+   "news": [
+    {
+     "title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라”",
+     "url": "https://www.khan.co.kr/article/202612291636001",
+     "source": "경향신문"
+    },
+    {
+     "title": "헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+     "url": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국 청와대",
+   "traffic": "1000+",
+   "when": "12월 29일 17:30",
+   "news": [
+    {
+     "title": "장차관급 인사 임명장 수여식",
+     "url": "https://www.president.go.kr/photos/president/8je9LYMn",
+     "source": "대한민국 청와대"
+    },
+    {
+     "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
+  {
    "kw": "김민수",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 29일 17:10",
    "news": [
     {
-     "title": "스코틀랜드 뒤흔든 김민수, 손흥민-이강인 잇는 20살 특급",
-     "url": "https://www.kyeonggi.com/article/20261228580038",
-     "source": "경기일보"
+     "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
+     "source": "제민일보"
     },
     {
      "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
@@ -20,18 +105,18 @@
   },
   {
    "kw": "은행",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 29일 17:00",
    "news": [
     {
-     "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
-     "url": "https://www.yna.co.kr/view/AKR20261229135800002",
-     "source": "연합뉴스"
+     "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+     "url": "https://stock.mk.co.kr/news/view/1225187",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "농협 성과급 '200%+500만원'…작년보다 500만원 '더'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451749",
-     "source": "연합인포맥스"
+     "title": "신한은행, 고객 조직 세분화로 전문성 강화…정보보호 역할 확대",
+     "url": "https://www.donga.com/news/Economy/article/all/20261229/135286833/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -46,9 +131,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY]",
-     "url": "https://www.hankyung.com/article/2026122991401",
-     "source": "한국경제"
+     "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
+     "url": "https://stock.mk.co.kr/news/view/1225135",
+     "source": "매일경제 마켓"
     }
    ]
   },
@@ -58,116 +143,31 @@
    "when": "12월 29일 16:40",
    "news": [
     {
-     "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/",
-     "source": "조선일보"
+     "title": "5·6급 직원을 4급으로 둔갑… 건보공단, 인건비 5192억원 과다 집행",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/29/VHSUYAFV5NBDBBD4IMDCSIBM7Q/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229077800001",
-     "source": "연합뉴스"
+     "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+     "url": "https://www.mk.co.kr/news/economy/12245155",
+     "source": "매일경제"
     }
    ]
   },
   {
    "kw": "여군",
-   "traffic": "500+",
-   "when": "12월 29일 16:30",
-   "news": [
-    {
-     "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
-     "url": "https://www.munhwa.com/article/11641412",
-     "source": "문화일보"
-    },
-    {
-     "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
-     "url": "https://www.kyeonggi.com/article/20261223580462",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "김민",
    "traffic": "1000+",
    "when": "12월 29일 16:30",
    "news": [
     {
-     "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만 원 전액 기부",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
-     "source": "조선일보"
+     "title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
+     "url": "https://www.dailynk.com/20261229-2/",
+     "source": "데일리NK"
     },
     {
-     "title": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "오상욱",
-   "traffic": "200+",
-   "when": "12월 29일 16:10",
-   "news": [
-    {
-     "title": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "하루카, 패딩 입은 남성 품에 안긴 영상 공개 … N번째 '♥ 오상욱 열애설'",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950180.html",
-     "source": "뉴데일리"
-    }
-   ]
-  },
-  {
-   "kw": "노화",
-   "traffic": "2000+",
-   "when": "12월 29일 15:50",
-   "news": [
-    {
-     "title": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
-     "url": "https://www.mk.co.kr/news/society/12245068",
-     "source": "매일경제"
-    },
-    {
-     "title": "같은 값이면 마운자로가 위고비보다 효과 커…합병증 예방도 앞서",
-     "url": "https://ichannela.com/news/detail/000000566567.do",
-     "source": "채널A"
-    }
-   ]
-  },
-  {
-   "kw": "김병주",
-   "traffic": "500+",
-   "when": "12월 29일 15:50",
-   "news": [
-    {
-     "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003907_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "왜 김병주만 빠졌나…MBK 경영진 재판행, 회장은 '면죄부' 논란 증폭",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318845",
-     "source": "스트레이트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "금은방",
-   "traffic": "200+",
-   "when": "12월 29일 15:50",
-   "news": [
-    {
-     "title": "종로 금은방서 1억원어치 훔치고 흉기위협 50대 구속 송치",
-     "url": "https://www.yna.co.kr/view/AKR20261229088400004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
-     "source": "KBS 뉴스"
+     "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+     "url": "https://www.munhwa.com/article/11641412",
+     "source": "문화일보"
     }
    ]
   }
