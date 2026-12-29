@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-29 22:23",
+ "updated": "2026-12-29 23:23",
  "items": [
+  {
+   "kw": "저축은행",
+   "traffic": "5000+",
+   "when": "12월 29일 22:20",
+   "news": [
+    {
+     "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "KOVO vs OK 정면충돌…해체 압박 입장요구에 상벌위 신고로 맞불(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229049851007",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "피싱",
+   "traffic": "100+",
+   "when": "12월 29일 22:20",
+   "news": [
+    {
+     "title": "경산서, 보이스피싱 막은 경산농협 은행원 2명 표창",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927460",
+     "source": "뉴시스"
+    },
+    {
+     "title": "수원팔달경찰서, 로맨스 스캠 피해 예방 하나은행 직원에 감사장 전달",
+     "url": "https://www.kyeonggi.com/article/20261221580301",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "삼성전기",
+   "traffic": "2000+",
+   "when": "12월 29일 22:00",
+   "news": [
+    {
+     "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
+     "url": "https://www.hankyung.com/article/2026122991751",
+     "source": "한국경제"
+    },
+    {
+     "title": "삼성전기 15조 투자 약속에도…부지 찾느라 하세월",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912409",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "철도망",
+   "traffic": "1000+",
+   "when": "12월 29일 22:00",
+   "news": [
+    {
+     "title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429",
+     "source": "국제신문"
+    },
+    {
+     "title": "출퇴근길, 얼마나 짧아질까? - 카드뉴스 | 카드/한컷 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978818&cateId=cardnews&pWise=sub&pWiseSub=D3",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
+  {
+   "kw": "새해",
+   "traffic": "1000+",
+   "when": "12월 29일 21:50",
+   "news": [
+    {
+     "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
+     "url": "https://www.yna.co.kr/view/AKR20261229148000061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[패트롤] 구리시-남양주시-양평군-포천시-하남시",
+     "url": "https://m.ekn.kr/view.php?key=20261229029399382",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "공공",
+   "traffic": "200+",
+   "when": "12월 29일 21:40",
+   "news": [
+    {
+     "title": "10년 전 ‘돌맹이’ 다시 꺼낸 이 대통령…왜 지금일까?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750883",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[속보]한동훈, 李 ‘돌멩이 도움’ 언급에 “민심 공격하라 명령”",
+     "url": "https://www.munhwa.com/article/11641917",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "경감",
+   "traffic": "200+",
+   "when": "12월 29일 21:40",
+   "news": [
+    {
+     "title": "[신년인터뷰] ⑥ 오석진 대전교육감 \"AI 비판적 판단 역량 제고\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224071800063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대전시교육청, 학교 행정업무 33.5% 감축…현장 체감형 경감 추진",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120561",
+     "source": "충청매일"
+    }
+   ]
+  },
   {
    "kw": "김재원",
    "traffic": "200+",
@@ -20,7 +139,7 @@
   },
   {
    "kw": "네이처",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 29일 21:10",
    "news": [
     {
@@ -36,138 +155,19 @@
    ]
   },
   {
-   "kw": "압수수색",
-   "traffic": "500+",
-   "when": "12월 29일 20:50",
-   "news": [
-    {
-     "title": "'조석래 사망의혹' 영장심의위 \"압수영장 청구 부적정\" 판단(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229109951004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "영장 반려 적절, 효성 고 조석래 명예회장 수사 표류하나?",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004014_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "ai 데이터 센터",
+   "kw": "현대제철",
    "traffic": "100+",
-   "when": "12월 29일 20:50",
+   "when": "12월 29일 21:00",
    "news": [
     {
-     "title": "강원도, AI 데이터센터 착공·교통망 확충 등 올해 성과 발표",
-     "url": "https://www.yna.co.kr/view/AKR20261229150700062",
-     "source": "연합뉴스"
+     "title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영토 확장",
+     "url": "http://www.inews24.com/view/9992603",
+     "source": "아이뉴스24"
     },
     {
-     "title": "[‘지균발’ 테스트베드, 동해 ②] 7만명 ‘건설특수’ 바통은 누가…AIDC 뒤편 ‘두 번째 숙제’",
-     "url": "https://m.ekn.kr/view.php?key=20261229028349123",
-     "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "mbc",
-   "traffic": "200+",
-   "when": "12월 29일 20:40",
-   "news": [
-    {
-     "title": "Park Ji-hyeon Poses in Dazzling Tuxedo at 2026 MBC Entertainment Awards",
-     "url": "https://www.sportschosun.com/en/celebrity/2026-12-29/202612290100169270012589",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "Kang Seung-yun Jaw Drops at A2O LITE Performance",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/ZDIOW6KGRZCHBBWKQZKEH4MIHA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "최재훈",
-   "traffic": "500+",
-   "when": "12월 29일 20:30",
-   "news": [
-    {
-     "title": "'108억 큰손 어디갔나' 사인&트레이드 겨우 했다, 1년만에 왜 차가워졌을까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/29/GM2DENZUGZSDIMBRGZSGKNRZG4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "이러다 해 넘긴다! kt 내부 FA 협상, 지지부진한 이유는?",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011259",
-     "source": "아시아투데이"
-    }
-   ]
-  },
-  {
-   "kw": "현대자동차그룹",
-   "traffic": "500+",
-   "when": "12월 29일 20:10",
-   "news": [
-    {
-     "title": "현대차, 美충돌평가서 3년 연속 최다 수상",
-     "url": "https://www.donga.com/news/Economy/article/all/20261228/135279146/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "현대차그룹, 2026년 IIHS 안전 평가 18개 차종 선정",
-     "url": "https://auto.danawa.com/news/all/6092639",
-     "source": "다나와 자동차"
-    }
-   ]
-  },
-  {
-   "kw": "광주fc",
-   "traffic": "500+",
-   "when": "12월 29일 20:10",
-   "news": [
-    {
-     "title": "광주FC, 이정규 감독 전격 경질…일방적 해임 통보",
-     "url": "https://www.ikbc.co.kr/article/view/kbc202612290076",
-     "source": "KBC광주방송"
-    },
-    {
-     "title": "‘해산’ 거론 하루 만에…광주FC 고강도 감사",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100556",
-     "source": "전남일보|진일보"
-    }
-   ]
-  },
-  {
-   "kw": "mbc 연예대상",
-   "traffic": "200+",
-   "when": "12월 29일 20:00",
-   "news": [
-    {
-     "title": "[사진]리센느 미나미,'화이트 여신'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/MQYWKMJXGBRGKZLFG4YTAZTBMU/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "양상국 ‘품위가 느껴지는 김해 왕세자’ [MK포토]",
-     "url": "https://www.mk.co.kr/news/entertain/12245499",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "정계선",
-   "traffic": "5000+",
-   "when": "12월 29일 20:00",
-   "news": [
-    {
-     "title": "헌재 “이재명 사건 검토 누가 지시했나”…조희대 측 “답변 불가”",
-     "url": "https://www.khan.co.kr/article/202612292104025",
-     "source": "경향신문"
-    },
-    {
-     "title": "\"소추권 남용\" vs \"적법한 소추\"…증인 채택도 충돌",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229220940L4k",
-     "source": "연합뉴스TV"
+     "title": "현대제철, R&D·구매 조직 명칭 개편…“경쟁력 강화·미래 성장 기반”",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634163",
+     "source": "메디컬투데이"
     }
    ]
   }
