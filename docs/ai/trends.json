@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 03:23",
+ "updated": "2026-12-30 04:23",
  "items": [
   {
    "kw": "설현",
@@ -29,9 +29,9 @@
      "source": "CNBC"
     },
     {
-     "title": "Google says hacker stole code of two Gemini AI models in data breach",
-     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-     "source": "Reuters"
+     "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+     "url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+     "source": "Digital Trends"
     }
    ]
   },
@@ -58,8 +58,8 @@
    "when": "12월 29일 23:20",
    "news": [
     {
-     "title": "동상이몽2_너는 내 운명 : 김진수, 해외 원정에도 6년간 이어 온 부성애 가득한 육아일기",
-     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438012",
+     "title": "“너무 사랑해” 김진수, 아내 김정아에게 보내는 감동의 영상 편지♥",
+     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438225",
      "source": "programs.sbs.co.kr"
     },
     {
@@ -87,23 +87,6 @@
    ]
   },
   {
-   "kw": "우물",
-   "traffic": "100+",
-   "when": "12월 29일 22:30",
-   "news": [
-    {
-     "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
-     "url": "https://www.yna.co.kr/view/AKR20261228016600065",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
-     "url": "https://www.kyeonggi.com/article/20261228580015",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
    "kw": "영덕군청",
    "traffic": "100+",
    "when": "12월 29일 22:30",
@@ -126,14 +109,31 @@
    "when": "12월 29일 22:30",
    "news": [
     {
-     "title": "장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796081",
-     "source": "국제뉴스"
-    },
-    {
      "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
      "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
      "source": "iMBC 연예"
+    },
+    {
+     "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6402254",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "우물",
+   "traffic": "100+",
+   "when": "12월 29일 22:30",
+   "news": [
+    {
+     "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
+     "url": "https://www.yna.co.kr/view/AKR20261228016600065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
+     "url": "https://www.kyeonggi.com/article/20261228580015",
+     "source": "경기일보"
     }
    ]
   },
@@ -143,31 +143,31 @@
    "when": "12월 29일 22:20",
    "news": [
     {
-     "title": "안랩, 보안 수칙 7가지 공개…\"출처 불분명한 링크 열람 자제\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229029600017",
-     "source": "연합뉴스"
+     "title": "\"의심 전화는 일단 끊으세요\"…익산경찰서, 전통시장서 피싱 예방 교육",
+     "url": "https://www.news1.kr/local/jeonbuk/6402001",
+     "source": "뉴스1"
     },
     {
-     "title": "연말정산·택배 배송 알림도 의심해야…안랩, 연말연시 피싱 주의보",
-     "url": "https://www.etnews.com/20261229000075",
-     "source": "전자신문"
+     "title": "“사장님, 군청인데요” 그 전화에 속지 마세요",
+     "url": "http://www.dmilbo.com/news/articleView.html?idxno=577841",
+     "source": "전국도민일보"
     }
    ]
   },
   {
-   "kw": "삼성전기",
-   "traffic": "10000+",
-   "when": "12월 29일 22:00",
+   "kw": "저축은행",
+   "traffic": "5000+",
+   "when": "12월 29일 22:20",
    "news": [
     {
-     "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
-     "url": "https://www.hankyung.com/article/2026122991751",
-     "source": "한국경제"
+     "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "삼성전기 15조 투자 약속에도…부지 찾느라 하세월",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912409",
-     "source": "SBS 뉴스"
+     "title": "KOVO·OK저축은행의 감정싸움…리그 흥행은 어디로[IN & OUT]",
+     "url": "https://www.donga.com/news/Sports/article/all/20261229/135283873/1",
+     "source": "동아일보"
     }
    ]
   }
