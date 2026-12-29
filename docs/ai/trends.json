@@ -1,20 +1,37 @@
 {
- "updated": "2026-12-30 01:23",
+ "updated": "2026-12-30 02:08",
  "items": [
+  {
+   "kw": "설현",
+   "traffic": "200+",
+   "when": "12월 30일 00:30",
+   "news": [
+    {
+     "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "드라마 속 가수가 현실 차트 14위 터뜨렸다…설현 ‘민희 제1집’ 3곡 전곡 멜론 핫100 진입",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855992",
+     "source": "제민일보"
+    }
+   ]
+  },
   {
    "kw": "ai",
    "traffic": "200+",
    "when": "12월 30일 00:10",
    "news": [
     {
-     "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-     "source": "The Guardian"
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "source": "CNBC"
     },
     {
-     "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-     "source": "Bloomberg.com"
+     "title": "Google is the latest victim of a cyberattack",
+     "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
+     "source": "The Washington Post"
     }
    ]
   },
@@ -41,14 +58,14 @@
    "when": "12월 29일 23:20",
    "news": [
     {
-     "title": "동상이몽2_너는 내 운명 : 김정아, ‘장꾸’ 김진수의 깜짝 부상 소식 듣고 한달음에 출동!",
-     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438097",
+     "title": "동상이몽2_너는 내 운명 : 김진수, 아이들과 친구처럼 놀아주는 체력 만렙 아빠의 반전 일상",
+     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485437939",
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "3살 김진수子, 아빠 닮은 운동 DNA..“축구 시켜야 하나 고민” (‘동상이몽2’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GU3TIZDFGMZTGYZQGJQWEMBSGM/",
-     "source": "Chosunbiz"
+     "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에 ‘너는 내 운명’ 폭발",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856130",
+     "source": "제민일보"
     }
    ]
   },
@@ -66,23 +83,6 @@
      "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8750043",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "방송",
-   "traffic": "200+",
-   "when": "12월 29일 22:50",
-   "news": [
-    {
-     "title": "유재석 10번째냐 김연경 첫 대상이냐…전현무 “2파전” 기안84 “연경이가 받을 것 같다”",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856135",
-     "source": "제민일보"
-    },
-    {
-     "title": "'우수상' 김신영, 故 전유성 언급에 눈물..하차한 '정오의 희망곡'도 외쳤다! [2026 MBC 연예대상]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MY3TONJWMM2TGMBXHEZTGZRVMI/",
-     "source": "Chosunbiz"
     }
    ]
   },
