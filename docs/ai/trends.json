@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-29 09:23",
+ "updated": "2026-12-29 10:00",
  "items": [
+  {
+   "kw": "반품",
+   "traffic": "500+",
+   "when": "12월 29일 08:50",
+   "news": []
+  },
+  {
+   "kw": "위기브",
+   "traffic": "100+",
+   "when": "12월 29일 08:40",
+   "news": []
+  },
+  {
+   "kw": "공무원 노동조합",
+   "traffic": "100+",
+   "when": "12월 29일 08:20",
+   "news": [
+    {
+     "title": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "url": "https://nuriilbo.com/news/article.html?no=968587",
+     "source": "누리일보"
+    },
+    {
+     "title": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "url": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
+     "source": "한국시사경제"
+    }
+   ]
+  },
   {
    "kw": "고향사랑기부제",
    "traffic": "200+",
@@ -93,25 +122,8 @@
    ]
   },
   {
-   "kw": "스크린골프",
-   "traffic": "1000+",
-   "when": "12월 29일 07:20",
-   "news": [
-    {
-     "title": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
-     "url": "https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "홍현지, 골프존 차이나 오픈 첫 한국인 우승…총상금 2,000만 위안",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794728",
-     "source": "국제뉴스"
-    }
-   ]
-  },
-  {
    "kw": "이동건",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 29일 07:20",
    "news": [
     {
@@ -120,43 +132,9 @@
      "source": "programs.sbs.co.kr"
     },
     {
-     "title": "조윤희, 딸 로아에 입단속…\"밖에서 '이동건' 부르지 마\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/29/2026122906444933512",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "대중교통",
-   "traffic": "500+",
-   "when": "12월 29일 07:20",
-   "news": [
-    {
-     "title": "[부산소식] 부산시, 지속가능 교통도시 평가 2년 연속 최우수상",
-     "url": "https://www.yna.co.kr/view/AKR20261229021100051",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "순천시, 지속가능 교통도시 우수상…공영자전거 ‘온누리’는 최우수정책상",
-     "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/28/2026122850334.html",
-     "source": "뉴데일리"
-    }
-   ]
-  },
-  {
-   "kw": "skhy",
-   "traffic": "500+",
-   "when": "12월 29일 07:10",
-   "news": [
-    {
-     "title": "Samsung, SK Hynix Ignite HBM4E AI Memory Battle",
-     "url": "https://dbr.donga.com/kfocus/view/en/article_no/4244",
-     "source": "동아비즈니스리뷰"
-    },
-    {
-     "title": "SK hynix boosts HBM output 50% with eight-layer chips",
-     "url": "https://pulse.mk.co.kr/news/english/12243949",
-     "source": "매일경제"
+     "title": "조윤희, ‘전 남편’ 이동건..밖에서 ‘이동차’라고 부르는 이유(솔로라서2)",
+     "url": "https://www.koreadaily.com/article/20261228040920652",
+     "source": "미주중앙일보"
     }
    ]
   }
