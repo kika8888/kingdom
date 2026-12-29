@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-29 17:11",
+ "updated": "2026-12-29 18:23",
  "items": [
+  {
+   "kw": "김민수",
+   "traffic": "200+",
+   "when": "12월 29일 17:10",
+   "news": [
+    {
+     "title": "스코틀랜드 뒤흔든 김민수, 손흥민-이강인 잇는 20살 특급",
+     "url": "https://www.kyeonggi.com/article/20261228580038",
+     "source": "경기일보"
+    },
+    {
+     "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/29/GIZGCNJSMNRDIODCMIZDSYTCGQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "은행",
+   "traffic": "1000+",
+   "when": "12월 29일 17:00",
+   "news": [
+    {
+     "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+     "url": "https://www.yna.co.kr/view/AKR20261229135800002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "농협 성과급 '200%+500만원'…작년보다 500만원 '더'",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451749",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "코스피",
+   "traffic": "5000+",
+   "when": "12월 29일 16:50",
+   "news": [
+    {
+     "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY]",
+     "url": "https://www.hankyung.com/article/2026122991401",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "국민건강보험공단",
+   "traffic": "500+",
+   "when": "12월 29일 16:40",
+   "news": [
+    {
+     "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229077800001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "여군",
+   "traffic": "500+",
+   "when": "12월 29일 16:30",
+   "news": [
+    {
+     "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+     "url": "https://www.munhwa.com/article/11641412",
+     "source": "문화일보"
+    },
+    {
+     "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
+     "url": "https://www.kyeonggi.com/article/20261223580462",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "김민",
+   "traffic": "1000+",
+   "when": "12월 29일 16:30",
+   "news": [
+    {
+     "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만 원 전액 기부",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "오상욱",
+   "traffic": "200+",
+   "when": "12월 29일 16:10",
+   "news": [
+    {
+     "title": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "하루카, 패딩 입은 남성 품에 안긴 영상 공개 … N번째 '♥ 오상욱 열애설'",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950180.html",
+     "source": "뉴데일리"
+    }
+   ]
+  },
   {
    "kw": "노화",
    "traffic": "2000+",
@@ -12,15 +131,15 @@
      "source": "매일경제"
     },
     {
-     "title": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
-     "url": "https://www.hankyung.com/article/202612297169H",
-     "source": "한국경제"
+     "title": "같은 값이면 마운자로가 위고비보다 효과 커…합병증 예방도 앞서",
+     "url": "https://ichannela.com/news/detail/000000566567.do",
+     "source": "채널A"
     }
    ]
   },
   {
    "kw": "김병주",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 29일 15:50",
    "news": [
     {
@@ -29,26 +148,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229132300030",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "기술",
-   "traffic": "200+",
-   "when": "12월 29일 15:50",
-   "news": [
-    {
-     "title": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229038400003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한경협 등 경제단체장 신년사...\"AI시대 경쟁력 확보\"",
-     "url": "https://stock.mk.co.kr/news/view/1225138",
-     "source": "매일경제 마켓"
+     "title": "왜 김병주만 빠졌나…MBK 경영진 재판행, 회장은 '면죄부' 논란 증폭",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318845",
+     "source": "스트레이트뉴스"
     }
    ]
   },
@@ -66,108 +168,6 @@
      "title": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
      "url": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "주가조작",
-   "traffic": "200+",
-   "when": "12월 29일 15:40",
-   "news": [
-    {
-     "title": "유명 주식투자 강사, 8년간 주가조작으로 94억 챙겨‥3명 기소",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003852_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "유명 주식투자강사 A씨 주가조작으로 재판행···44만여 회 ‘단주매매’로 90억 챙겨",
-     "url": "https://www.khan.co.kr/article/202612291631001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "카카오클라우드",
-   "traffic": "500+",
-   "when": "12월 29일 15:40",
-   "news": [
-    {
-     "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229073351017",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "휴머노이드",
-   "traffic": "100+",
-   "when": "12월 29일 15:30",
-   "news": [
-    {
-     "title": "국제표준 앞서 ‘휴머노이드 로봇 안전가이드’ 마련... 기준 충족하면 울타리 없이 로봇과 근무",
-     "url": "https://stock.mk.co.kr/news/view/1225048",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "휴머노이드, 펜스 없이 사람과 함께 일한다…정부 안전가이드 마련",
-     "url": "https://www.khan.co.kr/article/202612291416001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "술",
-   "traffic": "200+",
-   "when": "12월 29일 15:20",
-   "news": [
-    {
-     "title": "생일상 차려준 아내 살해한 60대…“술 좀 그만” 말에 격분",
-     "url": "https://www.donga.com/news/Society/article/all/20261229/135282526/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "생일파티서 음주 말리는 아내 흉기로 살해한 60대 구속",
-     "url": "https://www.yna.co.kr/view/AKR20261229059800060",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "농구",
-   "traffic": "100+",
-   "when": "12월 29일 15:20",
-   "news": [
-    {
-     "title": "'열혈농구단2' 나우즈 진혁, 현대모비스 홈경기 시투 나선다",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914523",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "나우즈 진혁, 농구 울산 현대모비스 vs LG전 시투",
-     "url": "https://m.enter.etoday.co.kr/view/news_view.php?varAtcId=307332",
-     "source": "비즈엔터"
-    }
-   ]
-  },
-  {
-   "kw": "두산 베어스",
-   "traffic": "2000+",
-   "when": "12월 29일 15:10",
-   "news": [
-    {
-     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
-     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "두산·LG, 엇갈린 스토브리그…새 시즌 라이벌전 ’주목’",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228233857j17",
-     "source": "연합뉴스TV"
     }
    ]
   }
