@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-29 14:23",
+ "updated": "2026-12-29 15:23",
  "items": [
   {
-   "kw": "회사",
+   "kw": "노동조합",
+   "traffic": "500+",
+   "when": "12월 29일 14:10",
+   "news": [
+    {
+     "title": "“돈 찍어달라는 요청 거절당해 세종행?”…국토부, ‘한은 보복 이전설’에 입 열다",
+     "url": "https://www.munhwa.com/article/11641786",
+     "source": "문화일보"
+    },
+    {
+     "title": "예보 지방 이전 저지되나…야당 법안 발의",
+     "url": "https://stock.mk.co.kr/news/view/1224961",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "풍자",
    "traffic": "200+",
+   "when": "12월 29일 13:50",
+   "news": [
+    {
+     "title": "37kg 뺀 풍자 확 달라져, 이러니 보정 의혹 나오지 [DA★]",
+     "url": "https://sports.donga.com/ent/article/all/20261228/135279422/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GQ4TIYTBGBQTSZBTGUZWGODGGQ/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "아이파크몰 용산점",
+   "traffic": "100+",
+   "when": "12월 29일 13:50",
+   "news": [
+    {
+     "title": "아이파크몰 용산점, 캡콤 팝업…'몬스터헌터' 등 굿즈 판매",
+     "url": "https://www.yna.co.kr/view/AKR20261228030700030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“몬스터헌터 팬이라면 못 참지”…용산 아이파크몰서 日 게임 굿즈 팝업",
+     "url": "https://www.mk.co.kr/news/business/12244214",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "공공기관",
+   "traffic": "500+",
+   "when": "12월 29일 13:40",
+   "news": [
+    {
+     "title": "李 \"조직 이기주의, 억지 주장에 흔들려선 안 돼\"‥공공기관 이전 거듭 강조",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003860_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이 대통령 “공공기관 지방이전에 정부역량 총집중...역사적 사명감 가져야”..“조직 이기주의에 흔들려선 안돼”",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045554",
+     "source": "기호일보"
+    }
+   ]
+  },
+  {
+   "kw": "클로드",
+   "traffic": "5000+",
+   "when": "12월 29일 13:30",
+   "news": [
+    {
+     "title": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
+     "url": "https://www.yna.co.kr/view/AKR20261229013800091",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "앤스로픽, 클로드 PC앱에서 사용자 키보드 조작 내역 무단 수집",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/29/7PUYP3HDPRE7TJIHR2WBR2XP2I/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "회사",
+   "traffic": "500+",
    "when": "12월 29일 13:20",
    "news": [
     {
@@ -37,7 +122,7 @@
   },
   {
    "kw": "의정부시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 29일 13:10",
    "news": [
     {
@@ -46,15 +131,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "의정부시, 태릉 국제스케이트장 대체시설 유치전 본격화",
-     "url": "https://www.newspim.com/news/view/20261229000617",
-     "source": "뉴스핌"
+     "title": "태릉 국가대표 빙상장, 하남으로 오나!",
+     "url": "http://www.hanamilbo.net/news/articleView.html?idxno=12941",
+     "source": "하남일보"
     }
    ]
   },
   {
    "kw": "승헌쓰",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 29일 13:00",
    "news": [
     {
@@ -80,94 +165,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "KOVO, OK저축은행에 ‘해체설’ 입장 공개 요청",
-     "url": "https://www.munhwa.com/article/11641911",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "가격",
-   "traffic": "500+",
-   "when": "12월 29일 12:50",
-   "news": [
-    {
-     "title": "산업부 \"내년 1월까지 원유 도입물량 90% 확보\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229069100003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "유가 진정세…아시아 LNG 가격은 두 배 육박",
-     "url": "https://www.etnews.com/20261229000308",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "등반",
-   "traffic": "200+",
-   "when": "12월 29일 12:40",
-   "news": [
-    {
-     "title": "'겨울왕국' 한라산의 유혹…정상 등반보다 안전한 하산을",
-     "url": "https://www.yna.co.kr/view/AKR20261229062800056",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "한라산 산악사고 지속… 道 “겨울 산행 당부”",
-     "url": "https://m.ihalla.com/article.php?aid=1798508163794487044",
-     "source": "한라일보"
-    }
-   ]
-  },
-  {
-   "kw": "태극기",
-   "traffic": "100+",
-   "when": "12월 29일 12:30",
-   "news": [
-    {
-     "title": "송혜교·공유 800억 대작, 태극기가 왜 이래…‘천천히 강렬하게’ 고증 논란[SC이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GNRTOOBYMNRDAYRWHA2GMMRUG4/",
+     "title": "\"총재 부적절 언행 사과 요구, 공문 공식 회신\"...OK배구단 정면 반박, \"'구단 해체' 발언 왜곡과 회원사 길들이기 즉각 중단하라\" [공식발표]",
+     "url": "https://www.chosun.com/sports/volleyball/2026/12/29/MIYTSN3FMIZDKNJYG42DSYRRMM/",
      "source": "조선일보"
-    },
-    {
-     "title": "태극기가 왜 거꾸로…'천천히 강렬하게' 고증 논란",
-     "url": "https://www.newsis.com/view/NISX20261229_0003927131",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "가수",
-   "traffic": "5000+",
-   "when": "12월 29일 12:10",
-   "news": [
-    {
-     "title": "LG생활건강, 두피과학 브랜드 '닥터노비드' 앰버서더에 가수 존박 발탁",
-     "url": "https://www.etnews.com/20261229000126",
-     "source": "전자신문"
-    },
-    {
-     "title": "유튜브서 랩 실력 뽐낸 존박, LG생활건강 닥터노비드 얼굴 됐다",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358877",
-     "source": "녹색경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "예금",
-   "traffic": "5000+",
-   "when": "12월 29일 12:10",
-   "news": [
-    {
-     "title": "KB국민은행, 최고 연 4.1% 공동구매 정기예금 출시",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02443606645683112",
-     "source": "마켓인"
-    },
-    {
-     "title": "슬금슬금 오르는 예금금리…가장 높은 예금금리 상품은?",
-     "url": "https://www.metroseoul.co.kr/article/20261228500561",
-     "source": "메트로신문"
     }
    ]
   }
