@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-30 05:23",
+ "updated": "2026-12-30 06:23",
  "items": [
+  {
+   "kw": "스완지 시티 대 qpr",
+   "traffic": "200+",
+   "when": "12월 30일 05:20",
+   "news": [
+    {
+     "title": "Swansea City vs Queens Park Rangers: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cj1ddp1png5wt",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview | Swansea City v Queens Park Rangers",
+     "url": "https://www.swanseacity.com/news/preview-swansea-city-v-queens-park-rangers-5",
+     "source": "Swansea City"
+    }
+   ]
+  },
+  {
+   "kw": "김대유",
+   "traffic": "100+",
+   "when": "12월 30일 05:20",
+   "news": [
+    {
+     "title": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "생계",
+   "traffic": "500+",
+   "when": "12월 30일 05:10",
+   "news": [
+    {
+     "title": "사회보장정보시스템 연도전환 실시…일부 서비스 제한",
+     "url": "https://www.yna.co.kr/view/AKR20261229074500530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘복지급여’ 온라인 신청 일시 중단…증명서 발급은 정상",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750910",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "mbc 방송연예대상",
+   "traffic": "2000+",
+   "when": "12월 30일 04:50",
+   "news": [
+    {
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "url": "https://www.yna.co.kr/view/AKR20261230003800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "유재석 제쳤다!..'배구여제' 김연경, '2026 MBC 연예 '대상'의 주인공! [종합]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/G5STQY3GHE3DCNZRGVRDIZDDMU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "프리미어리그",
+   "traffic": "500+",
+   "when": "12월 30일 04:50",
+   "news": [
+    {
+     "title": "EPL 러브콜 받는 오현규…유망주들은 ’혹한기’",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229233700N30",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "맨유·토트넘·나폴리 이어 브라이튼까지.. '12월 5골' 오현규, 벌써 7개 구단 이적설→428억이면 베식타시 역사 쓴다",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/29/GM4GCNZTMUZDOMZRGY2GEMZUMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "헐 시티 대 리즈 유나이티드",
+   "traffic": "500+",
+   "when": "12월 30일 04:30",
+   "news": [
+    {
+     "title": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
+     "source": "BBC"
+    },
+    {
+     "title": "Hull City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "kw": "epl",
+   "traffic": "200+",
+   "when": "12월 30일 04:30",
+   "news": [
+    {
+     "title": "Everton vs Manchester City Confirmed Lineups",
+     "url": "https://www.whoscored.com/news/MmyamTGqoka24ng1Zzvc7g/show/cng112-20261229-everton-vs-manchester-city-confirmed-lineup-1798571188",
+     "source": "WhoScored.com"
+    },
+    {
+     "title": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
   {
    "kw": "토트넘 대 브라이턴",
    "traffic": "10000+",
@@ -19,6 +138,23 @@
    ]
   },
   {
+   "kw": "임현주",
+   "traffic": "100+",
+   "when": "12월 30일 00:30",
+   "news": [
+    {
+     "title": "'얌체 퇴사 논란' 임현주, MBC 결별 후 첫 '방송' 복귀…손내민 모교",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GVQWINBWGI3WGYZVMFSWEZBWMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "MBC 떠난 임현주 아나운서, 퇴사 한 달 만에 모교 서울대서 ‘첫 고정’ 꿰찼다",
+     "url": "https://www.sportsseoul.com/news/read/1659214",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
    "kw": "설현",
    "traffic": "200+",
    "when": "12월 30일 00:30",
@@ -32,142 +168,6 @@
      "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
      "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
      "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "ai",
-   "traffic": "200+",
-   "when": "12월 30일 00:10",
-   "news": [
-    {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Google says hacker stole code of two Gemini AI models in data breach",
-     "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
-     "source": "NBC News"
-    }
-   ]
-  },
-  {
-   "kw": "종합 부동산 세",
-   "traffic": "200+",
-   "when": "12월 29일 23:50",
-   "news": [
-    {
-     "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
-     "url": "https://www.hankyung.com/article/202612086790i",
-     "source": "한국경제"
-    },
-    {
-     "title": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340423",
-     "source": "인천일보"
-    }
-   ]
-  },
-  {
-   "kw": "김진수",
-   "traffic": "200+",
-   "when": "12월 29일 23:20",
-   "news": [
-    {
-     "title": "“너무 사랑해” 김진수, 아내 김정아에게 보내는 감동의 영상 편지♥",
-     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438225",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에 ‘너는 내 운명’ 폭발",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856130",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "감염",
-   "traffic": "500+",
-   "when": "12월 29일 22:50",
-   "news": [
-    {
-     "title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003723_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750043",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "영덕군청",
-   "traffic": "200+",
-   "when": "12월 29일 22:30",
-   "news": [
-    {
-     "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
-     "url": "https://www.khan.co.kr/article/202612292037001",
-     "source": "경향신문"
-    },
-    {
-     "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
-     "url": "https://www.fnnews.com/news/202612292352195193",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "장동민",
-   "traffic": "100+",
-   "when": "12월 29일 22:30",
-   "news": [
-    {
-     "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
-     "source": "iMBC 연예"
-    },
-    {
-     "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6402254",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "우물",
-   "traffic": "100+",
-   "when": "12월 29일 22:30",
-   "news": [
-    {
-     "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
-     "url": "https://www.yna.co.kr/view/AKR20261228016600065",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
-     "url": "https://www.kyeonggi.com/article/20261228580015",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "피싱",
-   "traffic": "200+",
-   "when": "12월 29일 22:20",
-   "news": [
-    {
-     "title": "\"의심 전화는 일단 끊으세요\"…익산경찰서, 전통시장서 피싱 예방 교육",
-     "url": "https://www.news1.kr/local/jeonbuk/6402001",
-     "source": "뉴스1"
-    },
-    {
-     "title": "“사장님, 군청인데요” 그 전화에 속지 마세요",
-     "url": "http://www.dmilbo.com/news/articleView.html?idxno=577841",
-     "source": "전국도민일보"
     }
    ]
   }
