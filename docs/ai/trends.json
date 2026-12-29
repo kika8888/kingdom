@@ -1,20 +1,139 @@
 {
- "updated": "2026-12-29 15:23",
+ "updated": "2026-12-29 16:23",
  "items": [
   {
-   "kw": "노동조합",
+   "kw": "술",
+   "traffic": "200+",
+   "when": "12월 29일 15:20",
+   "news": [
+    {
+     "title": "생일상 차려준 아내 살해한 60대…“술 좀 그만” 말에 격분",
+     "url": "https://www.donga.com/news/Society/article/all/20261229/135282526/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "생일파티서 음주 말리는 아내 흉기로 살해한 60대 구속",
+     "url": "https://www.yna.co.kr/view/AKR20261229059800060",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "농구",
+   "traffic": "100+",
+   "when": "12월 29일 15:20",
+   "news": [
+    {
+     "title": "'열혈농구단2' 나우즈 진혁, 현대모비스 홈경기 시투 나선다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914523",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "나우즈 진혁, 농구 울산 현대모비스 vs LG전 시투",
+     "url": "https://m.enter.etoday.co.kr/view/news_view.php?varAtcId=307332",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "kw": "두산 베어스",
    "traffic": "500+",
+   "when": "12월 29일 15:10",
+   "news": [
+    {
+     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "두산·LG, 엇갈린 스토브리그…새 시즌 라이벌전 ’주목’",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228233857j17",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "가덕도신공항",
+   "traffic": "500+",
+   "when": "12월 29일 15:00",
+   "news": [
+    {
+     "title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429",
+     "source": "국제신문"
+    },
+    {
+     "title": "화성 철도사업 9개 국가계획안 반영… 실제 사업화까지는 과제",
+     "url": "https://www.kyeongin.com/article/1777869",
+     "source": "경인일보"
+    }
+   ]
+  },
+  {
+   "kw": "엔화",
+   "traffic": "200+",
+   "when": "12월 29일 15:00",
+   "news": [
+    {
+     "title": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
+     "url": "https://www.hankyung.com/article/202612297741i",
+     "source": "한국경제"
+    },
+    {
+     "title": "[도쿄환시] 달러-엔, 163엔 앞두고 개입 경계감에 소폭 하락",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451741",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "임창정",
+   "traffic": "200+",
+   "when": "12월 29일 14:40",
+   "news": [
+    {
+     "title": "서하얀, ♥임창정과 신혼각.. \"임착한, 몰래 마중\" 꿀 뚝뚝",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/HA3DSOBRGJRDOZJRMM3DCNBTHE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "화천군, 전국 기관·단체와 교류 확대…생활인구 500만명 목표",
+     "url": "https://www.yna.co.kr/view/AKR20261229081400062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "사랑이 온다",
+   "traffic": "1000+",
+   "when": "12월 29일 14:30",
+   "news": [
+    {
+     "title": "‘사랑이 온다’ 배정남, 박유나·미람 삼각 로맨스 본격화",
+     "url": "https://www.newsinside.kr/news/articleView.html?idxno=5082082",
+     "source": "뉴스인사이드"
+    },
+    {
+     "title": "[사랑이 온다] “제가 아저씨를 좋아합니다” 박유나 폭탄 고백에 폭발한 강애심 “썩 나가!”",
+     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417718",
+     "source": "KBS연예"
+    }
+   ]
+  },
+  {
+   "kw": "노동조합",
+   "traffic": "1000+",
    "when": "12월 29일 14:10",
    "news": [
     {
-     "title": "“돈 찍어달라는 요청 거절당해 세종행?”…국토부, ‘한은 보복 이전설’에 입 열다",
-     "url": "https://www.munhwa.com/article/11641786",
-     "source": "문화일보"
+     "title": "산은 노조, 지방이전 막으려 정치후원 독려…집단 당원 가입도",
+     "url": "https://www.yna.co.kr/view/AKR20261229117200002",
+     "source": "연합뉴스"
     },
     {
-     "title": "예보 지방 이전 저지되나…야당 법안 발의",
-     "url": "https://stock.mk.co.kr/news/view/1224961",
-     "source": "매일경제 마켓"
+     "title": "[속보] 산은 노조, 지방이전 막으려 정치후원 독려…집단 당원 가입도",
+     "url": "https://www.sedaily.com/article/20132158",
+     "source": "서울경제"
     }
    ]
   },
@@ -30,8 +149,8 @@
     },
     {
      "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GQ4TIYTBGBQTSZBTGUZWGODGGQ/",
-     "source": "Chosunbiz"
+     "url": "https://www.koreadaily.com/article/20261228131049775",
+     "source": "미주중앙일보"
     }
    ]
   },
@@ -46,128 +165,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "“몬스터헌터 팬이라면 못 참지”…용산 아이파크몰서 日 게임 굿즈 팝업",
-     "url": "https://www.mk.co.kr/news/business/12244214",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "500+",
-   "when": "12월 29일 13:40",
-   "news": [
-    {
-     "title": "李 \"조직 이기주의, 억지 주장에 흔들려선 안 돼\"‥공공기관 이전 거듭 강조",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10003860_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "이 대통령 “공공기관 지방이전에 정부역량 총집중...역사적 사명감 가져야”..“조직 이기주의에 흔들려선 안돼”",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045554",
-     "source": "기호일보"
-    }
-   ]
-  },
-  {
-   "kw": "클로드",
-   "traffic": "5000+",
-   "when": "12월 29일 13:30",
-   "news": [
-    {
-     "title": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
-     "url": "https://www.yna.co.kr/view/AKR20261229013800091",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "앤스로픽, 클로드 PC앱에서 사용자 키보드 조작 내역 무단 수집",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/29/7PUYP3HDPRE7TJIHR2WBR2XP2I/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "회사",
-   "traffic": "500+",
-   "when": "12월 29일 13:20",
-   "news": [
-    {
-     "title": "지주회사 규제 사각지대 여전…국외계열사 통한 우회출자 33건",
-     "url": "https://www.yna.co.kr/view/AKR20261229064200002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "지주사 총수 지분율 1년새 4%p 상승…체제 밖 계열사도 늘었다",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451696",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "수수료",
-   "traffic": "100+",
-   "when": "12월 29일 13:20",
-   "news": [
-    {
-     "title": "김용태 GA협회장 “보험판매전문회사 법제화·분급제 안착 추진”",
-     "url": "https://www.etnews.com/20261229000150",
-     "source": "전자신문"
-    },
-    {
-     "title": "[2027 신년사] 김용태 GA협회장 \"소비자 권익 최우선 판매 문화 정착\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451656",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "의정부시",
-   "traffic": "500+",
-   "when": "12월 29일 13:10",
-   "news": [
-    {
-     "title": "의정부시장 \"대한민국 빙상의 심장 뛰게 할 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229084100060",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "태릉 국가대표 빙상장, 하남으로 오나!",
-     "url": "http://www.hanamilbo.net/news/articleView.html?idxno=12941",
-     "source": "하남일보"
-    }
-   ]
-  },
-  {
-   "kw": "승헌쓰",
-   "traffic": "500+",
-   "when": "12월 29일 13:00",
-   "news": [
-    {
-     "title": "승헌쓰, 연말 맞아 1억 통 큰 기부…자필 편지로 감사 인사",
-     "url": "https://www.mk.co.kr/news/hot-issues/12244960",
-     "source": "매일경제"
-    },
-    {
-     "title": "승헌쓰 \"골탕 먹여 기뻐\" 불똥…'109만 유튜버' 찰스엔터 결국 댓글창 폐쇄[SC이슈]",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/29/MNSDSZDGMNQWGYLFGQZTMMBUHE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "한국배구연맹",
-   "traffic": "2000+",
-   "when": "12월 29일 12:50",
-   "news": [
-    {
-     "title": "한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구",
-     "url": "https://www.yna.co.kr/view/AKR20261229049800007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"총재 부적절 언행 사과 요구, 공문 공식 회신\"...OK배구단 정면 반박, \"'구단 해체' 발언 왜곡과 회원사 길들이기 즉각 중단하라\" [공식발표]",
-     "url": "https://www.chosun.com/sports/volleyball/2026/12/29/MIYTSN3FMIZDKNJYG42DSYRRMM/",
-     "source": "조선일보"
+     "title": "닌텐도·플스 이어 캡콤까지…아이파크몰, 게임 성지 노린다",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925264",
+     "source": "뉴시스"
     }
    ]
   }
