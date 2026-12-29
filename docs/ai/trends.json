@@ -1,140 +1,162 @@
 {
- "updated": "2026-12-29 10:00",
+ "updated": "2026-12-29 11:23",
  "items": [
   {
-   "kw": "반품",
-   "traffic": "500+",
-   "when": "12월 29일 08:50",
-   "news": []
-  },
-  {
-   "kw": "위기브",
-   "traffic": "100+",
-   "when": "12월 29일 08:40",
-   "news": []
-  },
-  {
-   "kw": "공무원 노동조합",
-   "traffic": "100+",
-   "when": "12월 29일 08:20",
+   "kw": "투자 전략",
+   "traffic": "200+",
+   "when": "12월 29일 10:20",
    "news": [
     {
-     "title": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
-     "url": "https://nuriilbo.com/news/article.html?no=968587",
-     "source": "누리일보"
+     "title": "삼전닉스는 빠졌다, 내년 상승 기대되는 주식 TOP 5",
+     "url": "https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/",
+     "source": "조선일보"
     },
     {
-     "title": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
-     "url": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
-     "source": "한국시사경제"
+     "title": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
-   "kw": "고향사랑기부제",
+   "kw": "서울시교육청",
    "traffic": "200+",
-   "when": "12월 29일 08:10",
+   "when": "12월 29일 09:50",
    "news": [
     {
-     "title": "[인천소식] 인천시·세무사회, 고향사랑기부제 활성화 협약",
-     "url": "https://www.yna.co.kr/view/AKR20261228096200065",
+     "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261228145000530",
      "source": "연합뉴스"
     },
     {
-     "title": "인천시 고향사랑기부금 모금 ‘흥행 참패’",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045462",
-     "source": "기호일보"
+     "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
+     "url": "https://www.newspim.com/news/view/20261228001095",
+     "source": "뉴스핌"
     }
    ]
   },
   {
-   "kw": "투수",
-   "traffic": "1000+",
-   "when": "12월 29일 08:00",
-   "news": [
-    {
-     "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "‘ERA 7.81’ NC 새 외인의 기막힌 야구 인생…WS 우승 반지 예약, 하지만 빅리그 생존은 불투명",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "육군",
-   "traffic": "500+",
-   "when": "12월 29일 07:50",
-   "news": [
-    {
-     "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
-     "url": "https://www.munhwa.com/article/11641412",
-     "source": "문화일보"
-    },
-    {
-     "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
-     "url": "https://www.kyeonggi.com/article/20261223580462",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "가스 터빈",
-   "traffic": "500+",
-   "when": "12월 29일 07:50",
-   "news": [
-    {
-     "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
-     "url": "https://www.mk.co.kr/news/business/12243736",
-     "source": "매일경제"
-    },
-    {
-     "title": "고점서 60% '뚝'…증권가가 '최선호주' 고집하는 이 회사 [종목e슈]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01318566645682456&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "김은지",
-   "traffic": "200+",
-   "when": "12월 29일 07:50",
+   "kw": "추미애",
+   "traffic": "100+",
+   "when": "12월 29일 09:50",
    "news": []
   },
   {
-   "kw": "schd",
-   "traffic": "100+",
-   "when": "12월 29일 07:50",
+   "kw": "재산세",
+   "traffic": "200+",
+   "when": "12월 29일 09:40",
    "news": [
     {
-     "title": "SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027",
-     "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441937/schd-etf-had-its-best-performance-in-years-but-faces-a-real-test-in-2027",
-     "source": "Benzinga"
+     "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+     "url": "https://www.yna.co.kr/view/AKR20261228058300060",
+     "source": "연합뉴스"
     },
     {
-     "title": "SCHD Outpaces the S&P 500 as Value Stocks Hit a Milestone That Could Favor Retirement Portfolios",
-     "url": "https://financebuzz.com/news/schd-value-stocks-retirement-portfolios",
-     "source": "FinanceBuzz"
+     "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+     "source": "주간한국"
     }
    ]
   },
   {
-   "kw": "이동건",
-   "traffic": "2000+",
-   "when": "12월 29일 07:20",
+   "kw": "방학",
+   "traffic": "200+",
+   "when": "12월 29일 09:30",
    "news": [
     {
-     "title": "여배우 일상 맞나요? 반려견 관리에 진심인 한보름의 동물농장급 하루 | #솔로라서2 EP.04 SBS Plus 매주 (월) 밤 8시 40분",
-     "url": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000641752",
-     "source": "programs.sbs.co.kr"
+     "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+     "url": "https://www.yna.co.kr/view/RPR20261228004400353",
+     "source": "연합뉴스"
     },
     {
-     "title": "조윤희, ‘전 남편’ 이동건..밖에서 ‘이동차’라고 부르는 이유(솔로라서2)",
-     "url": "https://www.koreadaily.com/article/20261228040920652",
-     "source": "미주중앙일보"
+     "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+     "url": "https://www.newspim.com/news/view/20261228000678",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "송가인",
+   "traffic": "200+",
+   "when": "12월 29일 09:30",
+   "news": [
+    {
+     "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
+     "url": "https://www.newspim.com/news/view/20261229000057",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
+     "url": "https://www.sportsworldi.com/newsView/20261229503302",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "kw": "южная корея",
+   "traffic": "200+",
+   "when": "12월 29일 09:30",
+   "news": [
+    {
+     "title": "Выстрел за полтора доллара: Южная Корея наращивает выпуск лазерных комплексов против дронов",
+     "url": "https://military.pravda.ru/news/2468529-south-korea-laser-defense/",
+     "source": "Правда.Ру"
+    },
+    {
+     "title": "Южная Корея планирует урегулировать трансграничные расчеты в стейблкоинах в 2027 году",
+     "url": "https://finance.mail.ru/article/yuzhnaya-koreya-razrabotaet-pravila-raschetov-v-stejblkoinah-69244798/",
+     "source": "Финансы Mail"
+    }
+   ]
+  },
+  {
+   "kw": "cj제일제당",
+   "traffic": "200+",
+   "when": "12월 29일 09:30",
+   "news": [
+    {
+     "title": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
+     "url": "https://www.yna.co.kr/view/AKR20261228039100030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "고향사랑기부",
+   "traffic": "200+",
+   "when": "12월 29일 09:30",
+   "news": [
+    {
+     "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
+     "url": "https://story.pay.naver.com/content/4252",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855943",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "성빈",
+   "traffic": "5000+",
+   "when": "12월 29일 09:20",
+   "news": [
+    {
+     "title": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
+     "url": "https://www.sedaily.com/article/20131738",
+     "source": "서울경제"
+    },
+    {
+     "title": "가족 만류에도 예고 편입하더니…무용으로 4개 대학 합격한 성동일 딸",
+     "url": "https://www.mk.co.kr/news/culture/12244283",
+     "source": "매일경제"
     }
    ]
   }
