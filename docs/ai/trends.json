@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-29 20:23",
+ "updated": "2026-12-29 21:23",
  "items": [
   {
-   "kw": "지참금",
+   "kw": "현대자동차그룹",
    "traffic": "200+",
+   "when": "12월 29일 20:10",
+   "news": [
+    {
+     "title": "CES 10번째 찾는 정의선…자동차 넘어 로봇·AI로 미래 그린다",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
+     "source": "아시아투데이"
+    },
+    {
+     "title": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01607206645682784&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "mbc 연예대상",
+   "traffic": "200+",
+   "when": "12월 29일 20:00",
+   "news": [
+    {
+     "title": "[사진]양세형-김대호-김숙,'구해줘 홈즈 내년에도 사랑해주세요'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/MVTDGYRWGY2WEZRSME3GCZJRHA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[포토] ‘극한84’ 함께 포즈",
+     "url": "https://www.mk.co.kr/news/photos/12245431",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "정계선",
+   "traffic": "5000+",
+   "when": "12월 29일 20:00",
+   "news": [
+    {
+     "title": "헌재 \"계엄 밤 무슨 논의했나‥'李 재판' 예외 이유 밝혀라\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003995_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "국회에 \"소추사유 보완\"…조희대 측엔 \"신속심리 소명\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229210304v3U",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "의약품",
+   "traffic": "200+",
+   "when": "12월 29일 19:50",
+   "news": [
+    {
+     "title": "의약품정책연구소, 올해 13개 과제 수행…\"약국 현장 연구 강화\"",
+     "url": "https://www.dailypharm.com/user/news/346269",
+     "source": "데일리팜"
+    },
+    {
+     "title": "의약품정책연구소 “현장의 답을 정책으로”…약국 온라인 패널 구축 추진",
+     "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552288",
+     "source": "약사공론"
+    }
+   ]
+  },
+  {
+   "kw": "한국보훈복지의료공단",
+   "traffic": "500+",
+   "when": "12월 29일 19:30",
+   "news": [
+    {
+     "title": "보훈공단·한국노인복지중앙회, 노후복지 증진 협약",
+     "url": "https://www.yna.co.kr/view/AKR20261229122400062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "보훈공단, 한국노인복지중앙회와 노인복지서비스 발전 위한 MOU",
+     "url": "https://www.munhwa.com/article/11642038",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "지참금",
+   "traffic": "500+",
    "when": "12월 29일 19:20",
    "news": [
     {
@@ -20,7 +105,7 @@
   },
   {
    "kw": "과태료",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 29일 19:20",
    "news": [
     {
@@ -54,13 +139,24 @@
   },
   {
    "kw": "안양 정관장 대 창원 lg",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 29일 18:50",
-   "news": []
+   "news": [
+    {
+     "title": "◇내일의 경기(29일)",
+     "url": "https://www.yna.co.kr/view/AKR20261225063952007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘마레이 출전 가능성↑’ 1위 정관장 vs 5위 LG…29일 안양서 3라운드 격돌",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855897",
+     "source": "제민일보"
+    }
+   ]
   },
   {
    "kw": "노현정",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 29일 18:50",
    "news": [
     {
@@ -69,94 +165,9 @@
      "source": "한국경제"
     },
     {
-     "title": "‘현대家 며느리’ 삶 공개하나…노현정, 20년 만 유튜버로 복귀",
-     "url": "https://www.mk.co.kr/news/society/12245181",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "김민경",
-   "traffic": "100+",
-   "when": "12월 29일 18:30",
-   "news": [
-    {
-     "title": "김민경, 다이어트 200% 성공…신기루도 “뼈말라 다 됐네” 깜짝",
-     "url": "https://www.mk.co.kr/news/hot-issues/12244997",
-     "source": "매일경제"
-    },
-    {
-     "title": "김민경, 미니스커트+롱부츠…살 쏙 빠진 반전 근황",
-     "url": "https://www.donga.com/news/Culture/article/all/20261229/135280884/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "북대서양 조약 기구",
-   "traffic": "200+",
-   "when": "12월 29일 18:10",
-   "news": [
-    {
-     "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
-     "url": "https://www.news1.kr/world/europe/6402098",
-     "source": "뉴스1"
-    },
-    {
-     "title": "라브로프 외무장관, 러시아의 서방 접근 전망에 대해 언급",
-     "url": "https://ko.laodong.vn/the-gioi/ngoai-truong-lavrov-noi-ve-trien-vong-nga-xich-lai-gan-phuong-tay-1823723.ldo",
-     "source": "Laodong.vn"
-    }
-   ]
-  },
-  {
-   "kw": "장봉도",
-   "traffic": "100+",
-   "when": "12월 29일 17:50",
-   "news": [
-    {
-     "title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
-     "url": "https://www.yna.co.kr/view/AKR20261229081600065",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "인천 장봉~모도 연도교 예타 통과…옹진군 북도면, 영종도와 이어진다",
-     "url": "https://www.kyeongin.com/article/1777873",
-     "source": "경인일보"
-    }
-   ]
-  },
-  {
-   "kw": "마이클 버리",
-   "traffic": "1000+",
-   "when": "12월 29일 17:40",
-   "news": [
-    {
-     "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
-     "url": "https://www.hankyung.com/article/202612297809i",
-     "source": "한국경제"
-    },
-    {
-     "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
-     "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "탄핵",
-   "traffic": "5000+",
-   "when": "12월 29일 17:30",
-   "news": [
-    {
-     "title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라”",
-     "url": "https://www.khan.co.kr/article/202612291636001",
-     "source": "경향신문"
-    },
-    {
-     "title": "\"대법원장 재판 진행도 탄핵사유인가\"‥헌재가 짚어낸 핵심 쟁점",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003996_37004.html",
-     "source": "MBC 뉴스"
+     "title": "현대家 며느리 노현정, 20년만 유튜버로 활동 재개",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=05300486645683440&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ]
   }
