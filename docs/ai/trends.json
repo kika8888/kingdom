@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-29 16:23",
+ "updated": "2026-12-29 17:11",
  "items": [
+  {
+   "kw": "노화",
+   "traffic": "2000+",
+   "when": "12월 29일 15:50",
+   "news": [
+    {
+     "title": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
+     "url": "https://www.mk.co.kr/news/society/12245068",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+     "url": "https://www.hankyung.com/article/202612297169H",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "김병주",
+   "traffic": "200+",
+   "when": "12월 29일 15:50",
+   "news": [
+    {
+     "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003907_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229132300030",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "기술",
+   "traffic": "200+",
+   "when": "12월 29일 15:50",
+   "news": [
+    {
+     "title": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229038400003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한경협 등 경제단체장 신년사...\"AI시대 경쟁력 확보\"",
+     "url": "https://stock.mk.co.kr/news/view/1225138",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "금은방",
+   "traffic": "200+",
+   "when": "12월 29일 15:50",
+   "news": [
+    {
+     "title": "종로 금은방서 1억원어치 훔치고 흉기위협 50대 구속 송치",
+     "url": "https://www.yna.co.kr/view/AKR20261229088400004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "주가조작",
+   "traffic": "200+",
+   "when": "12월 29일 15:40",
+   "news": [
+    {
+     "title": "유명 주식투자 강사, 8년간 주가조작으로 94억 챙겨‥3명 기소",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003852_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "유명 주식투자강사 A씨 주가조작으로 재판행···44만여 회 ‘단주매매’로 90억 챙겨",
+     "url": "https://www.khan.co.kr/article/202612291631001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "카카오클라우드",
+   "traffic": "500+",
+   "when": "12월 29일 15:40",
+   "news": [
+    {
+     "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229073351017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "휴머노이드",
+   "traffic": "100+",
+   "when": "12월 29일 15:30",
+   "news": [
+    {
+     "title": "국제표준 앞서 ‘휴머노이드 로봇 안전가이드’ 마련... 기준 충족하면 울타리 없이 로봇과 근무",
+     "url": "https://stock.mk.co.kr/news/view/1225048",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "휴머노이드, 펜스 없이 사람과 함께 일한다…정부 안전가이드 마련",
+     "url": "https://www.khan.co.kr/article/202612291416001",
+     "source": "경향신문"
+    }
+   ]
+  },
   {
    "kw": "술",
    "traffic": "200+",
@@ -37,7 +156,7 @@
   },
   {
    "kw": "두산 베어스",
-   "traffic": "500+",
+   "traffic": "2000+",
    "when": "12월 29일 15:10",
    "news": [
     {
@@ -49,125 +168,6 @@
      "title": "두산·LG, 엇갈린 스토브리그…새 시즌 라이벌전 ’주목’",
      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228233857j17",
      "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "가덕도신공항",
-   "traffic": "500+",
-   "when": "12월 29일 15:00",
-   "news": [
-    {
-     "title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429",
-     "source": "국제신문"
-    },
-    {
-     "title": "화성 철도사업 9개 국가계획안 반영… 실제 사업화까지는 과제",
-     "url": "https://www.kyeongin.com/article/1777869",
-     "source": "경인일보"
-    }
-   ]
-  },
-  {
-   "kw": "엔화",
-   "traffic": "200+",
-   "when": "12월 29일 15:00",
-   "news": [
-    {
-     "title": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
-     "url": "https://www.hankyung.com/article/202612297741i",
-     "source": "한국경제"
-    },
-    {
-     "title": "[도쿄환시] 달러-엔, 163엔 앞두고 개입 경계감에 소폭 하락",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451741",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "임창정",
-   "traffic": "200+",
-   "when": "12월 29일 14:40",
-   "news": [
-    {
-     "title": "서하얀, ♥임창정과 신혼각.. \"임착한, 몰래 마중\" 꿀 뚝뚝",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/HA3DSOBRGJRDOZJRMM3DCNBTHE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "화천군, 전국 기관·단체와 교류 확대…생활인구 500만명 목표",
-     "url": "https://www.yna.co.kr/view/AKR20261229081400062",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "사랑이 온다",
-   "traffic": "1000+",
-   "when": "12월 29일 14:30",
-   "news": [
-    {
-     "title": "‘사랑이 온다’ 배정남, 박유나·미람 삼각 로맨스 본격화",
-     "url": "https://www.newsinside.kr/news/articleView.html?idxno=5082082",
-     "source": "뉴스인사이드"
-    },
-    {
-     "title": "[사랑이 온다] “제가 아저씨를 좋아합니다” 박유나 폭탄 고백에 폭발한 강애심 “썩 나가!”",
-     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417718",
-     "source": "KBS연예"
-    }
-   ]
-  },
-  {
-   "kw": "노동조합",
-   "traffic": "1000+",
-   "when": "12월 29일 14:10",
-   "news": [
-    {
-     "title": "산은 노조, 지방이전 막으려 정치후원 독려…집단 당원 가입도",
-     "url": "https://www.yna.co.kr/view/AKR20261229117200002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[속보] 산은 노조, 지방이전 막으려 정치후원 독려…집단 당원 가입도",
-     "url": "https://www.sedaily.com/article/20132158",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "풍자",
-   "traffic": "200+",
-   "when": "12월 29일 13:50",
-   "news": [
-    {
-     "title": "37kg 뺀 풍자 확 달라져, 이러니 보정 의혹 나오지 [DA★]",
-     "url": "https://sports.donga.com/ent/article/all/20261228/135279422/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
-     "url": "https://www.koreadaily.com/article/20261228131049775",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "아이파크몰 용산점",
-   "traffic": "100+",
-   "when": "12월 29일 13:50",
-   "news": [
-    {
-     "title": "아이파크몰 용산점, 캡콤 팝업…'몬스터헌터' 등 굿즈 판매",
-     "url": "https://www.yna.co.kr/view/AKR20261228030700030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "닌텐도·플스 이어 캡콤까지…아이파크몰, 게임 성지 노린다",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925264",
-     "source": "뉴시스"
     }
    ]
   }
