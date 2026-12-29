@@ -1,20 +1,139 @@
 {
- "updated": "2026-12-29 21:23",
+ "updated": "2026-12-29 22:23",
  "items": [
   {
-   "kw": "현대자동차그룹",
+   "kw": "김재원",
    "traffic": "200+",
+   "when": "12월 29일 21:20",
+   "news": [
+    {
+     "title": "배우 김재원, 소아 환자 위해 삼성서울병원에 5천만원 기부",
+     "url": "https://www.yna.co.kr/view/AKR20261229058100530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "배우 김재원, 삼성서울병원에 소아청소년 치료비 5000만원 기부",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612291904152581f34b3b3f63_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  {
+   "kw": "네이처",
+   "traffic": "100+",
+   "when": "12월 29일 21:10",
+   "news": [
+    {
+     "title": "사이버공격에 '네이처' 수일째 먹통…논문 수백만 편 접근 차질",
+     "url": "https://www.dongascience.com/news/81628",
+     "source": "DongA Science"
+    },
+    {
+     "title": "‘네이처’도 접속 불가... 스프링거네이처, 공격 탐지 나흘 지나도 학술지 접속 차질",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148303",
+     "source": "보안뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "압수수색",
+   "traffic": "500+",
+   "when": "12월 29일 20:50",
+   "news": [
+    {
+     "title": "'조석래 사망의혹' 영장심의위 \"압수영장 청구 부적정\" 판단(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229109951004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "영장 반려 적절, 효성 고 조석래 명예회장 수사 표류하나?",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004014_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "ai 데이터 센터",
+   "traffic": "100+",
+   "when": "12월 29일 20:50",
+   "news": [
+    {
+     "title": "강원도, AI 데이터센터 착공·교통망 확충 등 올해 성과 발표",
+     "url": "https://www.yna.co.kr/view/AKR20261229150700062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[‘지균발’ 테스트베드, 동해 ②] 7만명 ‘건설특수’ 바통은 누가…AIDC 뒤편 ‘두 번째 숙제’",
+     "url": "https://m.ekn.kr/view.php?key=20261229028349123",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "mbc",
+   "traffic": "200+",
+   "when": "12월 29일 20:40",
+   "news": [
+    {
+     "title": "Park Ji-hyeon Poses in Dazzling Tuxedo at 2026 MBC Entertainment Awards",
+     "url": "https://www.sportschosun.com/en/celebrity/2026-12-29/202612290100169270012589",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "Kang Seung-yun Jaw Drops at A2O LITE Performance",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/ZDIOW6KGRZCHBBWKQZKEH4MIHA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "최재훈",
+   "traffic": "500+",
+   "when": "12월 29일 20:30",
+   "news": [
+    {
+     "title": "'108억 큰손 어디갔나' 사인&트레이드 겨우 했다, 1년만에 왜 차가워졌을까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/29/GM2DENZUGZSDIMBRGZSGKNRZG4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이러다 해 넘긴다! kt 내부 FA 협상, 지지부진한 이유는?",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011259",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  {
+   "kw": "현대자동차그룹",
+   "traffic": "500+",
    "when": "12월 29일 20:10",
    "news": [
     {
-     "title": "CES 10번째 찾는 정의선…자동차 넘어 로봇·AI로 미래 그린다",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
-     "source": "아시아투데이"
+     "title": "현대차, 美충돌평가서 3년 연속 최다 수상",
+     "url": "https://www.donga.com/news/Economy/article/all/20261228/135279146/2",
+     "source": "동아일보"
     },
     {
-     "title": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01607206645682784&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "현대차그룹, 2026년 IIHS 안전 평가 18개 차종 선정",
+     "url": "https://auto.danawa.com/news/all/6092639",
+     "source": "다나와 자동차"
+    }
+   ]
+  },
+  {
+   "kw": "광주fc",
+   "traffic": "500+",
+   "when": "12월 29일 20:10",
+   "news": [
+    {
+     "title": "광주FC, 이정규 감독 전격 경질…일방적 해임 통보",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612290076",
+     "source": "KBC광주방송"
+    },
+    {
+     "title": "‘해산’ 거론 하루 만에…광주FC 고강도 감사",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100556",
+     "source": "전남일보|진일보"
     }
    ]
   },
@@ -24,13 +143,13 @@
    "when": "12월 29일 20:00",
    "news": [
     {
-     "title": "[사진]양세형-김대호-김숙,'구해줘 홈즈 내년에도 사랑해주세요'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/MVTDGYRWGY2WEZRSME3GCZJRHA/",
+     "title": "[사진]리센느 미나미,'화이트 여신'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/MQYWKMJXGBRGKZLFG4YTAZTBMU/",
      "source": "Chosunbiz"
     },
     {
-     "title": "[포토] ‘극한84’ 함께 포즈",
-     "url": "https://www.mk.co.kr/news/photos/12245431",
+     "title": "양상국 ‘품위가 느껴지는 김해 왕세자’ [MK포토]",
+     "url": "https://www.mk.co.kr/news/entertain/12245499",
      "source": "매일경제"
     }
    ]
@@ -41,133 +160,14 @@
    "when": "12월 29일 20:00",
    "news": [
     {
-     "title": "헌재 \"계엄 밤 무슨 논의했나‥'李 재판' 예외 이유 밝혀라\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003995_37004.html",
-     "source": "MBC 뉴스"
+     "title": "헌재 “이재명 사건 검토 누가 지시했나”…조희대 측 “답변 불가”",
+     "url": "https://www.khan.co.kr/article/202612292104025",
+     "source": "경향신문"
     },
     {
-     "title": "국회에 \"소추사유 보완\"…조희대 측엔 \"신속심리 소명\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229210304v3U",
+     "title": "\"소추권 남용\" vs \"적법한 소추\"…증인 채택도 충돌",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229220940L4k",
      "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "의약품",
-   "traffic": "200+",
-   "when": "12월 29일 19:50",
-   "news": [
-    {
-     "title": "의약품정책연구소, 올해 13개 과제 수행…\"약국 현장 연구 강화\"",
-     "url": "https://www.dailypharm.com/user/news/346269",
-     "source": "데일리팜"
-    },
-    {
-     "title": "의약품정책연구소 “현장의 답을 정책으로”…약국 온라인 패널 구축 추진",
-     "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552288",
-     "source": "약사공론"
-    }
-   ]
-  },
-  {
-   "kw": "한국보훈복지의료공단",
-   "traffic": "500+",
-   "when": "12월 29일 19:30",
-   "news": [
-    {
-     "title": "보훈공단·한국노인복지중앙회, 노후복지 증진 협약",
-     "url": "https://www.yna.co.kr/view/AKR20261229122400062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "보훈공단, 한국노인복지중앙회와 노인복지서비스 발전 위한 MOU",
-     "url": "https://www.munhwa.com/article/11642038",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "지참금",
-   "traffic": "500+",
-   "when": "12월 29일 19:20",
-   "news": [
-    {
-     "title": "아파트 5채, 포르셰, 금괴…60억대 지참금 자랑한 中신부",
-     "url": "https://www.donga.com/news/Inter/article/all/20261229/135283640/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "아파트 5채·외제차 2대·금 3㎏에 현금까지…60억원대 혼수 받은 신랑",
-     "url": "https://www.news1.kr/world/general-world/6400213",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "과태료",
-   "traffic": "200+",
-   "when": "12월 29일 19:20",
-   "news": [
-    {
-     "title": "정부, '픽시 자전거' 제동‥자전거 도로 달리면 과태료 낸다",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003842_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "자전거도로서 브레이크없는 픽시자전거 타면 과태료 4만원",
-     "url": "https://www.yna.co.kr/view/AKR20261229039300530",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "수성못",
-   "traffic": "100+",
-   "when": "12월 29일 19:00",
-   "news": [
-    {
-     "title": "경일대 학생들, 수성못서 지역 미술작품 미디어아트로 재해석",
-     "url": "https://www.hankookilbo.com/news/article/A2026122909050001539",
-     "source": "한국일보"
-    },
-    {
-     "title": "\"역에서 딱 5분 거리인데 입장료도 없어요\"... 대한민국 밤밤곡곡 100선 뽑힌 야경 명소",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23519",
-     "source": "아던트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "안양 정관장 대 창원 lg",
-   "traffic": "1000+",
-   "when": "12월 29일 18:50",
-   "news": [
-    {
-     "title": "◇내일의 경기(29일)",
-     "url": "https://www.yna.co.kr/view/AKR20261225063952007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘마레이 출전 가능성↑’ 1위 정관장 vs 5위 LG…29일 안양서 3라운드 격돌",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855897",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "노현정",
-   "traffic": "200+",
-   "when": "12월 29일 18:50",
-   "news": [
-    {
-     "title": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
-     "url": "https://www.hankyung.com/article/202612298893H",
-     "source": "한국경제"
-    },
-    {
-     "title": "현대家 며느리 노현정, 20년만 유튜버로 활동 재개",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=05300486645683440&mediaCodeNo=257",
-     "source": "이데일리"
     }
    ]
   }
