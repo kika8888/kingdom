@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-29 13:23",
+ "updated": "2026-12-29 14:23",
  "items": [
+  {
+   "kw": "회사",
+   "traffic": "200+",
+   "when": "12월 29일 13:20",
+   "news": [
+    {
+     "title": "지주회사 규제 사각지대 여전…국외계열사 통한 우회출자 33건",
+     "url": "https://www.yna.co.kr/view/AKR20261229064200002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "지주사 총수 지분율 1년새 4%p 상승…체제 밖 계열사도 늘었다",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451696",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "수수료",
+   "traffic": "100+",
+   "when": "12월 29일 13:20",
+   "news": [
+    {
+     "title": "김용태 GA협회장 “보험판매전문회사 법제화·분급제 안착 추진”",
+     "url": "https://www.etnews.com/20261229000150",
+     "source": "전자신문"
+    },
+    {
+     "title": "[2027 신년사] 김용태 GA협회장 \"소비자 권익 최우선 판매 문화 정착\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451656",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "의정부시",
+   "traffic": "200+",
+   "when": "12월 29일 13:10",
+   "news": [
+    {
+     "title": "의정부시장 \"대한민국 빙상의 심장 뛰게 할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229084100060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "의정부시, 태릉 국제스케이트장 대체시설 유치전 본격화",
+     "url": "https://www.newspim.com/news/view/20261229000617",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "승헌쓰",
+   "traffic": "200+",
+   "when": "12월 29일 13:00",
+   "news": [
+    {
+     "title": "승헌쓰, 연말 맞아 1억 통 큰 기부…자필 편지로 감사 인사",
+     "url": "https://www.mk.co.kr/news/hot-issues/12244960",
+     "source": "매일경제"
+    },
+    {
+     "title": "승헌쓰 \"골탕 먹여 기뻐\" 불똥…'109만 유튜버' 찰스엔터 결국 댓글창 폐쇄[SC이슈]",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/29/MNSDSZDGMNQWGYLFGQZTMMBUHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "한국배구연맹",
+   "traffic": "2000+",
+   "when": "12월 29일 12:50",
+   "news": [
+    {
+     "title": "한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구",
+     "url": "https://www.yna.co.kr/view/AKR20261229049800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "KOVO, OK저축은행에 ‘해체설’ 입장 공개 요청",
+     "url": "https://www.munhwa.com/article/11641911",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "kw": "가격",
+   "traffic": "500+",
+   "when": "12월 29일 12:50",
+   "news": [
+    {
+     "title": "산업부 \"내년 1월까지 원유 도입물량 90% 확보\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229069100003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "유가 진정세…아시아 LNG 가격은 두 배 육박",
+     "url": "https://www.etnews.com/20261229000308",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "등반",
+   "traffic": "200+",
+   "when": "12월 29일 12:40",
+   "news": [
+    {
+     "title": "'겨울왕국' 한라산의 유혹…정상 등반보다 안전한 하산을",
+     "url": "https://www.yna.co.kr/view/AKR20261229062800056",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한라산 산악사고 지속… 道 “겨울 산행 당부”",
+     "url": "https://m.ihalla.com/article.php?aid=1798508163794487044",
+     "source": "한라일보"
+    }
+   ]
+  },
+  {
+   "kw": "태극기",
+   "traffic": "100+",
+   "when": "12월 29일 12:30",
+   "news": [
+    {
+     "title": "송혜교·공유 800억 대작, 태극기가 왜 이래…‘천천히 강렬하게’ 고증 논란[SC이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GNRTOOBYMNRDAYRWHA2GMMRUG4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "태극기가 왜 거꾸로…'천천히 강렬하게' 고증 논란",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927131",
+     "source": "뉴시스"
+    }
+   ]
+  },
   {
    "kw": "가수",
    "traffic": "5000+",
@@ -20,154 +156,18 @@
   },
   {
    "kw": "예금",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 29일 12:10",
    "news": [
     {
-     "title": "\"쌀 때 사두자\" 너도나도 모으더니…115조원 뭉칫돈 쌓였다 [분석+]",
-     "url": "https://www.hankyung.com/article/2026122854886",
-     "source": "한국경제"
+     "title": "KB국민은행, 최고 연 4.1% 공동구매 정기예금 출시",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02443606645683112",
+     "source": "마켓인"
     },
     {
-     "title": "11월 외화예금 1천580억달러…다섯달 연속 역대 최대",
-     "url": "https://www.yna.co.kr/view/AKR20261228067000002",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "임옥서",
-   "traffic": "100+",
-   "when": "12월 29일 12:10",
-   "news": [
-    {
-     "title": "'사망설' 임옥서, 자택서 숨진 채 발견..향년 33세 [Oh!차이나]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GU4GMYLFGBSDKMTEGY4DMYJXG4/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "대만 배우 임옥서, 27일 자택서 숨진 채 발견…향년 33세",
-     "url": "https://www.mk.co.kr/news/hot-issues/12244858",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "원더독스 창단",
-   "traffic": "1000+",
-   "when": "12월 29일 12:00",
-   "news": [
-    {
-     "title": "[문화연예 플러스] '신인감독 김연경2' 자체 최고 시청률 종영‥창단까지?",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003798_37012.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[전용호의 龍虎相生 복지이야기] 원더독스의 대역전, 우리에게도 기회의 사다리를",
-     "url": "https://www.metroseoul.co.kr/article/20261229500152",
+     "title": "슬금슬금 오르는 예금금리…가장 높은 예금금리 상품은?",
+     "url": "https://www.metroseoul.co.kr/article/20261228500561",
      "source": "메트로신문"
-    }
-   ]
-  },
-  {
-   "kw": "이한범",
-   "traffic": "100+",
-   "when": "12월 29일 11:50",
-   "news": [
-    {
-     "title": "'이한범 풀타임' 클럽 브뤼헤, 샤를루아에 2골 차 리드 놓치고 2-2 무승부…벨기에 리그 2위",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855364",
-     "source": "제민일보"
-    },
-    {
-     "title": "대한민국 국대 수비수 초비상! 이한범 소속팀 회장이 라커룸서 분노→“구단 수뇌부가 감독 상황 논의 위해 모였어”",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701636",
-     "source": "인터풋볼"
-    }
-   ]
-  },
-  {
-   "kw": "세액공제",
-   "traffic": "100+",
-   "when": "12월 29일 11:40",
-   "news": [
-    {
-     "title": "최대 148만원 ‘13월의 보너스’ 받을 기회 2일 남았어요",
-     "url": "https://www.khan.co.kr/article/202612290600021",
-     "source": "경향신문"
-    },
-    {
-     "title": "연금계좌, 언제 얼마나 넣어야 세액공제 유리?",
-     "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10003579_36967.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "다이소",
-   "traffic": "2000+",
-   "when": "12월 29일 11:30",
-   "news": [
-    {
-     "title": "대원제약 ‘대원헬스’, 다이소 입점…건강식품 14종 출시",
-     "url": "https://www.mk.co.kr/news/it/12244478",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"가성비 소비자 잡자\"…다이소 향하는 제약사들",
-     "url": "https://www.newsis.com/view/NISX20261228_0003926505",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "헌법",
-   "traffic": "200+",
-   "when": "12월 29일 11:30",
-   "news": [
-    {
-     "title": "김민석 \"조희대 탄핵 앞장선 의원, 내후년 총선에서 가점 줘야\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10003848_36911.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김은지의 뉴스IN]",
-     "url": "https://www.sisain.co.kr/news/articleView.html?idxno=59058",
-     "source": "시사IN"
-    }
-   ]
-  },
-  {
-   "kw": "k9 자주포",
-   "traffic": "2000+",
-   "when": "12월 29일 11:20",
-   "news": [
-    {
-     "title": "“3발 쏘고 떠나는 데 1분”…韓 K9 사들인 ‘러 이웃나라’가 놀란 이유 [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261228601024",
-     "source": "나우뉴스"
-    },
-    {
-     "title": "에스토니아, 한화 K9·천무 주문량 각각 50% 늘려",
-     "url": "https://www.g-enews.com/article/Politics/2026/12/20261229072858410fbbec65dfb_1",
-     "source": "글로벌이코노믹"
-    }
-   ]
-  },
-  {
-   "kw": "음식점",
-   "traffic": "500+",
-   "when": "12월 29일 10:50",
-   "news": [
-    {
-     "title": "경주시, ‘베스트 친절음식점’ 10곳 선정…관광도시 외식서비스 품격 높인다",
-     "url": "https://www.kbmaeil.com/article/20261229500245",
-     "source": "경북매일"
-    },
-    {
-     "title": "문경시, 일상 속 친절 실천하는 우수 업소 10곳 선정 ‘작은 친절이 만드는 큰 만족, 친절한 문경’",
-     "url": "https://www.newsfire.co.kr/news/articleView.html?idxno=2047273",
-     "source": "뉴스파이어"
     }
    ]
   }
