@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-30 04:23",
+ "updated": "2026-12-30 05:23",
  "items": [
+  {
+   "kw": "토트넘 대 브라이턴",
+   "traffic": "10000+",
+   "when": "12월 30일 03:40",
+   "news": [
+    {
+     "title": "\"더 뛰고 더 슈팅하고 더 드리블하라!\" '1022억 토트넘 공격수' 명단 제외→데제르비의 공개 질책 \"진실은 누가 봐도 충분치않다는 것\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/29/G5RWKNJWMI4DENBRGRTDKYZZHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"충격\" 토트넘 파격 결단, '8000만 파운드' 리버풀 핵심 코디 각포 영입 정조준…\"미래지켜봐야 한다\"",
+     "url": "https://www.sportschosun.com/football/2026-12-28/202612280100163740012267",
+     "source": "스포츠조선"
+    }
+   ]
+  },
   {
    "kw": "설현",
    "traffic": "200+",
@@ -29,9 +46,9 @@
      "source": "CNBC"
     },
     {
-     "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
-     "url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
-     "source": "Digital Trends"
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+     "source": "NBC News"
     }
    ]
   },
@@ -88,7 +105,7 @@
   },
   {
    "kw": "영덕군청",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 29일 22:30",
    "news": [
     {
@@ -151,23 +168,6 @@
      "title": "“사장님, 군청인데요” 그 전화에 속지 마세요",
      "url": "http://www.dmilbo.com/news/articleView.html?idxno=577841",
      "source": "전국도민일보"
-    }
-   ]
-  },
-  {
-   "kw": "저축은행",
-   "traffic": "5000+",
-   "when": "12월 29일 22:20",
-   "news": [
-    {
-     "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "KOVO·OK저축은행의 감정싸움…리그 흥행은 어디로[IN & OUT]",
-     "url": "https://www.donga.com/news/Sports/article/all/20261229/135283873/1",
-     "source": "동아일보"
     }
    ]
   }
