@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-31 04:23",
+ "updated": "2026-12-31 05:23",
  "items": [
+  {
+   "kw": "쿠팡플레이",
+   "traffic": "200+",
+   "when": "12월 31일 04:20",
+   "news": [
+    {
+     "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+     "url": "https://www.yna.co.kr/view/AKR20261230084600005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "쿠팡플레이, 6년째 저작권 사용료 외면…콘텐츠 흥행 뒤 창작자 홀대",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318962",
+     "source": "스트레이트뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "풀럼 대 아스널",
+   "traffic": "1000+",
+   "when": "12월 31일 03:50",
+   "news": [
+    {
+     "title": "프리미어리그: 아스널, 이번 시즌 PL 경기당 드리블 돌파 허용 최소",
+     "url": "https://m.dongqiudi.com/ko/article/100111631",
+     "source": "懂球帝"
+    },
+    {
+     "title": "미켈 아르테타의 아스날은 위대해지기 위한 티에리 앙리가 여전히 부족합니다",
+     "url": "https://ko.laodong.vn/bong-da-quoc-te/arsenal-cua-mikel-arteta-van-thieu-mot-thierry-henry-de-tro-nen-vi-dai-1824837.ldo",
+     "source": "Laodong.vn"
+    }
+   ]
+  },
+  {
+   "kw": "맨유 대 선덜랜드",
+   "traffic": "5000+",
+   "when": "12월 31일 03:40",
+   "news": [
+    {
+     "title": "[오피셜]충격 '공식발표' 나왔다! '2부 추락 위기' 맨유, 메이슨 마운트→조슈아 지르크제이 훈련 포착 NO \"매일 상태를 지켜봐야 한다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/30/GE3WEYTBHEYWGNJRMRSGKMZSMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[오피셜]맨체스터 유나이티드 공식발표, 하늘이 포체티노 감독 안 버렸다...리산드로 극적 훈련 복귀→쿠냐-더 리흐트 선덜랜드전 출전 불투명",
+     "url": "https://www.sportschosun.com/football/2026-12-30/202612300100170540012668",
+     "source": "스포츠조선"
+    }
+   ]
+  },
   {
    "kw": "의료",
    "traffic": "100+",
@@ -24,14 +75,14 @@
    "when": "12월 31일 00:20",
    "news": [
     {
-     "title": "Clark County issues smoke advisory ahead of New Year's fireworks",
-     "url": "https://news3lv.com/news/local/clark-county-smoke-advisory-new-years-fireworks-nye-january-1-2027-las-vegas-strip-celebrations",
-     "source": "KSNV"
+     "title": "The best cities for celebrating New Year’s Eve? Where we rank",
+     "url": "https://www.tampabay.com/news/florida/2026/12/30/best-cities-for-new-years-eve-tampa-st-petersburg/",
+     "source": "Tampa Bay Times"
     },
     {
-     "title": "Las Vegas gets smoke alert before dazzling fireworks show",
-     "url": "https://rollingout.com/2026/12/30/las-vegas-get-smoke-alert-fireworks-show/",
-     "source": "Rolling Out"
+     "title": "Big Apple, big bill: New York tops New Year’s Eve ranking, last on costs",
+     "url": "https://www.1011now.com/2026/12/30/big-apple-big-bill-new-york-tops-new-years-eve-ranking-last-costs/",
+     "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
     }
    ]
   },
@@ -41,20 +92,20 @@
    "when": "12월 31일 00:00",
    "news": [
     {
-     "title": "형형색색의 황홀한 새해맞이 색종이",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261230_0002336254&pID=1&cID=&sID=1&type=photoMain&idx=2",
-     "source": "뉴시스"
+     "title": "뉴질랜드 새해 전야 ‘손폭죽’도 불법? 11개 지역 폭죽 금지…어기면 최대 징역 2년",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856293",
+     "source": "제민일보"
     },
     {
-     "title": "[잇슈 SNS] 뉴욕 타임스스퀘어의 2027 새해맞이 ‘크리스털 볼’ 공개",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750367",
-     "source": "KBS 뉴스"
+     "title": "PARIS NEW YEAR BIG PARTY 2027 연말 파티: 100% 축제 분위기의 밤",
+     "url": "https://www.sortiraparis.com/ko/sosig/keuliseumaseuwa-saehae/articles/357330-pali-2027nyeon-saehae-jeon-ya-daehyeong-pati-100-chugje-bun-wigiui-bam",
+     "source": "Sortir à Paris"
     }
    ]
   },
   {
    "kw": "사찰",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 30일 23:50",
    "news": [
     {
@@ -66,23 +117,6 @@
      "title": "사찰에 3억 원대 마이바흐가…신도들 해명 들어보니",
      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229113455i3X",
      "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "시그널",
-   "traffic": "100+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
-     "source": "조선일보"
     }
    ]
   },
@@ -104,59 +138,36 @@
    ]
   },
   {
-   "kw": "김재명",
-   "traffic": "5000+",
-   "when": "12월 30일 23:30",
+   "kw": "공소청",
+   "traffic": "200+",
+   "when": "12월 30일 23:50",
    "news": [
     {
-     "title": "이병철 삼성 종잣돈 지켰다... 김재명 동서 명예회장 별세",
-     "url": "https://www.chosun.com/national/people/2026/12/30/646KQB53JFF2BDOHIM7PVOQF5M/",
+     "title": "검사들 사건 ‘직접 수사’에서 완전히 손 뗀다…공소청 분리 후 ‘90일 유예기간’ 종료",
+     "url": "https://www.khan.co.kr/article/202612301805001",
+     "source": "경향신문"
+    },
+    {
+     "title": "공소청 검사 직접수사 만료… 노태우 비자금 등 중수청 이송",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135294541/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "시그널",
+   "traffic": "100+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
      "source": "조선일보"
-    },
-    {
-     "title": "‘세계최초 커피믹스 개발’ 김재명 동서 명예회장 별세…향년 104세",
-     "url": "https://www.donga.com/news/People/article/all/20261230/135292418/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "한양증권",
-   "traffic": "100+",
-   "when": "12월 30일 23:10",
-   "news": []
-  },
-  {
-   "kw": "고독사",
-   "traffic": "100+",
-   "when": "12월 30일 22:50",
-   "news": [
-    {
-     "title": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
-     "url": "https://www.donga.com/news/Society/article/all/20261230/135292105/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[한국은 지금] 고독사 사망자 매년 증가. 50~60대가 절반 넘어",
-     "url": "https://www.voakorea.com/a/korea-lonely-death/8241872.html",
-     "source": "VOA 한국어 홈페이지"
-    }
-   ]
-  },
-  {
-   "kw": "lck",
-   "traffic": "100+",
-   "when": "12월 30일 22:40",
-   "news": [
-    {
-     "title": "Dplus KIA's Independent Sale Falls Through... Expulsion From League Confirmed",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917217",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "Behind Korea’s esports glory, players struggle to get paid",
-     "url": "https://www.koreaherald.com/article/10984269",
-     "source": "The Korea Herald"
     }
    ]
   }
