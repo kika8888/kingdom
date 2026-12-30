@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-30 20:23",
+ "updated": "2026-12-30 21:23",
  "items": [
   {
-   "kw": "주호영",
+   "kw": "이재시",
+   "traffic": "500+",
+   "when": "12월 30일 19:50",
+   "news": [
+    {
+     "title": "이동국 딸 이재시 인기 터졌다…이승훈vs최상문 신경전 (내새끼의연애3)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288729/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'내 새끼의 연애3' 이승훈·이재시·최상문 삼각관계…임혜인·전지우 데이트 기회 포착",
+     "url": "https://enter.etoday.co.kr/news/view/307380",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "kw": "미스터 트롯 4",
+   "traffic": "5000+",
+   "when": "12월 30일 19:40",
+   "news": [
+    {
+     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "반도체산업",
    "traffic": "200+",
+   "when": "12월 30일 19:40",
+   "news": [
+    {
+     "title": "\"삼전닉스 절대 못 놔\"…메모리 정점 경고에도 베팅하는 월가, 왜",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01656406645683440&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[2027 신년기획] 차이나 기술 쇼크 … 5년뒤 반도체도 추월",
+     "url": "https://stock.mk.co.kr/news/view/1225898",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "kw": "뉴스",
+   "traffic": "20000+",
+   "when": "12월 30일 19:30",
+   "news": [
+    {
+     "title": "방미통위, YTN 최대주주 변경 승인 취소‥3년 만에 뒤집혔다",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004289_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/TDFDVJBF35HHJGRI6DB2YVDTHY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "주호영",
+   "traffic": "1000+",
    "when": "12월 30일 19:20",
    "news": [
     {
@@ -15,23 +83,6 @@
      "title": "\"張 체제선 통합 대신 분열\"…국힘 내부서 잇단 '비대위' 요구(종합)",
      "url": "https://www.yna.co.kr/view/AKR20261229072051001",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "미스터트롯4",
-   "traffic": "5000+",
-   "when": "12월 30일 19:00",
-   "news": [
-    {
-     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
-     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
-     "source": "스포츠동아"
     }
    ]
   },
@@ -54,24 +105,18 @@
   },
   {
    "kw": "울산 현대모비스 대 대구 한국가스공사",
-   "traffic": "1000+",
-   "when": "12월 30일 18:50",
-   "news": []
-  },
-  {
-   "kw": "스포츠",
-   "traffic": "100+",
+   "traffic": "2000+",
    "when": "12월 30일 18:50",
    "news": [
     {
-     "title": "스포츠토토, '슛포베러' 기부금 4천만원 K리그어시스트에 전달",
-     "url": "https://www.yna.co.kr/view/AKR20261230085600007",
-     "source": "연합뉴스"
+     "title": "‘프림 9주 만에 컴백’ 최하위 현대모비스 vs 3위 한국가스공사…30일 울산동천",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856146",
+     "source": "제민일보"
     },
     {
-     "title": "'골로 이어지지않은 슈팅, 새로운 도전의 희망으로'…한국스포츠레저, 슛포베러 기부금 4000만원 전달",
-     "url": "https://www.chosun.com/sports/football/2026/12/30/ME4WINZUMQYGEMTFGBSTONZUMY/",
-     "source": "조선일보"
+     "title": "2026년 마무리를 승리로 장식한 가스공사",
+     "url": "https://www.imaeil.com/page/view/2026123020542058768",
+     "source": "매일신문"
     }
    ]
   },
@@ -93,70 +138,36 @@
    ]
   },
   {
+   "kw": "스포츠",
+   "traffic": "200+",
+   "when": "12월 30일 18:50",
+   "news": [
+    {
+     "title": "스포츠토토, '슛포베러' 기부금 4천만원 K리그어시스트에 전달",
+     "url": "https://www.yna.co.kr/view/AKR20261230085600007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'골로 이어지지않은 슈팅, 새로운 도전의 희망으로'…한국스포츠레저, 슛포베러 기부금 4000만원 전달",
+     "url": "https://www.chosun.com/sports/football/2026/12/30/ME4WINZUMQYGEMTFGBSTONZUMY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "이정현 검찰 총장",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "12월 30일 18:20",
    "news": [
     {
-     "title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html",
+     "title": "이정현, 李공소취소에 “법-원칙 따라 국민 눈높이 맞게 판단”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261230/135293868/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "첫 검찰총장 후보 이정현‥'공소취소' 명확한 언급 피해",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004312_37004.html",
      "source": "MBC 뉴스"
-    },
-    {
-     "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
-     "url": "https://www.yna.co.kr/view/AKR20261230154400001",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김태희",
-   "traffic": "2000+",
-   "when": "12월 30일 18:00",
-   "news": [
-    {
-     "title": "비·김태희 부부도 당한 '청담동 50억 깡통전세'…\"65억이라던 집값은 33억으로 폭락\"",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122900833.html",
-     "source": "땅집고"
-    },
-    {
-     "title": "65억→52억→41억에도 안 팔렸다…비·김태희 살던 청담동 아파트 결국 `반값 경매`",
-     "url": "https://www.imaeil.com/page/view/2026122807442884504",
-     "source": "매일신문"
-    }
-   ]
-  },
-  {
-   "kw": "보스턴 다이내믹스",
-   "traffic": "1000+",
-   "when": "12월 30일 18:00",
-   "news": [
-    {
-     "title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
-     "url": "https://www.hankyung.com/article/202612301460i",
-     "source": "한국경제"
-    },
-    {
-     "title": "북미 로봇용 영구자석 수주에 관절 부품까지 주목…매수자금 부족하다면",
-     "url": "https://view.asiae.co.kr/article/2026122815570975937",
-     "source": "아시아경제"
-    }
-   ]
-  },
-  {
-   "kw": "김경화",
-   "traffic": "100+",
-   "when": "12월 30일 18:00",
-   "news": [
-    {
-     "title": "자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄줄이 합격",
-     "url": "https://www.mk.co.kr/news/hot-issues/12245721",
-     "source": "매일경제"
-    },
-    {
-     "title": "김경화, 둘째 딸 대입 경사…서울대 포함 명문대 4곳서 합격증 6장",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856289",
-     "source": "제민일보"
     }
    ]
   }
