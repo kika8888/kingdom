@@ -1,9 +1,111 @@
 {
- "updated": "2026-12-30 17:23",
+ "updated": "2026-12-30 18:23",
  "items": [
   {
+   "kw": "이정현 검사",
+   "traffic": "2000+",
+   "when": "12월 30일 17:00",
+   "news": [
+    {
+     "title": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10004207_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://www.yna.co.kr/view/AKR20261230155400011",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "미스터트롯",
+   "traffic": "1000+",
+   "when": "12월 30일 17:00",
+   "news": [
+    {
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "후보",
+   "traffic": "200+",
+   "when": "12월 30일 16:40",
+   "news": [
+    {
+     "title": "전남광주체육회장 후보 3명 전원 등록무효…선거날 투표 취소",
+     "url": "https://www.yna.co.kr/view/AKR20261230102600054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’선거날 투표 취소’...전남광주체육회장 후보 3명 전원 등록무효",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230153515ton",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "보스턴다이내믹스",
+   "traffic": "200+",
+   "when": "12월 30일 16:40",
+   "news": [
+    {
+     "title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
+     "url": "https://www.hankyung.com/article/202612301460i",
+     "source": "한국경제"
+    },
+    {
+     "title": "북미 로봇용 영구자석 수주에 관절 부품까지 주목…매수자금 부족하다면",
+     "url": "https://view.asiae.co.kr/article/2026122815570975937",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "ces",
+   "traffic": "1000+",
+   "when": "12월 30일 16:30",
+   "news": [
+    {
+     "title": "The Official Best of CES 2027 Awards Are Coming. We’ll Be the Judges",
+     "url": "https://www.cnet.com/tech/the-official-best-of-ces-2027-awards-are-coming-well-be-the-judges/",
+     "source": "CNET"
+    },
+    {
+     "title": "CES 2027 To Showcase Physical AI, From Robotaxis To AI Wearables",
+     "url": "https://www.investors.com/news/technology/ces-2027-physical-ai-robotaxis-ai-wearables/",
+     "source": "Investor's Business Daily"
+    }
+   ]
+  },
+  {
+   "kw": "정은경",
+   "traffic": "100+",
+   "when": "12월 30일 16:30",
+   "news": [
+    {
+     "title": "[동정] 복지장관, 연말맞아 아동양육시설 은평천사원 방문",
+     "url": "https://www.yna.co.kr/view/AKR20261230116100530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"저마다 꿈을 키워가도록\" 정은경 장관, 연말 맞아 아이들과 따뜻한 한 끼",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=465041",
+     "source": "서울Pn"
+    }
+   ]
+  },
+  {
    "kw": "손태승",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 30일 16:20",
    "news": [
     {
@@ -20,7 +122,7 @@
   },
   {
    "kw": "김의겸",
-   "traffic": "5000+",
+   "traffic": "1000+",
    "when": "12월 30일 16:00",
    "news": [
     {
@@ -29,26 +131,9 @@
      "source": "경향신문"
     },
     {
-     "title": "\"조희대 답변 회피\" vs \"위헌적 소추\"…장외 공방 계속",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230164629il9",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "이정현",
-   "traffic": "200+",
-   "when": "12월 30일 15:50",
-   "news": [
-    {
-     "title": "[3보] 李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
-     "url": "https://www.yna.co.kr/view/AKR20261230126900001",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[속보] 이 대통령, 신임 검찰총장 후보에 이정현 현 직무대행 지명",
-     "url": "https://news.jtbc.co.kr/article/NB12335496",
-     "source": "JTBC"
+     "title": "“탄핵 인용 자신 없어” “예쁜 애 떡주듯 공천”…與 곳곳서 파열음 [위기의 김민석號]",
+     "url": "https://www.sedaily.com/article/20132785",
+     "source": "서울경제"
     }
    ]
   },
@@ -63,8 +148,8 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "[포토] ‘고딩형사’, 새해 첫 코미디는 우리가",
-     "url": "https://www.mk.co.kr/news/photos/12246103",
+     "title": "[포토] 김혜윤, 새해 흥행은 ‘고딩형사’가 체포하겠어",
+     "url": "https://www.mk.co.kr/news/photos/12246148",
      "source": "매일경제"
     }
    ]
@@ -75,88 +160,14 @@
    "when": "12월 30일 15:30",
    "news": [
     {
-     "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
-     "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1",
-     "source": "스포츠동아"
+     "title": "‘육사수석·서울대’ 서경석, \"14세 딸 공부 억지로 안 시켜..유전보다 노력 90%\" ('신여성')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GFTDONZZGM2GMMBZG4YDKM3CGQ/",
+     "source": "Chosunbiz"
     },
     {
      "title": "‘육사→서울대’ 서경석 “공부, 유전·노력보다 절실함” (‘신여성’)",
      "url": "https://www.mk.co.kr/news/broadcasting-service/12245701",
      "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "미래",
-   "traffic": "100+",
-   "when": "12월 30일 15:30",
-   "news": []
-  },
-  {
-   "kw": "전재수",
-   "traffic": "200+",
-   "when": "12월 30일 15:20",
-   "news": [
-    {
-     "title": "\"대한민국 성장 기회, 부산 북항에서 찾아야”",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122918251633296",
-     "source": "부산일보"
-    },
-    {
-     "title": "인천 문학경기장, 정부 복합돔 유치 기대감 ‘솔솔’…31일 판가름",
-     "url": "https://www.kyeonggi.com/article/20261230580281",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "박나래",
-   "traffic": "1000+",
-   "when": "12월 30일 15:10",
-   "news": [
-    {
-     "title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
-     "url": "https://news.jtbc.co.kr/article/NB12335494",
-     "source": "JTBC"
-    },
-    {
-     "title": "“술잔 던져 다쳤다”던 전 매니저들…박나래, 1년 만에 특수폭행 ‘무혐의’",
-     "url": "https://www.munhwa.com/article/11642338",
-     "source": "문화일보"
-    }
-   ]
-  },
-  {
-   "kw": "나주시",
-   "traffic": "200+",
-   "when": "12월 30일 14:50",
-   "news": [
-    {
-     "title": "[패트롤] 나주시-화순군-고흥군-보성군",
-     "url": "https://www.ekn.kr/web/view.php?key=20261230026029591",
-     "source": "에너지경제신문"
-    },
-    {
-     "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
-     "url": "https://www.mk.co.kr/news/politics/12245988",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "lakers vs rockets",
-   "traffic": "100+",
-   "when": "12월 30일 14:50",
-   "news": [
-    {
-     "title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
-     "url": "https://m.dongqiudi.com/en/news/552014",
-     "source": "懂球帝"
-    },
-    {
-     "title": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
-     "url": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame",
-     "source": "NBA.com"
     }
    ]
   }
