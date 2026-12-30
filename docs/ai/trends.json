@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-31 01:23",
+ "updated": "2026-12-31 02:23",
  "items": [
   {
    "kw": "new year's eve",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 31일 00:20",
    "news": [
     {
-     "title": "Things to do in Grand Rapids area: New Year’s Eve ball drops, Globetrotters and more",
-     "url": "https://www.mlive.com/news/grand-rapids/2026/12/things-to-do-in-grand-rapids-area-new-years-eve-ball-drops-globetrotters-and-more.html",
-     "source": "MLive.com"
+     "title": "New Year’s Eve events in Philadelphia area: Fireworks, food, parties and concerts",
+     "url": "https://www.fox29.com/news/new-years-eve-events-philadelphia-area-fireworks-parties-concerts",
+     "source": "FOX 29 Philadelphia"
     },
     {
-     "title": "Where to catch the fireworks in your city this New Year's Eve",
-     "url": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "City officials unveil safety plan for NYE and New Year's Day in Philly",
+     "url": "https://www.nbcphiladelphia.com/video/news/local/city-officials-unveil-safety-plan-for-nye-and-new-years-day-in-philly/4519084/",
+     "source": "NBC10 Philadelphia"
     }
    ]
   },
   {
    "kw": "새해 전야",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "12월 31일 00:00",
    "news": [
     {
@@ -29,9 +29,9 @@
      "source": "Sortir à Paris"
     },
     {
-     "title": "르 콩투아르 제네랄에서 즐기는 열대풍 새해 전야@endsection",
-     "url": "https://www.sortiraparis.com/ko/palieseo-patihal-gos/articles/362543-comptoir-general-ui-yeoldaepung-saehae-jeon-ya-pati",
-     "source": "Sortir à Paris"
+     "title": "새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지",
+     "url": "https://news.jkn.co.kr/post/1213313",
+     "source": "재경일보"
     }
    ]
   },
@@ -58,14 +58,14 @@
    "when": "12월 30일 23:50",
    "news": [
     {
-     "title": "중남미 공략하는 K-소비재…산관학 포럼서 전략 공유",
-     "url": "https://www.yna.co.kr/view/AKR20261230033800003",
-     "source": "연합뉴스"
+     "title": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
+     "url": "https://corp.oliveyoung.com/ko/newsroom/press/429",
+     "source": "CJ올리브영"
     },
     {
-     "title": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는 유통도 직접",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451863",
-     "source": "연합인포맥스"
+     "title": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261230061000030",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -120,9 +120,9 @@
      "source": "동아일보"
     },
     {
-     "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-     "url": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-     "source": "한국일보"
+     "title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
+     "url": "https://www.yna.co.kr/view/AKR20261230052700530",
+     "source": "연합뉴스"
     }
    ]
   },
