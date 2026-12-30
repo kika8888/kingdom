@@ -1,26 +1,117 @@
 {
- "updated": "2026-12-30 16:23",
+ "updated": "2026-12-30 17:23",
  "items": [
   {
-   "kw": "전재수",
-   "traffic": "100+",
-   "when": "12월 30일 15:20",
+   "kw": "손태승",
+   "traffic": "500+",
+   "when": "12월 30일 16:20",
    "news": [
     {
-     "title": "국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229129300051",
+     "title": "[단독] 공소청, ‘517억 부당대출’ 손태승 전 우리금융 회장 징역 10년 구형… 처남은 17년",
+     "url": "https://www.chosun.com/national/national_general/2026/12/30/BRRPJMJFMBGYZECGAA6F3DZI3E/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'친인척 부당대출' 손태승 전 우리금융 회장 징역 10년 구형",
+     "url": "https://news.tf.co.kr/read/life/2407254.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  {
+   "kw": "김의겸",
+   "traffic": "5000+",
+   "when": "12월 30일 16:00",
+   "news": [
+    {
+     "title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임",
+     "url": "https://www.khan.co.kr/article/202612301637001",
+     "source": "경향신문"
+    },
+    {
+     "title": "\"조희대 답변 회피\" vs \"위헌적 소추\"…장외 공방 계속",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230164629il9",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "이정현",
+   "traffic": "200+",
+   "when": "12월 30일 15:50",
+   "news": [
+    {
+     "title": "[3보] 李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
+     "url": "https://www.yna.co.kr/view/AKR20261230126900001",
      "source": "연합뉴스"
     },
     {
-     "title": "올해 부산시정 성과는…통합LCC 본사 유치·북극항로 운항",
-     "url": "https://stock.mk.co.kr/news/view/1224667",
-     "source": "매일경제 마켓"
+     "title": "[속보] 이 대통령, 신임 검찰총장 후보에 이정현 현 직무대행 지명",
+     "url": "https://news.jtbc.co.kr/article/NB12335496",
+     "source": "JTBC"
+    }
+   ]
+  },
+  {
+   "kw": "배우",
+   "traffic": "200+",
+   "when": "12월 30일 15:40",
+   "news": [
+    {
+     "title": "[사진]김혜윤, '빛나는 미소로'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/HAZGCOJQMQ4DCZTCGZRWCYZSME/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[포토] ‘고딩형사’, 새해 첫 코미디는 우리가",
+     "url": "https://www.mk.co.kr/news/photos/12246103",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "서경석",
+   "traffic": "500+",
+   "when": "12월 30일 15:30",
+   "news": [
+    {
+     "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "‘육사→서울대’ 서경석 “공부, 유전·노력보다 절실함” (‘신여성’)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12245701",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "미래",
+   "traffic": "100+",
+   "when": "12월 30일 15:30",
+   "news": []
+  },
+  {
+   "kw": "전재수",
+   "traffic": "200+",
+   "when": "12월 30일 15:20",
+   "news": [
+    {
+     "title": "\"대한민국 성장 기회, 부산 북항에서 찾아야”",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122918251633296",
+     "source": "부산일보"
+    },
+    {
+     "title": "인천 문학경기장, 정부 복합돔 유치 기대감 ‘솔솔’…31일 판가름",
+     "url": "https://www.kyeonggi.com/article/20261230580281",
+     "source": "경기일보"
     }
    ]
   },
   {
    "kw": "박나래",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "12월 30일 15:10",
    "news": [
     {
@@ -41,14 +132,14 @@
    "when": "12월 30일 14:50",
    "news": [
     {
-     "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
-     "url": "https://www.mk.co.kr/news/politics/12245988",
-     "source": "매일경제"
-    },
-    {
      "title": "[패트롤] 나주시-화순군-고흥군-보성군",
      "url": "https://www.ekn.kr/web/view.php?key=20261230026029591",
      "source": "에너지경제신문"
+    },
+    {
+     "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
+     "url": "https://www.mk.co.kr/news/politics/12245988",
+     "source": "매일경제"
     }
    ]
   },
@@ -58,116 +149,14 @@
    "when": "12월 30일 14:50",
    "news": [
     {
-     "title": "【NBA RECAP】++ Lakers vs Rockets: Player Stats, Box Score and Game Summary",
-     "url": "https://steady.page/en/live-sports-tv/posts/3c1a6491-8a36-4f26-aa1a-9a096d7c3a00",
-     "source": "Steady"
+     "title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
+     "url": "https://m.dongqiudi.com/en/news/552014",
+     "source": "懂球帝"
     },
     {
-     "title": "Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113",
-     "url": "https://www.foxsports.com/articles/nba/luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131113",
-     "source": "FOX Sports"
-    }
-   ]
-  },
-  {
-   "kw": "부모",
-   "traffic": "5000+",
-   "when": "12월 30일 14:20",
-   "news": [
-    {
-     "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "\"통장에 5억? 13년이면 다 쓴다\"...제발 자식한테 '돈 주지 말라'는 전문가",
-     "url": "https://www.fnnews.com/news/202612280638015220",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "2026 mbc 방송연예대상",
-   "traffic": "5000+",
-   "when": "12월 30일 14:20",
-   "news": [
-    {
-     "title": "출연료 전액 쾌척 김민, 신인상 받고 ‘묵언 소감’ 왜?",
-     "url": "https://www.donga.com/news/Society/article/all/20261230/135288271/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "\"최민수 좋아해서\"…김민, 신인상 받고 말없이 퇴장한 이유는",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230105043sSX",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "동해선",
-   "traffic": "200+",
-   "when": "12월 30일 14:20",
-   "news": [
-    {
-     "title": "부·울·경 광역철도 경주까지 확장…북울산~아화 47.9㎞ 복선전철 확정",
-     "url": "https://www.etoday.co.kr/news/view/2667029",
-     "source": "이투데이"
-    },
-    {
-     "title": "경주~울산 광역전철 국가계획 반영…동남권 광역 교통망 구축 탄력",
-     "url": "https://www.dtnews24.com/news/articleView.html?idxno=819119",
-     "source": "디트NEWS24"
-    }
-   ]
-  },
-  {
-   "kw": "한서희",
-   "traffic": "100+",
-   "when": "12월 30일 14:00",
-   "news": [
-    {
-     "title": "마약으로 감옥 갔던 한서희 “필로폰 투약 제일 후회해” 눈물",
-     "url": "https://www.donga.com/news/Culture/article/all/20261230/135288389/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "한국 마약실태 다룬 다큐 '하이코리아'…\"목숨걸고 만들었죠\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229102100005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "과징금",
-   "traffic": "200+",
-   "when": "12월 30일 13:50",
-   "news": [
-    {
-     "title": "\"할인 끝났는데 더 싸졌다고?\"…화장품 '타임특가'의 배신",
-     "url": "https://www.hankyung.com/article/202612301149g",
-     "source": "한국경제"
-    },
-    {
-     "title": "화장품 할인율 부풀린 업체 6곳, 과징금 15억 8천만 원",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10004216_36932.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "박건우",
-   "traffic": "1000+",
-   "when": "12월 30일 13:30",
-   "news": [
-    {
-     "title": "박건우, NC와 4년 60억 비FA 다년계약‥2031년까지 동행",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10004199_36946.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
-     "url": "https://www.yna.co.kr/view/AKR20261230099700007",
-     "source": "연합뉴스"
+     "title": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
+     "url": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame",
+     "source": "NBA.com"
     }
    ]
   }
