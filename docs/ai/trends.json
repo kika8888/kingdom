@@ -1,61 +1,27 @@
 {
- "updated": "2026-12-30 18:23",
+ "updated": "2026-12-30 19:23",
  "items": [
   {
-   "kw": "이정현 검사",
+   "kw": "김태희",
    "traffic": "2000+",
-   "when": "12월 30일 17:00",
+   "when": "12월 30일 18:00",
    "news": [
     {
-     "title": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004207_36911.html",
-     "source": "MBC 뉴스"
+     "title": "비·김태희 부부도 당한 '청담동 50억 깡통전세'…\"65억이라던 집값은 33억으로 폭락\"",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122900833.html",
+     "source": "땅집고"
     },
     {
-     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-     "url": "https://www.yna.co.kr/view/AKR20261230155400011",
-     "source": "연합뉴스"
+     "title": "65억→52억→41억에도 안 팔렸다…비·김태희 살던 청담동 아파트 결국 `반값 경매`",
+     "url": "https://www.imaeil.com/page/view/2026122807442884504",
+     "source": "매일신문"
     }
    ]
   },
   {
-   "kw": "미스터트롯",
-   "traffic": "1000+",
-   "when": "12월 30일 17:00",
-   "news": [
-    {
-     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
-     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "후보",
-   "traffic": "200+",
-   "when": "12월 30일 16:40",
-   "news": [
-    {
-     "title": "전남광주체육회장 후보 3명 전원 등록무효…선거날 투표 취소",
-     "url": "https://www.yna.co.kr/view/AKR20261230102600054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "’선거날 투표 취소’...전남광주체육회장 후보 3명 전원 등록무효",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230153515ton",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "보스턴다이내믹스",
-   "traffic": "200+",
-   "when": "12월 30일 16:40",
+   "kw": "보스턴 다이내믹스",
+   "traffic": "500+",
+   "when": "12월 30일 18:00",
    "news": [
     {
      "title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
@@ -66,6 +32,125 @@
      "title": "북미 로봇용 영구자석 수주에 관절 부품까지 주목…매수자금 부족하다면",
      "url": "https://view.asiae.co.kr/article/2026122815570975937",
      "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "kw": "김경화",
+   "traffic": "100+",
+   "when": "12월 30일 18:00",
+   "news": [
+    {
+     "title": "자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄줄이 합격",
+     "url": "https://www.mk.co.kr/news/hot-issues/12245721",
+     "source": "매일경제"
+    },
+    {
+     "title": "김경화, 둘째 딸 대입 경사…서울대 포함 명문대 4곳서 합격증 6장",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856289",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "traffic": "500+",
+   "when": "12월 30일 18:00",
+   "news": [
+    {
+     "title": "아이유, 컴백 전 ‘날벼락’... 타이틀곡 “욕설·저속한 표현” 방송 심의 ‘부적격’",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/30/GUZWKNTCMNRWGOJTMYYDOZLDGQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "12곡 중 단 1곡이 걸렸다…아이유 신곡, KBS 방송 부적격 판정",
+     "url": "https://www.mk.co.kr/news/entertain/12246363",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "이태석",
+   "traffic": "200+",
+   "when": "12월 30일 17:50",
+   "news": [
+    {
+     "title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
+     "url": "https://www.yna.co.kr/view/AKR20261230162900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752054",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "삼전닉스",
+   "traffic": "500+",
+   "when": "12월 30일 17:40",
+   "news": [
+    {
+     "title": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍",
+     "url": "https://www.mk.co.kr/news/business/12246319",
+     "source": "매일경제"
+    },
+    {
+     "title": "삼전닉스 잘 나간다더니…\"D램 창고에 쌓일 판\" 섬뜩한 전망 [테크로그]",
+     "url": "https://www.hankyung.com/article/202612300252g",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "kw": "이정현 검사",
+   "traffic": "2000+",
+   "when": "12월 30일 17:00",
+   "news": [
+    {
+     "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+     "url": "https://www.yna.co.kr/view/AKR20261230154400001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국힘, 이정현 검찰총장 지명에 “’공소취소청장’이라 불러야“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230184421cBl",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "미스터트롯",
+   "traffic": "1000+",
+   "when": "12월 30일 17:00",
+   "news": [
+    {
+     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "후보",
+   "traffic": "500+",
+   "when": "12월 30일 16:40",
+   "news": [
+    {
+     "title": "’선거날 투표 취소’...전남광주체육회장 후보 3명 전원 등록무효",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230153515ton",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "전남광주통합체육회장 선거 2파전 재편…송진호 '등록무효'",
+     "url": "https://www.yna.co.kr/view/AKR20261229039600054",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -83,91 +168,6 @@
      "title": "CES 2027 To Showcase Physical AI, From Robotaxis To AI Wearables",
      "url": "https://www.investors.com/news/technology/ces-2027-physical-ai-robotaxis-ai-wearables/",
      "source": "Investor's Business Daily"
-    }
-   ]
-  },
-  {
-   "kw": "정은경",
-   "traffic": "100+",
-   "when": "12월 30일 16:30",
-   "news": [
-    {
-     "title": "[동정] 복지장관, 연말맞아 아동양육시설 은평천사원 방문",
-     "url": "https://www.yna.co.kr/view/AKR20261230116100530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"저마다 꿈을 키워가도록\" 정은경 장관, 연말 맞아 아이들과 따뜻한 한 끼",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=465041",
-     "source": "서울Pn"
-    }
-   ]
-  },
-  {
-   "kw": "손태승",
-   "traffic": "1000+",
-   "when": "12월 30일 16:20",
-   "news": [
-    {
-     "title": "[단독] 공소청, ‘517억 부당대출’ 손태승 전 우리금융 회장 징역 10년 구형… 처남은 17년",
-     "url": "https://www.chosun.com/national/national_general/2026/12/30/BRRPJMJFMBGYZECGAA6F3DZI3E/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'친인척 부당대출' 손태승 전 우리금융 회장 징역 10년 구형",
-     "url": "https://news.tf.co.kr/read/life/2407254.htm",
-     "source": "더팩트"
-    }
-   ]
-  },
-  {
-   "kw": "김의겸",
-   "traffic": "1000+",
-   "when": "12월 30일 16:00",
-   "news": [
-    {
-     "title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임",
-     "url": "https://www.khan.co.kr/article/202612301637001",
-     "source": "경향신문"
-    },
-    {
-     "title": "“탄핵 인용 자신 없어” “예쁜 애 떡주듯 공천”…與 곳곳서 파열음 [위기의 김민석號]",
-     "url": "https://www.sedaily.com/article/20132785",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "배우",
-   "traffic": "200+",
-   "when": "12월 30일 15:40",
-   "news": [
-    {
-     "title": "[사진]김혜윤, '빛나는 미소로'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/HAZGCOJQMQ4DCZTCGZRWCYZSME/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[포토] 김혜윤, 새해 흥행은 ‘고딩형사’가 체포하겠어",
-     "url": "https://www.mk.co.kr/news/photos/12246148",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "서경석",
-   "traffic": "500+",
-   "when": "12월 30일 15:30",
-   "news": [
-    {
-     "title": "‘육사수석·서울대’ 서경석, \"14세 딸 공부 억지로 안 시켜..유전보다 노력 90%\" ('신여성')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GFTDONZZGM2GMMBZG4YDKM3CGQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "‘육사→서울대’ 서경석 “공부, 유전·노력보다 절실함” (‘신여성’)",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12245701",
-     "source": "매일경제"
     }
    ]
   }
