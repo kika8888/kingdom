@@ -1,26 +1,145 @@
 {
- "updated": "2026-12-30 12:23",
+ "updated": "2026-12-30 13:23",
  "items": [
+  {
+   "kw": "퇴직",
+   "traffic": "1000+",
+   "when": "12월 30일 12:20",
+   "news": [
+    {
+     "title": "퇴직연금사업자 평가 전면 개편…수익률·연금수령 성과 따진다",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376803",
+     "source": "전기신문"
+    },
+    {
+     "title": "퇴직연금사업자 '수익률' 평가 늘린다…내후년 전체순위 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261230061800530",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "새크라멘토 대 필라데피아",
+   "traffic": "500+",
+   "when": "12월 30일 12:10",
+   "news": [
+    {
+     "title": "Philadelphia 76ers at Sacramento Kings - NBA Game Summary - Dec 29, 2026",
+     "url": "https://www.usatoday.com/sports/nba/event/2026/3019121/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=2",
+     "source": "USA Today"
+    },
+    {
+     "title": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+     "url": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "kw": "인천발 ktx",
+   "traffic": "2000+",
+   "when": "12월 30일 12:10",
+   "news": [
+    {
+     "title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429",
+     "source": "국제신문"
+    },
+    {
+     "title": "전남광주 철도사업 5개 국가철도망 계획 최종 반영",
+     "url": "https://www.yna.co.kr/view/AKR20261230086200054",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "장인화",
+   "traffic": "200+",
+   "when": "12월 30일 11:50",
+   "news": [
+    {
+     "title": "포스코 차기 회장 인선 본격화…장인화 회장 연임에 쏠리는 시선",
+     "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993464",
+     "source": "매일경제TV"
+    },
+    {
+     "title": "[디깅노트] 포스코 회추위, 노조에 흔들려선 안 된다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682350",
+     "source": "블로터"
+    }
+   ]
+  },
+  {
+   "kw": "테슬라",
+   "traffic": "2000+",
+   "when": "12월 30일 11:40",
+   "news": [
+    {
+     "title": "\"전원 끊기면 문 안 열려\" 美 테슬라 결함 조사 370만 대로 확대",
+     "url": "https://auto.danawa.com/news/6093453",
+     "source": "다나와 자동차"
+    },
+    {
+     "title": "배터리 방전되면 차 문 못 연다… 美, 테슬라 370만대 정밀 조사",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004414",
+     "source": "IT조선"
+    }
+   ]
+  },
+  {
+   "kw": "제미나이 해킹",
+   "traffic": "100+",
+   "when": "12월 30일 11:40",
+   "news": [
+    {
+     "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+     "url": "https://www.mk.co.kr/news/it/12245656",
+     "source": "매일경제"
+    },
+    {
+     "title": "구글, 해킹으로 '제미나이4' 코드 유출…비공개 AI도 피해",
+     "url": "https://zdnet.co.kr/view/?no=20261230083041",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
   {
    "kw": "인공지능",
    "traffic": "1000+",
    "when": "12월 30일 11:20",
    "news": [
     {
-     "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-     "url": "https://www.etnews.com/20261230000092",
-     "source": "전자신문"
+     "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다.",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978884&pWise=sub&pWiseSub=C4",
+     "source": "대한민국 정책브리핑"
     },
     {
-     "title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다.",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978884",
-     "source": "대한민국 정책브리핑"
+     "title": "AI비서가 같은 민원 3회 반복하면 상담 종료…가이드라인 마련",
+     "url": "https://www.yna.co.kr/view/AKR20261230087600530",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이승엽",
+   "traffic": "100+",
+   "when": "12월 30일 11:20",
+   "news": [
+    {
+     "title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "'역시 국민타자' 군인 3명 밥값 대신 내고 후다닥…\"남의 아들 같지 않아서\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/30/MY4GKNRYME3TCNRVHEZTKODCG4/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "전북경찰청",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 30일 11:10",
    "news": [
     {
@@ -49,125 +168,6 @@
      "title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
      "url": "https://www.yna.co.kr/view/AKR20261230035951004",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "교수신문",
-   "traffic": "500+",
-   "when": "12월 30일 10:40",
-   "news": [
-    {
-     "title": "교수는 줄고 있는데 ‘논문·저술’은 늘었다… 연구비는 '상위 20곳’으로 더 쏠려",
-     "url": "https://www.kyosu.net/news/articleView.html?idxno=214245",
-     "source": "교수신문"
-    },
-    {
-     "title": "2025년 국내 대학 논문 수 7만 편 돌파 ...역대 최다",
-     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281103375665",
-     "source": "YTN 사이언스"
-    }
-   ]
-  },
-  {
-   "kw": "엑소",
-   "traffic": "200+",
-   "when": "12월 30일 10:40",
-   "news": [
-    {
-     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230067000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "성과급",
-   "traffic": "2000+",
-   "when": "12월 30일 10:30",
-   "news": [
-    {
-     "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
-     "url": "https://www.yna.co.kr/view/AKR20261229135800002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“성과급만 1인당 4천만원” 연봉 1억대 은행권 역대급 돈잔치",
-     "url": "https://www.kyeonggi.com/article/20261230580044",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "국민건강보험공단",
-   "traffic": "2000+",
-   "when": "12월 30일 10:30",
-   "news": [
-    {
-     "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229077800001",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
-     "url": "https://www.mk.co.kr/news/economy/12245155",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "무기",
-   "traffic": "500+",
-   "when": "12월 30일 10:30",
-   "news": [
-    {
-     "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
-     "url": "https://www.yna.co.kr/view/AKR20261230046800504",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방산 입찰 '최저가 출혈경쟁' 제동, 낙찰하한율 올리고 기술 배점 90점으로 확대",
-     "url": "https://www.fnnews.com/news/202612301003069735",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "하이닉스 배당금",
-   "traffic": "200+",
-   "when": "12월 30일 10:30",
-   "news": [
-    {
-     "title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230025500008",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-     "url": "https://stock.mk.co.kr/news/view/1225382",
-     "source": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "kw": "두나무",
-   "traffic": "100+",
-   "when": "12월 30일 10:30",
-   "news": [
-    {
-     "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
-     "url": "https://www.yna.co.kr/view/AKR20261230081500002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "네이버·두나무 결합 불허…스테이블코인까지 염두 '사전규제' 논란 불가피",
-     "url": "https://zdnet.co.kr/view/?no=20261230110249",
-     "source": "지디넷코리아"
     }
    ]
   }
