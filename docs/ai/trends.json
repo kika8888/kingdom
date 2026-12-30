@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 03:23",
+ "updated": "2026-12-31 04:23",
  "items": [
   {
    "kw": "의료",
@@ -20,18 +20,18 @@
   },
   {
    "kw": "new year's eve",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 31일 00:20",
    "news": [
     {
-     "title": "Philadelphia Officials Urge Safety Ahead of New Year's Eve",
-     "url": "https://cwibc.co.id/en/philadelphia-new-years-safety",
-     "source": "cwibc.co.id"
+     "title": "Clark County issues smoke advisory ahead of New Year's fireworks",
+     "url": "https://news3lv.com/news/local/clark-county-smoke-advisory-new-years-fireworks-nye-january-1-2027-las-vegas-strip-celebrations",
+     "source": "KSNV"
     },
     {
-     "title": "What time are the Philly New Year's Eve fireworks? 6 p.m. and midnight, plus road closures and SEPTA",
-     "url": "https://www.nacionale.com/en/articles/philly-new-years-eve-2026-fireworks-times-road-closures-septa-safety-rules",
-     "source": "Nacionale"
+     "title": "Las Vegas gets smoke alert before dazzling fireworks show",
+     "url": "https://rollingout.com/2026/12/30/las-vegas-get-smoke-alert-fireworks-show/",
+     "source": "Rolling Out"
     }
    ]
   },
@@ -41,14 +41,14 @@
    "when": "12월 31일 00:00",
    "news": [
     {
-     "title": "샹젤리제 거리의 2027년 새해 전야 행사, 반입 금지 물품은?",
-     "url": "https://www.sortiraparis.com/ko/sosig/palieseo/articles/362601-2027nyeon-syangjellije-geoli-saehaemaj-i-haengsa-ban-ib-geumji-mulpum-eun",
-     "source": "Sortir à Paris"
+     "title": "형형색색의 황홀한 새해맞이 색종이",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261230_0002336254&pID=1&cID=&sID=1&type=photoMain&idx=2",
+     "source": "뉴시스"
     },
     {
-     "title": "새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지",
-     "url": "https://news.jkn.co.kr/post/1213313",
-     "source": "재경일보"
+     "title": "[잇슈 SNS] 뉴욕 타임스스퀘어의 2027 새해맞이 ‘크리스털 볼’ 공개",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750367",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -70,6 +70,23 @@
    ]
   },
   {
+   "kw": "시그널",
+   "traffic": "100+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "올리브영",
    "traffic": "1000+",
    "when": "12월 30일 23:50",
@@ -87,36 +104,19 @@
    ]
   },
   {
-   "kw": "공소청",
-   "traffic": "200+",
-   "when": "12월 30일 23:50",
+   "kw": "김재명",
+   "traffic": "5000+",
+   "when": "12월 30일 23:30",
    "news": [
     {
-     "title": "공소청 수사 유예기간 오늘 만료…檢수사권 완전히 사라져",
-     "url": "https://www.yna.co.kr/view/AKR20261230167300004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "공소청 검사 수사권 사라져…‘노태우 비자금’ 등 중수청 이송",
-     "url": "https://www.donga.com/news/Society/article/all/20261230/135292186/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "시그널",
-   "traffic": "100+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
+     "title": "이병철 삼성 종잣돈 지켰다... 김재명 동서 명예회장 별세",
+     "url": "https://www.chosun.com/national/people/2026/12/30/646KQB53JFF2BDOHIM7PVOQF5M/",
      "source": "조선일보"
+    },
+    {
+     "title": "‘세계최초 커피믹스 개발’ 김재명 동서 명예회장 별세…향년 104세",
+     "url": "https://www.donga.com/news/People/article/all/20261230/135292418/1",
+     "source": "동아일보"
     }
    ]
   },
