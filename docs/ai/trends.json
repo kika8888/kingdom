@@ -1,95 +1,129 @@
 {
- "updated": "2026-12-31 06:23",
+ "updated": "2026-12-31 07:23",
  "items": [
   {
-   "kw": "송일국",
+   "kw": "박병 은",
    "traffic": "1000+",
-   "when": "12월 31일 05:10",
+   "when": "12월 31일 06:20",
    "news": [
     {
-     "title": "故 최불암, 특별감사패…대리 수상 송일국 “많은 아이들의 아버지” [MBC 연기대상]",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12246562",
-     "source": "매일경제"
+     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+     "url": "https://www.yna.co.kr/view/AKR20261230032700005",
+     "source": "연합뉴스"
     },
     {
-     "title": "[MBC 연기대상] '영원한 국민 아버지' 故 최불암 추모…송일국 대리 수상",
-     "url": "https://news.tf.co.kr/read/entertain/2407406.htm",
-     "source": "더팩트"
+     "title": "‘가족계획’ 박병은, 새신랑 된다…3월 비연예인 연인과 결혼식",
+     "url": "https://www.khan.co.kr/article/202612301004001",
+     "source": "경향신문"
     }
    ]
   },
   {
-   "kw": "man utd đấu với sunderland",
-   "traffic": "200+",
-   "when": "12월 31일 05:10",
+   "kw": "퇴직",
+   "traffic": "500+",
+   "when": "12월 31일 06:20",
    "news": [
     {
-     "title": "Trực tiếp bóng đá MU - Sunderland: Lịch sử đối đầu nghiêng hẳn về MU (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-sunderland-lan-dau-thang-2-tran-lien-tiep-ngoai-hang-anh-c48a1823570.html",
-     "source": "Tin tức 24h"
+     "title": "퇴직연금사업자 평가 전면 개편…수익률·연금수령 성과 따진다",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376803",
+     "source": "전기신문"
     },
     {
-     "title": "Siêu máy tính dự đoán trận quyết đấu giữa Man Utd và Sunderland",
-     "url": "https://dantri.com.vn/the-thao/sieu-may-tinh-du-doan-tran-quyet-dau-giua-man-utd-va-sunderland-20261230143850181.htm",
-     "source": "Báo Dân trí"
+     "title": "퇴직연금 평가방식 달라진다…금융사 평가 수익률·연금수령 중심 개편",
+     "url": "https://www.viva100.com/article/20261230500671",
+     "source": "브릿지경제"
     }
    ]
   },
   {
-   "kw": "김민수",
+   "kw": "구축함",
    "traffic": "200+",
-   "when": "12월 31일 05:10",
+   "when": "12월 31일 06:10",
    "news": [
     {
-     "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
+     "title": "최신예 이지스구축함 '다산정약용함' 해군 취역식 열려",
+     "url": "https://bs.nocutnews.co.kr/news/6627955",
+     "source": "부산노컷"
+    },
+    {
+     "title": "‘함정 명가’ HD현대중공업…최초 전투함 생산, 해양방산 역사 50주년[이현호의 방산!톡]",
+     "url": "https://www.sedaily.com/article/20131805",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "한국지엠",
+   "traffic": "100+",
+   "when": "12월 31일 06:10",
+   "news": [
+    {
+     "title": "잘 만들긴 했는데, 한국서 통할까…뷰익 '엘렉트라 E7'",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01459606645684096",
+     "source": "마켓인"
+    },
+    {
+     "title": "[단독] ‘사전예약 6000대라더니’⋯ 한국지엠, 뷰익도 내수도 ‘목표 미달’",
+     "url": "https://www.viva100.com/article/20261230500674",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "유튜버",
+   "traffic": "100+",
+   "when": "12월 31일 06:10",
+   "news": [
+    {
+     "title": "'알바라도 쓸걸'…1272만원 날린 유튜버 '땅을 쳤다' [판결문 속의 세상]",
+     "url": "https://www.hankyung.com/article/202612285747i",
+     "source": "한국경제"
+    },
+    {
+     "title": "직원도 시설도 없는 유튜버, 창업 세금 감면 소송 패소⋯'기업'에 해당 안 돼",
+     "url": "https://lawtalknews.co.kr/article/NSCPM0OIUL8Z",
+     "source": "로톡뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "แอสตันวิลลา พบ ลิเวอร์พูล",
+   "traffic": "200+",
+   "when": "12월 31일 06:00",
+   "news": [
+    {
+     "title": "แอสตัน วิลล่า พบ ลิเวอร์พูล : ปรับ 4 ตำแหน่ง, วางใจ อิซัค ล่าตาข่าย! คาดไลน์อัพหงส์เยือนสิงห์ผงาด",
+     "url": "https://www.siamsport.co.th/football-international/premierleague/113852/",
+     "source": "Siamsport"
+    },
+    {
+     "title": "การทำนายผลการแข่งขันระหว่างแอสตันวิลล่ากับลิเวอร์พูล เวลา 03:15 น. วันที่ 31 ธันวาคม: การต่อสู้เพื่อแย่งชิงตำแหน่งท็อป 4",
+     "url": "https://www.vietnam.vn/th/nhan-dinh-aston-villa-vs-liverpool-03h15-ngay-31-12-tran-chien-vi-top-4",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "kw": "epl 순위",
+   "traffic": "100+",
+   "when": "12월 31일 06:00",
+   "news": [
+    {
+     "title": "‘칼버트-르윈 선제 PK·슈타흐 멀티골’ 리즈, 헐 시티 5-0 완파…4위 도약",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856400",
      "source": "제민일보"
     },
     {
-     "title": "'1000억 바르사행' 말까지 나왔다…김민수 \"난 아직 배고프다\" 5경기 4골 대폭발",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/30/HFRTANBXMU3DMYJZGNRDSNZTGM/",
+     "title": "\"여권 꺼내라!\" 진짜 '리즈 시절' 돌아온다…24년 만에 PL 4위권 진입, UCL 꿈꾸는 팬들에 감독은 \"일단 잔류부터\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/30/GAYDSNBSMU2DQM3CHBSGGMLFME/",
      "source": "조선일보"
     }
    ]
   },
   {
-   "kw": "프리미어리그",
+   "kw": "aston villa vs liverpool",
    "traffic": "500+",
-   "when": "12월 31일 05:00",
-   "news": [
-    {
-     "title": "[포토뉴스]골 들어가유~ 브라이턴·토트넘 ‘승점 1점씩’",
-     "url": "https://www.khan.co.kr/article/20261230200800A",
-     "source": "경향신문"
-    },
-    {
-     "title": "이른 시간 선제골 넣는 마르무시",
-     "url": "https://www.newsis.com/view/NISI20261230_0002336493",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "fulham vs arsenal",
-   "traffic": "200+",
-   "when": "12월 31일 05:00",
-   "news": [
-    {
-     "title": "~+~(ESPN@TV)FREE!* Arsenal vs Fulham Premier League Football live fRee ON Tv Channel 30 Dec, 2026",
-     "url": "https://steady.page/en/eplofficiallive/posts/5a0f3ea2-7774-4591-9256-5035b42a591d",
-     "source": "Steady"
-    },
-    {
-     "title": "Saka misses Fulham clash as Timber and Guimarães return",
-     "url": "https://www.tufutbolero.com/en/news/saka-misses-fulham-clash-as-timber-and-guimaraes-return-d328af",
-     "source": "Tu Futbolero"
-    }
-   ]
-  },
-  {
-   "kw": "epl",
-   "traffic": "200+",
-   "when": "12월 31일 05:00",
+   "when": "12월 31일 05:50",
    "news": [
     {
      "title": "Aston Villa vs Liverpool Confirmed Lineups",
@@ -97,77 +131,43 @@
      "source": "WhoScored.com"
     },
     {
-     "title": "Premier League 2026-27 – 𝐋𝐢𝐯𝐞 𝐅𝐨𝐨𝐭𝐛𝐚𝐥𝐥: Liverpool vs Aston Villa",
-     "url": "https://steady.page/en/epl-live-tv/posts/abfec658-4862-4cf1-bb5b-fcd29ca3d8ee?en.direct",
+     "title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
+     "url": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df",
      "source": "Steady"
     }
    ]
   },
   {
-   "kw": "แมนยู พบ ซันเดอร์แลนด์",
-   "traffic": "200+",
-   "when": "12월 31일 04:50",
+   "kw": "권희동",
+   "traffic": "1000+",
+   "when": "12월 31일 05:40",
    "news": [
     {
-     "title": "อาร์เซนอลนำตาราง แมนเชสเตอร์ซิตี้ตาม 4 แต้ม ศึกพรีเมียร์ลีกนัดที่ 18 ปิดปี 2026",
-     "url": "https://m.dongqiudi.com/th/news/551630",
-     "source": "懂球帝"
+     "title": "NC, 외부 FA ‘빈손’… 집토끼 단속 집중",
+     "url": "https://m.knnews.co.kr/mView.php?idxno=1558763",
+     "source": "경남신문"
     },
     {
-     "title": "อัตราต่อรอง Opta สำหรับเกม MU vs Sunderland: โอกาสของปีศาจแดง",
-     "url": "https://www.vietnam.vn/th/ty-le-thang-mu-vs-sunderland-theo-opta-co-hoi-cho-quy-do",
-     "source": "Vietnam.vn"
+     "title": "권희동 NC 재계약 협상 연내 마무리 어려울 듯",
+     "url": "https://news.jkn.co.kr/post/1213606",
+     "source": "재경일보"
     }
    ]
   },
   {
-   "kw": "pl",
-   "traffic": "100+",
-   "when": "12월 31일 04:50",
-   "news": [
-    {
-     "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
-     "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news",
-     "source": "Newsmax Polska"
-    },
-    {
-     "title": "Polskie finanse publiczne na krawędzi. Najgorsze może nadejść przed przekroczeniem progu",
-     "url": "https://edgp.gazetaprawna.pl/magazyn/artykuly/11421692,z-garbem-na-klifie-finanse-publiczne-w-2027-r.html",
-     "source": "Gazeta Prawna"
-    }
-   ]
-  },
-  {
-   "kw": "코번트리 대 브렌트퍼드",
-   "traffic": "500+",
-   "when": "12월 31일 04:40",
-   "news": [
-    {
-     "title": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
-     "source": "BBC"
-    },
-    {
-     "title": "Coventry City v Brentford confirmed team news: Caoimhín Kelleher and Kevin Schade start at CBS Arena",
-     "url": "https://www.brentfordfc.com/en/news/first-team-confirmed-coventry-city-v-brentford-premier-league-team-news-caoimhin-kelleher-kevin-schade",
-     "source": "Brentford FC"
-    }
-   ]
-  },
-  {
-   "kw": "애스턴 빌라 대 리버풀",
+   "kw": "삼전 닉스",
    "traffic": "2000+",
-   "when": "12월 31일 04:30",
+   "when": "12월 31일 05:40",
    "news": [
     {
-     "title": "Aston Villa 13경기 무패 vs Liverpool, Isak은 7경기 연속 골 침묵",
-     "url": "https://m.dongqiudi.com/ko/news/558166",
-     "source": "懂球帝"
+     "title": "올해 증시 뒤흔들었던 삼전닉스, 최고치 대비 50∼60%대 '뚝'(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261230148100008",
+     "source": "연합뉴스"
     },
     {
-     "title": "아스톤 빌라 vs 리버풀 예측: 빌라 파크에서 리버풀 팬들은 힘든 도전에 직면할 것입니다.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-aston-villa-liverpool-thu-thach-tai-villa-park-cho-the-kop",
-     "source": "Vietnam.vn"
+     "title": "새해 첫 증시 변수는…美 반도체 수출통제·中 배터리 환급 폐지 [코주부]",
+     "url": "https://www.sedaily.com/article/20132778",
+     "source": "서울경제"
     }
    ]
   }
