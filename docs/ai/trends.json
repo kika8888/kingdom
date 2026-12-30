@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-31 05:23",
+ "updated": "2026-12-31 05:44",
  "items": [
   {
-   "kw": "쿠팡플레이",
+   "kw": "코번트리 대 브렌트퍼드",
    "traffic": "200+",
+   "when": "12월 31일 04:40",
+   "news": [
+    {
+     "title": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
+     "source": "BBC"
+    },
+    {
+     "title": "Coventry City v Brentford confirmed team news: Caoimhín Kelleher and Kevin Schade start at CBS Arena",
+     "url": "https://www.brentfordfc.com/en/news/first-team-confirmed-coventry-city-v-brentford-premier-league-team-news-caoimhin-kelleher-kevin-schade",
+     "source": "Brentford FC"
+    }
+   ]
+  },
+  {
+   "kw": "ngoại hạng anh",
+   "traffic": "100+",
+   "when": "12월 31일 04:40",
+   "news": [
+    {
+     "title": "Trực tiếp bóng đá MU - Sunderland: Lịch sử đối đầu nghiêng hẳn về MU (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-sunderland-lan-dau-thang-2-tran-lien-tiep-ngoai-hang-anh-c48a1823570.html",
+     "source": "Tin tức 24h"
+    },
+    {
+     "title": "Siêu máy tính dự đoán trận quyết đấu giữa Man Utd và Sunderland",
+     "url": "https://dantri.com.vn/the-thao/sieu-may-tinh-du-doan-tran-quyet-dau-giua-man-utd-va-sunderland-20261230143850181.htm",
+     "source": "Báo Dân trí"
+    }
+   ]
+  },
+  {
+   "kw": "애스턴 빌라 대 리버풀",
+   "traffic": "1000+",
+   "when": "12월 31일 04:30",
+   "news": [
+    {
+     "title": "아스톤 빌라 vs 리버풀 예측: 빌라 파크에서 리버풀 팬들은 힘든 도전에 직면할 것입니다.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-aston-villa-liverpool-thu-thach-tai-villa-park-cho-the-kop",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "프리미어리그: 이삭 \"모든 대회 경쟁하며 2027년 트로피 원해\"",
+     "url": "https://m.dongqiudi.com/ko/article/100110410",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "입스위치 대 첼시",
+   "traffic": "500+",
+   "when": "12월 31일 04:30",
+   "news": [
+    {
+     "title": "2026/27 프리미어 리그, 12월 31일 오전 3시 15분 입스위치 타운 대 첼시 경기 생중계 링크",
+     "url": "https://www.vietnam.vn/ko/link-xem-truc-tiep-ipswich-town-vs-chelsea-3h15-ngay-31-12-ngoai-hang-anh-2026-27",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "입스위치 타운 대 첼시 킥오프 시간·방송·성적·맞대결·부상 | 프리미어리그",
+     "url": "https://m.dongqiudi.com/ko/qa/match/54483842",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "man utd vs sunderland",
+   "traffic": "500+",
+   "when": "12월 31일 04:30",
+   "news": [
+    {
+     "title": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Manchester United vs. Sunderland - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "kw": "쿠팡플레이",
+   "traffic": "500+",
    "when": "12월 31일 04:20",
    "news": [
     {
@@ -19,8 +104,42 @@
    ]
   },
   {
-   "kw": "풀럼 대 아스널",
+   "kw": "뉴캐슬 대 노팅엄 포레스트",
    "traffic": "1000+",
+   "when": "12월 31일 04:10",
+   "news": [
+    {
+     "title": "경기 프리뷰: 크리스탈 팰리스 vs 본머스, 12월 31일 오전 2시 30분: 셀허스트 파크, 홈 이점.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-crystal-palace-vs-bournemouth-2h30-ngay-31-12-diem-tua-selhurst-park",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "프리미어리그: 뉴캐슬, 노팅엄 포레스트와 최근 6차례 맞대결 무패",
+     "url": "https://m.dongqiudi.com/ko/article/100111116",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "주진우",
+   "traffic": "2000+",
+   "when": "12월 31일 04:10",
+   "news": [
+    {
+     "title": "“회피와 은폐 전략”·“국회가 입증하라”…재판 뒤 ‘난타전’",
+     "url": "https://mobile.kbs.co.kr/news/view.do?ncd=8752311",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "국회측 “‘대법원장이 격려금 지급’ 명시 문건 확보”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135294551/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "풀럼 대 아스널",
+   "traffic": "2000+",
    "when": "12월 31일 03:50",
    "news": [
     {
@@ -49,125 +168,6 @@
      "title": "[오피셜]맨체스터 유나이티드 공식발표, 하늘이 포체티노 감독 안 버렸다...리산드로 극적 훈련 복귀→쿠냐-더 리흐트 선덜랜드전 출전 불투명",
      "url": "https://www.sportschosun.com/football/2026-12-30/202612300100170540012668",
      "source": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "kw": "의료",
-   "traffic": "100+",
-   "when": "12월 31일 01:20",
-   "news": [
-    {
-     "title": "내년 2월부터 동네의원 10분 진료에 심층진료수가…13년 만에 의료질평가도 전면 개편",
-     "url": "https://www.medigatenews.com/news/3668738599",
-     "source": "MEDI:GATE NEWS"
-    },
-    {
-     "title": "상급종합병원·종합병원 평가 분리해 역할·기능 강화",
-     "url": "https://www.yna.co.kr/view/AKR20261230095700530",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "new year's eve",
-   "traffic": "2000+",
-   "when": "12월 31일 00:20",
-   "news": [
-    {
-     "title": "The best cities for celebrating New Year’s Eve? Where we rank",
-     "url": "https://www.tampabay.com/news/florida/2026/12/30/best-cities-for-new-years-eve-tampa-st-petersburg/",
-     "source": "Tampa Bay Times"
-    },
-    {
-     "title": "Big Apple, big bill: New York tops New Year’s Eve ranking, last on costs",
-     "url": "https://www.1011now.com/2026/12/30/big-apple-big-bill-new-york-tops-new-years-eve-ranking-last-costs/",
-     "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
-    }
-   ]
-  },
-  {
-   "kw": "새해 전야",
-   "traffic": "20000+",
-   "when": "12월 31일 00:00",
-   "news": [
-    {
-     "title": "뉴질랜드 새해 전야 ‘손폭죽’도 불법? 11개 지역 폭죽 금지…어기면 최대 징역 2년",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856293",
-     "source": "제민일보"
-    },
-    {
-     "title": "PARIS NEW YEAR BIG PARTY 2027 연말 파티: 100% 축제 분위기의 밤",
-     "url": "https://www.sortiraparis.com/ko/sosig/keuliseumaseuwa-saehae/articles/357330-pali-2027nyeon-saehae-jeon-ya-daehyeong-pati-100-chugje-bun-wigiui-bam",
-     "source": "Sortir à Paris"
-    }
-   ]
-  },
-  {
-   "kw": "사찰",
-   "traffic": "1000+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "산속 사찰에 3억원 마이바흐, ‘무소유’ 주지스님 차였다…태국 발칵",
-     "url": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "사찰에 3억 원대 마이바흐가…신도들 해명 들어보니",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229113455i3X",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "올리브영",
-   "traffic": "1000+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
-     "url": "https://corp.oliveyoung.com/ko/newsroom/press/429",
-     "source": "CJ올리브영"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
-     "url": "https://www.yna.co.kr/view/AKR20261230061000030",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "공소청",
-   "traffic": "200+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "검사들 사건 ‘직접 수사’에서 완전히 손 뗀다…공소청 분리 후 ‘90일 유예기간’ 종료",
-     "url": "https://www.khan.co.kr/article/202612301805001",
-     "source": "경향신문"
-    },
-    {
-     "title": "공소청 검사 직접수사 만료… 노태우 비자금 등 중수청 이송",
-     "url": "https://www.donga.com/news/Society/article/all/20261230/135294541/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "시그널",
-   "traffic": "100+",
-   "when": "12월 30일 23:50",
-   "news": [
-    {
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
-     "source": "조선일보"
     }
    ]
   }
