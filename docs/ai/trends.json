@@ -1,9 +1,77 @@
 {
- "updated": "2026-12-30 14:23",
+ "updated": "2026-12-30 15:01",
  "items": [
   {
+   "kw": "과징금",
+   "traffic": "100+",
+   "when": "12월 30일 13:50",
+   "news": [
+    {
+     "title": "화장품 할인율 부풀렸다…달바 등 6개사 과징금 16억원",
+     "url": "https://www.yna.co.kr/view/AKR20261230052200002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "뷰티업계의 새빨간 거짓말 '오늘만 반값'…정상가부터 가짜였다",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451903",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "박건우",
+   "traffic": "500+",
+   "when": "12월 30일 13:30",
+   "news": [
+    {
+     "title": "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+     "url": "https://www.yna.co.kr/view/AKR20261230099700007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "박건우, NC와 4년 60억 비FA 다년계약‥2031년까지 동행",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10004199_36946.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "판결",
+   "traffic": "200+",
+   "when": "12월 30일 13:30",
+   "news": [
+    {
+     "title": "[판결] “등기부에 없는 대표이사 출석 재판은 위법”",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231720",
+     "source": "법률신문"
+    },
+    {
+     "title": "대법 \"법인 재판에 실질 운영자 아닌 등기상 대표가 출석해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229078900004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "exo",
+   "traffic": "200+",
+   "when": "12월 30일 13:30",
+   "news": [
+    {
+     "title": "Beloved K-Pop Group EXO Is Officially Losing Three Members After Years of Contract Disputes",
+     "url": "https://parade.com/entertainment/beloved-k-pop-group-exo-is-officially-losing-three-members-after-years-of-contract-disputes",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "SM says Chen, Baekhyun and Xiumin will no longer be EXO members in 2027",
+     "url": "https://www.koreatimes.co.kr/entertainment/20261230/sm-says-chen-baekhyun-and-xiumin-will-no-longer-be-exo-members-in-2027",
+     "source": "The Korea Times"
+    }
+   ]
+  },
+  {
    "kw": "추미애",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 30일 13:20",
    "news": [
     {
@@ -12,49 +80,49 @@
      "source": "경향신문"
     },
     {
-     "title": "공소청, '군 복무 특혜 의혹' 추미애·아들 모두 무혐의",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10004190_36918.html",
-     "source": "MBC 뉴스"
+     "title": "[속보] 공소청, ‘군무이탈 및 방조’ 아들·추미애 모두 무혐의",
+     "url": "https://news.jtbc.co.kr/article/NB12335471",
+     "source": "JTBC"
     }
    ]
   },
   {
    "kw": "김설현",
-   "traffic": "200+",
+   "traffic": "100+",
    "when": "12월 30일 13:20",
    "news": [
     {
-     "title": "김설현, 6개월간 발성부터 다시 배웠다…‘별이 떨어지네’ 멜론 톱100 14위",
-     "url": "https://www.donga.com/news/Culture/article/all/20261230/135289357/2",
-     "source": "동아일보"
+     "title": "김설현부터 황재균까지, '디 어워즈 2027' 상 건넨다",
+     "url": "https://www.etnews.com/20261230000222",
+     "source": "전자신문"
     },
     {
-     "title": "드라마 속 가수가 현실 차트 14위 터뜨렸다…설현 ‘민희 제1집’ 3곡 전곡 멜론 핫100 진입",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855992",
-     "source": "제민일보"
+     "title": "\"민희로 화제성 1위\" 김설현 '디 어워즈 2027' 출격한다..12인 시상자 확정 ('디 어워즈')",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/30/GBTDOMDGGVRDKOBSMI4WCNLCME/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "서인영",
-   "traffic": "5000+",
+   "traffic": "20000+",
    "when": "12월 30일 13:10",
    "news": [
-    {
-     "title": "\"남편 최지훈 얼굴 공개\" 서인영, 십자가 앞 '경건 그 자체' 결혼식 현장 공개 [순간포착]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/HFQTIYTFG4YWCMZUGYYGKYTEGQ/",
-     "source": "조선일보"
-    },
     {
      "title": "‘재혼’ 서인영, 6세 연상 남편과 결혼식 현장 보니",
      "url": "https://www.mk.co.kr/news/hot-issues/12245692",
      "source": "매일경제"
+    },
+    {
+     "title": "\"남편 최지훈 얼굴 공개\" 서인영, 십자가 앞 '경건 그 자체' 결혼식 현장 공개 [순간포착]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/HFQTIYTFG4YWCMZUGYYGKYTEGQ/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "메가프로젝트",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 30일 13:10",
    "news": [
     {
@@ -71,7 +139,7 @@
   },
   {
    "kw": "추신수",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 30일 13:10",
    "news": [
     {
@@ -87,87 +155,19 @@
    ]
   },
   {
-   "kw": "세종특별자치시장",
-   "traffic": "200+",
-   "when": "12월 30일 13:00",
+   "kw": "귀금속",
+   "traffic": "100+",
+   "when": "12월 30일 13:10",
    "news": [
     {
-     "title": "행정수도 완성·자족기능 확충…세종시, 내년 5대 핵심과제 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261230071600063",
-     "source": "연합뉴스"
+     "title": "금 하락세, 반등의 실마리가 될 4가지 요인",
+     "url": "https://story.pay.naver.com/content/4339_33_C1",
+     "source": "네이버페이 머니스토리"
     },
     {
-     "title": "첫째 낳으면 1000만원 ‘아이맞이지원금’ 준다···세종시장 “행정수도 특별법 제정 총력”",
-     "url": "https://www.khan.co.kr/article/202612301006001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "쿠퍼 플래그",
-   "traffic": "200+",
-   "when": "12월 30일 12:50",
-   "news": [
-    {
-     "title": "[스포츠 영상] 상대 위로 날아오른 덩크슛‥'이게 진짜 하이라이트!'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003737_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "‘MVP 0순위’ 웸반야마, 올스타 1차 팬 투표 전체 1위 ‘르브론 동부 5위’",
-     "url": "https://sports.donga.com/sports/article/all/20261230/135289408/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "신영증권",
-   "traffic": "500+",
-   "when": "12월 30일 12:40",
-   "news": [
-    {
-     "title": "\"100조 버는 삼성전자는 상상도 못했다\"…'2026년 나의 실수' 보고서",
-     "url": "https://www.hankyung.com/article/202612300726i",
-     "source": "한국경제"
-    },
-    {
-     "title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문'",
-     "url": "https://www.yna.co.kr/view/AKR20261230047000008",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "양자 컴퓨터",
-   "traffic": "200+",
-   "when": "12월 30일 12:40",
-   "news": [
-    {
-     "title": "양자내성암호 전환 더 서두를까…류제명 \"일정 추가 점검\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229091400017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "크립토랩, 양자내성암호 전환 서비스 출시…무료 진단부터 전환까지",
-     "url": "https://www.etnews.com/20261230000209",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "해병대",
-   "traffic": "200+",
-   "when": "12월 30일 12:40",
-   "news": [
-    {
-     "title": "해병대, 창설 이후 첫 함정 갖는다…고속전투주정 ‘청새치’ 인도",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02666646645683768&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "방사청, 최신예 3600톤급 호위함 '전남함' 해군에 인도",
-     "url": "https://www.newsis.com/view/NISX20261230_0003929074",
-     "source": "뉴시스"
+     "title": "“한 돈 100만원일 때 팔걸”…68만원대로 밀린 金 내년엔 오를까",
+     "url": "https://www.donga.com/news/Economy/article/all/20261229/135282412/1",
+     "source": "동아일보"
     }
    ]
   }
