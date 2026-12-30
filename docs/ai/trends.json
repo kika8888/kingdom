@@ -1,27 +1,129 @@
 {
- "updated": "2026-12-30 08:27",
+ "updated": "2026-12-30 09:23",
  "items": [
   {
-   "kw": "출연료",
-   "traffic": "1000+",
-   "when": "12월 30일 07:20",
+   "kw": "한반도",
+   "traffic": "500+",
+   "when": "12월 30일 08:20",
    "news": [
     {
-     "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
-     "source": "조선일보"
+     "title": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
+     "url": "https://stock.mk.co.kr/news/view/1157710",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750860",
-     "source": "KBS 뉴스"
+     "title": "한반도 평화공존을 위한 평화체제 추진 시 고려사항",
+     "url": "https://www.sandtimes.co.kr/news/articleView.html?idxno=5524",
+     "source": "샌드타임즈"
     }
    ]
   },
   {
-   "kw": "필라델피아 반도체 지수",
+   "kw": "투수",
    "traffic": "500+",
-   "when": "12월 30일 07:20",
+   "when": "12월 30일 08:20",
+   "news": [
+    {
+     "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "제2의 페디·폰세는 누구?…로렌젠·우드포드·벡·마타, 눈길 사로잡는 외국인 투수",
+     "url": "https://sports.donga.com/sports/article/all/20261230/135284062/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "kw": "thứ hạng của everton gặp man city",
+   "traffic": "200+",
+   "when": "12월 30일 08:20",
+   "news": [
+    {
+     "title": "Video bóng đá Everton - Man City: Cái kết cay đắng (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html",
+     "source": "Tin tức 24h"
+    },
+    {
+     "title": "Thủ môn giá 1,7 triệu bảng cứu Man City",
+     "url": "https://znews.vn/thu-mon-gia-1-7-trieu-bang-cuu-man-city-post1706802.html",
+     "source": "Znews"
+    }
+   ]
+  },
+  {
+   "kw": "앤서니 데이비스",
+   "traffic": "100+",
+   "when": "12월 30일 08:10",
+   "news": [
+    {
+     "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
+     "url": "https://www.yna.co.kr/view/AKR20261230031800007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "블록버스터 트레이드 터졌다! 워싱턴, GSW에 AD 내주고 그린 영입",
+     "url": "https://www.mk.co.kr/news/sports/12245654",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "화재",
+   "traffic": "200+",
+   "when": "12월 30일 08:10",
+   "news": [
+    {
+     "title": "서울 중랑구 망우동 주택서 불‥1명 사망",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10004076_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "서울 용산 이태원 아파트서 화재…60대 남성 심정지",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230065638Q9E",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "이민정",
+   "traffic": "1000+",
+   "when": "12월 30일 07:40",
+   "news": [
+    {
+     "title": "‘이민정♥’ 이병헌, 늦둥이 딸 얼마나 귀하면..여행 내내 품에 쏙 “잇몸 만개 미소”",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GM3TCNZTGAZWMYTFGIYTENBTMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이병헌·이민정 가족 첫 해외여행…비행기서 울고불고한 딸에 진땀",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/29/2026122919545897126",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "everton vs man city standings",
+   "traffic": "1000+",
+   "when": "12월 30일 07:40",
+   "news": [
+    {
+     "title": "Everton earn hard-fought draw against Man City",
+     "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
+     "source": "BBC"
+    },
+    {
+     "title": "Everton 0-0 Manchester City: Premier League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "나스닥 지수",
+   "traffic": "500+",
+   "when": "12월 30일 07:40",
    "news": [
     {
      "title": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
@@ -29,145 +131,43 @@
      "source": "이데일리"
     },
     {
-     "title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
-     "url": "https://www.yna.co.kr/view/AKR20261230014000009",
-     "source": "연합뉴스"
+     "title": "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451808",
+     "source": "연합인포맥스"
     }
    ]
   },
   {
-   "kw": "원혜영",
+   "kw": "래미안원베일리",
    "traffic": "1000+",
-   "when": "12월 30일 07:10",
+   "when": "12월 30일 07:30",
    "news": [
     {
-     "title": "\"추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자\"",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/30/K2KSTCISZNDHPHAWBAXQ3N27EE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[기고] 이제 ‘자택 가족장’의 문을 열자",
-     "url": "https://www.kmib.co.kr/article/20261228500755",
-     "source": "국민일보"
-    }
-   ]
-  },
-  {
-   "kw": "농협",
-   "traffic": "1000+",
-   "when": "12월 30일 07:10",
-   "news": [
-    {
-     "title": "NH농협캐피탈, 양재영 신임 대표 선임… 실적 회복 과제",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004404",
-     "source": "IT조선"
-    },
-    {
-     "title": "NH농협캐피탈 대표에 양재영 선임, 전 NH농협금융지주 리스크관리 부사장",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455558",
-     "source": "비즈니스포스트"
-    }
-   ]
-  },
-  {
-   "kw": "두산에너빌리티",
-   "traffic": "500+",
-   "when": "12월 30일 07:10",
-   "news": [
-    {
-     "title": "두산에너빌리티, 中 초합금·터빈 부품 기업 '웨지 에비에이션'과 기술·공급망 협력 모색",
-     "url": "https://www.theguru.co.kr/news/article.html?no=111596",
-     "source": "더구루"
-    },
-    {
-     "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
-     "url": "https://www.mk.co.kr/news/business/12243736",
+     "title": "“30억 버는데, 대부업체 쯤이야”…반포 ‘로또분양’에 3금융권 대출 문의도",
+     "url": "https://www.mk.co.kr/news/realestate/12244912",
      "source": "매일경제"
+    },
+    {
+     "title": "(추천명단)(#서초구)’디에이치 반포124′ 서울시 장애인 특별공급 기관추천 명단",
+     "url": "https://news.seoul.go.kr/welfare/archives/585432",
+     "source": "분야별 정보"
     }
    ]
   },
   {
-   "kw": "mu",
+   "kw": "간호사",
    "traffic": "200+",
-   "when": "12월 30일 07:10",
+   "when": "12월 30일 07:30",
    "news": [
     {
-     "title": "Lee Mujin Writes and Composes All Tracks for First Full Album",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/J4IR2KTRNNBTNGQ7MWWRJJOXOE/",
-     "source": "조선일보"
+     "title": "신경림 간협 회장 \"간호사 1인당 환자 5명·전담간호사 법제화\"",
+     "url": "https://www.news1.kr/bio/general/6401750",
+     "source": "뉴스1"
     },
     {
-     "title": "Lee Mu-jin Sets Jan. 12 Release for First Full-Length Album, Led by Existentialism",
-     "url": "https://www.mk.co.kr/en/musics/12244732",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "보안뉴스",
-   "traffic": "100+",
-   "when": "12월 30일 07:10",
-   "news": [
-    {
-     "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229073351017",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "운세",
-   "traffic": "2000+",
-   "when": "12월 30일 07:00",
-   "news": [
-    {
-     "title": "[오늘의 운세] 12월 30일 수요일 (음력 11월 22일) 띠별 운세",
-     "url": "https://www.kyeonggi.com/article/20261211580472",
-     "source": "경기일보"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 30일 띠별 운세",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01912246645683768&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "ionq",
-   "traffic": "200+",
-   "when": "12월 30일 07:00",
-   "news": [
-    {
-     "title": "Why Is IONQ Stock Up After Hours?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-hours-233458896.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "S&P 500 Set to Add Flex Spin-Off Axiom, Replacing Aptiv",
-     "url": "https://www.heygotrade.com/en/news/sp-500-adds-axiom-flex-spin-off-replacing-aptiv/",
-     "source": "Gotrade"
-    }
-   ]
-  },
-  {
-   "kw": "사우샘프턴 대 웨스트 햄",
-   "traffic": "200+",
-   "when": "12월 30일 07:00",
-   "news": [
-    {
-     "title": "Southampton vs West Ham United: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c6399nenzn13t",
-     "source": "BBC"
-    },
-    {
-     "title": "Championship: West Ham lead 2-0 at Southampton; Burnley claim first home win of 2026; Blues 3-4 Cardiff",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6x2wexw93v2t?page=2",
-     "source": "BBC"
+     "title": "2027년은 간호법이 현장에서 온전히 작동하는 해가 되어야 합니다",
+     "url": "https://www.medifonews.com/news/article.html?no=221693",
+     "source": "메디포뉴스"
     }
    ]
   }
