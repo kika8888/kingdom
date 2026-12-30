@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-31 00:23",
+ "updated": "2026-12-31 01:23",
  "items": [
+  {
+   "kw": "new year's eve",
+   "traffic": "500+",
+   "when": "12월 31일 00:20",
+   "news": [
+    {
+     "title": "Things to do in Grand Rapids area: New Year’s Eve ball drops, Globetrotters and more",
+     "url": "https://www.mlive.com/news/grand-rapids/2026/12/things-to-do-in-grand-rapids-area-new-years-eve-ball-drops-globetrotters-and-more.html",
+     "source": "MLive.com"
+    },
+    {
+     "title": "Where to catch the fireworks in your city this New Year's Eve",
+     "url": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ]
+  },
+  {
+   "kw": "새해 전야",
+   "traffic": "10000+",
+   "when": "12월 31일 00:00",
+   "news": [
+    {
+     "title": "샹젤리제 거리의 2027년 새해 전야 행사, 반입 금지 물품은?",
+     "url": "https://www.sortiraparis.com/ko/sosig/palieseo/articles/362601-2027nyeon-syangjellije-geoli-saehaemaj-i-haengsa-ban-ib-geumji-mulpum-eun",
+     "source": "Sortir à Paris"
+    },
+    {
+     "title": "르 콩투아르 제네랄에서 즐기는 열대풍 새해 전야@endsection",
+     "url": "https://www.sortiraparis.com/ko/palieseo-patihal-gos/articles/362543-comptoir-general-ui-yeoldaepung-saehae-jeon-ya-pati",
+     "source": "Sortir à Paris"
+    }
+   ]
+  },
+  {
+   "kw": "사찰",
+   "traffic": "500+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "산속 사찰에 3억원 마이바흐, ‘무소유’ 주지스님 차였다…태국 발칵",
+     "url": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "사찰에 3억 원대 마이바흐가…신도들 해명 들어보니",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229113455i3X",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "올리브영",
+   "traffic": "1000+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "중남미 공략하는 K-소비재…산관학 포럼서 전략 공유",
+     "url": "https://www.yna.co.kr/view/AKR20261230033800003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는 유통도 직접",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451863",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "kw": "시그널",
+   "traffic": "100+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+     "url": "https://www.yna.co.kr/view/AKR20261229036800005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "공소청",
+   "traffic": "200+",
+   "when": "12월 30일 23:50",
+   "news": [
+    {
+     "title": "공소청 수사 유예기간 오늘 만료…檢수사권 완전히 사라져",
+     "url": "https://www.yna.co.kr/view/AKR20261230167300004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "공소청 검사 수사권 사라져…‘노태우 비자금’ 등 중수청 이송",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135292186/1",
+     "source": "동아일보"
+    }
+   ]
+  },
   {
    "kw": "한양증권",
    "traffic": "100+",
@@ -13,14 +115,14 @@
    "when": "12월 30일 22:50",
    "news": [
     {
-     "title": "[사설]지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
+     "title": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135292105/1",
      "source": "동아일보"
     },
     {
-     "title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
-     "url": "https://www.yna.co.kr/view/AKR20261230052700530",
-     "source": "연합뉴스"
+     "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
+     "url": "https://www.hankookilbo.com/news/article/A2026123014120005248",
+     "source": "한국일보"
     }
    ]
   },
@@ -35,26 +137,9 @@
      "source": "SBS 뉴스"
     },
     {
-     "title": "Dplus Kia Fails Self-Sale, LCK Steps In to Handle Slot Sale",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917142",
-     "source": "news.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "지석진",
-   "traffic": "200+",
-   "when": "12월 30일 22:20",
-   "news": [
-    {
-     "title": "‘우리들의 발라드’ 문근영, 여자 신인상 수상!",
-     "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450453",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "[ET포토] 지석진, '인자한 미소'",
-     "url": "https://www.etnews.com/20261230000486",
-     "source": "전자신문"
+     "title": "Behind Korea’s esports glory, players struggle to get paid",
+     "url": "https://www.koreaherald.com/article/10984269",
+     "source": "The Korea Herald"
     }
    ]
   },
@@ -72,91 +157,6 @@
      "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
      "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
      "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "혈당",
-   "traffic": "2000+",
-   "when": "12월 30일 22:10",
-   "news": [
-    {
-     "title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447",
-     "source": "아시아투데이"
-    },
-    {
-     "title": "임신성 당뇨 산모, 붙이는 혈당측정기 쓰니…측정 이행률 98%",
-     "url": "https://www.news1.kr/bio/welfare-medical/6402040",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "김신영",
-   "traffic": "200+",
-   "when": "12월 30일 22:10",
-   "news": [
-    {
-     "title": "'MBC 방송연예대상' 김신영, 故 전유성 언급하며 울컥 \"하늘에서 보고 계실 것\"",
-     "url": "https://www.hankookilbo.com/news/article/A2026123000070002729",
-     "source": "한국일보"
-    },
-    {
-     "title": "[ET포토] 류혜영, '화려한 헤어 스타일'",
-     "url": "https://www.etnews.com/20261229000483",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "노바크 조코비치",
-   "traffic": "100+",
-   "when": "12월 30일 22:10",
-   "news": [
-    {
-     "title": "곧 40살 조코비치, 나이를 거슬러 식스 킹스 슬램 결승행",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751284",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "조코비치, 사우디 테니스 이벤트 대회 결승행…무세티와 격돌",
-     "url": "https://www.yna.co.kr/view/AKR20261229064000007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "mbc 연기대상",
-   "traffic": "100+",
-   "when": "12월 30일 21:30",
-   "news": [
-    {
-     "title": "'2026 MBC 연기대상' 신인상에 김태영·최우성·오예주…최우성 \"할머니 덕분에 이 상 받았다\"",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856397",
-     "source": "제민일보"
-    },
-    {
-     "title": "\"창모야 장가갔으면 좋겠어\"...서현진, '최우수연기상' 받고 유쾌한 가족 소환 [순간포착]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GFTGKMZYGEYDSNZUGRTGKZTGMY/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "김다예",
-   "traffic": "1000+",
-   "when": "12월 30일 21:10",
-   "news": [
-    {
-     "title": "박수홍♥김다예 딸, 할머니·할아버지까지 찾으며 “사랑해요” 뭉클",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/MMYWENJRHBTGIYZTMFSDMNBWMM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "박수홍·김다예 딸 재이, \"엄마 사랑해요\" 외친 연말 영상…한 해 성장기 공개",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855903",
-     "source": "제민일보"
     }
    ]
   }
