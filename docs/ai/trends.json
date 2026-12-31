@@ -1,9 +1,83 @@
 {
- "updated": "2026-12-31 19:23",
+ "updated": "2026-12-31 20:22",
  "items": [
   {
-   "kw": "김흥국",
+   "kw": "연기대상",
+   "traffic": "100+",
+   "when": "12월 31일 19:10",
+   "news": [
+    {
+     "title": "'너다연' 이주안, 첫 주연작으로 신인상 \"잔망스러운 우리 팬들, 고마워\"[2026 KBS 연기대상]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GQZGENRWMNTDKY3GGQ2DGZLGG4/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "조아람, 순백의 미녀",
+     "url": "https://www.newspim.com/news/view/20261231000930",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "삼성물산",
+   "traffic": "100+",
+   "when": "12월 31일 19:00",
+   "news": [
+    {
+     "title": "광주 신가동, 3년 만에 삼성물산으로 시공사 교체…공사비 부담은 숙제",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=359105",
+     "source": "녹색경제신문"
+    },
+    {
+     "title": "삼성물산, 광주 신가동 재개발 사업 수주…4천718가구 건설",
+     "url": "https://www.yna.co.kr/view/AKR20261230033000003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "새해 카운트다운",
+   "traffic": "100+",
+   "when": "12월 31일 19:00",
+   "news": [
+    {
+     "title": "강남구, 18기 미디어폴로 새해 희망 쓴다…2027 새해 카운트다운 영상 송출",
+     "url": "https://www.yna.co.kr/view/RPR20261231001400353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "33번 타종·K팝·16분 불꽃쇼…서울 도심 5곳서 새해 카운트다운",
+     "url": "https://www.news1.kr/local/moi/6403887",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "수원 kt 대 고양 소노",
    "traffic": "1000+",
+   "when": "12월 31일 18:50",
+   "news": []
+  },
+  {
+   "kw": "중대범죄수사청",
+   "traffic": "200+",
+   "when": "12월 31일 18:40",
+   "news": [
+    {
+     "title": "중수청 내부 갈등…\"보고 납품 속도 느려, 응분 대가 치를 것\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/31/E57JH7LYSVHDNJSPNRBTKFLUP4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[단독] \"납품 느려, 응분의 대가\"…중수청 과장 메시지에 수사관들 '부글'",
+     "url": "https://www.nocutnews.co.kr/news/6629597",
+     "source": "노컷뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김흥국",
+   "traffic": "2000+",
    "when": "12월 31일 18:20",
    "news": [
     {
@@ -19,19 +93,53 @@
    ]
   },
   {
+   "kw": "sbs 연기대상",
+   "traffic": "100+",
+   "when": "12월 31일 18:20",
+   "news": [
+    {
+     "title": "베스티, 사랑스러운 매력이 돋보이는 축하무대 ♬",
+     "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485452094?div=live_end",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "[사진]신동엽-전소영-표지훈,'연기대상 MC를 맡았어요'",
+     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GEZWCNZRGAZGEM3GGNTDEMBYGA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
    "kw": "홍수",
    "traffic": "1000+",
    "when": "12월 31일 18:00",
    "news": [
     {
-     "title": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
-     "url": "https://news.jtbc.co.kr/article/NB12335690",
-     "source": "JTBC"
+     "title": "[속보] 외교부 “네팔 홍수 실종 한국인 9명 중 2명 시신 신원 확인”",
+     "url": "https://www.khan.co.kr/article/202612311451001",
+     "source": "경향신문"
     },
     {
-     "title": "외교부 \"네팔 홍수 실종 한국인 9명 중 2명 시신 신원 확인\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004495_36911.html",
-     "source": "MBC 뉴스"
+     "title": "찾지 못한 남은 7명은 어디에…\"지금도 수색 작업 계속\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918692",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "양띠",
+   "traffic": "100+",
+   "when": "12월 31일 17:40",
+   "news": [
+    {
+     "title": "레고랜드, 양띠 한 명이면 두 명이 논다 [PS]",
+     "url": "https://sports.donga.com/life/article/all/20261231/135297014/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "레고랜드, 양띠 방문객 동반 1인 무료입장…'양껏 놀자'",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=793892",
+     "source": "싱글리스트"
     }
    ]
   },
@@ -49,125 +157,6 @@
      "title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
      "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156",
      "source": "AP News"
-    }
-   ]
-  },
-  {
-   "kw": "승리",
-   "traffic": "1000+",
-   "when": "12월 31일 17:30",
-   "news": [
-    {
-     "title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
-     "source": "머니투데이"
-    },
-    {
-     "title": "승리 새 증언 나왔다…6억 파티에 모인 사람들, 버닝썬 연결고리?",
-     "url": "https://news.jtbc.co.kr/article/NB12335705",
-     "source": "JTBC"
-    }
-   ]
-  },
-  {
-   "kw": "배스킨라빈스",
-   "traffic": "500+",
-   "when": "12월 31일 17:20",
-   "news": [
-    {
-     "title": "배스킨라빈스, 1월 신제품에 초콜릿·츄러스 조합 적용",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12",
-     "source": "로이슈"
-    },
-    {
-     "title": "배스킨라빈스, 새해 첫 이달의 맛 '초코 빠삭 츄러스' 출시",
-     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256508",
-     "source": "넥스트데일리"
-    }
-   ]
-  },
-  {
-   "kw": "경기일보",
-   "traffic": "200+",
-   "when": "12월 31일 17:20",
-   "news": [
-    {
-     "title": "[오늘의 운세/12월 31일]",
-     "url": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
-     "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251687",
-     "source": "시선뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "보신각",
-   "traffic": "100+",
-   "when": "12월 31일 17:20",
-   "news": [
-    {
-     "title": "韓총리, 전국 한파·대설 예보에 \"취약계층 보호에 만전\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231105300001",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "경찰, 연말연시 행사 안전 관리에 1만 2천 명 배치",
-     "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10004502_36981.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "초과근무",
-   "traffic": "2000+",
-   "when": "12월 31일 16:40",
-   "news": [
-    {
-     "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
-     "url": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
-     "source": "머니투데이"
-    },
-    {
-     "title": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
-     "url": "https://news.jkn.co.kr/post/1199853",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "항공기",
-   "traffic": "200+",
-   "when": "12월 31일 16:20",
-   "news": [
-    {
-     "title": "아메리칸항공, 상승…여객기 이번주 첫 쿠바 영공 통과",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01423526645684096",
-     "source": "마켓인"
-    },
-    {
-     "title": "美공습에 닫혔던 쿠바 하늘길 다시 열린다…美항공기도 통과 재개",
-     "url": "https://www.news1.kr/world/latin-america/6403841",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "골든스테이트 워리어스 대 휴스턴 로키츠",
-   "traffic": "1000+",
-   "when": "12월 31일 16:10",
-   "news": [
-    {
-     "title": "Warriors 106-105 Rockets (Dec 30, 2026) Game Recap",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910225",
-     "source": "ESPN"
-    },
-    {
-     "title": "Fantastic Finish: Warriors escape Rockets in thrilling fashion",
-     "url": "https://www.nba.com/watch/video/fantastic-finish-warriors-escape-rockets-in-thrilling-fashion",
-     "source": "NBA.com"
     }
    ]
   }
