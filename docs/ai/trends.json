@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-31 10:39",
+ "updated": "2026-12-31 11:23",
  "items": [
+  {
+   "kw": "연휴",
+   "traffic": "500+",
+   "when": "12월 31일 10:20",
+   "news": [
+    {
+     "title": "새해 연휴 뭐 먹고 어디 갈까…'소원 돌탑'부터 복 담은 먹거리까지",
+     "url": "https://www.mt.co.kr/living/2026/12/31/2026123110254948488",
+     "source": "머니투데이"
+    },
+    {
+     "title": "[문화산책] 새해 음식에 담긴 따뜻한 기도",
+     "url": "https://www.yeongnam.com/web/view.php?key=20261229028229613",
+     "source": "영남일보"
+    }
+   ]
+  },
+  {
+   "kw": "캄보디아",
+   "traffic": "500+",
+   "when": "12월 31일 10:20",
+   "news": [
+    {
+     "title": "'캄보디아 마약왕' 등 구속 송치…180억원대 밀반입·유통",
+     "url": "https://www.yna.co.kr/view/AKR20261231059000065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'캄보디아 마약왕' 등 2명 구속 송치‥180억 원대 마약 밀반입",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10004422_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "차태현",
+   "traffic": "200+",
+   "when": "12월 31일 10:20",
+   "news": [
+    {
+     "title": "‘국민 여동생’ 문근영, 연기 이어 22년 만 예능 신인상",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261231/135296255/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘우리들의 발라드2’ 차태현, 쇼음악 부문 최우수상 수상!",
+     "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485452132",
+     "source": "programs.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "kw": "이상일",
+   "traffic": "100+",
+   "when": "12월 31일 10:00",
+   "news": [
+    {
+     "title": "용인시, 민선 9기 공약사업 206건 확정",
+     "url": "https://www.yna.co.kr/view/AKR20261231049700061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "용인특례시, 민선 9기 공약사업 206건 실천계획 확정·공개",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340572",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "굿파트너",
+   "traffic": "5000+",
+   "when": "12월 31일 09:40",
+   "news": [
+    {
+     "title": "'굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 0.2%p, 13회 새해 첫날 방송",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856283",
+     "source": "제민일보"
+    },
+    {
+     "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+     "url": "https://www.mk.co.kr/news/culture/12246653",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "한경",
+   "traffic": "2000+",
+   "when": "12월 31일 09:40",
+   "news": [
+    {
+     "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+     "url": "https://www.hankyung.com/article/2026123018451",
+     "source": "한국경제"
+    },
+    {
+     "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+     "url": "https://www.newspim.com/news/view/20261230001166",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "북구",
+   "traffic": "200+",
+   "when": "12월 31일 09:40",
+   "news": [
+    {
+     "title": "대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입",
+     "url": "https://www.newsis.com/view/NISX20261230_0003929495",
+     "source": "뉴시스"
+    },
+    {
+     "title": "대구 북구, 교통사고 잦은 교차로 손보고 도로 안전도 높였다",
+     "url": "https://www.pressian.com/pages/articles/2026123012134536704",
+     "source": "프레시안"
+    }
+   ]
+  },
+  {
+   "kw": "happy new year",
+   "traffic": "100+",
+   "when": "12월 31일 09:40",
+   "news": [
+    {
+     "title": "Weekend Outlook: Happy New Year!",
+     "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+     "source": "iBerkshires.com"
+    },
+    {
+     "title": "North Adams: Fresh Start theme planned for First Friday",
+     "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+     "source": "Berkshire Eagle"
+    }
+   ]
+  },
   {
    "kw": "리그 오브 레전드 챔피언스 코리아",
    "traffic": "2000+",
@@ -32,142 +168,6 @@
      "title": "데뷔전에서 저지와 백투백 홈런 때렸던 유망주, 친정 양키스 컴백",
      "url": "https://www.mk.co.kr/news/sports/12245929",
      "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "광주광역시",
-   "traffic": "100+",
-   "when": "12월 31일 09:30",
-   "news": [
-    {
-     "title": "울산시, '고유가 피해지원금 집행' 우수기관에 선정",
-     "url": "https://www.yna.co.kr/view/AKR20261231026200057",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "장성군, 행안부 지역사랑상품권 운영 평가 ‘최우수’선정",
-     "url": "https://www.viva100.com/article/20261230500205",
-     "source": "브릿지경제"
-    }
-   ]
-  },
-  {
-   "kw": "학생",
-   "traffic": "500+",
-   "when": "12월 31일 09:10",
-   "news": [
-    {
-     "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
-     "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261231001051055",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "총학생회",
-   "traffic": "500+",
-   "when": "12월 31일 08:50",
-   "news": [
-    {
-     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
-     "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
-     "url": "https://www.khan.co.kr/article/202612301000001",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "오정태",
-   "traffic": "200+",
-   "when": "12월 31일 08:50",
-   "news": [
-    {
-     "title": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
-     "url": "https://www.sportsseoul.com/news/read/1659711",
-     "source": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "kw": "12월 31일 휴장",
-   "traffic": "100+",
-   "when": "12월 31일 08:50",
-   "news": [
-    {
-     "title": "2027시즌 일정 나왔다, 경륜 1월1일-경정 1월6일부터 개막",
-     "url": "https://www.sportsseoul.com/news/read/1659436",
-     "source": "스포츠서울"
-    },
-    {
-     "title": "[2027년 경륜·경정 경주 일정] 경륜은 1월 1일, 경정은 6일부터 시즌 개막",
-     "url": "https://sports.donga.com/sports/article/all/20261229/135273344/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "국가유공자",
-   "traffic": "200+",
-   "when": "12월 31일 08:40",
-   "news": [
-    {
-     "title": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
-     "source": "충청매일"
-    },
-    {
-     "title": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3461112",
-     "source": "천지일보"
-    }
-   ]
-  },
-  {
-   "kw": "광명시",
-   "traffic": "500+",
-   "when": "12월 31일 08:20",
-   "news": [
-    {
-     "title": "안산시, 내년 다온 충전금액 10% 추가 지급…월 최대 3만 원",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797441",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "광명사랑화폐 내년에도 10% 인센티브, 발행 규모 2,500억 원 확대",
-     "url": "https://livesnews.com/news/article.html?no=67692",
-     "source": "livesnews.com"
-    }
-   ]
-  },
-  {
-   "kw": "이현이",
-   "traffic": "500+",
-   "when": "12월 31일 08:20",
-   "news": [
-    {
-     "title": "[사진]이지혜-문재완 부부, '연예대상 하트'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
-     "url": "https://www.ajunews.com/view/20261230231912593",
-     "source": "아주경제"
     }
    ]
   }
