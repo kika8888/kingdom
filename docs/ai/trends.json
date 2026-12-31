@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01 02:23",
+ "updated": "2027-01-01 02:50",
  "items": [
   {
    "kw": "new year's day",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 01:10",
    "news": [
     {
@@ -94,7 +94,7 @@
   },
   {
    "kw": "디스패치",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 00:10",
    "news": [
     {
@@ -120,9 +120,9 @@
      "source": "조선일보"
     },
     {
-     "title": "[오늘의 운세/1월 1일]",
-     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
-     "source": "동아일보"
+     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+     "source": "남도일보"
     }
    ]
   },
