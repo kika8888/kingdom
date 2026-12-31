@@ -1,9 +1,111 @@
 {
- "updated": "2027-01-01 07:23",
+ "updated": "2027-01-01 08:23",
  "items": [
   {
-   "kw": "원자력 잠수함",
+   "kw": "노현정",
+   "traffic": "500+",
+   "when": "01월 01일 07:20",
+   "news": [
+    {
+     "title": "‘현대家 며느리’ 노현정, 은퇴 20년 만에 전격 복귀… 유튜버 된다",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/29/MQ2DINZTGE2WKN3FMEYDOYRZGQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[티조챗] '재벌 며느리' 왜 유튜버 됐나…집에 회사까지 넘어간 '현대 노현정' 행보 '화제'",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190119.html",
+     "source": "TV조선뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "이경실",
    "traffic": "200+",
+   "when": "01월 01일 07:00",
+   "news": [
+    {
+     "title": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100180600013664",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612310229",
+     "source": "bnt뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "골프",
+   "traffic": "500+",
+   "when": "01월 01일 06:50",
+   "news": [
+    {
+     "title": "'양처럼 세계 초원을 누빈다'…'양띠 골프스타'",
+     "url": "https://www.asiae.co.kr/article/2026123110324832121",
+     "source": "아시아경제"
+    },
+    {
+     "title": "2026년 큰 성장, 2027년이 더 기대되는 '양띠 골퍼' 김민선7… \"내년 LPGA 데뷔, 더 과감하게 도전해보겠다\"",
+     "url": "https://www.smartbizn.com/news/articleView.html?idxno=163900",
+     "source": "스마트비즈"
+    }
+   ]
+  },
+  {
+   "kw": "한강 벨트",
+   "traffic": "500+",
+   "when": "01월 01일 06:50",
+   "news": [
+    {
+     "title": "서울 아파트 전셋값, 98주만에 상승 멈춰… 매매가는 5주째 하락",
+     "url": "https://www.donga.com/news/Economy/article/all/20261231/135299793/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "8% 넘게 뛰고 하락세로 마감…올해 서울 집값 흐름 보니",
+     "url": "https://www.etoday.co.kr/news/view/2667424",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "사직야구장",
+   "traffic": "500+",
+   "when": "01월 01일 06:50",
+   "news": [
+    {
+     "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
+     "source": "국제신문"
+    },
+    {
+     "title": "국내 최대 '4만 석' 돔구장, '부산 북항' 최종 확정",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918986",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "추경호",
+   "traffic": "200+",
+   "when": "01월 01일 06:50",
+   "news": [
+    {
+     "title": "李 \"기본소득 대상 영남이 적은 건 신청을 안 해서\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "李가 공유한 글 ‘팩트 착오’…추경호 “거짓 내용 확산 깊은 유감”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135297670/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "원자력 잠수함",
+   "traffic": "500+",
    "when": "01월 01일 06:20",
    "news": [
     {
@@ -20,7 +122,7 @@
   },
   {
    "kw": "국가유공자",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 06:00",
    "news": [
     {
@@ -32,6 +134,23 @@
      "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
      "url": "https://www.yna.co.kr/view/AKR20261230073700062",
      "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "장은실",
+   "traffic": "200+",
+   "when": "01월 01일 06:00",
+   "news": [
+    {
+     "title": "[사진]장은실, '드레스에 숨긴 반전 근육'",
+     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'골때녀' 소희, 상큼한 미소",
+     "url": "https://www.news1.kr/photos/8288867",
+     "source": "뉴스1"
     }
    ]
   },
@@ -49,114 +168,6 @@
      "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
      "source": "IT조선"
-    }
-   ]
-  },
-  {
-   "kw": "new year's day",
-   "traffic": "2000+",
-   "when": "01월 01일 01:10",
-   "news": [
-    {
-     "title": "Are Michaels, Hobby Lobby open on New Year's Eve 2026, New Year's Day 2027?",
-     "url": "https://www.providencejournal.com/story/shopping/2026/12/31/michaels-hobby-lobby-hours-on-new-years-eve-2026-new-years-day-2027/93438826007/",
-     "source": "The Providence Journal"
-    },
-    {
-     "title": "Hobby Lobby New Year's Day Hours: What to Know",
-     "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/hobby-lobby-years-day-hours-140500730.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "kw": "새해 첫날",
-   "traffic": "20000+",
-   "when": "01월 01일 00:50",
-   "news": [
-    {
-     "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
-     "url": "https://www.yna.co.kr/view/AKR20270101008000034",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
-     "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "주가",
-   "traffic": "2000+",
-   "when": "01월 01일 00:30",
-   "news": [
-    {
-     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "멜론",
-   "traffic": "200+",
-   "when": "01월 01일 00:30",
-   "news": [
-    {
-     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
-     "source": "매일경제"
-    },
-    {
-     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "이상미",
-   "traffic": "1000+",
-   "when": "01월 01일 00:20",
-   "news": []
-  },
-  {
-   "kw": "이찬원",
-   "traffic": "200+",
-   "when": "01월 01일 00:20",
-   "news": [
-    {
-     "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "url": "https://www.etoday.co.kr/news/view/2667350",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "디스패치",
-   "traffic": "1000+",
-   "when": "01월 01일 00:10",
-   "news": [
-    {
-     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-     "url": "https://www.mk.co.kr/news/entertain/12246832",
-     "source": "매일경제"
-    },
-    {
-     "title": "디스패치 '2027년 1월 1일 열애설' 3년 연속 침묵 깰까?",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797399",
-     "source": "국제뉴스"
     }
    ]
   }
