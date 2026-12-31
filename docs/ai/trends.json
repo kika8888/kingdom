@@ -1,9 +1,128 @@
 {
- "updated": "2026-12-31 16:23",
+ "updated": "2026-12-31 17:23",
  "items": [
   {
-   "kw": "차승원",
+   "kw": "항공기",
+   "traffic": "200+",
+   "when": "12월 31일 16:20",
+   "news": [
+    {
+     "title": "제주항공, 김포공항에 격납고 확보…정비 역량 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261230151600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "제주항공, 국내 LCC 최초 격납고 확보…안정적 정비 체계 구축",
+     "url": "https://www.news1.kr/industry/general-industry/6403557",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "골든스테이트 워리어스 대 휴스턴 로키츠",
    "traffic": "500+",
+   "when": "12월 31일 16:10",
+   "news": [
+    {
+     "title": "Warriors 106-105 Rockets (Dec 30, 2026) Game Recap",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910225",
+     "source": "ESPN"
+    },
+    {
+     "title": "Fantastic Finish: Warriors escape Rockets in thrilling fashion",
+     "url": "https://www.nba.com/watch/video/fantastic-finish-warriors-escape-rockets-in-thrilling-fashion",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "kw": "홍백가합전",
+   "traffic": "100+",
+   "when": "12월 31일 16:00",
+   "news": [
+    {
+     "title": "日홍백가합전 남성팀에 정통 엔카가수 '0명'…\"장르 쇠락 방증\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229128400073",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“솔직히 질린다”…’4연패 논란’ 유명 밴드, 연말 가요제 세 번 나온다 [MHN:글로벌]",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1760067",
+     "source": "MHN스포츠"
+    }
+   ]
+  },
+  {
+   "kw": "장례",
+   "traffic": "5000+",
+   "when": "12월 31일 15:50",
+   "news": [
+    {
+     "title": "빈소 없이 90분간 고인 추모... 새롭게 등장한 ‘작은 장례식’",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/31/4OWKPYYFGNC6FCGDXCL7YJ2LCM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[양삼열의 생활 속 풍수이야기·254] 변해가는 장례문화",
+     "url": "https://www.kbsm.net/news/view.php?idx=548153",
+     "source": "경북신문"
+    }
+   ]
+  },
+  {
+   "kw": "서동주",
+   "traffic": "200+",
+   "when": "12월 31일 15:50",
+   "news": [
+    {
+     "title": "서동주, 3배 잭팟 비트코인 팔아 집 사더니…대폭락에 눈물 [머니팁]",
+     "url": "https://www.hankyung.com/article/202612313230v",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"내 반대로 하면 꿀 빤다\"…비트코인 3배 벌고도 쪽박 찬 서동주의 '눈물'",
+     "url": "https://www.fnnews.com/news/202612311333181349",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "캐디",
+   "traffic": "1000+",
+   "when": "12월 31일 15:40",
+   "news": [
+    {
+     "title": "골프장 갈때마다 ‘5만원권 3장’… 캐디피 손본다",
+     "url": "https://www.munhwa.com/article/11642533",
+     "source": "문화일보"
+    },
+    {
+     "title": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "일몰법",
+   "traffic": "100+",
+   "when": "12월 31일 15:30",
+   "news": [
+    {
+     "title": "한병도 “기괴한 입법 화풀이 멈추라” 국힘에 필버 중단 호소",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135296891/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "마지막까지 필버 대치…일몰법안 처리 안갯속",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231164427JN9",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "차승원",
+   "traffic": "1000+",
    "when": "12월 31일 15:20",
    "news": [
     {
@@ -12,9 +131,9 @@
      "source": "SBS 뉴스"
     },
     {
-     "title": "2026 차승원, ‘석길여’ 제대로 남겼다",
-     "url": "https://sports.khan.co.kr/article/202612311023003",
-     "source": "스포츠경향"
+     "title": "차승원, '석길여' 신드롬 이어간다…새해 첫 주 '은퇴요원+관리팀' 첫 방송",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856533",
+     "source": "제민일보"
     }
    ]
   },
@@ -29,9 +148,9 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "해병1사단 작전통제, 53년만에 육군서 해병대로",
-     "url": "https://www.khan.co.kr/article/202612311602001",
-     "source": "경향신문"
+     "title": "첫 여군 사단장 탄생…합참 작전본부장엔 첫 해군 장성",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135297291/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -46,127 +165,8 @@
      "source": "연합뉴스"
     },
     {
-     "title": "김민혁, KT와 ’4년 최대 20억’ 계약…KBO 사상 첫 FA 1천억 시대",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311439593Zi",
-     "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "1000+",
-   "when": "12월 31일 15:10",
-   "news": [
-    {
-     "title": "한은·예보 등 노조 광화문 집결…\"이전 철회\" 촉구",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231120150Yna",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[현장에서] 눈 내리는 세밑, 거리로 나온 중앙은행",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452120",
-     "source": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "kw": "스타일난다",
-   "traffic": "200+",
-   "when": "12월 31일 15:00",
-   "news": [
-    {
-     "title": "대출 없이 부동산 재산만 1500억…'쇼핑몰 신화' 주인공 근황 [집코노미-핫!부동산]",
-     "url": "https://www.hankyung.com/article/202612313377H",
-     "source": "한국경제"
-    },
-    {
-     "title": "'6000억 신화' 스타일난다 김소희, 현금으로만 1500억대 부동산 사 모았다",
-     "url": "https://www.newsis.com/view/NISX20261229_0003927956",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "스파이더맨: 브랜드 뉴 데이",
-   "traffic": "100+",
-   "when": "12월 31일 15:00",
-   "news": [
-    {
-     "title": "[2026 EDITION – MOVIES] 7월 , 8월",
-     "url": "https://cine21.com/news/view/?mag_id=111573",
-     "source": "씨네21"
-    },
-    {
-     "title": "'스파이더맨: 브랜드 뉴 데이' 확장판 넷플릭스 스트리밍 중 | Hypebeast.KR",
-     "url": "https://hypebeast.kr/2026/12/sony-marvel-tom-holland-spider-man-brand-new-day-extended-cut-now-streaming-netflix",
-     "source": "Hypebeast.KR"
-    }
-   ]
-  },
-  {
-   "kw": "토트넘 홋스퍼 fc",
-   "traffic": "500+",
-   "when": "12월 31일 15:00",
-   "news": [
-    {
-     "title": "'토트넘 팬들 설레게 한 손흥민 복귀설' \"이곳은 언제나 나의 집\" 토트넘 울린 손흥민, 은퇴 후엔 '좋은 아빠' 꿈꾼다",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/31/GNTGCNTGGQ4GIZTEMQ2GCNBTGI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "손흥민, 토트넘 전격 컴백? \"SON, 어떤 역할이라도 맡고 싶어 해\"…\"은퇴 후 축구 일 안 하겠다\" 발언 번복하나",
-     "url": "https://www.xportsnews.com/article/2233843",
-     "source": "엑스포츠뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "대한민국 해병대",
-   "traffic": "100+",
-   "when": "12월 31일 14:50",
-   "news": [
-    {
-     "title": "[쇼츠] 해병대 고속전투주정 '청새치' 선도함 인도",
-     "url": "https://www.yna.co.kr/view/AKR20261230162700704",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "SK오션플랜트, 3600t급 최신예 호위함 ‘전남함’ 적기 인도",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026123011301802547",
-     "source": "부산일보"
-    }
-   ]
-  },
-  {
-   "kw": "지예은",
-   "traffic": "1000+",
-   "when": "12월 31일 14:40",
-   "news": [
-    {
-     "title": "[ET포토] 지에은, '결혼후 첫 공식 자리'",
-     "url": "https://www.etnews.com/20261230000487",
-     "source": "전자신문"
-    },
-    {
-     "title": "'결혼 19일차' 지예은♥바타, 혼인신고는 아직? 이서진은 알고 있었나",
-     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/31/MIZTQYJUGQYTAN3EMQ2GKYLGGA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "천대엽",
-   "traffic": "1000+",
-   "when": "12월 31일 14:40",
-   "news": [
-    {
-     "title": "대법원장 권한대행 “사법부 초유 비상상황, 국민 신뢰 회복하겠다”… 헌재소장 ”사회적 갈등, 헌법 중요성 되새겨“",
-     "url": "https://news.jtbc.co.kr/article/NB12335674",
-     "source": "JTBC"
-    },
-    {
-     "title": "대법원장 권한대행 \"사법부 존립 근간은 국민 신뢰‥무거운 책임감\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10004412_36918.html",
+     "title": "프로야구 kt, 창단 멤버 김민혁과 4년 최대 20억 원 FA 계약",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10004482_36946.html",
      "source": "MBC 뉴스"
     }
    ]
