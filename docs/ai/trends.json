@@ -1,9 +1,112 @@
 {
- "updated": "2026-12-31 22:23",
+ "updated": "2026-12-31 23:23",
  "items": [
   {
-   "kw": "황연주",
+   "kw": "청년문화예술패스",
+   "traffic": "200+",
+   "when": "12월 31일 22:20",
+   "news": [
+    {
+     "title": "[새해 달라지는 것] 청년문화패스 19∼34세로 확대…10만∼15만원 지원",
+     "url": "https://www.yna.co.kr/view/AKR20261229155100005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
+     "url": "https://www.khan.co.kr/article/202612312023035",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "紅白歌合戦",
+   "traffic": "100+",
+   "when": "12월 31일 22:10",
+   "news": [
+    {
+     "title": "【随時更新】NHK紅白歌合戦 ステージ写真とプレイリストを公開",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+     "source": "NHKニュース"
+    },
+    {
+     "title": "HANAが選んだ今年の漢字一文字は「素」。紅組9組と芦田愛菜さんが振り返る「2026年の漢字」",
+     "url": "https://storyweb.jp/lifestyle/835022/",
+     "source": "STORY"
+    }
+   ]
+  },
+  {
+   "kw": "육군사관학교",
+   "traffic": "200+",
+   "when": "12월 31일 22:00",
+   "news": []
+  },
+  {
+   "kw": "진세연",
+   "traffic": "100+",
+   "when": "12월 31일 22:00",
+   "news": []
+  },
+  {
+   "kw": "경무관",
    "traffic": "500+",
+   "when": "12월 31일 21:50",
+   "news": [
+    {
+     "title": "[속보]경찰, 경무관 승진자 38명 발표···수사 전문가 15명·여성 3명",
+     "url": "https://www.khan.co.kr/article/202612311759001",
+     "source": "경향신문"
+    },
+    {
+     "title": "강원경찰청 '경찰의 별' 경무관 2명 동시 승진…개청 이래 처음",
+     "url": "https://www.yna.co.kr/view/AKR20261231153500062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김해시",
+   "traffic": "100+",
+   "when": "12월 31일 21:50",
+   "news": []
+  },
+  {
+   "kw": "남지현",
+   "traffic": "200+",
+   "when": "12월 31일 21:30",
+   "news": [
+    {
+     "title": "'베스트커플상' 문상민, 남지현에 \"누나는 눈망울이 크고 아름다워\"[2026 KBS 연기대상]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MM2DIZTBHAZDSZBRGE2GGODGMI/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[포토] 남지현, '2026 KBS 연기대상' 레드카펫 참석",
+     "url": "https://www.ajunews.com/view/20261231203131541",
+     "source": "아주경제"
+    }
+   ]
+  },
+  {
+   "kw": "변우석",
+   "traffic": "100+",
+   "when": "12월 31일 21:30",
+   "news": [
+    {
+     "title": "변우석, 검은 티셔츠 하나로 끝…일상이 화보",
+     "url": "https://www.mk.co.kr/news/hot-issues/12246493",
+     "source": "매일경제"
+    },
+    {
+     "title": "MBC 연기대상 패스하고 팬미팅 간 변우석…박슬기가 전한 30일 밤",
+     "url": "https://www.sportsseoul.com/news/read/1659922",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
+   "kw": "황연주",
+   "traffic": "2000+",
    "when": "12월 31일 21:20",
    "news": [
     {
@@ -20,7 +123,7 @@
   },
   {
    "kw": "수원발 ktx",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 31일 21:20",
    "news": [
     {
@@ -32,142 +135,6 @@
      "title": "고속도로 휴게소에 2000원 커피…수원·인천발 KTX 개통 추진 [2027년 이렇게 달라집니다]",
      "url": "https://www.sedaily.com/article/20132919",
      "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "디즈니",
-   "traffic": "100+",
-   "when": "12월 31일 21:20",
-   "news": [
-    {
-     "title": "Disney+ Subscribers Are NOT Happy About Recent Change",
-     "url": "https://www.disneyfoodblog.com/2026/12/29/disney-subscribers-are-not-happy-about-recent-change/",
-     "source": "Disney Food Blog"
-    },
-    {
-     "title": "Streaming giant faces holiday backlash: ‘Isn’t in the Christmas spirit’",
-     "url": "https://www.cleveland.com/news/2026/12/streaming-giant-under-fire-after-holiday-controversy-isnt-in-the-christmas-spirit.html",
-     "source": "Cleveland.com"
-    }
-   ]
-  },
-  {
-   "kw": "kbs",
-   "traffic": "100+",
-   "when": "12월 31일 21:20",
-   "news": [
-    {
-     "title": "Namkoong Min and Ahn Eun-jin cheer each other at KBS Drama Awards",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/31/EDUEVAN2R5AP5MTLJDAKTQQ6GE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Jang Hyuk, What Does Goguryeo Have to Do With the Best Couple Award? ... “Follow Me” [2026 KBS Drama Awards]",
-     "url": "https://www.mk.co.kr/en/broadcasting-service/12247487",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "서수민",
-   "traffic": "1000+",
-   "when": "12월 31일 21:10",
-   "news": [
-    {
-     "title": "미모의 서수민",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261231_0021582882&pID=1&cID=&sID=1&type=photoMain&idx=6",
-     "source": "뉴시스"
-    },
-    {
-     "title": "서수민, 200대 1 경쟁률 뚫고 '신인상'까지…\"우리 아빠 소지섭 선배님 감사해\" [2026 SBS 연기대상]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MQ3DQMBZGI3DANJXHFSTIZRYGI/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "전소영",
-   "traffic": "500+",
-   "when": "12월 31일 21:00",
-   "news": [
-    {
-     "title": "신동엽, 올해의 예능인상 수상!",
-     "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450633",
-     "source": "programs.sbs.co.kr"
-    },
-    {
-     "title": "표지훈, 멋진 진행 기대하세요",
-     "url": "https://www.news1.kr/photos/8290720",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "하이마트",
-   "traffic": "500+",
-   "when": "12월 31일 21:00",
-   "news": [
-    {
-     "title": "롯데하이마트, 빚 줄여도 재무 회복은 아직…영업권 손상 변수",
-     "url": "https://v.daum.net/v/Qqmns6Kp8X",
-     "source": "Daum"
-    },
-    {
-     "title": "[롯데하이마트 신용분석②] 3년 새 매출 1조 증발·적자 전환…롯데하이마트의 끝없는 추락",
-     "url": "https://news.ifm.kr/news/articleView.html?idxno=488879",
-     "source": "경인방송 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "sbs",
-   "traffic": "200+",
-   "when": "12월 31일 21:00",
-   "news": [
-    {
-     "title": "[Photo] Kim Hyeyoon takes cautious steps",
-     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/31/JEUOIJPHHFEAFOOBZ3UG4AC36A/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "Jang Na-ra Poses With a Lovely Hand Heart at SBS Drama Awards [MK Photo]",
-     "url": "https://www.mk.co.kr/en/entertain/12247414",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "웨이브",
-   "traffic": "200+",
-   "when": "12월 31일 21:00",
-   "news": [
-    {
-     "title": "'무한상사-하와수 네버다이' 내일(31일) 공개…박명수·정준하·윤두준의 'K-두쫀쿠' 수출 도전",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=856366",
-     "source": "제민일보"
-    },
-    {
-     "title": "웨이브, 신년 맞아 풍성해졌다…'연애남매2'부터 '무한상사'까지 총출동",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/530086",
-     "source": "iMBC 연예"
-    }
-   ]
-  },
-  {
-   "kw": "남궁민",
-   "traffic": "200+",
-   "when": "12월 31일 20:50",
-   "news": [
-    {
-     "title": "박기웅♥진세연, 동하♥정민아 베스트 커플상 수상! | KBS 261231 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC11&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "'우수상' 박기웅, 불우의 사고로 떠난 아버지 기렸다 \"선물 같은 작품으로 치유 받아\"[2026 KBS 연기대상]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MEYDIYJXHA3GCMDEMQZDMOBQMY/",
-     "source": "Chosunbiz"
     }
    ]
   }
