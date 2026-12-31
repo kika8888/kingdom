@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-31 17:23",
+ "updated": "2026-12-31 18:17",
  "items": [
+  {
+   "kw": "가요대제전 2026",
+   "traffic": "100+",
+   "when": "12월 31일 17:00",
+   "news": [
+    {
+     "title": "2026년 마지막 밤 MBC '가요대제전: 샤라웃'…31일 밤 8시 50분 생방송, 민호·카리나·도훈 3MC",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856420",
+     "source": "제민일보"
+    },
+    {
+     "title": "[공지/추가] 261231 (목) Hearts2Hearts 2026 MBC 가요대제전 생방송 참여 안내",
+     "url": "https://weverse.io/hearts2hearts/notice/42166?hl=ko",
+     "source": "Weverse"
+    }
+   ]
+  },
+  {
+   "kw": "초과근무",
+   "traffic": "1000+",
+   "when": "12월 31일 16:40",
+   "news": [
+    {
+     "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+     "url": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+     "source": "머니투데이"
+    },
+    {
+     "title": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
+     "url": "https://news.jkn.co.kr/post/1199853",
+     "source": "재경일보"
+    }
+   ]
+  },
   {
    "kw": "항공기",
    "traffic": "200+",
@@ -37,7 +71,7 @@
   },
   {
    "kw": "홍백가합전",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "12월 31일 16:00",
    "news": [
     {
@@ -54,7 +88,7 @@
   },
   {
    "kw": "장례",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "12월 31일 15:50",
    "news": [
     {
@@ -80,15 +114,15 @@
      "source": "한국경제"
     },
     {
-     "title": "\"내 반대로 하면 꿀 빤다\"…비트코인 3배 벌고도 쪽박 찬 서동주의 '눈물'",
-     "url": "https://www.fnnews.com/news/202612311333181349",
-     "source": "파이낸셜뉴스"
+     "title": "'서정희 딸' 서동주 \"비트코인 팔고나니 20배 올라…손해 감수 美집 처분\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027890",
+     "source": "SPOTV NEWS"
     }
    ]
   },
   {
    "kw": "캐디",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 31일 15:40",
    "news": [
     {
@@ -109,65 +143,31 @@
    "when": "12월 31일 15:30",
    "news": [
     {
-     "title": "한병도 “기괴한 입법 화풀이 멈추라” 국힘에 필버 중단 호소",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135296891/2",
-     "source": "동아일보"
+     "title": "여야 마지막까지 벼랑끝 대치…일몰법 처리 무산 기로",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231111009AlP",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "마지막까지 필버 대치…일몰법안 처리 안갯속",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231164427JN9",
-     "source": "연합뉴스TV"
+     "title": "필버로 끝난 국회… 민생법안 처리 지연",
+     "url": "https://www.fnnews.com/news/202612311724153400",
+     "source": "파이낸셜뉴스"
     }
    ]
   },
   {
    "kw": "차승원",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 31일 15:20",
    "news": [
-    {
-     "title": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868",
-     "source": "SBS 뉴스"
-    },
     {
      "title": "차승원, '석길여' 신드롬 이어간다…새해 첫 주 '은퇴요원+관리팀' 첫 방송",
      "url": "https://www.jemin.com/news/articleView.html?idxno=856533",
      "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "장군 인사",
-   "traffic": "1000+",
-   "when": "12월 31일 15:20",
-   "news": [
-    {
-     "title": "합참 작전본부장에 첫 해군 곽광섭‥첫 여성 사단장 탄생",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
-     "source": "MBC 뉴스"
     },
     {
-     "title": "첫 여군 사단장 탄생…합참 작전본부장엔 첫 해군 장성",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135297291/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "김민혁",
-   "traffic": "100+",
-   "when": "12월 31일 15:20",
-   "news": [
-    {
-     "title": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261231102851007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "프로야구 kt, 창단 멤버 김민혁과 4년 최대 20억 원 FA 계약",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10004482_36946.html",
-     "source": "MBC 뉴스"
+     "title": "차승원, '천강' 석길여로 인생캐 경신→'은퇴요원+관리팀' 흥행 잇는다",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GFRWGNLEGA4GINBTHFQTMNLDGM/",
+     "source": "조선일보"
     }
    ]
   }
