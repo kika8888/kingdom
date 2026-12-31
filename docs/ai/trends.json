@@ -1,9 +1,60 @@
 {
- "updated": "2026-12-31 10:23",
+ "updated": "2026-12-31 10:39",
  "items": [
   {
-   "kw": "학생",
+   "kw": "리그 오브 레전드 챔피언스 코리아",
+   "traffic": "2000+",
+   "when": "12월 31일 09:30",
+   "news": [
+    {
+     "title": "[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "2026 이스포츠 선수 간담회",
+     "url": "https://www.yna.co.kr/view/PYH20261230083400013",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "타일러 오스틴",
    "traffic": "200+",
+   "when": "12월 31일 09:30",
+   "news": [
+    {
+     "title": "'깜짝, 미국 복귀' 홈런타자 오스틴, 아시아 떠나 친정팀 양키스와 마이너 계약…우타자 1루 백업 기대",
+     "url": "https://www.chosun.com/sports/world-baseball/2026/12/31/G44DKOJSMEYDCOJUMY2WENDCGE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "데뷔전에서 저지와 백투백 홈런 때렸던 유망주, 친정 양키스 컴백",
+     "url": "https://www.mk.co.kr/news/sports/12245929",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "광주광역시",
+   "traffic": "100+",
+   "when": "12월 31일 09:30",
+   "news": [
+    {
+     "title": "울산시, '고유가 피해지원금 집행' 우수기관에 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261231026200057",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "장성군, 행안부 지역사랑상품권 운영 평가 ‘최우수’선정",
+     "url": "https://www.viva100.com/article/20261230500205",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "kw": "학생",
+   "traffic": "500+",
    "when": "12월 31일 09:10",
    "news": [
     {
@@ -20,7 +71,7 @@
   },
   {
    "kw": "총학생회",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 31일 08:50",
    "news": [
     {
@@ -58,14 +109,14 @@
    "when": "12월 31일 08:50",
    "news": [
     {
-     "title": "두산로보틱스·레인보우로보틱스 나란히 상승…로봇주 혼조, 제우스 1% 미만 내림",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640260",
-     "source": "CBC뉴스"
+     "title": "2027시즌 일정 나왔다, 경륜 1월1일-경정 1월6일부터 개막",
+     "url": "https://www.sportsseoul.com/news/read/1659436",
+     "source": "스포츠서울"
     },
     {
-     "title": "두산로보틱스 5만9,500원…3분기 매출 59.1% 증가",
-     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248467",
-     "source": "잡포스트"
+     "title": "[2027년 경륜·경정 경주 일정] 경륜은 1월 1일, 경정은 6일부터 시즌 개막",
+     "url": "https://sports.donga.com/sports/article/all/20261229/135273344/1",
+     "source": "스포츠동아"
     }
    ]
   },
@@ -87,6 +138,23 @@
    ]
   },
   {
+   "kw": "광명시",
+   "traffic": "500+",
+   "when": "12월 31일 08:20",
+   "news": [
+    {
+     "title": "안산시, 내년 다온 충전금액 10% 추가 지급…월 최대 3만 원",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797441",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "광명사랑화폐 내년에도 10% 인센티브, 발행 규모 2,500억 원 확대",
+     "url": "https://livesnews.com/news/article.html?no=67692",
+     "source": "livesnews.com"
+    }
+   ]
+  },
+  {
    "kw": "이현이",
    "traffic": "500+",
    "when": "12월 31일 08:20",
@@ -102,63 +170,6 @@
      "source": "아주경제"
     }
    ]
-  },
-  {
-   "kw": "광명시",
-   "traffic": "500+",
-   "when": "12월 31일 08:20",
-   "news": [
-    {
-     "title": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
-     "url": "https://www.viva100.com/article/20261231500127",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
-     "url": "https://www.metroseoul.co.kr/article/20261229501166",
-     "source": "메트로신문"
-    }
-   ]
-  },
-  {
-   "kw": "kbo 리그",
-   "traffic": "2000+",
-   "when": "12월 31일 08:10",
-   "news": [
-    {
-     "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
-     "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177490013168",
-     "source": "스포츠조선"
-    },
-    {
-     "title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
-     "url": "https://news.jkn.co.kr/post/1214068",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "kw": "aston villa vs liverpool f.c. standings",
-   "traffic": "2000+",
-   "when": "12월 31일 08:10",
-   "news": [
-    {
-     "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-     "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
-     "source": "Liverpool FC"
-    },
-    {
-     "title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
-     "url": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?",
-     "source": "Steady"
-    }
-   ]
-  },
-  {
-   "kw": "영양군",
-   "traffic": "100+",
-   "when": "12월 31일 08:10",
-   "news": []
   }
  ]
 }
