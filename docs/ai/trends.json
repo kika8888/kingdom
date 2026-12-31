@@ -1,9 +1,94 @@
 {
- "updated": "2026-12-31 09:23",
+ "updated": "2026-12-31 10:23",
  "items": [
   {
-   "kw": "이현이",
+   "kw": "학생",
    "traffic": "200+",
+   "when": "12월 31일 09:10",
+   "news": [
+    {
+     "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+     "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261231001051055",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "총학생회",
+   "traffic": "200+",
+   "when": "12월 31일 08:50",
+   "news": [
+    {
+     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+     "url": "https://www.khan.co.kr/article/202612301000001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "오정태",
+   "traffic": "200+",
+   "when": "12월 31일 08:50",
+   "news": [
+    {
+     "title": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
+     "url": "https://www.sportsseoul.com/news/read/1659711",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
+   "kw": "12월 31일 휴장",
+   "traffic": "100+",
+   "when": "12월 31일 08:50",
+   "news": [
+    {
+     "title": "두산로보틱스·레인보우로보틱스 나란히 상승…로봇주 혼조, 제우스 1% 미만 내림",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640260",
+     "source": "CBC뉴스"
+    },
+    {
+     "title": "두산로보틱스 5만9,500원…3분기 매출 59.1% 증가",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248467",
+     "source": "잡포스트"
+    }
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "200+",
+   "when": "12월 31일 08:40",
+   "news": [
+    {
+     "title": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
+     "source": "충청매일"
+    },
+    {
+     "title": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3461112",
+     "source": "천지일보"
+    }
+   ]
+  },
+  {
+   "kw": "이현이",
+   "traffic": "500+",
    "when": "12월 31일 08:20",
    "news": [
     {
@@ -20,24 +105,24 @@
   },
   {
    "kw": "광명시",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "12월 31일 08:20",
    "news": [
     {
-     "title": "인천 문학경기장, 정부 복합돔 유치 기대감 ‘솔솔’…31일 판가름",
-     "url": "https://www.kyeonggi.com/article/20261230580281",
-     "source": "경기일보"
+     "title": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
+     "url": "https://www.viva100.com/article/20261231500127",
+     "source": "브릿지경제"
     },
     {
-     "title": "\"대한민국 성장 기회, 부산 북항에서 찾아야”",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122918251633296",
-     "source": "부산일보"
+     "title": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
+     "url": "https://www.metroseoul.co.kr/article/20261229501166",
+     "source": "메트로신문"
     }
    ]
   },
   {
    "kw": "kbo 리그",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "12월 31일 08:10",
    "news": [
     {
@@ -46,130 +131,34 @@
      "source": "스포츠조선"
     },
     {
-     "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 | 스탠딩아웃 STANDING OUT",
-     "url": "https://v.daum.net/v/X1uh2pZvgk",
-     "source": "Daum"
+     "title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+     "url": "https://news.jkn.co.kr/post/1214068",
+     "source": "재경일보"
     }
    ]
   },
   {
-   "kw": "한화 이글스",
-   "traffic": "200+",
+   "kw": "aston villa vs liverpool f.c. standings",
+   "traffic": "2000+",
    "when": "12월 31일 08:10",
    "news": [
     {
-     "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-     "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
-     "source": "머니투데이"
+     "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+     "source": "Liverpool FC"
     },
     {
-     "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
-     "source": "스포탈코리아"
+     "title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
+     "url": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?",
+     "source": "Steady"
     }
    ]
   },
   {
-   "kw": "조선민주주의인민공화국",
-   "traffic": "500+",
-   "when": "12월 31일 08:00",
-   "news": [
-    {
-     "title": "트럼프 좋고 \"미국은 불량배\"…철저히 무시당한 한국, 왜?",
-     "url": "https://news.jtbc.co.kr/article/NB12335557",
-     "source": "JTBC"
-    },
-    {
-     "title": "\"김정은, 트럼프와 대화 여지…美 쿠바공격에 핵보유 의지 강화\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231006000071",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "코번트리 시티 fc 대 브렌트퍼드 fc",
-   "traffic": "500+",
-   "when": "12월 31일 08:00",
-   "news": [
-    {
-     "title": "Aston Villa 2-5 Liverpool (Dec 30, 2026) Player Stats",
-     "url": "https://www.espn.com/soccer/player-stats/_/gameId/401879194",
-     "source": "ESPN"
-    },
-    {
-     "title": "Why Stephen A. is worried about Miami's national title chances",
-     "url": "http://www.espn.com/video/clip/_/id/50848968",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "kw": "새해인사",
+   "kw": "영양군",
    "traffic": "100+",
-   "when": "12월 31일 08:00",
-   "news": [
-    {
-     "title": "정동하·알리·권인서, 2027년 새해 인사 전해…팬들에게 덕담",
-     "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605764",
-     "source": "스타데일리뉴스"
-    },
-    {
-     "title": "정동하·알리·권인서, 새해 인사",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612310070",
-     "source": "bnt뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "위기브",
-   "traffic": "200+",
-   "when": "12월 31일 08:00",
-   "news": [
-    {
-     "title": "나도, 친구도 고향사랑기부하고 네이버페이 1,000P 받자",
-     "url": "https://www.wegive.co.kr/event/eventDetail/969",
-     "source": "고향사랑기부제 위기브"
-    },
-    {
-     "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-     "url": "https://story.pay.naver.com/content/4252_1_C2",
-     "source": "네이버페이 머니스토리"
-    }
-   ]
-  },
-  {
-   "kw": "다우 존스 산업평균지수",
-   "traffic": "200+",
-   "when": "12월 31일 08:00",
-   "news": [
-    {
-     "title": "[속보] 美연준 매파 본색에 뉴욕증시 사흘 연속 하락",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01577686645684096&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취",
-     "url": "https://story.pay.naver.com/content/4345_2_C1",
-     "source": "네이버페이 머니스토리"
-    }
-   ]
-  },
-  {
-   "kw": "수수료",
-   "traffic": "100+",
-   "when": "12월 31일 07:50",
-   "news": [
-    {
-     "title": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다",
-     "url": "https://www.yna.co.kr/view/AKR20261230093200002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "새해부터 키즈풀·병원·문신업소 배상보험 의무화된다",
-     "url": "https://zdnet.co.kr/view/?no=20261230114046",
-     "source": "지디넷코리아"
-    }
-   ]
+   "when": "12월 31일 08:10",
+   "news": []
   }
  ]
 }
