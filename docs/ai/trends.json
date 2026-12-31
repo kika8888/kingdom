@@ -1,140 +1,162 @@
 {
- "updated": "2027-01-01 00:23",
+ "updated": "2027-01-01 01:23",
  "items": [
   {
-   "kw": "베스티",
-   "traffic": "500+",
-   "when": "12월 31일 23:10",
+   "kw": "이상미",
+   "traffic": "1000+",
+   "when": "01월 01일 00:20",
+   "news": []
+  },
+  {
+   "kw": "이찬원",
+   "traffic": "200+",
+   "when": "01월 01일 00:20",
    "news": [
     {
-     "title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-     "url": "https://www.yna.co.kr/view/AKR20261231075500005",
-     "source": "연합뉴스"
+     "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "source": "조선일보"
     },
     {
-     "title": "13년 전 그대로 '냉동 비주얼'..베스티, 역주행곡 '완전체' 무대 [2026 MBC 가요대제전]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GBRDMNBWHAYGMODDMU4DSMZUGI/",
+     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "url": "https://www.etoday.co.kr/news/view/2667350",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "디스패치",
+   "traffic": "500+",
+   "when": "01월 01일 00:10",
+   "news": [
+    {
+     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+     "url": "https://www.mk.co.kr/news/entertain/12246832",
+     "source": "매일경제"
+    },
+    {
+     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+     "url": "https://www.ajunews.com/view/20261229151851100",
+     "source": "아주경제"
+    }
+   ]
+  },
+  {
+   "kw": "이도현",
+   "traffic": "100+",
+   "when": "01월 01일 00:10",
+   "news": [
+    {
+     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+     "source": "YTN"
+    },
+    {
+     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "황정음",
+   "traffic": "2000+",
+   "when": "01월 01일 00:00",
+   "news": [
+    {
+     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+     "url": "https://www.sedaily.com/article/20133108",
+     "source": "서울경제"
+    },
+    {
+     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
      "source": "Chosunbiz"
     }
    ]
   },
   {
-   "kw": "ddp",
-   "traffic": "100+",
-   "when": "12월 31일 23:10",
-   "news": [
-    {
-     "title": "Diamond Dallas Page Says Chris Jericho Is This Generation’s Ric Flair",
-     "url": "https://411mania.com/wrestling/diamond-dallas-page-chris-jericho-this-generations-ric-flair/",
-     "source": "411Mania"
-    },
-    {
-     "title": "Exclusive: WWE legend DDP recalls his fond memory with late AEW star Andy ‘Butcher’ Williams",
-     "url": "https://sports.yahoo.com/wrestling/articles/exclusive-wwe-legend-ddp-recalls-143744215.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "박성현",
-   "traffic": "100+",
-   "when": "12월 31일 22:50",
-   "news": [
-    {
-     "title": "박성현·윤이나, 팬들과 함께 연말 나눔 실천…동물 보호·소아환아 지원",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02817526645684096&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "프로골퍼 박성현, 팬카페와 동물보호단체에 2천500만원 기부",
-     "url": "https://www.yna.co.kr/view/AKR20261231084200007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "연준",
+   "kw": "설날",
    "traffic": "200+",
-   "when": "12월 31일 22:30",
+   "when": "01월 01일 00:00",
    "news": [
     {
-     "title": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도",
-     "url": "https://www.yna.co.kr/view/AKR20261231007100072",
-     "source": "연합뉴스"
+     "title": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
+     "url": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
+     "source": "Sortir à Paris"
     },
     {
-     "title": "매파적 의사록에 인플레 우려 커져…모건스탠리, 2027년 세 차례 인상 예상",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04139366645684096",
-     "source": "마켓인"
+     "title": "사자춤 북소리로 여는 새해…시애틀 아시아미술관, 1월 30일 무료 설 잔치",
+     "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=24305",
+     "source": "시애틀코리안데일리"
     }
    ]
   },
   {
-   "kw": "청년문화예술패스",
+   "kw": "올해",
+   "traffic": "200+",
+   "when": "01월 01일 00:00",
+   "news": [
+    {
+     "title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
+     "url": "https://www.kitvnews.co.kr/news/article.html?no=1712717",
+     "source": "한국미디어뉴스"
+    },
+    {
+     "title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2037447",
+     "source": "매일일보"
+    }
+   ]
+  },
+  {
+   "kw": "1월 1일",
+   "traffic": "200+",
+   "when": "01월 01일 00:00",
+   "news": [
+    {
+     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+     "source": "남도일보"
+    },
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
+     "url": "https://www.kyeonggi.com/article/20261224580109",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "신년인사",
    "traffic": "500+",
-   "when": "12월 31일 22:20",
+   "when": "01월 01일 00:00",
    "news": [
     {
-     "title": "[새해 달라지는 것] 청년문화패스 19∼34세로 확대…10만∼15만원 지원",
-     "url": "https://www.yna.co.kr/view/AKR20261229155100005",
-     "source": "연합뉴스"
+     "title": "국힘, 신년인사회 생략…장동혁 사퇴 요구 원로-중진 피하기?",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298638/1",
+     "source": "동아일보"
     },
     {
-     "title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
-     "url": "https://www.khan.co.kr/article/202612312023035",
-     "source": "경향신문"
+     "title": "국민의힘, 새해 현충원 참배…관례였던 신년회는 ‘생략’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753589",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
-   "kw": "육군사관학교",
-   "traffic": "200+",
-   "when": "12월 31일 22:00",
-   "news": []
-  },
-  {
-   "kw": "진세연",
-   "traffic": "100+",
-   "when": "12월 31일 22:00",
-   "news": []
-  },
-  {
-   "kw": "경무관",
-   "traffic": "1000+",
-   "when": "12월 31일 21:50",
+   "kw": "네이버",
+   "traffic": "10000+",
+   "when": "12월 31일 23:50",
    "news": [
     {
-     "title": "[속보]경찰, 경무관 승진자 38명 발표···수사 전문가 15명·여성 3명",
-     "url": "https://www.khan.co.kr/article/202612311759001",
-     "source": "경향신문"
-    },
-    {
-     "title": "강원경찰청 '경찰의 별' 경무관 2명 동시 승진…개청 이래 처음",
-     "url": "https://www.yna.co.kr/view/AKR20261231153500062",
+     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+     "url": "https://www.yna.co.kr/view/AKR20261231050700017",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김해시",
-   "traffic": "200+",
-   "when": "12월 31일 21:50",
-   "news": []
-  },
-  {
-   "kw": "변우석",
-   "traffic": "200+",
-   "when": "12월 31일 21:30",
-   "news": [
-    {
-     "title": "변우석, 검은 티셔츠 하나로 끝…일상이 화보",
-     "url": "https://www.mk.co.kr/news/hot-issues/12246493",
-     "source": "매일경제"
     },
     {
-     "title": "MBC 연기대상 패스하고 팬미팅 간 변우석…박슬기가 전한 30일 밤",
-     "url": "https://www.sportsseoul.com/news/read/1659922",
-     "source": "스포츠서울"
+     "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZDAY5JVDRBFS7CI27SBWAKMHTE/",
+     "source": "Chosunbiz"
     }
    ]
   }
