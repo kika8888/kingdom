@@ -1,6 +1,74 @@
 {
- "updated": "2027-01-01 01:23",
+ "updated": "2027-01-01 02:23",
  "items": [
+  {
+   "kw": "new year's day",
+   "traffic": "500+",
+   "when": "01월 01일 01:10",
+   "news": [
+    {
+     "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
+     "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
+     "source": "CT Insider"
+    },
+    {
+     "title": "Are Big Y, Stew Leonard's open on New Year's Day in CT?",
+     "url": "https://www.norwichbulletin.com/story/grocery/stores/2026/12/31/connecticut-grocery-store-hours-for-new-years-eve-2026-new-years-day-2027/93426698007/",
+     "source": "Norwich Bulletin"
+    }
+   ]
+  },
+  {
+   "kw": "새해 첫날",
+   "traffic": "200000+",
+   "when": "01월 01일 00:50",
+   "news": [
+    {
+     "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+     "url": "https://www.yna.co.kr/view/AKR20261231096700061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[날씨] 새해 첫날부터 한파 기승…강추위 속 서쪽 폭설",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101015321A3y",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "kw": "주가",
+   "traffic": "2000+",
+   "when": "01월 01일 00:30",
+   "news": [
+    {
+     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "멜론",
+   "traffic": "200+",
+   "when": "01월 01일 00:30",
+   "news": [
+    {
+     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
+     "source": "매일경제"
+    },
+    {
+     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+     "source": "제민일보"
+    }
+   ]
+  },
   {
    "kw": "이상미",
    "traffic": "1000+",
@@ -18,9 +86,9 @@
      "source": "조선일보"
     },
     {
-     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "url": "https://www.etoday.co.kr/news/view/2667350",
-     "source": "이투데이"
+     "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+     "url": "https://www.mk.co.kr/news/entertain/12247555",
+     "source": "매일경제"
     }
    ]
   },
@@ -38,6 +106,23 @@
      "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
      "url": "https://www.ajunews.com/view/20261229151851100",
      "source": "아주경제"
+    }
+   ]
+  },
+  {
+   "kw": "오늘",
+   "traffic": "500+",
+   "when": "01월 01일 00:10",
+   "news": [
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[오늘의 운세/1월 1일]",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "source": "동아일보"
     }
    ]
   },
@@ -71,91 +156,6 @@
     {
      "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "설날",
-   "traffic": "200+",
-   "when": "01월 01일 00:00",
-   "news": [
-    {
-     "title": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
-     "url": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
-     "source": "Sortir à Paris"
-    },
-    {
-     "title": "사자춤 북소리로 여는 새해…시애틀 아시아미술관, 1월 30일 무료 설 잔치",
-     "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=24305",
-     "source": "시애틀코리안데일리"
-    }
-   ]
-  },
-  {
-   "kw": "올해",
-   "traffic": "200+",
-   "when": "01월 01일 00:00",
-   "news": [
-    {
-     "title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
-     "url": "https://www.kitvnews.co.kr/news/article.html?no=1712717",
-     "source": "한국미디어뉴스"
-    },
-    {
-     "title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2037447",
-     "source": "매일일보"
-    }
-   ]
-  },
-  {
-   "kw": "1월 1일",
-   "traffic": "200+",
-   "when": "01월 01일 00:00",
-   "news": [
-    {
-     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "source": "남도일보"
-    },
-    {
-     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
-     "url": "https://www.kyeonggi.com/article/20261224580109",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "신년인사",
-   "traffic": "500+",
-   "when": "01월 01일 00:00",
-   "news": [
-    {
-     "title": "국힘, 신년인사회 생략…장동혁 사퇴 요구 원로-중진 피하기?",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298638/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "국민의힘, 새해 현충원 참배…관례였던 신년회는 ‘생략’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753589",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "네이버",
-   "traffic": "10000+",
-   "when": "12월 31일 23:50",
-   "news": [
-    {
-     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
-     "url": "https://www.yna.co.kr/view/AKR20261231050700017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZDAY5JVDRBFS7CI27SBWAKMHTE/",
      "source": "Chosunbiz"
     }
    ]
