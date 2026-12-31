@@ -1,43 +1,77 @@
 {
- "updated": "2027-01-01 06:23",
+ "updated": "2027-01-01 07:23",
  "items": [
+  {
+   "kw": "원자력 잠수함",
+   "traffic": "200+",
+   "when": "01월 01일 06:20",
+   "news": [
+    {
+     "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "500+",
+   "when": "01월 01일 06:00",
+   "news": [
+    {
+     "title": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+     "url": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
   {
    "kw": "넥슨",
    "traffic": "100+",
    "when": "01월 01일 04:10",
    "news": [
     {
-     "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
-     "source": "IT조선"
-    },
-    {
      "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
      "url": "https://m.ddaily.co.kr/page/view/2026123108150889218",
      "source": "디지털데일리"
+    },
+    {
+     "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+     "source": "IT조선"
     }
    ]
   },
   {
    "kw": "new year's day",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "01월 01일 01:10",
    "news": [
     {
-     "title": "Is Costco closed on New Year’s Eve? The grocery chains open today and tomorrow",
-     "url": "https://nypost.com/2026/12/31/lifestyle/is-costco-open-on-new-years-eve-store-hours-at-walmart-trader-joes-more-revealed/",
-     "source": "New York Post"
+     "title": "Are Michaels, Hobby Lobby open on New Year's Eve 2026, New Year's Day 2027?",
+     "url": "https://www.providencejournal.com/story/shopping/2026/12/31/michaels-hobby-lobby-hours-on-new-years-eve-2026-new-years-day-2027/93438826007/",
+     "source": "The Providence Journal"
     },
     {
-     "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
-     "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
-     "source": "Gulf Coast News and Weather"
+     "title": "Hobby Lobby New Year's Day Hours: What to Know",
+     "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/hobby-lobby-years-day-hours-140500730.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
    "kw": "새해 첫날",
-   "traffic": "200000+",
+   "traffic": "20000+",
    "when": "01월 01일 00:50",
    "news": [
     {
@@ -46,9 +80,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
-     "url": "https://www.etoday.co.kr/news/view/2667431",
-     "source": "이투데이"
+     "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
+     "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
+     "source": "머니투데이"
     }
    ]
   },
@@ -123,40 +157,6 @@
      "title": "디스패치 '2027년 1월 1일 열애설' 3년 연속 침묵 깰까?",
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797399",
      "source": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "이도현",
-   "traffic": "100+",
-   "when": "01월 01일 00:10",
-   "news": [
-    {
-     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-     "source": "YTN"
-    },
-    {
-     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "황정음",
-   "traffic": "2000+",
-   "when": "01월 01일 00:00",
-   "news": [
-    {
-     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-     "url": "https://www.sedaily.com/article/20133108",
-     "source": "서울경제"
-    },
-    {
-     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-     "url": "https://www.mk.co.kr/news/entertain/12246625",
-     "source": "매일경제"
     }
    ]
   }
