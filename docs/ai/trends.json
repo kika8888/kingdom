@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 05:23",
+ "updated": "2027-01-01 06:23",
  "items": [
   {
    "kw": "넥슨",
@@ -12,9 +12,9 @@
      "source": "IT조선"
     },
     {
-     "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
-     "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
-     "source": "더게임스"
+     "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
+     "url": "https://m.ddaily.co.kr/page/view/2026123108150889218",
+     "source": "디지털데일리"
     }
    ]
   },
@@ -29,9 +29,9 @@
      "source": "New York Post"
     },
     {
-     "title": "What’s open and closed on New Year’s Day: Most retailers open, but hours may change",
-     "url": "https://www.readingeagle.com/2026/12/31/whats-open-closed-on-new-years-day/",
-     "source": "Reading Eagle"
+     "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+     "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
+     "source": "Gulf Coast News and Weather"
     }
    ]
   },
@@ -41,9 +41,9 @@
    "when": "01월 01일 00:50",
    "news": [
     {
-     "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2",
-     "source": "동아일보"
+     "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "url": "https://www.yna.co.kr/view/AKR20270101008000034",
+     "source": "연합뉴스"
     },
     {
      "title": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
@@ -58,14 +58,14 @@
    "when": "01월 01일 00:30",
    "news": [
     {
+     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+     "source": "YTN 사이언스"
+    },
+    {
      "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
      "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
      "source": "조선일보"
-    },
-    {
-     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
-     "source": "마켓인"
     }
    ]
   },
@@ -120,26 +120,9 @@
      "source": "매일경제"
     },
     {
-     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
-     "url": "https://www.ajunews.com/view/20261229151851100",
-     "source": "아주경제"
-    }
-   ]
-  },
-  {
-   "kw": "오늘",
-   "traffic": "500+",
-   "when": "01월 01일 00:10",
-   "news": [
-    {
-     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "source": "남도일보"
+     "title": "디스패치 '2027년 1월 1일 열애설' 3년 연속 침묵 깰까?",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797399",
+     "source": "국제뉴스"
     }
    ]
   },
@@ -157,6 +140,23 @@
      "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
      "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
      "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "황정음",
+   "traffic": "2000+",
+   "when": "01월 01일 00:00",
+   "news": [
+    {
+     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+     "url": "https://www.sedaily.com/article/20133108",
+     "source": "서울경제"
+    },
+    {
+     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+     "url": "https://www.mk.co.kr/news/entertain/12246625",
+     "source": "매일경제"
     }
    ]
   }
