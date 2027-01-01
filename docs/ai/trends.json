@@ -1,9 +1,43 @@
 {
- "updated": "2027-01-02 06:22",
+ "updated": "2027-01-02 07:10",
  "items": [
   {
+   "kw": "중국",
+   "traffic": "100+",
+   "when": "01월 02일 06:00",
+   "news": [
+    {
+     "title": "美 쿠바 공습 명분 된 드론 위협…이란, 군사지원설에 “완전한 거짓말”",
+     "url": "https://www.koreadaily.com/article/20270101044455702",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "공개된 폭격시설에 드러난 '드론'…\"드론제조 시설 있었지만 방어용\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919862",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "버닝썬",
+   "traffic": "100+",
+   "when": "01월 02일 05:40",
+   "news": [
+    {
+     "title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+     "source": "머니투데이"
+    },
+    {
+     "title": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
+     "url": "https://www.news1.kr/society/general-society/6403359",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
    "kw": "중앙일보",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 02일 05:20",
    "news": [
     {
@@ -20,7 +54,7 @@
   },
   {
    "kw": "리즈 유나이티드 대 에버턴",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "01월 02일 04:20",
    "news": [
     {
@@ -54,7 +88,7 @@
   },
   {
    "kw": "엄지성",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "01월 02일 01:10",
    "news": [
     {
@@ -87,6 +121,23 @@
    ]
   },
   {
+   "kw": "al-nassr vs al-hilal",
+   "traffic": "500+",
+   "when": "01월 02일 01:10",
+   "news": [
+    {
+     "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
+     "url": "https://news.jkn.co.kr/editions/english/post/1220745",
+     "source": "재경일보"
+    },
+    {
+     "title": "Postecoglou: We deserved to score, I take full responsibility and we have not lost the league",
+     "url": "https://www.goal.com/en-in/news/postecoglou-we-deserved-to-score-i-take-full-responsibility-and-we-have-not-lost-the-league/blt645dbcc0a60bd965",
+     "source": "Goal.com"
+    }
+   ]
+  },
+  {
    "kw": "롯데하이마트",
    "traffic": "500+",
    "when": "01월 02일 01:10",
@@ -100,23 +151,6 @@
      "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
      "url": "https://zdnet.co.kr/view/?no=20261228082143",
      "source": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "kw": "al-nassr vs al-hilal",
-   "traffic": "500+",
-   "when": "01월 02일 01:10",
-   "news": [
-    {
-     "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
-     "url": "https://news.jkn.co.kr/editions/english/post/1220745",
-     "source": "재경일보"
-    },
-    {
-     "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExRU5JMVU",
-     "source": "Reuters Connect"
     }
    ]
   },
@@ -136,29 +170,6 @@
      "source": "懂球帝"
     }
    ]
-  },
-  {
-   "kw": "배준호",
-   "traffic": "200+",
-   "when": "01월 02일 00:30",
-   "news": [
-    {
-     "title": "초대박! 韓 축구 이끌 '미래' 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나…\"리옹이 영입 경쟁 선두\"",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8E%E1%85%A9%E1%84%83%E1%85%A2%E1%84%87%E1%85%A1%E1%86%A8-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%87%E1%85%A2%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%84%8F%E1%85%B3-%E1%84%84%E1%85%A5%E1%84%82%E1%85%A1-%E1%84%86%E1%85%A1%E1%84%8E%E1%85%B5%E1%86%B7%E1%84%82%E1%85%A2-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%87%E1%85%B5%E1%86%A8-%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%84%82%E1%85%A1--%E1%84%85%E1%85%B5%E1%84%8B%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%83%E1%85%AE/bltd0a5c9405f3ecc96",
-     "source": "Goal.com"
-    },
-    {
-     "title": "\"배준호 이미 리옹행 동의\" 韓 축구, 2027년 1호 빅리거 뜬다! '프랑스 최고 명문'이 부른다...\"영입 작업 속도 낼 계획\"",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/31/GYYDSOJQMFSTONTCGAZDQODDMM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "고아라 슈가",
-   "traffic": "100+",
-   "when": "01월 02일 00:20",
-   "news": []
   }
  ]
 }
