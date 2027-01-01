@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01 15:23",
+ "updated": "2027-01-01 15:37",
  "items": [
   {
    "kw": "김연경",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "01월 01일 14:20",
    "news": [
     {
@@ -20,7 +20,7 @@
   },
   {
    "kw": "옌스 카스트로프",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 14:10",
    "news": [
     {
@@ -32,6 +32,23 @@
      "title": "'월드컵 대표' 옌스, 시속 104㎞ 중거리포로 묀헨글라트바흐 '올해의 골' 수상",
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919558",
      "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "리영직",
+   "traffic": "200+",
+   "when": "01월 01일 14:10",
+   "news": [
+    {
+     "title": "시민구단 성공 신화 광주FC. 어쩌다 '존폐 기로'에",
+     "url": "https://www.yna.co.kr/view/AKR20261231062000054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[시사플랫폼] “광주FC 해체보다는 고강도 경영 혁신을 통한 정상화가 현실적 방안”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753180",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -54,7 +71,7 @@
   },
   {
    "kw": "군인",
-   "traffic": "2000+",
+   "traffic": "1000+",
    "when": "01월 01일 13:40",
    "news": [
     {
@@ -75,9 +92,9 @@
    "when": "01월 01일 13:30",
    "news": [
     {
-     "title": "\"철회 안 하면 다시 국회 앞으로\"‥새해 2차 총궐기대회 예고",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004542_37004.html",
-     "source": "MBC 뉴스"
+     "title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
+     "url": "https://www.khan.co.kr/article/202701011106001",
+     "source": "경향신문"
     },
     {
      "title": "10대 목소리 음모론 취급했다 정권퇴진 구호까지",
@@ -88,7 +105,7 @@
   },
   {
    "kw": "만성",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 13:20",
    "news": [
     {
@@ -105,18 +122,18 @@
   },
   {
    "kw": "김영훈",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 13:10",
    "news": [
     {
-     "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231108500530",
-     "source": "연합뉴스"
+     "title": "(신년사)김영훈 노동장관 “AI 전환기에도 일의 중심은 사람”",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376893",
+     "source": "전기신문"
     },
     {
-     "title": "노동장관 “5인 미만 근로기준법 적용 추진”…노동계 화두는 ‘AI와 양극화 해소’",
-     "url": "https://www.khan.co.kr/article/202701011034001",
-     "source": "경향신문"
+     "title": "20207년 고용노동부 장관 신년사",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=465412",
+     "source": "서울Pn"
     }
    ]
   },
@@ -153,12 +170,6 @@
      "source": "연합뉴스"
     }
    ]
-  },
-  {
-   "kw": "최근 코스피 지수 급락 원인과 2027년 증시 전망에 대해 자세히 알려줘",
-   "traffic": "200+",
-   "when": "01월 01일 13:10",
-   "news": []
   }
  ]
 }
