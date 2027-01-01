@@ -1,9 +1,43 @@
 {
- "updated": "2027-01-01 18:23",
+ "updated": "2027-01-01 19:22",
  "items": [
   {
-   "kw": "이투데이",
+   "kw": "음악회",
    "traffic": "200+",
+   "when": "01월 01일 17:50",
+   "news": [
+    {
+     "title": "정미년, 1월 인천 문화나들이",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
+     "source": "기호일보"
+    },
+    {
+     "title": "대전시향, 희망과 설렘의 새해 첫 무대 7일 신년음악회…",
+     "url": "http://breaknews.com/1266301",
+     "source": "브레이크뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "최주환",
+   "traffic": "200+",
+   "when": "01월 01일 17:40",
+   "news": [
+    {
+     "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+     "url": "https://www.newspim.com/news/view/20270101000191",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "이투데이",
+   "traffic": "500+",
    "when": "01월 01일 17:10",
    "news": []
   },
@@ -26,7 +60,7 @@
   },
   {
    "kw": "레알 마드리드 cf",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 01일 17:00",
    "news": [
     {
@@ -42,6 +76,23 @@
    ]
   },
   {
+   "kw": "아버지",
+   "traffic": "1000+",
+   "when": "01월 01일 16:50",
+   "news": [
+    {
+     "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
+     "url": "https://www.mk.co.kr/news/economy/12247683",
+     "source": "매일경제"
+    },
+    {
+     "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "대한민국의 국회의장",
    "traffic": "200+",
    "when": "01월 01일 16:50",
@@ -49,24 +100,24 @@
   },
   {
    "kw": "장동혁",
-   "traffic": "1000+",
+   "traffic": "500+",
    "when": "01월 01일 16:30",
    "news": [
     {
-     "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
-     "url": "https://www.yna.co.kr/view/AKR20270101032700001",
-     "source": "연합뉴스"
+     "title": "오세훈 \"저부터 통합과 화합에 앞장‥갈등과 반목 안 돼\"",
+     "url": "https://imnews.imbc.com/news/2027/politics/article/10004672_36911.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
-     "source": "동아일보"
+     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754101",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "김밥",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "01월 01일 16:20",
    "news": [
     {
@@ -95,57 +146,6 @@
      "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
      "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "울산 현대모비스 대 서울 sk",
-   "traffic": "1000+",
-   "when": "01월 01일 16:10",
-   "news": [
-    {
-     "title": "[프로농구 울산전적] 현대모비스 98-73 SK",
-     "url": "https://www.yna.co.kr/view/AKR20270101060700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'정교유착' 한학자·특검, 2심 징역 2년4개월 쌍방 상고…대법 간다(종합)",
-     "url": "https://www.newsis.com/view/NISX20261231_0003931747",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "kw": "엘니뇨",
-   "traffic": "1000+",
-   "when": "01월 01일 15:50",
-   "news": [
-    {
-     "title": "전 세계로 날아든 ‘기후청구서’…무너지는 1.5도",
-     "url": "https://d.kbs.co.kr/news/view?newsCode=8752785",
-     "source": "KBS 재난포털"
-    },
-    {
-     "title": "'슈퍼 엘니뇨' 떠나고 '라니냐' 온다?...올해 날씨도 심상찮다 [Y녹취록]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202701011112306623",
-     "source": "YTN"
-    }
-   ]
-  },
-  {
-   "kw": "사고",
-   "traffic": "2000+",
-   "when": "01월 01일 15:40",
-   "news": [
-    {
-     "title": "새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경상(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20270101054051062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "새해 첫날 강원 곳곳서 차량 사고…16명 부상",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101174018SaQ",
-     "source": "연합뉴스TV"
     }
    ]
   }
