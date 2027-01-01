@@ -1,9 +1,128 @@
 {
- "updated": "2027-01-01 16:23",
+ "updated": "2027-01-01 17:23",
  "items": [
   {
-   "kw": "유시은",
+   "kw": "김밥",
+   "traffic": "200+",
+   "when": "01월 01일 16:20",
+   "news": [
+    {
+     "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+     "url": "https://www.yna.co.kr/view/AKR20261230022800030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+     "url": "https://www.khan.co.kr/article/202701010724001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "대동모빌리티",
    "traffic": "100+",
+   "when": "01월 01일 16:20",
+   "news": [
+    {
+     "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+     "url": "https://stock.mk.co.kr/news/view/1226272",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "울산 현대모비스 대 서울 sk",
+   "traffic": "500+",
+   "when": "01월 01일 16:10",
+   "news": [
+    {
+     "title": "[사진] 프림, 워니 수비가 늦어",
+     "url": "https://biz.chosun.com/sports/sports_photo/2027/01/01/MEZTOODBGZSTCMBWGY4TEMRRHE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[사진] 프림, 노마크 찬스",
+     "url": "https://www.osen.co.kr/article/G1112931133",
+     "source": "OSEN"
+    }
+   ]
+  },
+  {
+   "kw": "엘니뇨",
+   "traffic": "1000+",
+   "when": "01월 01일 15:50",
+   "news": [
+    {
+     "title": "전 세계로 날아든 ‘기후청구서’…무너지는 1.5도",
+     "url": "https://d.kbs.co.kr/news/view?newsCode=8752785",
+     "source": "KBS 재난포털"
+    },
+    {
+     "title": "'슈퍼 엘니뇨' 떠나고 '라니냐' 온다?...올해 날씨도 심상찮다 [Y녹취록]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202701011112306623",
+     "source": "YTN"
+    }
+   ]
+  },
+  {
+   "kw": "사고",
+   "traffic": "2000+",
+   "when": "01월 01일 15:40",
+   "news": [
+    {
+     "title": "새해 첫날 영동고속도로서 차량사고 잇따라…9명 경상",
+     "url": "https://www.yna.co.kr/view/AKR20270101054000062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "평창 영동고속도로서 잇단 교통사고…6명 부상",
+     "url": "https://www.newsis.com/view/NISX20270101_0003932371",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "이승엽",
+   "traffic": "1000+",
+   "when": "01월 01일 15:40",
+   "news": [
+    {
+     "title": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…'국민타자' 이승엽이 전한 진심 \"아직 부족함이 많지만…\"",
+     "url": "https://www.chosun.com/sports/baseball/2027/01/01/MEYWENTGGQ3GKNTEGBRWMMLFHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이승엽 韓 사령탑으로 현장 컴백? 프리미어12→LA올림픽까지 책임질까→국민타자가 韓야구 자존심 회복 이끄나",
+     "url": "https://m.news.nate.com/view/20270101n01521",
+     "source": "네이트"
+    }
+   ]
+  },
+  {
+   "kw": "청년문화패스",
+   "traffic": "500+",
+   "when": "01월 01일 15:40",
+   "news": [
+    {
+     "title": "전주시, 청년 문화 활동비·응시료 등 지원 확대",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752700",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
+     "url": "https://www.khan.co.kr/article/202612312023035",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "유시은",
+   "traffic": "200+",
    "when": "01월 01일 15:20",
    "news": [
     {
@@ -20,7 +139,7 @@
   },
   {
    "kw": "에스컬레이터",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 15:10",
    "news": [
     {
@@ -29,9 +148,9 @@
      "source": "경향신문"
     },
     {
-     "title": "80대 에스컬레이터서 넘어지자 받아내 버텨…‘지하철 의인’ 15명 선정",
-     "url": "https://www.hani.co.kr/arti/society/society_general/1294676.html",
-     "source": "한겨레"
+     "title": "심정지 승객 살리고 안전사고 막은 '지하철 의인' 서울시민 15명",
+     "url": "https://www.yna.co.kr/view/AKR20261231123200004",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -40,114 +159,6 @@
    "traffic": "200+",
    "when": "01월 01일 14:50",
    "news": []
-  },
-  {
-   "kw": "김연경",
-   "traffic": "10000+",
-   "when": "01월 01일 14:20",
-   "news": [
-    {
-     "title": "작전판 내팽개친 감독 김연경이 몽땅 이해된 순간",
-     "url": "https://www.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0003298485",
-     "source": "OhmyNews"
-    },
-    {
-     "title": "'연예대상' 김연경도 넘지 못한 8구단 창단의 벽…여자배구 흥행의 이면",
-     "url": "https://m.news.nate.com/view/20261230n17346",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "옌스 카스트로프",
-   "traffic": "1000+",
-   "when": "01월 01일 14:10",
-   "news": [
-    {
-     "title": "카스트로프, 시속 104㎞ 중거리포로 구단 '올해의 골' 수상",
-     "url": "https://www.yna.co.kr/view/AKR20270101041700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'월드컵 대표' 옌스, 시속 104㎞ 중거리포로 묀헨글라트바흐 '올해의 골' 수상",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919558",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "리영직",
-   "traffic": "200+",
-   "when": "01월 01일 14:10",
-   "news": [
-    {
-     "title": "시민구단 성공 신화 광주FC. 어쩌다 '존폐 기로'에",
-     "url": "https://www.yna.co.kr/view/AKR20261231062000054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘재정난’ 광주FC 13명 방출, 정작 해당 선수는 “처음 들었다”",
-     "url": "https://www.chosun.com/sports/football/2027/01/01/G3GJAQNDIZEWXNDH2QPNTL6HGM/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "김중연",
-   "traffic": "500+",
-   "when": "01월 01일 14:00",
-   "news": [
-    {
-     "title": "“죄송합니다”...‘미스터트롯4′ 강재수, 박지현·김용빈 눈물 응원에 고개 숙여",
-     "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/WGPTI2ZKTRAV5JTQHCZG6FSX2E/",
-     "source": "조선일보"
-    },
-    {
-     "title": "'미스터트롯4' 권태하 비현역 첫 예심 진…삼인전 '곽태공' 승, 임찬 선·신우혁 미",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=856662",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "원주 db 대 창원 lg",
-   "traffic": "1000+",
-   "when": "01월 01일 13:50",
-   "news": []
-  },
-  {
-   "kw": "군인",
-   "traffic": "2000+",
-   "when": "01월 01일 13:40",
-   "news": [
-    {
-     "title": "1월 1일 생일 에스파 윈터, 2억원 기부…환자 의료비 등에 사용",
-     "url": "https://www.donga.com/news/Society/article/all/20270101/135301843/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
-     "url": "https://www.yna.co.kr/view/AKR20270101037400005",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "총학생회",
-   "traffic": "5000+",
-   "when": "01월 01일 13:30",
-   "news": [
-    {
-     "title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
-     "url": "https://www.khan.co.kr/article/202701011106001",
-     "source": "경향신문"
-    },
-    {
-     "title": "10대 목소리 음모론 취급했다 정권퇴진 구호까지",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61259",
-     "source": "주간조선"
-    }
-   ]
   }
  ]
 }
