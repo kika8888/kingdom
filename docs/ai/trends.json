@@ -1,6 +1,40 @@
 {
- "updated": "2027-01-02 05:22",
+ "updated": "2027-01-02 06:22",
  "items": [
+  {
+   "kw": "중앙일보",
+   "traffic": "200+",
+   "when": "01월 02일 05:20",
+   "news": [
+    {
+     "title": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "[단독] 연구용역 8년간 82억뿐…혁신도시 산학연 협력 ‘헛바퀴’",
+     "url": "https://www.koreadaily.com/article/20261230120128983",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "kw": "리즈 유나이티드 대 에버턴",
+   "traffic": "1000+",
+   "when": "01월 02일 04:20",
+   "news": [
+    {
+     "title": "프리미어리그: 크리스 서튼, 데이비드 모예스 지지하지만 리즈 유나이티드 1-0 에버튼 예상",
+     "url": "https://m.dongqiudi.com/ko/article/100114482",
+     "source": "懂球帝"
+    },
+    {
+     "title": "리즈 vs 에버턴 예측: 우승 경쟁의 뜨거운 승부",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-everton-diem-nong-cuoc-dua-top-dau",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
   {
    "kw": "서울역",
    "traffic": "10000+",
@@ -12,9 +46,9 @@
      "source": "경향신문"
     },
     {
-     "title": "서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
-     "url": "https://www.donga.com/news/Society/article/all/20270101/135304608/1",
-     "source": "동아일보"
+     "title": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
+     "url": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
+     "source": "조선일보"
     }
    ]
   },
@@ -29,32 +63,15 @@
      "source": "MBC 뉴스"
     },
     {
-     "title": "스완지 감독 \"월드클래스처럼 뛰는 엄지성, 팀 떠나지 않을 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231055100007",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "al-nassr vs al-hilal",
-   "traffic": "500+",
-   "when": "01월 02일 01:10",
-   "news": [
-    {
-     "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
-     "url": "https://news.jkn.co.kr/editions/english/post/1220745",
-     "source": "재경일보"
-    },
-    {
-     "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQlVXMUo",
-     "source": "Reuters Connect"
+     "title": "'박지성이 열고 손흥민이 지배한 영국' BBC는 엄지성 재계약 촉구, 스코틀랜드는 김민수 극찬... 12월 11골-3도움 합작",
+     "url": "https://www.chosun.com/sports/world-football/2027/01/01/GFQWGZLEHFQTANRYGE4WMZLFMU/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "kw": "종합병원",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 02일 01:10",
    "news": [
     {
@@ -87,6 +104,23 @@
    ]
   },
   {
+   "kw": "al-nassr vs al-hilal",
+   "traffic": "500+",
+   "when": "01월 02일 01:10",
+   "news": [
+    {
+     "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
+     "url": "https://news.jkn.co.kr/editions/english/post/1220745",
+     "source": "재경일보"
+    },
+    {
+     "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
+     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExRU5JMVU",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
    "kw": "알나스르 대 알힐랄",
    "traffic": "1000+",
    "when": "01월 02일 01:00",
@@ -97,9 +131,9 @@
      "source": "국제뉴스"
     },
     {
-     "title": "알 나스르, 리야드 더비 지각 도착…징계 위기와 부상 악재",
-     "url": "https://dosyahaber.com/post/ko-d59ccec5-17537384635114",
-     "source": "Dosya Haber"
+     "title": "인자기: 훈련은 빠졌지만 더비는 뛰었다, 스태프 9명 있어 행운",
+     "url": "https://m.dongqiudi.com/ko/article/100115060",
+     "source": "懂球帝"
     }
    ]
   },
@@ -121,55 +155,10 @@
    ]
   },
   {
-   "kw": "브리스틀 시티 대 웨스트 햄",
-   "traffic": "500+",
-   "when": "01월 01일 23:30",
-   "news": [
-    {
-     "title": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
-     "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
-     "source": "BBC"
-    },
-    {
-     "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-     "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "kw": "네옴 sc 대 알아흘리 사우디",
-   "traffic": "200+",
-   "when": "01월 01일 23:20",
-   "news": [
-    {
-     "title": "Galtier Says NEOM Deserved to Beat Al-Ahli Late On",
-     "url": "https://jadwallive.com/en/news/24071",
-     "source": "jadwallive.com"
-    },
-    {
-     "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
-     "url": "https://m.dongqiudi.com/en/article/100114019",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "스완지 시티 대 찰턴",
-   "traffic": "1000+",
-   "when": "01월 01일 23:10",
-   "news": [
-    {
-     "title": "Nathan Jones reflects on loss at Swansea",
-     "url": "https://www.cafc.co.uk/news/nathan-jones-reflects-loss-swansea",
-     "source": "Charlton Athletic Football Club"
-    },
-    {
-     "title": "Nathan Jones takes blame for Charlton poor away form after 3-1 defeat at Swansea",
-     "url": "https://www.irishnews.com/sport/soccer/nathan-jones-takes-blame-for-charlton-poor-away-form-after-3-1-defeat-at-swansea-HG7AYFGUCNMZBITLABKKPG4RQU/",
-     "source": "The Irish News"
-    }
-   ]
+   "kw": "고아라 슈가",
+   "traffic": "100+",
+   "when": "01월 02일 00:20",
+   "news": []
   }
  ]
 }
