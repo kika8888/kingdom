@@ -1,9 +1,43 @@
 {
- "updated": "2027-01-02 00:22",
+ "updated": "2027-01-02 00:45",
  "items": [
   {
+   "kw": "브리스틀 시티 대 웨스트 햄",
+   "traffic": "200+",
+   "when": "01월 01일 23:30",
+   "news": [
+    {
+     "title": "Championship: West Ham lead Bristol City; Bolton, Boro, Blackburn, Norwich, QPR, Pompey and Swansea also winning",
+     "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+     "source": "BBC"
+    },
+    {
+     "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live?page=with:block-6b37c0d68f0848269f6e7248",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "kw": "네옴 sc 대 알아흘리 사우디",
+   "traffic": "200+",
+   "when": "01월 01일 23:20",
+   "news": [
+    {
+     "title": "NEOM vs Al Ahli: Saudi Pro League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cqp88k920pn1t",
+     "source": "BBC"
+    },
+    {
+     "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+     "url": "https://m.dongqiudi.com/en/article/100114019",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
    "kw": "스완지 시티 대 찰턴",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 23:10",
    "news": [
     {
@@ -29,9 +63,9 @@
      "source": "동아일보"
     },
     {
-     "title": "고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다!",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MRSWMZTEMVTDKYZTGY4DOZJWMU/",
-     "source": "Chosunbiz"
+     "title": "공개 열애 12주년…이정재·임세령, 장동건·고소영 부부와 '포착'",
+     "url": "https://www.hankyung.com/article/2027010154277",
+     "source": "한국경제"
     }
    ]
   },
@@ -117,43 +151,9 @@
   },
   {
    "kw": "대한민국 행정안전부",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 21:20",
    "news": []
-  },
-  {
-   "kw": "르노 그랑 콜레오스",
-   "traffic": "500+",
-   "when": "01월 01일 21:10",
-   "news": [
-    {
-     "title": "르노코리아, 새해 그랑 콜레오스·필랑트 특별할부",
-     "url": "https://www.yna.co.kr/view/AKR20270101035600003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "르노코리아, 새해 구매 혜택 강화…그랑 콜레오스·필랑트 1.99% 특별할부",
-     "url": "https://www.etoday.co.kr/news/view/2667551",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "kw": "김효주",
-   "traffic": "1000+",
-   "when": "01월 01일 21:00",
-   "news": [
-    {
-     "title": "다승왕 서교림 롯데로, 9년 만 첫 우승 장은수는 리쥬란으로",
-     "url": "https://www.sedaily.com/article/20132999",
-     "source": "서울경제"
-    },
-    {
-     "title": "재계약 늘고 몸값 합리화… 달라진 스토브리그",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01125046648593456&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ]
   }
  ]
 }
