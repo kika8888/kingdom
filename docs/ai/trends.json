@@ -1,9 +1,26 @@
 {
- "updated": "2027-01-02 04:23",
+ "updated": "2027-01-02 05:22",
  "items": [
   {
+   "kw": "서울역",
+   "traffic": "10000+",
+   "when": "01월 02일 01:40",
+   "news": [
+    {
+     "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+     "url": "https://www.khan.co.kr/article/202701012316001",
+     "source": "경향신문"
+    },
+    {
+     "title": "서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
+     "url": "https://www.donga.com/news/Society/article/all/20270101/135304608/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
    "kw": "엄지성",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 02일 01:10",
    "news": [
     {
@@ -24,14 +41,14 @@
    "when": "01월 02일 01:10",
    "news": [
     {
+     "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
+     "url": "https://news.jkn.co.kr/editions/english/post/1220745",
+     "source": "재경일보"
+    },
+    {
      "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
      "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQlVXMUo",
      "source": "Reuters Connect"
-    },
-    {
-     "title": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
-     "url": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/",
-     "source": "صوت الإمارات"
     }
    ]
   },
@@ -104,36 +121,19 @@
    ]
   },
   {
-   "kw": "챔피언십",
-   "traffic": "200+",
-   "when": "01월 01일 23:50",
-   "news": [
-    {
-     "title": "2027년 AFC U17 챔피언십 추첨일이 확정되었습니다.",
-     "url": "https://www.vietnam.vn/ko/chot-thoi-diem-boc-tham-vck-u17-chau-a-2027",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
    "kw": "브리스틀 시티 대 웨스트 햄",
    "traffic": "500+",
    "when": "01월 01일 23:30",
    "news": [
     {
-     "title": "Bristol City vs West Ham LIVE! Championship match updates, score, teams, stream and free highlights",
-     "url": "https://www.skysports.com/football/live-blog/13628538/millwall-vs-wolves-live-championship-match-updates-score-teams-stream-and-free-highlights",
-     "source": "Sky Sports"
+     "title": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
+     "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+     "source": "BBC"
     },
     {
-     "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
-     "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
-     "source": "ESPN"
+     "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+     "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+     "source": "The Guardian"
     }
    ]
   },
@@ -160,14 +160,14 @@
    "when": "01월 01일 23:10",
    "news": [
     {
-     "title": "Swansea City 3-1 Charlton Athletic: Freyr Alexandersson claims first Swans home win",
-     "url": "https://www.bbc.com/sport/football/live/cm4gg348r84lt",
-     "source": "BBC"
+     "title": "Nathan Jones reflects on loss at Swansea",
+     "url": "https://www.cafc.co.uk/news/nathan-jones-reflects-loss-swansea",
+     "source": "Charlton Athletic Football Club"
     },
     {
-     "title": "Swansea see off Charlton • BCE Football News",
-     "url": "https://b-c-e.us/news/soccer/article.php?id=swansea-see-off-charlton",
-     "source": "b-c-e.us"
+     "title": "Nathan Jones takes blame for Charlton poor away form after 3-1 defeat at Swansea",
+     "url": "https://www.irishnews.com/sport/soccer/nathan-jones-takes-blame-for-charlton-poor-away-form-after-3-1-defeat-at-swansea-HG7AYFGUCNMZBITLABKKPG4RQU/",
+     "source": "The Irish News"
     }
    ]
   }
