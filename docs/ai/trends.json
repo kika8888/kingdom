@@ -1,9 +1,38 @@
 {
- "updated": "2027-01-01 21:23",
+ "updated": "2027-01-01 22:23",
  "items": [
   {
+   "kw": "대한민국 행정안전부",
+   "traffic": "200+",
+   "when": "01월 01일 21:20",
+   "news": []
+  },
+  {
+   "kw": "르노 그랑 콜레오스",
+   "traffic": "200+",
+   "when": "01월 01일 21:10",
+   "news": [
+    {
+     "title": "르노코리아, 새해 그랑 콜레오스·필랑트 특별할부",
+     "url": "https://www.yna.co.kr/view/AKR20270101035600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "르노코리아, 새해 구매 혜택 강화…그랑 콜레오스·필랑트 1.99% 특별할부",
+     "url": "https://www.etoday.co.kr/news/view/2667551",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "김효주",
+   "traffic": "500+",
+   "when": "01월 01일 21:00",
+   "news": []
+  },
+  {
    "kw": "김인석",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 01일 20:20",
    "news": [
     {
@@ -24,14 +53,14 @@
    "when": "01월 01일 20:00",
    "news": [
     {
+     "title": "취수장은 여주에, 소유·세수는 용인·이천에…상생 해법은 난항",
+     "url": "https://www.kyeonggi.com/article/20270101580120",
+     "source": "경기일보"
+    },
+    {
      "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
      "url": "https://www.etnews.com/20270101000055",
      "source": "전자신문"
-    },
-    {
-     "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
-     "url": "https://www.hankyung.com/article/2027010150437",
-     "source": "한국경제"
     }
    ]
   },
@@ -46,9 +75,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "김정은, 새해 첫날 ’탄도미사일 요격’ 이례적 주장",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw",
-     "source": "연합뉴스TV"
+     "title": "창 이어 방패 갖추려는 북한…“탄도 미사일 요격 성공” 주장",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754150",
+     "source": "KBS 뉴스"
     }
    ]
   },
@@ -88,24 +117,24 @@
   },
   {
    "kw": "음악회",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 17:50",
    "news": [
     {
-     "title": "정미년, 1월 인천 문화나들이",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
-     "source": "기호일보"
+     "title": "포항시청소년수련관 '2026 리와인드 콘서트' 개최…청소년 공연·전시",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798631",
+     "source": "국제뉴스"
     },
     {
-     "title": "대전시향, 희망과 설렘의 새해 첫 무대 7일 신년음악회…",
-     "url": "http://breaknews.com/1266301",
-     "source": "브레이크뉴스"
+     "title": "포항시청소년수련관, 청소년 송년 음악회 2026 리와인드 콘서트 개최",
+     "url": "https://www.hksisaeconomy.com/news/article.html?no=1337785",
+     "source": "한국시사경제"
     }
    ]
   },
   {
    "kw": "최주환",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 17:40",
    "news": [
     {
@@ -117,46 +146,6 @@
      "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
      "url": "https://www.newspim.com/news/view/20270101000191",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "이투데이",
-   "traffic": "1000+",
-   "when": "01월 01일 17:10",
-   "news": []
-  },
-  {
-   "kw": "광주광역시",
-   "traffic": "1000+",
-   "when": "01월 01일 17:00",
-   "news": [
-    {
-     "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
-     "url": "https://www.yna.co.kr/view/AKR20261231073800062",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "레알 마드리드 cf",
-   "traffic": "200+",
-   "when": "01월 01일 17:00",
-   "news": [
-    {
-     "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856726",
-     "source": "제민일보"
-    },
-    {
-     "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257",
-     "source": "이데일리"
     }
    ]
   }
