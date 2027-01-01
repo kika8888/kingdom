@@ -1,140 +1,162 @@
 {
- "updated": "2027-01-01 12:23",
+ "updated": "2027-01-01 13:23",
  "items": [
   {
-   "kw": "장윤기",
-   "traffic": "100+",
-   "when": "01월 01일 11:10",
-   "news": []
-  },
-  {
-   "kw": "해양 오염",
-   "traffic": "100+",
-   "when": "01월 01일 11:00",
-   "news": [
-    {
-     "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
-     "url": "https://www.yna.co.kr/view/AKR20270101033600056",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "조세",
+   "kw": "자영업",
    "traffic": "1000+",
-   "when": "01월 01일 10:50",
+   "when": "01월 01일 12:20",
    "news": [
     {
-     "title": "[포토]수도권 집 팔고 지방 이사하면 양도소득세 최대 5억원 감면",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02952006645684096&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
-     "url": "https://www.donga.com/news/Economy/article/all/20261231/135300082/2",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "김상환",
-   "traffic": "2000+",
-   "when": "01월 01일 10:30",
-   "news": [
-    {
-     "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
-     "url": "https://www.khan.co.kr/article/202612311200111",
+     "title": "퇴직 후, 일하기 위해 내 돈을 써야 했다[어쩔 수 없이, 자영업]",
+     "url": "https://www.khan.co.kr/article/202701010700001",
      "source": "경향신문"
     },
     {
-     "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
-     "source": "연합뉴스TV"
+     "title": "재취업 문턱에 60세 이상 자영업자 61% 급증",
+     "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=3007",
+     "source": "동행일보"
     }
    ]
   },
   {
-   "kw": "여자 월드컵",
-   "traffic": "200+",
-   "when": "01월 01일 10:20",
+   "kw": "노소영",
+   "traffic": "1000+",
+   "when": "01월 01일 12:10",
    "news": [
     {
-     "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
-     "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
+     "title": "9440억원으로 끝난 ‘세기의 이혼’… 끝나지 않은 ‘선경 300억’",
+     "url": "https://www.chosun.com/national/court_law/2026/12/30/LQDRG2BZOZEZFLHYK4DHWJMUXI/",
      "source": "조선일보"
     },
     {
-     "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044",
-     "source": "SPOTV NEWS"
+     "title": "‘세기의 재산분할’부터 사상 첫 대법원장 탄핵소추까지 [사법 대전환을 넘어 ①]",
+     "url": "https://www.etoday.co.kr/news/view/2666593",
+     "source": "이투데이"
     }
    ]
   },
   {
-   "kw": "대구신문",
-   "traffic": "5000+",
-   "when": "01월 01일 10:10",
-   "news": []
-  },
-  {
-   "kw": "용인반도체클러스터",
-   "traffic": "1000+",
-   "when": "01월 01일 10:00",
-   "news": []
-  },
-  {
-   "kw": "구금",
-   "traffic": "100+",
-   "when": "01월 01일 10:00",
+   "kw": "무역",
+   "traffic": "200+",
+   "when": "01월 01일 12:10",
    "news": [
     {
-     "title": "[속보] 캄보디아 구금됐던 경주시 공무원 석방…현지서 불구속 재판",
-     "url": "https://www.khan.co.kr/article/202612312020001",
-     "source": "경향신문"
+     "title": "작년 수출 1조2천억 달러 '역대 최대'‥반도체 월 수출 첫 700억 달러 돌파",
+     "url": "https://imnews.imbc.com/news/2027/econo/article/10004640_36932.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "캄보디아 출장갔다 구금…경주시 공무원 18일 만에 석방",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101093228EU4",
-     "source": "연합뉴스TV"
+     "title": "‘반도체 호황’에 날아오른 한국 수출…역대 최대 실적 달성",
+     "url": "https://www.kyeonggi.com/article/20270101580017",
+     "source": "경기일보"
     }
    ]
   },
   {
-   "kw": "신춘문예",
+   "kw": "스테픈 커리",
    "traffic": "100+",
-   "when": "01월 01일 10:00",
+   "when": "01월 01일 12:10",
    "news": [
     {
-     "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
-     "url": "https://www.khan.co.kr/article/202701010600035",
-     "source": "경향신문"
+     "title": "‘앤서니 데이비스 워리어스 공식 영입’…그린, 15년 원클럽맨 마감",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856703",
+     "source": "제민일보"
     },
     {
-     "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
-     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "title": "트레이드로 떠났지만 등번호는 남는다...GSW, 그린 영구결번 지정 예고",
+     "url": "https://www.mk.co.kr/news/sports/12247643",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "джин юн",
+   "traffic": "100+",
+   "when": "01월 01일 12:00",
+   "news": [
+    {
+     "title": "В Сеуле умер Джин Юн, превративший Fila в международный бренд",
+     "url": "https://ru.euronews.com/2026/12/31/farewell-to-the-manager-behind-the-global-success-of-the-fila-brand-gene-yoon-has-died-in",
+     "source": "Euronews.com"
+    },
+    {
+     "title": "Компания Misto Holdings скорбит по поводу кончины своего основателя Джина Юна",
+     "url": "https://ru.fashionnetwork.com/news/Kompaniya-misto-holdings-skorbit-po-povodu-konchiny-svoyego-osnovatelya-dzhina-yuna,1898764.html",
+     "source": "FashionNetwork Россия"
+    }
+   ]
+  },
+  {
+   "kw": "한혜진",
+   "traffic": "100+",
+   "when": "01월 01일 12:00",
+   "news": [
+    {
+     "title": "한혜진, 연상 연예인은 못 만나겠네..역술가 “가정 가지지마, 개 키우는 게 낫다”",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MVRDSOBYG4YGIN3GGAZGKZBSGY/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "한혜진, 2027년 신점 봤더니 “연애는 가능, 결혼은 NO”…일은 “퍼펙트”",
+     "url": "https://sports.khan.co.kr/article/202612311921003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "kw": "경북대학교 대구캠퍼스",
+   "traffic": "100+",
+   "when": "01월 01일 11:50",
+   "news": []
+  },
+  {
+   "kw": "lpga",
+   "traffic": "200+",
+   "when": "01월 01일 11:40",
+   "news": [
+    {
+     "title": "Jeeno Thitikul, Nelly Korda and the LPGA’s New Money Era",
+     "url": "https://sports.yahoo.com/golf/articles/jeeno-thitikul-nelly-korda-lpga-225639203.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "The race for this top LPGA money milestone has only just begun",
+     "url": "https://www.golfdigest.com/story/lpga-tour-prize-money-payouts-2026-how-much-every-player-made-earned",
+     "source": "Golf Digest"
+    }
+   ]
+  },
+  {
+   "kw": "배현진",
+   "traffic": "200+",
+   "when": "01월 01일 11:30",
+   "news": [
+    {
+     "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101032700001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
      "source": "동아일보"
     }
    ]
   },
   {
-   "kw": "뉴올리언스 대 la 레이커스",
-   "traffic": "1000+",
-   "when": "01월 01일 09:50",
+   "kw": "폭설",
+   "traffic": "100+",
+   "when": "01월 01일 11:20",
    "news": [
     {
-     "title": "Lakers vs. Pelicans Preview: Last game of the year",
-     "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson",
-     "source": "Silver Screen and Roll"
+     "title": "[2026 EDITION – MOVIES] 11월 , 12월",
+     "url": "https://cine21.com/news/view/?mag_id=111575",
+     "source": "씨네21"
     },
     {
-     "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns",
-     "source": "NBC Sports"
+     "title": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797902",
+     "source": "국제뉴스"
     }
    ]
   }
