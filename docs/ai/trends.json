@@ -1,6 +1,63 @@
 {
- "updated": "2027-01-01 11:22",
+ "updated": "2027-01-01 12:23",
  "items": [
+  {
+   "kw": "장윤기",
+   "traffic": "100+",
+   "when": "01월 01일 11:10",
+   "news": []
+  },
+  {
+   "kw": "해양 오염",
+   "traffic": "100+",
+   "when": "01월 01일 11:00",
+   "news": [
+    {
+     "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
+     "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "조세",
+   "traffic": "1000+",
+   "when": "01월 01일 10:50",
+   "news": [
+    {
+     "title": "[포토]수도권 집 팔고 지방 이사하면 양도소득세 최대 5억원 감면",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02952006645684096&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
+     "url": "https://www.donga.com/news/Economy/article/all/20261231/135300082/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "김상환",
+   "traffic": "2000+",
+   "when": "01월 01일 10:30",
+   "news": [
+    {
+     "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+     "url": "https://www.khan.co.kr/article/202612311200111",
+     "source": "경향신문"
+    },
+    {
+     "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
   {
    "kw": "여자 월드컵",
    "traffic": "200+",
@@ -20,15 +77,32 @@
   },
   {
    "kw": "대구신문",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "01월 01일 10:10",
    "news": []
   },
   {
    "kw": "용인반도체클러스터",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 10:00",
    "news": []
+  },
+  {
+   "kw": "구금",
+   "traffic": "100+",
+   "when": "01월 01일 10:00",
+   "news": [
+    {
+     "title": "[속보] 캄보디아 구금됐던 경주시 공무원 석방…현지서 불구속 재판",
+     "url": "https://www.khan.co.kr/article/202612312020001",
+     "source": "경향신문"
+    },
+    {
+     "title": "캄보디아 출장갔다 구금…경주시 공무원 18일 만에 석방",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101093228EU4",
+     "source": "연합뉴스TV"
+    }
+   ]
   },
   {
    "kw": "신춘문예",
@@ -36,20 +110,20 @@
    "when": "01월 01일 10:00",
    "news": [
     {
+     "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+     "url": "https://www.khan.co.kr/article/202701010600035",
+     "source": "경향신문"
+    },
+    {
      "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
      "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
      "source": "동아일보"
-    },
-    {
-     "title": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-     "url": "https://www.khan.co.kr/article/202701010600065",
-     "source": "경향신문"
     }
    ]
   },
   {
    "kw": "뉴올리언스 대 la 레이커스",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 09:50",
    "news": [
     {
@@ -61,91 +135,6 @@
      "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns",
      "source": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져 스 둠스 데이",
-   "traffic": "100+",
-   "when": "01월 01일 09:30",
-   "news": [
-    {
-     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "url": "https://www.yna.co.kr/view/AKR20270101026000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "인천국제공항",
-   "traffic": "200+",
-   "when": "01월 01일 09:30",
-   "news": [
-    {
-     "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-     "url": "https://www.mk.co.kr/news/society/12247481",
-     "source": "매일경제"
-    },
-    {
-     "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231134400065",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "김준수",
-   "traffic": "2000+",
-   "when": "01월 01일 09:20",
-   "news": [
-    {
-     "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
-     "source": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856645",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "올림픽선수기자촌아파트",
-   "traffic": "100+",
-   "when": "01월 01일 09:20",
-   "news": [
-    {
-     "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
-     "url": "https://www.mk.co.kr/news/realestate/12246908",
-     "source": "매일경제"
-    },
-    {
-     "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
-     "url": "https://news.mtn.co.kr/article/2026123009353812630",
-     "source": "MTN 머니투데이방송"
-    }
-   ]
-  },
-  {
-   "kw": "lg ai 연구원",
-   "traffic": "200+",
-   "when": "01월 01일 08:50",
-   "news": [
-    {
-     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
-     "source": "데일리시큐"
     }
    ]
   }
