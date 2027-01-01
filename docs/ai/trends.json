@@ -1,15 +1,72 @@
 {
- "updated": "2027-01-01 23:23",
+ "updated": "2027-01-02 00:22",
  "items": [
+  {
+   "kw": "스완지 시티 대 찰턴",
+   "traffic": "500+",
+   "when": "01월 01일 23:10",
+   "news": [
+    {
+     "title": "Swansea City v Charlton Athletic: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cm4gg348r84lt",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Swansea City vs Charlton Athletic - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-charlton-prediction-team-news-lineups_612108.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "kw": "임세령",
+   "traffic": "1000+",
+   "when": "01월 01일 22:40",
+   "news": [
+    {
+     "title": "이정재·임세령, 공개 열애 12주년…지인들과 새해 맞이",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135303848/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다!",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MRSWMZTEMVTDKYZTGY4DOZJWMU/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "굿파트너2",
+   "traffic": "5000+",
+   "when": "01월 01일 22:40",
+   "news": [
+    {
+     "title": "[폭풍전야 엔딩] 장나라×김혜윤×표지훈, 권해효 대표 취임식에 맞춰 제우스 겨눈 리봄의 반격 개시!",
+     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485474475",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "굿파트너2 : 박해진, 장나라에게 ‘권해효 재판 청탁’ 관련 결정적 증거 건네며 지원 사격",
+     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485474391",
+     "source": "programs.sbs.co.kr"
+    }
+   ]
+  },
   {
    "kw": "도심",
    "traffic": "200+",
    "when": "01월 01일 22:00",
-   "news": []
+   "news": [
+    {
+     "title": "Only 221,000 housing units to be built in the metropolitan area…47,000 units short of the target",
+     "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=908647",
+     "source": "뉴스웍스"
+    }
+   ]
   },
   {
    "kw": "현금",
-   "traffic": "20000+",
+   "traffic": "50000+",
    "when": "01월 01일 21:50",
    "news": [
     {
@@ -47,14 +104,14 @@
    "when": "01월 01일 21:30",
    "news": [
     {
-     "title": "대우건설, 80㎿급 북천안 데이터센터 수주…공사비 6천500억원",
-     "url": "https://www.yna.co.kr/view/AKR20261230100900003",
+     "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+     "url": "https://www.yna.co.kr/view/AKR20261230165600003",
      "source": "연합뉴스"
     },
     {
-     "title": "대우건설, 6500억원 규모 북천안 AI 데이터센터 공사 수주",
-     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/5R7FZAJ5KNFONMGK5P4NGOEAFM/",
-     "source": "Chosunbiz"
+     "title": "전력 부족에 ‘자가 발전’ 나선 빅테크…달라지는 전력주 지형도",
+     "url": "https://www.hankyung.com/article/202612313653i",
+     "source": "한국경제"
     }
    ]
   },
@@ -66,7 +123,7 @@
   },
   {
    "kw": "르노 그랑 콜레오스",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 21:10",
    "news": [
     {
@@ -83,7 +140,7 @@
   },
   {
    "kw": "김효주",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 21:00",
    "news": [
     {
@@ -95,57 +152,6 @@
      "title": "재계약 늘고 몸값 합리화… 달라진 스토브리그",
      "url": "https://www.edaily.co.kr/News/Read?newsId=01125046648593456&mediaCodeNo=257",
      "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "김인석",
-   "traffic": "500+",
-   "when": "01월 01일 20:20",
-   "news": [
-    {
-     "title": "“증상도 없는데 내가 암이라고?”…개콘 출신 김인석도 걸린 ‘한국인 1위 암’ 정체 [헬시타임]",
-     "url": "https://www.sedaily.com/article/20133209",
-     "source": "서울경제"
-    },
-    {
-     "title": "김인석, 29세에 갑상선암 진단…투병 사실 숨긴 이유는",
-     "url": "https://www.fnnews.com/news/202612311134173643",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "폐수",
-   "traffic": "2000+",
-   "when": "01월 01일 20:00",
-   "news": [
-    {
-     "title": "취수장은 여주에, 소유·세수는 용인·이천에…상생 해법은 난항",
-     "url": "https://www.kyeonggi.com/article/20270101580120",
-     "source": "경기일보"
-    },
-    {
-     "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
-     "url": "https://www.etnews.com/20270101000055",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "김정은",
-   "traffic": "1000+",
-   "when": "01월 01일 19:50",
-   "news": [
-    {
-     "title": "北, 지대공미사일 공장 공개…김정은 \"탄도미사일 요격 성공\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20270101024151504",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726",
-     "source": "SBS 뉴스"
     }
    ]
   }
