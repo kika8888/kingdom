@@ -1,13 +1,144 @@
 {
- "updated": "2027-01-01 10:23",
+ "updated": "2027-01-01 11:22",
  "items": [
   {
-   "kw": "lg ai 연구원",
+   "kw": "여자 월드컵",
+   "traffic": "200+",
+   "when": "01월 01일 10:20",
+   "news": [
+    {
+     "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+     "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "kw": "대구신문",
+   "traffic": "2000+",
+   "when": "01월 01일 10:10",
+   "news": []
+  },
+  {
+   "kw": "용인반도체클러스터",
+   "traffic": "500+",
+   "when": "01월 01일 10:00",
+   "news": []
+  },
+  {
+   "kw": "신춘문예",
    "traffic": "100+",
+   "when": "01월 01일 10:00",
+   "news": [
+    {
+     "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
+     "url": "https://www.khan.co.kr/article/202701010600065",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "kw": "뉴올리언스 대 la 레이커스",
+   "traffic": "500+",
+   "when": "01월 01일 09:50",
+   "news": [
+    {
+     "title": "Lakers vs. Pelicans Preview: Last game of the year",
+     "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson",
+     "source": "Silver Screen and Roll"
+    },
+    {
+     "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns",
+     "source": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져 스 둠스 데이",
+   "traffic": "100+",
+   "when": "01월 01일 09:30",
+   "news": [
+    {
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "url": "https://www.yna.co.kr/view/AKR20270101026000005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "인천국제공항",
+   "traffic": "200+",
+   "when": "01월 01일 09:30",
+   "news": [
+    {
+     "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+     "url": "https://www.mk.co.kr/news/society/12247481",
+     "source": "매일경제"
+    },
+    {
+     "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231134400065",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "김준수",
+   "traffic": "2000+",
+   "when": "01월 01일 09:20",
+   "news": [
+    {
+     "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856645",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "올림픽선수기자촌아파트",
+   "traffic": "100+",
+   "when": "01월 01일 09:20",
+   "news": [
+    {
+     "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+     "url": "https://www.mk.co.kr/news/realestate/12246908",
+     "source": "매일경제"
+    },
+    {
+     "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+     "url": "https://news.mtn.co.kr/article/2026123009353812630",
+     "source": "MTN 머니투데이방송"
+    }
+   ]
+  },
+  {
+   "kw": "lg ai 연구원",
+   "traffic": "200+",
    "when": "01월 01일 08:50",
    "news": [
     {
-     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
      "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
      "source": "동아일보"
     },
@@ -15,159 +146,6 @@
      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
      "source": "데일리시큐"
-    }
-   ]
-  },
-  {
-   "kw": "용암",
-   "traffic": "2000+",
-   "when": "01월 01일 08:40",
-   "news": [
-    {
-     "title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751456",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
-     "url": "https://ichannela.com/news/detail/000000566849.do",
-     "source": "채널A"
-    }
-   ]
-  },
-  {
-   "kw": "휴머노이드",
-   "traffic": "100+",
-   "when": "01월 01일 08:30",
-   "news": [
-    {
-     "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
-     "source": "AI타임스"
-    },
-    {
-     "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
-     "url": "https://www.sedaily.com/article/20132528",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "500+",
-   "when": "01월 01일 08:20",
-   "news": [
-    {
-     "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
-     "source": "인천일보"
-    },
-    {
-     "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
-     "url": "https://www.yna.co.kr/view/AKR20261231057700060",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "한화 이글스",
-   "traffic": "500+",
-   "when": "01월 01일 08:20",
-   "news": [
-    {
-     "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-     "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
-     "source": "머니투데이"
-    },
-    {
-     "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
-     "source": "스포탈코리아"
-    }
-   ]
-  },
-  {
-   "kw": "전북 현대 모터스 fc",
-   "traffic": "200+",
-   "when": "01월 01일 08:20",
-   "news": [
-    {
-     "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
-     "url": "https://www.yna.co.kr/view/AKR20261231166900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
-     "url": "https://www.newspim.com/news/view/20261231000870",
-     "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "맥도날드",
-   "traffic": "100+",
-   "when": "01월 01일 08:20",
-   "news": [
-    {
-     "title": "“왜 내 딸 옆에서 쓰레기 치워” 맥도날드 직원에 음료 던진 남성 결국…",
-     "url": "https://www.donga.com/news/Inter/article/all/20261230/135294903/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "딸 보란 듯 직원에 '음료' 끼얹었다…충격의 갑질남 영상",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918249",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "버스",
-   "traffic": "1000+",
-   "when": "01월 01일 08:10",
-   "news": [
-    {
-     "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
-     "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
-     "source": "NBC News"
-    },
-    {
-     "title": "Tour bus crashes in Turkey, killing almost 2 dozen, official says",
-     "url": "https://abcnews.com/International/bus-crash-kills-2-dozen-turkey-official/story?id=139278089",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    }
-   ]
-  },
-  {
-   "kw": "딘딘",
-   "traffic": "200+",
-   "when": "01월 01일 08:10",
-   "news": [
-    {
-     "title": "딘딘, 15살 어린 야구선수에 자존심 긁혔다…“형 랩 한다면서요?” (1박2일)",
-     "url": "https://sports.donga.com/ent/article/all/20270101/135301518/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "20주년 앞둔 '1박 2일', 시청률·화제성 다 잡은 '장수예능' 존재감",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GZTGEYLFGVSTSNRQGBQWMMJSGA/",
-     "source": "조선일보"
-    }
-   ]
-  },
-  {
-   "kw": "화재",
-   "traffic": "100+",
-   "when": "01월 01일 08:10",
-   "news": [
-    {
-     "title": "경남 겨울철 비닐하우스 화재 '경고등'…1월에 가장 잦아",
-     "url": "https://www.yna.co.kr/view/AKR20261231102300052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "분당 비닐하우스 화재…2개 동 전소",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753622",
-     "source": "KBS 뉴스"
     }
    ]
   }
