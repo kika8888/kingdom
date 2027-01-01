@@ -1,9 +1,72 @@
 {
- "updated": "2027-01-01 17:23",
+ "updated": "2027-01-01 18:23",
  "items": [
   {
-   "kw": "김밥",
+   "kw": "이투데이",
    "traffic": "200+",
+   "when": "01월 01일 17:10",
+   "news": []
+  },
+  {
+   "kw": "광주광역시",
+   "traffic": "500+",
+   "when": "01월 01일 17:00",
+   "news": [
+    {
+     "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
+     "url": "https://www.yna.co.kr/view/AKR20261231073800062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "레알 마드리드 cf",
+   "traffic": "100+",
+   "when": "01월 01일 17:00",
+   "news": [
+    {
+     "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856726",
+     "source": "제민일보"
+    },
+    {
+     "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "대한민국의 국회의장",
+   "traffic": "200+",
+   "when": "01월 01일 16:50",
+   "news": []
+  },
+  {
+   "kw": "장동혁",
+   "traffic": "1000+",
+   "when": "01월 01일 16:30",
+   "news": [
+    {
+     "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101032700001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "김밥",
+   "traffic": "1000+",
    "when": "01월 01일 16:20",
    "news": [
     {
@@ -20,7 +83,7 @@
   },
   {
    "kw": "대동모빌리티",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 01일 16:20",
    "news": [
     {
@@ -37,18 +100,18 @@
   },
   {
    "kw": "울산 현대모비스 대 서울 sk",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 16:10",
    "news": [
     {
-     "title": "[사진] 프림, 워니 수비가 늦어",
-     "url": "https://biz.chosun.com/sports/sports_photo/2027/01/01/MEZTOODBGZSTCMBWGY4TEMRRHE/",
-     "source": "Chosunbiz"
+     "title": "[프로농구 울산전적] 현대모비스 98-73 SK",
+     "url": "https://www.yna.co.kr/view/AKR20270101060700007",
+     "source": "연합뉴스"
     },
     {
-     "title": "[사진] 프림, 노마크 찬스",
-     "url": "https://www.osen.co.kr/article/G1112931133",
-     "source": "OSEN"
+     "title": "'정교유착' 한학자·특검, 2심 징역 2년4개월 쌍방 상고…대법 간다(종합)",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931747",
+     "source": "뉴시스"
     }
    ]
   },
@@ -75,90 +138,16 @@
    "when": "01월 01일 15:40",
    "news": [
     {
-     "title": "새해 첫날 영동고속도로서 차량사고 잇따라…9명 경상",
-     "url": "https://www.yna.co.kr/view/AKR20270101054000062",
+     "title": "새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경상(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101054051062",
      "source": "연합뉴스"
     },
     {
-     "title": "평창 영동고속도로서 잇단 교통사고…6명 부상",
-     "url": "https://www.newsis.com/view/NISX20270101_0003932371",
-     "source": "뉴시스"
+     "title": "새해 첫날 강원 곳곳서 차량 사고…16명 부상",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101174018SaQ",
+     "source": "연합뉴스TV"
     }
    ]
-  },
-  {
-   "kw": "이승엽",
-   "traffic": "1000+",
-   "when": "01월 01일 15:40",
-   "news": [
-    {
-     "title": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…'국민타자' 이승엽이 전한 진심 \"아직 부족함이 많지만…\"",
-     "url": "https://www.chosun.com/sports/baseball/2027/01/01/MEYWENTGGQ3GKNTEGBRWMMLFHE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "이승엽 韓 사령탑으로 현장 컴백? 프리미어12→LA올림픽까지 책임질까→국민타자가 韓야구 자존심 회복 이끄나",
-     "url": "https://m.news.nate.com/view/20270101n01521",
-     "source": "네이트"
-    }
-   ]
-  },
-  {
-   "kw": "청년문화패스",
-   "traffic": "500+",
-   "when": "01월 01일 15:40",
-   "news": [
-    {
-     "title": "전주시, 청년 문화 활동비·응시료 등 지원 확대",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752700",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
-     "url": "https://www.khan.co.kr/article/202612312023035",
-     "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "유시은",
-   "traffic": "200+",
-   "when": "01월 01일 15:20",
-   "news": [
-    {
-     "title": "‘민폐 하객’ 논란 뒤 진짜 부부 된다…이관희♥유시은 올해 결혼, 솔로지옥 1호 부부 탄생",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856752",
-     "source": "제민일보"
-    },
-    {
-     "title": "이관희♥유시은, 부부된다..결혼식 예행→'3천만원' 커플템 끼더니 \"올해 결혼\"[핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/HE2DANJWMNTGIYJRHBSDMOLFGE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "에스컬레이터",
-   "traffic": "1000+",
-   "when": "01월 01일 15:10",
-   "news": [
-    {
-     "title": "에스컬레이터 줄줄이 넘어진 어르신들···몸으로 받아낸 ‘지하철 의인’ 이용종씨",
-     "url": "https://www.khan.co.kr/article/202701011131001",
-     "source": "경향신문"
-    },
-    {
-     "title": "심정지 승객 살리고 안전사고 막은 '지하철 의인' 서울시민 15명",
-     "url": "https://www.yna.co.kr/view/AKR20261231123200004",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "다시보기",
-   "traffic": "200+",
-   "when": "01월 01일 14:50",
-   "news": []
   }
  ]
 }
