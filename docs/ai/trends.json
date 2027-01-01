@@ -1,9 +1,77 @@
 {
- "updated": "2027-01-01 09:23",
+ "updated": "2027-01-01 10:23",
  "items": [
   {
+   "kw": "lg ai 연구원",
+   "traffic": "100+",
+   "when": "01월 01일 08:50",
+   "news": [
+    {
+     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+     "source": "데일리시큐"
+    }
+   ]
+  },
+  {
+   "kw": "용암",
+   "traffic": "2000+",
+   "when": "01월 01일 08:40",
+   "news": [
+    {
+     "title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751456",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
+     "url": "https://ichannela.com/news/detail/000000566849.do",
+     "source": "채널A"
+    }
+   ]
+  },
+  {
+   "kw": "휴머노이드",
+   "traffic": "100+",
+   "when": "01월 01일 08:30",
+   "news": [
+    {
+     "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+     "source": "AI타임스"
+    },
+    {
+     "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
+     "url": "https://www.sedaily.com/article/20132528",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "kw": "철도",
+   "traffic": "500+",
+   "when": "01월 01일 08:20",
+   "news": [
+    {
+     "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
+     "source": "인천일보"
+    },
+    {
+     "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
+     "url": "https://www.yna.co.kr/view/AKR20261231057700060",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
    "kw": "한화 이글스",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 01일 08:20",
    "news": [
     {
@@ -20,7 +88,7 @@
   },
   {
    "kw": "전북 현대 모터스 fc",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 01일 08:20",
    "news": [
     {
@@ -32,23 +100,6 @@
      "title": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
      "url": "https://www.newspim.com/news/view/20261231000870",
      "source": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "100+",
-   "when": "01월 01일 08:20",
-   "news": [
-    {
-     "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
-     "source": "인천일보"
-    },
-    {
-     "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
-     "url": "https://www.yna.co.kr/view/AKR20261231057700060",
-     "source": "연합뉴스"
     }
    ]
   },
@@ -71,7 +122,7 @@
   },
   {
    "kw": "버스",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 08:10",
    "news": [
     {
@@ -80,26 +131,26 @@
      "source": "NBC News"
     },
     {
-     "title": "Bus crash in eastern Turkey kills 23, injures 26, state media reports",
-     "url": "https://abc7.com/bus-crash-in-eastern-turkey-kills-23-injures-26-state-media-reports/20214709/",
-     "source": "ABC7 Los Angeles"
+     "title": "Tour bus crashes in Turkey, killing almost 2 dozen, official says",
+     "url": "https://abcnews.com/International/bus-crash-kills-2-dozen-turkey-official/story?id=139278089",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     }
    ]
   },
   {
    "kw": "딘딘",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 01일 08:10",
    "news": [
     {
-     "title": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
-     "url": "https://www.mk.co.kr/news/hot-issues/12247002",
-     "source": "매일경제"
+     "title": "딘딘, 15살 어린 야구선수에 자존심 긁혔다…“형 랩 한다면서요?” (1박2일)",
+     "url": "https://sports.donga.com/ent/article/all/20270101/135301518/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
-     "url": "https://sports.donga.com/ent/article/all/20270101/135301247/1",
-     "source": "스포츠동아"
+     "title": "20주년 앞둔 '1박 2일', 시청률·화제성 다 잡은 '장수예능' 존재감",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GZTGEYLFGVSTSNRQGBQWMMJSGA/",
+     "source": "조선일보"
     }
    ]
   },
@@ -109,65 +160,14 @@
    "when": "01월 01일 08:10",
    "news": [
     {
-     "title": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
-     "url": "https://www.yna.co.kr/view/AKR20270101014100063",
+     "title": "경남 겨울철 비닐하우스 화재 '경고등'…1월에 가장 잦아",
+     "url": "https://www.yna.co.kr/view/AKR20261231102300052",
      "source": "연합뉴스"
     },
     {
-     "title": "충남 홍성 냉동창고서 불…3시간 만에 꺼져",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753046",
+     "title": "분당 비닐하우스 화재…2개 동 전소",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753622",
      "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "장나라",
-   "traffic": "2000+",
-   "when": "01월 01일 08:00",
-   "news": [
-    {
-     "title": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12247551",
-     "source": "매일경제"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상!",
-     "url": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485467017",
-     "source": "programs.sbs.co.kr"
-    }
-   ]
-  },
-  {
-   "kw": "강성형",
-   "traffic": "200+",
-   "when": "01월 01일 08:00",
-   "news": [
-    {
-     "title": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856601",
-     "source": "제민일보"
-    },
-    {
-     "title": "[사진]문정원, '승리가 보인다'",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/31/GVSDEMJYMU4GIOBQHA3TMZTDHE/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "새해 첫날 인사",
-   "traffic": "200+",
-   "when": "01월 01일 08:00",
-   "news": [
-    {
-     "title": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
-     "url": "https://www.yna.co.kr/view/MYH20270101003900038",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "2027년 희망찬 새출발...스타들의 신년인사",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
-     "source": "YTN"
     }
    ]
   }
