@@ -1,6 +1,23 @@
 {
- "updated": "2027-01-01 19:22",
+ "updated": "2027-01-01 20:23",
  "items": [
+  {
+   "kw": "송가인",
+   "traffic": "200+",
+   "when": "01월 01일 19:10",
+   "news": [
+    {
+     "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
+     "url": "https://www.etnews.com/20270101000066",
+     "source": "전자신문"
+    },
+    {
+     "title": "“행복하고 웃을 일만 가득하길” 임창정·송가인·코요태 등 신년 인사",
+     "url": "https://www.mk.co.kr/news/musics/12247755",
+     "source": "매일경제"
+    }
+   ]
+  },
   {
    "kw": "음악회",
    "traffic": "200+",
@@ -37,13 +54,13 @@
   },
   {
    "kw": "이투데이",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 17:10",
    "news": []
   },
   {
    "kw": "광주광역시",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 17:00",
    "news": [
     {
@@ -100,18 +117,18 @@
   },
   {
    "kw": "장동혁",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 01일 16:30",
    "news": [
     {
-     "title": "오세훈 \"저부터 통합과 화합에 앞장‥갈등과 반목 안 돼\"",
-     "url": "https://imnews.imbc.com/news/2027/politics/article/10004672_36911.html",
+     "title": "\"전대 나올 거냐\"·\"그럴 일 없길 바란다\"‥장동혁-오세훈 날선 신경전",
+     "url": "https://imnews.imbc.com/news/2027/politics/article/10004679_36911.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754101",
-     "source": "KBS 뉴스"
+     "title": "오세훈, 張겨냥 \"이제 윤리위 정치 지양해야…당내 통합에 최선\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101045300001",
+     "source": "연합뉴스"
     }
    ]
   },
@@ -129,23 +146,6 @@
      "title": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
      "url": "https://www.khan.co.kr/article/202701010724001",
      "source": "경향신문"
-    }
-   ]
-  },
-  {
-   "kw": "대동모빌리티",
-   "traffic": "200+",
-   "when": "01월 01일 16:20",
-   "news": [
-    {
-     "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
-     "url": "https://stock.mk.co.kr/news/view/1226272",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
-     "source": "SBS 뉴스"
     }
    ]
   }
