@@ -1,6 +1,80 @@
 {
- "updated": "2027-01-02 18:23",
+ "updated": "2027-01-02 19:23",
  "items": [
+  {
+   "kw": "채종협",
+   "traffic": "100+",
+   "when": "01월 02일 18:00",
+   "news": []
+  },
+  {
+   "kw": "무역수지",
+   "traffic": "200+",
+   "when": "01월 02일 17:50",
+   "news": [
+    {
+     "title": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+     "url": "https://news.jtbc.co.kr/article/NB12335882",
+     "source": "JTBC"
+    },
+    {
+     "title": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+     "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "ตรวจหวย",
+   "traffic": "1000+",
+   "when": "01월 02일 17:40",
+   "news": [
+    {
+     "title": "ตรวจหวย 2 ม.ค. 2570 ผลสลากกินแบ่งฯ ตรวจลอตเตอรี่ 2/1/70",
+     "url": "https://www.thairath.co.th/lottery/latest-result/2981422",
+     "source": "thairath.co.th"
+    },
+    {
+     "title": "วาสนาเศรษฐี ถูกรางวัลที่ 1 สลากดิจิทัล งวด 2 มกราคม 2570 รวม 192 ล้านบาท",
+     "url": "https://www.sanook.com/news/10002590/",
+     "source": "Sanook"
+    }
+   ]
+  },
+  {
+   "kw": "정동원",
+   "traffic": "5000+",
+   "when": "01월 02일 17:30",
+   "news": [
+    {
+     "title": "군 복무 중인 정동원, 새해 팬들에게 인사…\"제 자리에서 건강하게 잘 지낼게요\"",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+     "source": "전남일보|진일보"
+    },
+    {
+     "title": "'해병대 입대' 정동원 맞아? 176cm 늠름한 캡틴 코리아..전역까지 단 7개월",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MI2TMOJUMZSDKYRSMVSGGZJRHA/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "영종도",
+   "traffic": "500+",
+   "when": "01월 02일 17:30",
+   "news": [
+    {
+     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+     "url": "https://www.yna.co.kr/view/AKR20270102011800065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한밤중 인천 영종도 복합리조트서 불‥다친 사람 없어",
+     "url": "https://imnews.imbc.com/news/2027/society/article/10004788_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
   {
    "kw": "ces",
    "traffic": "1000+",
@@ -72,91 +146,6 @@
      "title": "고령경찰서 대가야지구대, 경북경찰청 베스트 지역관서 선정",
      "url": "https://www.kbsm.net/news/view.php?idx=548226",
      "source": "경북신문"
-    }
-   ]
-  },
-  {
-   "kw": "포항시",
-   "traffic": "1000+",
-   "when": "01월 02일 15:10",
-   "news": [
-    {
-     "title": "눈에 갇힌 한라산…사흘째 폭설에 강풍까지",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270102173448WJz",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방문",
-     "url": "https://www.dtnews24.com/news/articleView.html?idxno=819192",
-     "source": "디트NEWS24"
-    }
-   ]
-  },
-  {
-   "kw": "충남 아산 fc",
-   "traffic": "200+",
-   "when": "01월 02일 14:20",
-   "news": [
-    {
-     "title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
-     "url": "https://www.sportsworldi.com/newsView/20270101507109",
-     "source": "스포츠월드"
-    },
-    {
-     "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
-     "source": "인터풋볼"
-    }
-   ]
-  },
-  {
-   "kw": "천마산",
-   "traffic": "200+",
-   "when": "01월 02일 14:20",
-   "news": [
-    {
-     "title": "친구들과 새해 해돋이 보러간 고교생, 하산길에 50m 추락…발 헛디딘 듯",
-     "url": "https://www.donga.com/news/Society/article/all/20270102/135305080/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락해 숨져",
-     "url": "https://www.yna.co.kr/view/AKR20270102009200060",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "입양",
-   "traffic": "200+",
-   "when": "01월 02일 14:20",
-   "news": [
-    {
-     "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=435728",
-     "source": "비건뉴스"
-    },
-    {
-     "title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=432335",
-     "source": "비건뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "나 혼자 산다",
-   "traffic": "5000+",
-   "when": "01월 02일 14:10",
-   "news": [
-    {
-     "title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
-     "url": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/",
-     "source": "Chosunbiz"
     }
    ]
   }
