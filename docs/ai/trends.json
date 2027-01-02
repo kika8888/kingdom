@@ -1,9 +1,145 @@
 {
- "updated": "2027-01-02 22:22",
+ "updated": "2027-01-02 23:22",
  "items": [
   {
+   "kw": "박해진",
+   "traffic": "200+",
+   "when": "01월 02일 22:10",
+   "news": [
+    {
+     "title": "“8층으로 안내해 주세요” 장나라, 박해진에게 민형사 사건 모두 전달★",
+     "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485481855",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "'판결을 팔고, 판결을 샀다'…장나라 생방송 폭로에 권해효 취임식장 긴급체포·전국환 '단칼 손절'",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856963",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "kw": "허성범",
+   "traffic": "200+",
+   "when": "01월 02일 22:00",
+   "news": [
+    {
+     "title": "“2분 목소리만 있으면 똑같이”…‘아는 형님’서 김영철 AI 영상에 교실 뒤집혔다",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856955",
+     "source": "제민일보"
+    },
+    {
+     "title": "허성범 \"악플로 AI 연구 중…안 달리면 서운해\"",
+     "url": "https://www.newsis.com/view/NISX20270101_0003932432",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "rayo vs atlético",
+   "traffic": "200+",
+   "when": "01월 02일 21:50",
+   "news": [
+    {
+     "title": "Preview: Rayo Vallecano vs Atletico Madrid - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html",
+     "source": "Sports Mole"
+    },
+    {
+     "title": "Licensable picture: LaLiga - Rayo Vallecano v Atletico Madrid",
+     "url": "https://www.reutersconnect.com/item/laliga-rayo-vallecano-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTIxMkxTRzk",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "kw": "lotto",
+   "traffic": "100+",
+   "when": "01월 02일 21:40",
+   "news": [
+    {
+     "title": "10 winners each claim 3.17 billion won in Korea Lotto draw",
+     "url": "https://biz.chosun.com/en/en-society/2027/01/02/J2LFDC3R6FFVREP6SY2QPWKGCQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘₩3.17 Billion Jackpot’: 10 Lotto 6/45 First-Prize Winners Emerge at Once; 76 Second-Prize Winners Get ₩69.54 Million Each",
+     "url": "https://www.mk.co.kr/en/society/12248061",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "kw": "맨유 브라이튼",
+   "traffic": "1000+",
+   "when": "01월 02일 21:30",
+   "news": [
+    {
+     "title": "[오피셜]맨체스터 유나이티드 또또 최악의 '공식발표' 나왔다! 줄줄이 부상 OUT→안드레이 산투스 경고 누적 이탈 '한숨'",
+     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100005130000223",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "`두 얼굴의` 맨유, 아직 안심하긴 이르다! EPL 원정 첫 승 도전…`3위` 브라이턴 넘을까",
+     "url": "https://mydaily.co.kr/page/view/2027010115230753118",
+     "source": "마이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "박하선",
+   "traffic": "200+",
+   "when": "01월 02일 21:30",
+   "news": [
+    {
+     "title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GMZDQNRSMU4TEZLEGUYDMYZRHE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘명품 사랑’ 박하선, 스태프에 통 큰 샤넬 선물…얼마인지 보니?",
+     "url": "https://www.sportsseoul.com/news/read/1660112",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  {
+   "kw": "이낙연",
+   "traffic": "100+",
+   "when": "01월 02일 21:30",
+   "news": [
+    {
+     "title": "이낙연 “조희대 탄핵 기각될 것…다른 선택하면 학생 분노가 헌재 삼킬 수도”",
+     "url": "https://www.kyeonggi.com/article/20270102580111",
+     "source": "경기일보"
+    },
+    {
+     "title": "이낙연 \"한준호 임명·박상용 면직은 李 공소취소 빌드업\"",
+     "url": "https://www.chosun.com/politics/assembly/2027/01/02/KWM5LQTCIFFERN4MKQKIYQGM7Y/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "쿠팡 플레이",
+   "traffic": "100+",
+   "when": "01월 02일 21:30",
+   "news": [
+    {
+     "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
+     "url": "https://www.yna.co.kr/view/AKR20270102019500005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "마법보다 놀라운 해리포터의 7가지 기록",
+     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37277",
+     "source": "톱클래스"
+    }
+   ]
+  },
+  {
    "kw": "라요 대 아틀레티코",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "when": "01월 02일 21:10",
    "news": [
     {
@@ -12,9 +148,9 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
-     "url": "https://www.newsis.com/view/NISX20261231_0003931221",
-     "source": "뉴시스"
+     "title": "‘새해 첫 골 정조준!’ 이강인, 라요전 선발 출격 유력…시메오네 감독 신뢰 이어간다",
+     "url": "https://www.koreadaily.com/article/20270102004752411",
+     "source": "미주중앙일보"
     }
    ]
   },
@@ -24,150 +160,14 @@
    "when": "01월 02일 21:10",
    "news": [
     {
-     "title": "[속보] 올해 첫 로또 1등 31억7천원씩…대박 명당 10곳 공개",
-     "url": "https://www.kyeonggi.com/article/20270102580119",
-     "source": "경기일보"
-    },
-    {
      "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원(종합)",
      "url": "https://www.yna.co.kr/view/AKR20270102069800002",
      "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "brighton đấu với man utd",
-   "traffic": "500+",
-   "when": "01월 02일 20:50",
-   "news": [
-    {
-     "title": "Ngoại hạng Anh: Bruno Fernandes có 6 bàn và 4 kiến tạo trong 16 trận gặp Brighton",
-     "url": "https://m.dongqiudi.com/vi/article/100115857",
-     "source": "懂球帝"
     },
     {
-     "title": "Trực tiếp Brighton vs MU 1-0 (H1): KHÔNG VÀO!!! Dalot bỏ lỡ cơ hội",
-     "url": "https://tienphong.vn/truc-tiep-brighton-vs-mu-1-0-h1-khong-vao-dalot-bo-lo-co-hoi-post1908546.tpo",
-     "source": "Báo Tiền Phong"
-    }
-   ]
-  },
-  {
-   "kw": "brighton vs man utd",
-   "traffic": "2000+",
-   "when": "01월 02일 20:40",
-   "news": [
-    {
-     "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "kw": "ไบรตัน พบ แมนยู",
-   "traffic": "1000+",
-   "when": "01월 02일 20:40",
-   "news": [
-    {
-     "title": "กำลังถ่ายทอดสด:ระหว่าง${teamA}และ${teamB}",
-     "url": "https://www.allfootballapp.com/th/articles/6411688-teama-teamb",
-     "source": "AllFootball"
-    },
-    {
-     "title": "พรีเมียร์ลีก: กุนซือไบรท์ตันชี้แมนฯ ยูไนเต็ดไม่ควรอยู่อันดับ 15 ผลงานและข้อมูลดีกว่านั้น",
-     "url": "https://m.dongqiudi.com/th/article/100114318",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "kw": "더 시즌즈",
-   "traffic": "200+",
-   "when": "01월 02일 20:30",
-   "news": [
-    {
-     "title": "이효리·박보검도 못했던 일, 임영웅 사고 쳤다..1월 1일부터 '최고' 시청률 [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/GU3DOOLDGJSGIZBUGQZTAMRQG4/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "선글라스 벗은 임영웅, 24인 무대 뒤집었다…성시경과 ‘슬픈 인연’ 듀엣에 현봉식 립싱크 반전까지",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856807",
-     "source": "제민일보"
-    }
-   ]
-  },
-  {
-   "kw": "서울빛초롱축제",
-   "traffic": "200+",
-   "when": "01월 02일 20:10",
-   "news": [
-    {
-     "title": "전통놀이·농악공연 '얼쑤'...새해 첫 주말 나들이",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202701021529051446_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "새해 겨울방학 어디 갈까…서울 곳곳 겨울축제·무료 체험 풍성",
-     "url": "https://www.sedaily.com/article/20133445",
-     "source": "서울경제"
-    }
-   ]
-  },
-  {
-   "kw": "백화점",
-   "traffic": "200+",
-   "when": "01월 02일 19:50",
-   "news": [
-    {
-     "title": "[新회계제도 시대 개막] 현대백화점, 영업손익 계산서에 커질 지누스 존재감 : 네이버 블로그",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539200547&redirect=Dlog",
-     "source": "Naver Blog"
-    },
-    {
-     "title": "백화점 매출 6% 감소에도 현대백화점 주목…면세점·지누스가 살렸다",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519973",
-     "source": "핀포인트뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "가처분",
-   "traffic": "500+",
-   "when": "01월 02일 19:20",
-   "news": [
-    {
-     "title": "민주당 “조희대 측, 국가재정법을 방탄막으로…법원행정처장 뒤에 숨지 말라”",
-     "url": "https://www.khan.co.kr/article/202701020853001",
+     "title": "로또 1등 당첨번호 ‘3, 6, 15, 25, 35, 42’…보너스 ‘21’",
+     "url": "https://www.khan.co.kr/article/202701022102001",
      "source": "경향신문"
-    },
-    {
-     "title": "국회 탄핵소추단 “격려금 지급, 대법원장과 무관하다는 주장은 궤변”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754061",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "별이 빛나는 밤",
-   "traffic": "1000+",
-   "when": "01월 02일 19:00",
-   "news": [
-    {
-     "title": "반 고흐 ‘별이 빛나는 밤’에 페인트 테러… 전시 중단",
-     "url": "https://www.chosun.com/culture-life/culture_general/2027/01/02/HVAIXMOO5VGG3JLX5ILPC3B6LA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "반 고흐 '명작'에 시뻘건 페인트 '촤악'…관람객 보는데 버젓이 '발칵' [자막뉴스]",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920333",
-     "source": "SBS 뉴스"
     }
    ]
   }
