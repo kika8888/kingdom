@@ -1,9 +1,66 @@
 {
- "updated": "2027-01-02 16:23",
+ "updated": "2027-01-02 17:24",
  "items": [
   {
+   "kw": "10월 1일",
+   "traffic": "100+",
+   "when": "01월 02일 16:20",
+   "news": [
+    {
+     "title": "2027년 국군의 날 임시공휴일 지정 여부 아직 미정",
+     "url": "https://www.jejutwn.com/news/article.html?no=466379",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "2027년 10월 1일 국군의 날, 임시공휴일 지정될까?",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798949",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "주식",
+   "traffic": "5000+",
+   "when": "01월 02일 16:00",
+   "news": [
+    {
+     "title": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가 바꾼 증시 주인공",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04309926645684096&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+     "url": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "kw": "대구신문",
+   "traffic": "2000+",
+   "when": "01월 02일 16:00",
+   "news": []
+  },
+  {
+   "kw": "구미경찰서",
+   "traffic": "200+",
+   "when": "01월 02일 15:50",
+   "news": [
+    {
+     "title": "상주경찰서 중앙지구대, '2026 베스트 지역경찰관서' 선정",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440294",
+     "source": "데일리한국"
+    },
+    {
+     "title": "고령경찰서 대가야지구대, 경북경찰청 베스트 지역관서 선정",
+     "url": "https://www.kbsm.net/news/view.php?idx=548226",
+     "source": "경북신문"
+    }
+   ]
+  },
+  {
    "kw": "포항시",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 02일 15:10",
    "news": [
     {
@@ -12,9 +69,26 @@
      "source": "연합뉴스"
     },
     {
-     "title": "2027년 첫 일출…이 시각 포항 호미곶",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753714",
-     "source": "KBS 뉴스"
+     "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방문",
+     "url": "https://www.dtnews24.com/news/articleView.html?idxno=819192",
+     "source": "디트NEWS24"
+    }
+   ]
+  },
+  {
+   "kw": "충남 아산 fc",
+   "traffic": "100+",
+   "when": "01월 02일 14:20",
+   "news": [
+    {
+     "title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
+     "url": "https://www.sportsworldi.com/newsView/20270101507109",
+     "source": "스포츠월드"
+    },
+    {
+     "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
+     "source": "인터풋볼"
     }
    ]
   },
@@ -41,31 +115,14 @@
    "when": "01월 02일 14:20",
    "news": [
     {
-     "title": "친구들과 새해 일출 보러 갔다가…천마산서 고교생 추락해 숨져",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102094854hpW",
-     "source": "연합뉴스TV"
+     "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락해 숨져",
+     "url": "https://www.yna.co.kr/view/AKR20270102009200060",
+     "source": "연합뉴스"
     },
     {
-     "title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
-     "url": "https://www.kyeonggi.com/article/20270102580005",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "충남 아산 fc",
-   "traffic": "100+",
-   "when": "01월 02일 14:20",
-   "news": [
-    {
-     "title": "[오피셜] '변성환호' 사단 구성 완료...충남아산, 2027시즌 이끌 코칭·지원스태프 선임",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%87%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%AA%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%A1%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%AE%E1%84%89%E1%85%A5%E1%86%BC-%E1%84%8B%E1%85%AA%E1%86%AB%E1%84%85%E1%85%AD--%E1%84%8E%E1%85%AE%E1%86%BC%E1%84%82%E1%85%A1%E1%86%B7%E1%84%8B%E1%85%A1%E1%84%89%E1%85%A1%E1%86%AB-2027%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%8F%E1%85%A9%E1%84%8E%E1%85%B5%E1%86%BC-%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%89%E1%85%B3%E1%84%90%E1%85%A2%E1%84%91%E1%85%B3-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%B7/blt4aee1dca2eac0d05",
-     "source": "Goal.com"
-    },
-    {
-     "title": "천안시티·충남아산FC, 용병 영입·스태프 구성 완료",
-     "url": "https://nwww.newsis.com/view/NISX20270101_0003932355",
-     "source": "뉴시스"
+     "title": "천마산 사망 사고에도 ‘해맞이 기쁨’ 홍보글…최현덕 남양주시장 처신 논란",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340629",
+     "source": "인천일보"
     }
    ]
   },
@@ -75,9 +132,9 @@
    "when": "01월 02일 14:10",
    "news": [
     {
-     "title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1",
-     "source": "동아일보"
+     "title": "‘나 혼자 산다’ 이엘, 인왕산 새 보금자리 첫선…소탈한 매력에 시청률 8.2%",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856901",
+     "source": "제민일보"
     },
     {
      "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
@@ -88,7 +145,7 @@
   },
   {
    "kw": "윤이나",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 02일 14:10",
    "news": [
     {
@@ -100,63 +157,6 @@
      "title": "박성현·윤이나, 팬들과 함께 연말 나눔 실천…동물 보호·소아환아 지원",
      "url": "https://www.edaily.co.kr/News/Read?newsId=02817526645684096&mediaCodeNo=257",
      "source": "이데일리"
-    }
-   ]
-  },
-  {
-   "kw": "대구 한국가스공사 대 수원 kt",
-   "traffic": "1000+",
-   "when": "01월 02일 13:50",
-   "news": []
-  },
-  {
-   "kw": "고양 소노 대 부산 kcc",
-   "traffic": "1000+",
-   "when": "01월 02일 13:40",
-   "news": [
-    {
-     "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
-     "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396",
-     "source": "바스켓코리아"
-    },
-    {
-     "title": "‘20점 차’ 새해 홈 승리 어떻게 참아요? ‘켐바오 21점+브룩스 19점’ 소노, KCC 95-75 제압 [SS고양in]",
-     "url": "https://www.sportsseoul.com/news/read/1660184",
-     "source": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "kw": "김해시",
-   "traffic": "100+",
-   "when": "01월 02일 13:10",
-   "news": [
-    {
-     "title": "[신년사] 정영두 김해시장 \"시민 삶이 시정 판단 기준…성과로 보답할 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231091600052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[인사] 김해시",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=727214",
-     "source": "뉴스타운"
-    }
-   ]
-  },
-  {
-   "kw": "송지호 바다하늘길",
-   "traffic": "100+",
-   "when": "01월 02일 13:10",
-   "news": [
-    {
-     "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
-     "url": "https://news.jtbc.co.kr/article/NB12335886",
-     "source": "JTBC"
-    },
-    {
-     "title": "춘천에 솟아오르는 일출",
-     "url": "https://www.yna.co.kr/view/PYH20270101054700062",
-     "source": "연합뉴스"
     }
    ]
   }
