@@ -1,9 +1,111 @@
 {
- "updated": "2027-01-02 09:23",
+ "updated": "2027-01-02 10:23",
  "items": [
   {
-   "kw": "전기 자동차",
+   "kw": "동아일보",
+   "traffic": "2000+",
+   "when": "01월 02일 09:10",
+   "news": [
+    {
+     "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+     "url": "https://weekly.khan.co.kr/article/202701011351001",
+     "source": "주간경향"
+    },
+    {
+     "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+     "url": "https://www.imaeil.com/page/view/2027010112052788874",
+     "source": "매일신문"
+    }
+   ]
+  },
+  {
+   "kw": "구해줘! 홈즈",
    "traffic": "500+",
+   "when": "01월 02일 09:00",
+   "news": [
+    {
+     "title": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+     "source": "주간조선"
+    },
+    {
+     "title": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135293611/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "kw": "농협은행",
+   "traffic": "200+",
+   "when": "01월 02일 09:00",
+   "news": [
+    {
+     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+     "url": "https://stock.mk.co.kr/news/view/1226311",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+     "url": "https://biz.sbs.co.kr/article/20000355919",
+     "source": "SBS Biz"
+    }
+   ]
+  },
+  {
+   "kw": "비발디 파크",
+   "traffic": "100+",
+   "when": "01월 02일 08:40",
+   "news": [
+    {
+     "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+     "url": "https://www.hankyung.com/article/202612298560i",
+     "source": "한국경제"
+    },
+    {
+     "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "우주소녀",
+   "traffic": "1000+",
+   "when": "01월 02일 08:30",
+   "news": [
+    {
+     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+     "url": "https://www.koreadaily.com/article/20261231223546067",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "드레스",
+   "traffic": "1000+",
+   "when": "01월 02일 08:30",
+   "news": [
+    {
+     "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+     "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+     "source": "W Korea"
+    },
+    {
+     "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+     "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "전기 자동차",
+   "traffic": "1000+",
    "when": "01월 02일 08:20",
    "news": [
     {
@@ -12,15 +114,15 @@
      "source": "Naver Blog"
     },
     {
-     "title": "[공수전환] '141km vs 126km' KGM 렉스턴 PHEV·뷰익 엘렉트라 E7, 승자는?",
-     "url": "https://auto.danawa.com/news/6092233",
-     "source": "다나와 자동차"
+     "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+     "url": "https://v.daum.net/v/0Q0HhP9UOy",
+     "source": "Daum"
     }
    ]
   },
   {
    "kw": "사기",
-   "traffic": "200+",
+   "traffic": "500+",
    "when": "01월 02일 08:20",
    "news": [
     {
@@ -37,7 +139,7 @@
   },
   {
    "kw": "광주시",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 02일 08:20",
    "news": [
     {
@@ -53,121 +155,19 @@
    ]
   },
   {
-   "kw": "삼성 라이온즈",
-   "traffic": "200+",
-   "when": "01월 02일 08:00",
-   "news": [
-    {
-     "title": "10승 투수 없이 우승한 삼성, 내년엔 최강 ‘선발야구’ 시동",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750476",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "삼성 이 정도면 반칙 수준인데…외국인 투수가 3명? 가성비까지? \"오러클린 너무 훌륭해\"",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028077",
-     "source": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "kw": "그냥사람친구",
+   "kw": "야구선수",
    "traffic": "100+",
-   "when": "01월 02일 08:00",
+   "when": "01월 02일 08:20",
    "news": [
     {
-     "title": "“1등 때문 일부러 사고냈냐”..이서진, ‘리틀 한지민’ 정연 의심에 억울 (‘그사친’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MI3TIM3EMNRGCYJUGYYDSMRSMQ/",
+     "title": "\"야구 선수들의 무덤\" KBO 출신도 비극…대체 몇 명의 목숨 앗아갔나, 도미니카共 '죽음의 도로'",
+     "url": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
      "source": "Chosunbiz"
     },
     {
-     "title": "트와이스 정연, 벨기에서 팬 만났다..패스 당한 주헌 “너가 더 슈퍼스타” (‘그냥사람친구’)",
-     "url": "https://www.koreadaily.com/article/20270101040245052",
-     "source": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "kw": "두나무",
-   "traffic": "100+",
-   "when": "01월 02일 08:00",
-   "news": [
-    {
-     "title": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
-     "url": "https://www.chosun.com/opinion/desk/2027/01/01/M3U3T6ZENZDZLH7ANY2PREVE7U/",
-     "source": "조선일보"
-    },
-    {
-     "title": "네이버·두나무 결합 불허 후폭풍…여당 의원·前 금감원장도 쓴소리",
-     "url": "https://www.fnnews.com/news/202701020701072850",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "안세영",
-   "traffic": "1000+",
-   "when": "01월 02일 07:50",
-   "news": [
-    {
-     "title": "'안세영 라이벌, 15점제 첫 우승!' 미야자키 토모카, 일본배드민턴 선수권 2년 만에 정상",
-     "url": "https://www.chosun.com/sports/sports_general/2027/01/01/MJQWMNRUMVQWEMLDGQYWMOJYGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘빠르고 강렬하게’ 거세지는 스포츠의 쇼츠화 [유병철의 스포츠 렉시오]",
-     "url": "https://news.tf.co.kr/read/sports/2408005.htm",
-     "source": "더팩트"
-    }
-   ]
-  },
-  {
-   "kw": "이란",
-   "traffic": "200+",
-   "when": "01월 02일 07:50",
-   "news": [
-    {
-     "title": "미·이스라엘, 테헤란 등 이란 전역 공습… \"모즈타바 암살 시도\"",
-     "url": "https://www.chosun.com/international/international_general/2027/01/02/OSCJQ27UKBEMRADBC57GBFLY3Q/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[속보]트럼프 지시로 미군과 이스라엘, 이란 내 대규모 공습 개시",
-     "url": "https://www.donga.com/news/Inter/article/all/20270102/135304871/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "군대",
-   "traffic": "100+",
-   "when": "01월 02일 07:50",
-   "news": [
-    {
-     "title": "한기호 “군 장성 정기인사 지연, 청와대 개입 의혹 밝혀야”",
-     "url": "https://www.kwnews.co.kr/article/20261231500383",
-     "source": "강원일보"
-    },
-    {
-     "title": "1년의 잘못된 군대 진급이 30년을 망(亡)친다",
-     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247777",
-     "source": "한국NGO신문"
-    }
-   ]
-  },
-  {
-   "kw": "sk하이닉스",
-   "traffic": "10000+",
-   "when": "01월 02일 07:40",
-   "news": [
-    {
-     "title": "[2027 it피플] HBM으로 일어선 SK하이닉스…곽노정의 다음 승부수",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003651",
-     "source": "IT조선"
-    },
-    {
-     "title": "[2027 주목할 인물] SK 반도체 전략의 새 중심⋯차선용 SK하이닉스 사장",
-     "url": "https://www.inews24.com/view/9993189",
-     "source": "아이뉴스24"
+     "title": "‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년 19세",
+     "url": "https://sports.donga.com/sports/article/all/20261228/135274876/1",
+     "source": "스포츠동아"
     }
    ]
   }
