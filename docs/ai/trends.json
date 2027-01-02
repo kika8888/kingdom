@@ -1,26 +1,145 @@
 {
- "updated": "2027-01-02 12:20",
+ "updated": "2027-01-02 13:23",
  "items": [
   {
-   "kw": "자산",
+   "kw": "청년",
+   "traffic": "200+",
+   "when": "01월 02일 12:10",
+   "news": [
+    {
+     "title": "[신년사] 김윤철 합천군수 \"민선 9기 약속 실천…변화와 성과로 보답\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229149000052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[신년사]최기영 봉화군수",
+     "url": "https://m.ekn.kr/view.php?key=20261230024589426",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "kw": "최정훈",
    "traffic": "2000+",
+   "when": "01월 02일 11:50",
+   "news": [
+    {
+     "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
+     "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780",
+     "source": "머니투데이"
+    },
+    {
+     "title": "한지민, ♥최정훈과 열애중..보트 위 신랑·신부에 감탄 “와아 로맨틱해” (‘그사친’)[순간포착]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GA2DAYRWGVRTAMLCGU4TSYLCGE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "kw": "정전",
+   "traffic": "100+",
+   "when": "01월 02일 11:50",
+   "news": [
+    {
+     "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
+     "url": "https://www.yna.co.kr/view/AKR20270102041000065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626",
+     "source": "인천일보"
+    }
+   ]
+  },
+  {
+   "kw": "아파트",
+   "traffic": "5000+",
+   "when": "01월 02일 11:40",
+   "news": [
+    {
+     "title": "월세만 1년에 무려 ‘4억8000만원’…서울 최고가 찍은 아파트 어디길래",
+     "url": "https://www.sedaily.com/article/20133493",
+     "source": "서울경제"
+    },
+    {
+     "title": "전셋값 멈췄지만 주거비 부담 여전하다",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166648593784",
+     "source": "마켓인"
+    }
+   ]
+  },
+  {
+   "kw": "moab",
+   "traffic": "500+",
+   "when": "01월 02일 11:40",
+   "news": [
+    {
+     "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+     "source": "CNN"
+    },
+    {
+     "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "kw": "국채",
+   "traffic": "200+",
+   "when": "01월 02일 11:30",
+   "news": [
+    {
+     "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
+     "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
+     "url": "https://www.etnews.com/20270101000061",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "kw": "불",
+   "traffic": "1000+",
+   "when": "01월 02일 11:20",
+   "news": [
+    {
+     "title": "한밤중 인천 영종도 복합리조트서 불‥다친 사람 없어",
+     "url": "https://imnews.imbc.com/news/2027/society/article/10004788_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+     "url": "https://www.yna.co.kr/view/AKR20270102011800065",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "자산",
+   "traffic": "5000+",
    "when": "01월 02일 11:10",
    "news": [
     {
-     "title": "[신년사] 신학기 수협은행장 “비은행 사업 확대…종합금융그룹 기틀 마련”",
-     "url": "https://www.etnews.com/20261231000154",
-     "source": "전자신문"
+     "title": "MTN NEWS - 황석진 동국대학교 정보보호대학원 교수 기자",
+     "url": "https://news.mtn.co.kr/reporter/%ED%99%A9%EC%84%9D%EC%A7%84%20%EB%8F%99%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90%20%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%8C%80%ED%95%99%EC%9B%90%20%EA%B5%90%EC%88%98",
+     "source": "MTN 머니투데이방송"
     },
     {
-     "title": "신학기 Sh수협은행장 “혁신과 확장으로 100년 은행 도약” [신년사]",
-     "url": "https://www.etoday.co.kr/news/view/2667309",
-     "source": "이투데이"
+     "title": "음지 벗는 가상 자산… 발행·장외거래·투자 자문 법 테두리로",
+     "url": "https://biz.chosun.com/stock/finance/2027/01/01/KAFD5A6IQRDMRKF27FHROXBFMY/",
+     "source": "Chosunbiz"
     }
    ]
   },
   {
    "kw": "이수정",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 02일 11:10",
    "news": [
     {
@@ -36,138 +155,19 @@
    ]
   },
   {
-   "kw": "광명시",
-   "traffic": "200+",
-   "when": "01월 02일 11:00",
-   "news": [
-    {
-     "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
-     "source": "국제신문"
-    },
-    {
-     "title": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5",
-     "source": "대한민국 정책브리핑"
-    }
-   ]
-  },
-  {
-   "kw": "신지애",
+   "kw": "강성연",
    "traffic": "100+",
-   "when": "01월 02일 11:00",
+   "when": "01월 02일 11:10",
    "news": [
     {
-     "title": "신지애 대기록에 자극받은 일본 골프 스타…\"나도 할 수 있지 않을까\" 영구 시드 획득 의지",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109",
-     "source": "SPOTV NEWS"
+     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "url": "https://www.newsis.com/view/NISX20261230_0003929429",
+     "source": "뉴시스"
     },
     {
-     "title": "[방민준의 골프세상] 신지애를 다시 읽다!",
-     "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022931",
-     "source": "골프한국"
-    }
-   ]
-  },
-  {
-   "kw": "부사관",
-   "traffic": "200+",
-   "when": "01월 02일 10:50",
-   "news": [
-    {
-     "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6",
-     "source": "대한민국 정책브리핑"
-    },
-    {
-     "title": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
-     "url": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "추경호",
-   "traffic": "500+",
-   "when": "01월 02일 10:40",
-   "news": [
-    {
-     "title": "[동정] 추경호 대구광역시장",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
-     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402800",
-     "source": "뉴스1"
-    }
-   ]
-  },
-  {
-   "kw": "송미령",
-   "traffic": "200+",
-   "when": "01월 02일 10:40",
-   "news": [
-    {
-     "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231082300030",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
-     "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/",
-     "source": "Chosunbiz"
-    }
-   ]
-  },
-  {
-   "kw": "강원도민일보",
-   "traffic": "500+",
-   "when": "01월 02일 10:30",
-   "news": [
-    {
-     "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
-     "url": "https://news.jtbc.co.kr/article/NB12335886",
-     "source": "JTBC"
-    },
-    {
-     "title": "춘천에 솟아오르는 일출",
-     "url": "https://www.yna.co.kr/view/PYH20270101054700062",
-     "source": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "익산시",
-   "traffic": "100+",
-   "when": "01월 02일 10:30",
-   "news": [
-    {
-     "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
-     "url": "https://www.yna.co.kr/view/AKR20270101008900055",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "새해 앞두고 외국인 여성 2명 피습…유력 용의자, 숨진 채 발견",
-     "url": "https://www.kyeonggi.com/article/20270101580003",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "박보영",
-   "traffic": "10000+",
-   "when": "01월 02일 10:20",
-   "news": [
-    {
-     "title": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
-     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 ’주목’",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102114235sHV",
-     "source": "연합뉴스TV"
+     "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288655/1",
+     "source": "스포츠동아"
     }
    ]
   }
