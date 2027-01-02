@@ -1,9 +1,66 @@
 {
- "updated": "2027-01-02 14:22",
+ "updated": "2027-01-02 15:23",
  "items": [
   {
-   "kw": "한화솔루션",
+   "kw": "입양",
    "traffic": "100+",
+   "when": "01월 02일 14:20",
+   "news": [
+    {
+     "title": "도경완♥장윤정, 입양한 새가족 근황 공개 \"생후 6개월..책임감 갖고 키워야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MVSTGNJQMEZDEYTBGIZWMNRTGU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "장윤정♥도경완, 새 가족 벌써 이렇게 컸네…하영·연우는 부모 판박이로 성장 (도장TV)",
+     "url": "https://www.xportsnews.com/article/2234536",
+     "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "윤이나",
+   "traffic": "200+",
+   "when": "01월 02일 14:10",
+   "news": [
+    {
+     "title": "프로골퍼 박성현, 팬카페와 동물보호단체에 2천500만원 기부",
+     "url": "https://www.yna.co.kr/view/AKR20261231084200007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "박성현·윤이나, 팬들과 함께 연말 나눔 실천…동물 보호·소아환아 지원",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02817526645684096&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "kw": "대구 한국가스공사 대 수원 kt",
+   "traffic": "1000+",
+   "when": "01월 02일 13:50",
+   "news": []
+  },
+  {
+   "kw": "고양 소노 대 부산 kcc",
+   "traffic": "1000+",
+   "when": "01월 02일 13:40",
+   "news": [
+    {
+     "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
+     "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396",
+     "source": "바스켓코리아"
+    },
+    {
+     "title": "[AI프리뷰] 2일 KBL 고양 소노-부산 KCC전...소노, KCC 상대 홈 4연승 도전",
+     "url": "https://www.newspim.com/news/view/20270101000163",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "kw": "한화솔루션",
+   "traffic": "200+",
    "when": "01월 02일 12:10",
    "news": []
   },
@@ -26,7 +83,7 @@
   },
   {
    "kw": "최정훈",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "when": "01월 02일 11:50",
    "news": [
     {
@@ -64,99 +121,31 @@
    "when": "01월 02일 11:40",
    "news": [
     {
+     "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+     "source": "The New York Times"
+    },
+    {
      "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydrulh4007v3b6tvu4x2sh7&t=1798855974537",
      "source": "CNN"
-    },
-    {
-     "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
-     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "kw": "국채",
-   "traffic": "200+",
-   "when": "01월 02일 11:30",
-   "news": [
-    {
-     "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
-     "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
-     "url": "https://www.etnews.com/20270101000061",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "불",
-   "traffic": "2000+",
-   "when": "01월 02일 11:20",
-   "news": [
-    {
-     "title": "경기 평택시 노래방서 불…대피 중 1명 추락",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754425",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "평택 유흥음식점서 새벽 화재…대피하던 주민 1명 추락·4명 연기 흡입",
-     "url": "https://www.kyeonggi.com/article/20270102580033",
-     "source": "경기일보"
-    }
-   ]
-  },
-  {
-   "kw": "자산",
+   "kw": "아파트",
    "traffic": "5000+",
-   "when": "01월 02일 11:10",
+   "when": "01월 02일 11:40",
    "news": [
     {
-     "title": "청년층 투자도 양극화…상·하위층 보유액 51배 차이",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026123116041543605",
-     "source": "부산일보"
+     "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
+     "url": "https://www.hankyung.com/article/2026123019321",
+     "source": "한국경제"
     },
     {
-     "title": "“출발부터 다르네”...청년층 주식 투자도 양극화",
-     "url": "https://www.mk.co.kr/news/business/12246978",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "이수정",
-   "traffic": "200+",
-   "when": "01월 02일 11:10",
-   "news": [
-    {
-     "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
-     "url": "https://www.yna.co.kr/view/AKR20261230068800061",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
-     "url": "https://www.fnnews.com/news/202701012224110925",
-     "source": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "kw": "강성연",
-   "traffic": "200+",
-   "when": "01월 02일 11:10",
-   "news": [
-    {
-     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
-     "url": "https://www.newsis.com/view/NISX20261230_0003929429",
-     "source": "뉴시스"
-    },
-    {
-     "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
-     "url": "https://sports.donga.com/ent/article/all/20261230/135288655/1",
-     "source": "스포츠동아"
+     "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
+     "url": "https://www.sedaily.com/article/20133456",
+     "source": "서울경제"
     }
    ]
   }
