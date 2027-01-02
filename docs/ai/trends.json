@@ -1,173 +1,173 @@
 {
- "updated": "2027-01-02 11:23",
+ "updated": "2027-01-02 12:20",
  "items": [
   {
+   "kw": "자산",
+   "traffic": "2000+",
+   "when": "01월 02일 11:10",
+   "news": [
+    {
+     "title": "[신년사] 신학기 수협은행장 “비은행 사업 확대…종합금융그룹 기틀 마련”",
+     "url": "https://www.etnews.com/20261231000154",
+     "source": "전자신문"
+    },
+    {
+     "title": "신학기 Sh수협은행장 “혁신과 확장으로 100년 은행 도약” [신년사]",
+     "url": "https://www.etoday.co.kr/news/view/2667309",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "kw": "이수정",
+   "traffic": "100+",
+   "when": "01월 02일 11:10",
+   "news": [
+    {
+     "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+     "url": "https://www.yna.co.kr/view/AKR20261230068800061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
+     "url": "https://www.fnnews.com/news/202701012224110925",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "광명시",
+   "traffic": "200+",
+   "when": "01월 02일 11:00",
+   "news": [
+    {
+     "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
+     "source": "국제신문"
+    },
+    {
+     "title": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5",
+     "source": "대한민국 정책브리핑"
+    }
+   ]
+  },
+  {
+   "kw": "신지애",
+   "traffic": "100+",
+   "when": "01월 02일 11:00",
+   "news": [
+    {
+     "title": "신지애 대기록에 자극받은 일본 골프 스타…\"나도 할 수 있지 않을까\" 영구 시드 획득 의지",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "[방민준의 골프세상] 신지애를 다시 읽다!",
+     "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022931",
+     "source": "골프한국"
+    }
+   ]
+  },
+  {
+   "kw": "부사관",
+   "traffic": "200+",
+   "when": "01월 02일 10:50",
+   "news": [
+    {
+     "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
+     "url": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "추경호",
+   "traffic": "500+",
+   "when": "01월 02일 10:40",
+   "news": [
+    {
+     "title": "[동정] 추경호 대구광역시장",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402800",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "kw": "송미령",
+   "traffic": "200+",
+   "when": "01월 02일 10:40",
+   "news": [
+    {
+     "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231082300030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
+     "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "kw": "강원도민일보",
+   "traffic": "500+",
+   "when": "01월 02일 10:30",
+   "news": [
+    {
+     "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
+     "url": "https://news.jtbc.co.kr/article/NB12335886",
+     "source": "JTBC"
+    },
+    {
+     "title": "춘천에 솟아오르는 일출",
+     "url": "https://www.yna.co.kr/view/PYH20270101054700062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "익산시",
+   "traffic": "100+",
+   "when": "01월 02일 10:30",
+   "news": [
+    {
+     "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
+     "url": "https://www.yna.co.kr/view/AKR20270101008900055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "새해 앞두고 외국인 여성 2명 피습…유력 용의자, 숨진 채 발견",
+     "url": "https://www.kyeonggi.com/article/20270101580003",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
    "kw": "박보영",
-   "traffic": "1000+",
+   "traffic": "10000+",
    "when": "01월 02일 10:20",
    "news": [
     {
      "title": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
-     "url": "https://www.koreadaily.com/article/20270101173327664",
-     "source": "미주중앙일보"
+     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
+     "source": "조선일보"
     },
     {
-     "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-     "url": "https://www.dispatch.co.kr/2352929",
-     "source": "디스패치"
-    }
-   ]
-  },
-  {
-   "kw": "밀워키 대 필라데피아",
-   "traffic": "200+",
-   "when": "01월 02일 10:20",
-   "news": [
-    {
-     "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
-     "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
-     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
-     "source": "NBC Sports Philadelphia"
-    }
-   ]
-  },
-  {
-   "kw": "문동주",
-   "traffic": "100+",
-   "when": "01월 02일 10:10",
-   "news": [
-    {
-     "title": "[핌 포커스] 문동주·엄상백에 김민우까지…한화가 기다리는 '천군만마' 선발진",
-     "url": "https://www.newspim.com/news/view/20270102000002",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "부상으로 2026년 아쉬움 남긴 한화 엄상백·문동주, 2027년 부활 도전",
-     "url": "https://sports.donga.com/sports/article/all/20261230/135290984/1",
-     "source": "스포츠동아"
-    }
-   ]
-  },
-  {
-   "kw": "의료",
-   "traffic": "200+",
-   "when": "01월 02일 09:50",
-   "news": [
-    {
-     "title": "정읍시, 복지행정 개인정보 보호 우수…보건복지부장관상",
-     "url": "https://m.joongdo.co.kr/view.php?key=20261231010010494",
-     "source": "중도일보"
-    },
-    {
-     "title": "해운대구, 보건복지부 의료급여 평가 2개 부문 우수기관 선정",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261230.99099010137",
-     "source": "국제신문"
-    }
-   ]
-  },
-  {
-   "kw": "한국대학신문",
-   "traffic": "100+",
-   "when": "01월 02일 09:40",
-   "news": [
-    {
-     "title": "김용현 아주대 교수, 한국불어불문학회 회장 취임",
-     "url": "https://news.unn.net/news/articleView.html?idxno=603762",
-     "source": "한국대학신문"
-    },
-    {
-     "title": "아주대 김용현 교수, 한국불어불문학회 제62대 회장 취임…임기 1년",
-     "url": "https://www.etnews.com/20270102000015",
-     "source": "전자신문"
-    }
-   ]
-  },
-  {
-   "kw": "위대한",
-   "traffic": "200+",
-   "when": "01월 02일 09:30",
-   "news": [
-    {
-     "title": "트럼프 \"압도적 초강대국 美지위 확고히…美기세 이제 막 시작\"",
-     "url": "https://www.yna.co.kr/view/AKR20270101071000071",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "트럼프 \"단합 안 되면 시간 낭비\"…민주당 의회 출범 앞두고 압박",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01095526648593784",
-     "source": "마켓인"
-    }
-   ]
-  },
-  {
-   "kw": "오천읍",
-   "traffic": "100+",
-   "when": "01월 02일 09:30",
-   "news": [
-    {
-     "title": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
-     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
-     "source": "대경일보"
-    },
-    {
-     "title": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "kw": "한국항공우주산업",
-   "traffic": "1000+",
-   "when": "01월 02일 09:20",
-   "news": [
-    {
-     "title": "姜국방, KF-21 타고 새해 첫날 지휘비행",
-     "url": "https://www.donga.com/news/People/article/all/20270101/135304287/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270102093744Hch",
+     "title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 ’주목’",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102114235sHV",
      "source": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "kw": "동아일보",
-   "traffic": "2000+",
-   "when": "01월 02일 09:10",
-   "news": [
-    {
-     "title": "매달 100만 원 나오자 노동이 멈췄다… 시골서 본 ‘기본소득’의 그늘",
-     "url": "https://www.donga.com/news/Society/article/all/20270102/135304950/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "옥천 소상공인들 “업종별 매출 효과 엇갈려… 일부 점포에 소비 집중 우려”",
-     "url": "https://www.okinews.com/news/articleView.html?idxno=303991",
-     "source": "옥천신문"
-    }
-   ]
-  },
-  {
-   "kw": "농협은행",
-   "traffic": "500+",
-   "when": "01월 02일 09:00",
-   "news": [
-    {
-     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
-     "url": "https://stock.mk.co.kr/news/view/1226311",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
-     "url": "https://biz.sbs.co.kr/article/20000355919",
-     "source": "SBS Biz"
     }
    ]
   }
