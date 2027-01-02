@@ -1,20 +1,88 @@
 {
- "updated": "2027-01-02 15:23",
+ "updated": "2027-01-02 16:23",
  "items": [
   {
+   "kw": "포항시",
+   "traffic": "500+",
+   "when": "01월 02일 15:10",
+   "news": [
+    {
+     "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "2027년 첫 일출…이 시각 포항 호미곶",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753714",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
    "kw": "입양",
+   "traffic": "200+",
+   "when": "01월 02일 14:20",
+   "news": [
+    {
+     "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=435728",
+     "source": "비건뉴스"
+    },
+    {
+     "title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=432335",
+     "source": "비건뉴스"
+    }
+   ]
+  },
+  {
+   "kw": "천마산",
    "traffic": "100+",
    "when": "01월 02일 14:20",
    "news": [
     {
-     "title": "도경완♥장윤정, 입양한 새가족 근황 공개 \"생후 6개월..책임감 갖고 키워야\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MVSTGNJQMEZDEYTBGIZWMNRTGU/",
-     "source": "Chosunbiz"
+     "title": "친구들과 새해 일출 보러 갔다가…천마산서 고교생 추락해 숨져",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102094854hpW",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "장윤정♥도경완, 새 가족 벌써 이렇게 컸네…하영·연우는 부모 판박이로 성장 (도장TV)",
-     "url": "https://www.xportsnews.com/article/2234536",
-     "source": "엑스포츠뉴스"
+     "title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
+     "url": "https://www.kyeonggi.com/article/20270102580005",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "kw": "충남 아산 fc",
+   "traffic": "100+",
+   "when": "01월 02일 14:20",
+   "news": [
+    {
+     "title": "[오피셜] '변성환호' 사단 구성 완료...충남아산, 2027시즌 이끌 코칭·지원스태프 선임",
+     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%87%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%AA%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%A1%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%AE%E1%84%89%E1%85%A5%E1%86%BC-%E1%84%8B%E1%85%AA%E1%86%AB%E1%84%85%E1%85%AD--%E1%84%8E%E1%85%AE%E1%86%BC%E1%84%82%E1%85%A1%E1%86%B7%E1%84%8B%E1%85%A1%E1%84%89%E1%85%A1%E1%86%AB-2027%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%8F%E1%85%A9%E1%84%8E%E1%85%B5%E1%86%BC-%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%89%E1%85%B3%E1%84%90%E1%85%A2%E1%84%91%E1%85%B3-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%B7/blt4aee1dca2eac0d05",
+     "source": "Goal.com"
+    },
+    {
+     "title": "천안시티·충남아산FC, 용병 영입·스태프 구성 완료",
+     "url": "https://nwww.newsis.com/view/NISX20270101_0003932355",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "kw": "나 혼자 산다",
+   "traffic": "2000+",
+   "when": "01월 02일 14:10",
+   "news": [
+    {
+     "title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
+     "url": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/",
+     "source": "Chosunbiz"
     }
    ]
   },
@@ -52,100 +120,43 @@
      "source": "바스켓코리아"
     },
     {
-     "title": "[AI프리뷰] 2일 KBL 고양 소노-부산 KCC전...소노, KCC 상대 홈 4연승 도전",
-     "url": "https://www.newspim.com/news/view/20270101000163",
-     "source": "뉴스핌"
+     "title": "‘20점 차’ 새해 홈 승리 어떻게 참아요? ‘켐바오 21점+브룩스 19점’ 소노, KCC 95-75 제압 [SS고양in]",
+     "url": "https://www.sportsseoul.com/news/read/1660184",
+     "source": "스포츠서울"
     }
    ]
   },
   {
-   "kw": "한화솔루션",
-   "traffic": "200+",
-   "when": "01월 02일 12:10",
-   "news": []
-  },
-  {
-   "kw": "청년",
-   "traffic": "200+",
-   "when": "01월 02일 12:10",
-   "news": [
-    {
-     "title": "[신년사] 김윤철 합천군수 \"민선 9기 약속 실천…변화와 성과로 보답\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229149000052",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[신년사]최기영 봉화군수",
-     "url": "https://m.ekn.kr/view.php?key=20261230024589426",
-     "source": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "kw": "최정훈",
-   "traffic": "10000+",
-   "when": "01월 02일 11:50",
-   "news": [
-    {
-     "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
-     "url": "https://www.koreadaily.com/article/20270101160724047",
-     "source": "미주중앙일보"
-    },
-    {
-     "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
-     "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780",
-     "source": "머니투데이"
-    }
-   ]
-  },
-  {
-   "kw": "정전",
+   "kw": "김해시",
    "traffic": "100+",
-   "when": "01월 02일 11:50",
+   "when": "01월 02일 13:10",
    "news": [
     {
-     "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
-     "url": "https://www.yna.co.kr/view/AKR20270102041000065",
+     "title": "[신년사] 정영두 김해시장 \"시민 삶이 시정 판단 기준…성과로 보답할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231091600052",
      "source": "연합뉴스"
     },
     {
-     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447",
-     "source": "KBS 뉴스"
+     "title": "[인사] 김해시",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=727214",
+     "source": "뉴스타운"
     }
    ]
   },
   {
-   "kw": "moab",
-   "traffic": "1000+",
-   "when": "01월 02일 11:40",
+   "kw": "송지호 바다하늘길",
+   "traffic": "100+",
+   "when": "01월 02일 13:10",
    "news": [
     {
-     "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
-     "source": "The New York Times"
+     "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
+     "url": "https://news.jtbc.co.kr/article/NB12335886",
+     "source": "JTBC"
     },
     {
-     "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydrulh4007v3b6tvu4x2sh7&t=1798855974537",
-     "source": "CNN"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "5000+",
-   "when": "01월 02일 11:40",
-   "news": [
-    {
-     "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
-     "url": "https://www.hankyung.com/article/2026123019321",
-     "source": "한국경제"
-    },
-    {
-     "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
-     "url": "https://www.sedaily.com/article/20133456",
-     "source": "서울경제"
+     "title": "춘천에 솟아오르는 일출",
+     "url": "https://www.yna.co.kr/view/PYH20270101054700062",
+     "source": "연합뉴스"
     }
    ]
   }
