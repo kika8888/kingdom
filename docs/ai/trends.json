@@ -1,6 +1,12 @@
 {
- "updated": "2027-01-02 13:23",
+ "updated": "2027-01-02 14:22",
  "items": [
+  {
+   "kw": "한화솔루션",
+   "traffic": "100+",
+   "when": "01월 02일 12:10",
+   "news": []
+  },
   {
    "kw": "청년",
    "traffic": "200+",
@@ -20,18 +26,18 @@
   },
   {
    "kw": "최정훈",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "when": "01월 02일 11:50",
    "news": [
+    {
+     "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
+     "url": "https://www.koreadaily.com/article/20270101160724047",
+     "source": "미주중앙일보"
+    },
     {
      "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
      "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780",
      "source": "머니투데이"
-    },
-    {
-     "title": "한지민, ♥최정훈과 열애중..보트 위 신랑·신부에 감탄 “와아 로맨틱해” (‘그사친’)[순간포착]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GA2DAYRWGVRTAMLCGU4TSYLCGE/",
-     "source": "조선일보"
     }
    ]
   },
@@ -46,32 +52,15 @@
      "source": "연합뉴스"
     },
     {
-     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626",
-     "source": "인천일보"
-    }
-   ]
-  },
-  {
-   "kw": "아파트",
-   "traffic": "5000+",
-   "when": "01월 02일 11:40",
-   "news": [
-    {
-     "title": "월세만 1년에 무려 ‘4억8000만원’…서울 최고가 찍은 아파트 어디길래",
-     "url": "https://www.sedaily.com/article/20133493",
-     "source": "서울경제"
-    },
-    {
-     "title": "전셋값 멈췄지만 주거비 부담 여전하다",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166648593784",
-     "source": "마켓인"
+     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "kw": "moab",
-   "traffic": "500+",
+   "traffic": "1000+",
    "when": "01월 02일 11:40",
    "news": [
     {
@@ -105,18 +94,18 @@
   },
   {
    "kw": "불",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "when": "01월 02일 11:20",
    "news": [
     {
-     "title": "한밤중 인천 영종도 복합리조트서 불‥다친 사람 없어",
-     "url": "https://imnews.imbc.com/news/2027/society/article/10004788_36918.html",
-     "source": "MBC 뉴스"
+     "title": "경기 평택시 노래방서 불…대피 중 1명 추락",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754425",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
-     "url": "https://www.yna.co.kr/view/AKR20270102011800065",
-     "source": "연합뉴스"
+     "title": "평택 유흥음식점서 새벽 화재…대피하던 주민 1명 추락·4명 연기 흡입",
+     "url": "https://www.kyeonggi.com/article/20270102580033",
+     "source": "경기일보"
     }
    ]
   },
@@ -126,14 +115,14 @@
    "when": "01월 02일 11:10",
    "news": [
     {
-     "title": "MTN NEWS - 황석진 동국대학교 정보보호대학원 교수 기자",
-     "url": "https://news.mtn.co.kr/reporter/%ED%99%A9%EC%84%9D%EC%A7%84%20%EB%8F%99%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90%20%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%8C%80%ED%95%99%EC%9B%90%20%EA%B5%90%EC%88%98",
-     "source": "MTN 머니투데이방송"
+     "title": "청년층 투자도 양극화…상·하위층 보유액 51배 차이",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026123116041543605",
+     "source": "부산일보"
     },
     {
-     "title": "음지 벗는 가상 자산… 발행·장외거래·투자 자문 법 테두리로",
-     "url": "https://biz.chosun.com/stock/finance/2027/01/01/KAFD5A6IQRDMRKF27FHROXBFMY/",
-     "source": "Chosunbiz"
+     "title": "“출발부터 다르네”...청년층 주식 투자도 양극화",
+     "url": "https://www.mk.co.kr/news/business/12246978",
+     "source": "매일경제"
     }
    ]
   },
@@ -156,7 +145,7 @@
   },
   {
    "kw": "강성연",
-   "traffic": "100+",
+   "traffic": "200+",
    "when": "01월 02일 11:10",
    "news": [
     {
